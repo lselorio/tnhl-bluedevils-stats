@@ -520,6 +520,75 @@ def main():
         })
     opponent_players.sort(key=lambda x: (-x["all"]["pts"], -x["all"]["g"], -x["all"]["gp"]))
 
+    # --- Opponent Goaltender Leaderboard ---
+    opp_goalie_rows = [dict(r) for r in c.execute("""
+        SELECT
+            CASE WHEN is_blue_devils_home=1 THEN away_goalie ELSE home_goalie END AS opp_goalie,
+            game_id, season_id, game_type, date_iso, opponent_name,
+            bd_score, opp_score, result, rink, bracket_or_stage
+        FROM games
+        WHERE has_gamesheet = 1 AND result IN ('W','L','T','OTL')
+        ORDER BY date_iso DESC, game_id DESC
+    """).fetchall()]
+
+    og_by_key = defaultdict(lambda: {"names": defaultdict(int), "regular": [], "playoffs": [], "teams": set(), "seasons": set()})
+    for r in opp_goalie_rows:
+        raw_name = (r["opp_goalie"] or "").strip()
+        if not raw_name or "default goal" in raw_name.lower():
+            continue
+        key = raw_name.lower()
+        og_by_key[key]["names"][raw_name] += 1
+        bucket = "playoffs" if r["game_type"] == "playoff" else "regular"
+        og_by_key[key][bucket].append(r)
+        if r["opponent_name"]:
+            og_by_key[key]["teams"].add(r["opponent_name"])
+        og_by_key[key]["seasons"].add(r["season_id"])
+
+    def pick_display_name(counts: dict[str, int]) -> str:
+        # Prefer proper mixed-case over all-lower or all-upper, tie-break by frequency
+        def score(nv):
+            n, cnt = nv
+            is_mixed = (not n.islower()) and (not n.isupper())
+            return (1 if is_mixed else 0, cnt)
+        best = max(counts.items(), key=score)[0]
+        if best.islower() or best.isupper():
+            best = best.title()
+        return best
+
+    def agg_opp_goalie(rows: list[dict]) -> dict:
+        gp = len(rows)
+        bd_w = sum(1 for r in rows if r["result"] == "W")
+        bd_l = sum(1 for r in rows if r["result"] in ("L", "OTL"))
+        bd_t = sum(1 for r in rows if r["result"] == "T")
+        ga = sum(r["bd_score"] or 0 for r in rows)  # goals Blue Devils scored on this goalie
+        sho = sum(1 for r in rows if (r["bd_score"] or 0) == 0)
+        return {
+            "gp": gp,
+            "opp_w": bd_l, "opp_l": bd_w, "opp_t": bd_t,
+            "bd_w": bd_w, "bd_l": bd_l, "bd_t": bd_t,
+            "ga": ga,
+            "gaa": round(ga / gp, 2) if gp else 0.0,
+            "sho": sho,
+        }
+
+    opponent_goalies = []
+    og_key_to_display = {}
+    for key, d in og_by_key.items():
+        disp = pick_display_name(d["names"])
+        og_key_to_display[key] = disp
+        all_rows = d["regular"] + d["playoffs"]
+        opponent_goalies.append({
+            "player_name": disp,
+            "teams": sorted(d["teams"]),
+            "seasons": len(d["seasons"]),
+            "first_season": min(d["seasons"]),
+            "last_season": max(d["seasons"]),
+            "all": agg_opp_goalie(all_rows),
+            "regular": agg_opp_goalie(d["regular"]),
+            "playoffs": agg_opp_goalie(d["playoffs"]),
+        })
+    opponent_goalies.sort(key=lambda x: (-x["all"]["gp"], x["all"]["gaa"], x["player_name"]))
+
     # --- Splits: Home/Away, Rink, Term, Start Time, Period Scoring ---
     def home_away_pair(rows: list[dict]) -> dict:
         return {
@@ -1076,6 +1145,7 @@ def main():
         "playoff_boxscore_games": playoff_boxscore_games,
         "rivalries": rivalries,
         "opponent_players": opponent_players[:400],  # top 400 opponent players by pts
+        "opponent_goalies": opponent_goalies,
         "splits": splits,
         "chemistry": top_duos,
     }
@@ -1199,9 +1269,27 @@ def main():
             "g": r["g"], "a": r["a"], "p": r["pts"], "pim": r["pim"],
         } for r in rows]
 
+    opp_goalies_detail = {}
+    for key, d in og_by_key.items():
+        disp = og_key_to_display[key]
+        rows = sorted(d["regular"] + d["playoffs"],
+                      key=lambda x: (x["date_iso"] or "", x["game_id"] or 0), reverse=True)
+        opp_goalies_detail[disp] = [{
+            "sid": r["season_id"],
+            "gid": r["game_id"],
+            "gt": "P" if r["game_type"] == "playoff" else "R",
+            "d": r["date_iso"] or "",
+            "tm": r["opponent_name"] or "",
+            "sc": f"{r['bd_score']}-{r['opp_score']}",
+            "ga": r["bd_score"] or 0,
+            "res": r["result"] or "",
+            "rk": r["rink"] or "",
+        } for r in rows]
+
     write_json(OUT_DIR / "players_detail.json", {
         "blue_devils": bd_players_detail,
         "opponents": opp_detail,
+        "opponent_goalies": opp_goalies_detail,
     })
 
     # --- Lazy Opponent Team Detail Bundle: docs/data/opponents_detail.json ---

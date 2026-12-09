@@ -23,6 +23,7 @@
     rivMinGp: 1,
     rivSort: { col: 'gp', dir: 'desc' },
     oppPlayerSort: { col: 'pts', dir: 'desc' },
+    oppGoalieSort: { col: 'gp', dir: 'desc' },
     splitsMode: 'regular',        // 'all' | 'regular' | 'playoffs_all' | 'playoffs_boxscore'
     splitsTimeView: 'hour',       // 'hour' | 'exact' | 'bucket'
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
@@ -1903,7 +1904,7 @@
           </table>
         </div>
       `;
-    } else {
+    } else if (state.rivSubTab === 'opp_players') {
       // Opponent Player Leaderboard ("Blue Devils Killers")
       let rows = state.core.opponent_players
         .map((p) => ({
@@ -1973,13 +1974,83 @@
           </table>
         </div>
       `;
+    } else {
+      // Opponent Goaltender Leaderboard
+      let rows = (state.core.opponent_goalies || [])
+        .map((g) => ({
+          player_name: g.player_name,
+          teams_str: g.teams.join(', '),
+          seasons: g.seasons,
+          ...g[mode],
+        }))
+        .filter((g) => {
+          if (g.gp < state.rivMinGp) return false;
+          if (state.rivSearch) {
+            const q = state.rivSearch.toLowerCase();
+            if (!g.player_name.toLowerCase().includes(q) && !g.teams_str.toLowerCase().includes(q)) return false;
+          }
+          return true;
+        });
+
+      const col = state.oppGoalieSort.col;
+      const dir = state.oppGoalieSort.dir === 'asc' ? 1 : -1;
+      rows.sort((a, b) => {
+        const va = a[col] ?? 0, vb = b[col] ?? 0;
+        if (typeof va === 'string') return va.localeCompare(vb) * dir;
+        return (va - vb) * dir;
+      });
+
+      const th = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', state.oppGoalieSort.col === key ? `sort-${state.oppGoalieSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-oppg-sort="${key}">${label}</th>`;
+      };
+
+      contentHtml = `
+        <p style="margin:0 0 12px;color:var(--text-muted);font-size:12px">
+          Every opposing goaltender faced across all 526 Blue Devils box scores (excluding unnamed rental placeholders). Click any goalie for their starts vs. Blue Devils.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                ${th('player_name', 'Opponent Goalie', false)}
+                <th>Teams Faced</th>
+                ${th('gp', 'GP')}
+                ${th('opp_w', 'Opp W')}
+                ${th('opp_l', 'Opp L')}
+                ${th('opp_t', 'T')}
+                ${th('ga', 'BD Goals')}
+                ${th('gaa', 'GAA vs BD')}
+                ${th('sho', 'ShO vs BD')}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map((g, i) => `
+                <tr class="clickable" data-open-opp-goalie="${esc(g.player_name)}">
+                  <td class="num">${i + 1}</td>
+                  <td><button class="link-btn" data-open-opp-goalie="${esc(g.player_name)}">${esc(g.player_name)}</button></td>
+                  <td style="font-size:12px;color:var(--text-muted);max-width:240px">${esc(g.teams_str)}</td>
+                  <td class="num"><strong>${g.gp}</strong></td>
+                  <td class="num" style="color:#f87171">${g.opp_w}</td>
+                  <td class="num" style="color:#34d399">${g.opp_l}</td>
+                  <td class="num">${g.opp_t}</td>
+                  <td class="num">${g.ga}</td>
+                  <td class="num"><strong>${g.gaa.toFixed(2)}</strong></td>
+                  <td class="num">${g.sho || '—'}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
     }
 
     el.innerHTML = `
       <div class="section-head">
         <div>
-          <h2 class="section-title">Rivalries &amp; Opponent Player Leaderboard</h2>
-          <p class="section-sub">Head-to-head team history and the opposing players who have done the most damage against the Blue Devils.</p>
+          <h2 class="section-title">Rivalries &amp; Opponent Leaderboards</h2>
+          <p class="section-sub">Head-to-head team history, top opposing skaters, and opposing goaltenders faced by the Blue Devils.</p>
         </div>
       </div>
 
@@ -1988,7 +2059,8 @@
           <div style="display:flex;gap:10px;flex-wrap:wrap">
             <div class="pill-group" id="riv-sub-pills">
               <button class="pill-btn ${state.rivSubTab === 'teams' ? 'active' : ''}" data-sub="teams">Head-to-Head Teams</button>
-              <button class="pill-btn ${state.rivSubTab === 'opp_players' ? 'active' : ''}" data-sub="opp_players">Opponent Player Leaderboard</button>
+              <button class="pill-btn ${state.rivSubTab === 'opp_players' ? 'active' : ''}" data-sub="opp_players">Opponent Skaters</button>
+              <button class="pill-btn ${state.rivSubTab === 'opp_goalies' ? 'active' : ''}" data-sub="opp_goalies">Opponent Goalies</button>
             </div>
             <div class="pill-group" id="riv-mode-pills">
               <button class="pill-btn ${mode === 'all' ? 'active' : ''}" data-mode="all">All Games</button>
@@ -1997,7 +2069,7 @@
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <input class="search-input" id="riv-search" placeholder="${state.rivSubTab === 'teams' ? 'Filter opponent team...' : 'Search player or team...'}" value="${esc(state.rivSearch)}" />
+            <input class="search-input" id="riv-search" placeholder="${state.rivSubTab === 'teams' ? 'Filter opponent team...' : state.rivSubTab === 'opp_goalies' ? 'Search goalie or team...' : 'Search player or team...'}" value="${esc(state.rivSearch)}" />
             <select class="select-input" id="riv-mingp">
               <option value="1" ${state.rivMinGp === 1 ? 'selected' : ''}>Min GP: 1+</option>
               <option value="3" ${state.rivMinGp === 3 ? 'selected' : ''}>Min GP: 3+</option>
@@ -2056,6 +2128,15 @@
         state.oppPlayerSort = state.oppPlayerSort.col === col
           ? { col, dir: state.oppPlayerSort.dir === 'desc' ? 'asc' : 'desc' }
           : { col, dir: col === 'player_name' ? 'asc' : 'desc' };
+        renderRivalries();
+      });
+    });
+    el.querySelectorAll('[data-oppg-sort]').forEach((th) => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.oppgSort;
+        state.oppGoalieSort = state.oppGoalieSort.col === col
+          ? { col, dir: state.oppGoalieSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col, dir: (col === 'player_name' || col === 'gaa') ? 'asc' : 'desc' };
         renderRivalries();
       });
     });
@@ -3098,6 +3179,128 @@
     renderOppLog();
   }
 
+  async function openOpponentGoalieModal(goalieName) {
+    openModal(
+      `<h3 class="modal-title">${esc(goalieName)}</h3><p class="modal-sub">Loading starts vs Blue Devils...</p>`,
+      `<div class="loading-box"><div class="spinner"></div></div>`
+    );
+    const details = await loadPlayersDetail();
+    const games = (details.opponent_goalies && details.opponent_goalies[goalieName]) || [];
+    const summary = (state.core.opponent_goalies || []).find((g) => g.player_name === goalieName);
+
+    let gFilter = 'all';
+    let gSort = { col: 'd', dir: 'desc' };
+
+    const renderLog = () => {
+      const wrap = document.getElementById('ogm-table-wrap');
+      if (!wrap) return;
+      const filtered = gFilter === 'all' ? games : games.filter((g) => g.gt === gFilter);
+      const dir = gSort.dir === 'asc' ? 1 : -1;
+      const col = gSort.col;
+      const sorted = [...filtered].sort((a, b) => {
+        const va = a[col] ?? '';
+        const vb = b[col] ?? '';
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * dir;
+        return (va - vb) * dir;
+      });
+
+      const th = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', gSort.col === key ? `sort-${gSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-ogm-sort="${key}">${label}</th>`;
+      };
+
+      wrap.innerHTML = `
+        <table class="data-table">
+          <thead>
+            <tr>
+              ${th('d', 'Date', false)}
+              <th>Type</th>
+              ${th('tm', 'Team', false)}
+              <th>Rink</th>
+              <th class="num">BD Score</th>
+              ${th('ga', 'BD Goals')}
+              <th class="center">BD Res</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${sorted.length ? sorted.map((g) => `
+              <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
+                <td style="white-space:nowrap">${esc(g.d)}</td>
+                <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                <td><button class="link-btn" data-open-opp-team="${esc(g.tm)}">${esc(g.tm)}</button></td>
+                <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk)}</td>
+                <td class="num"><strong>${esc(g.sc)}</strong></td>
+                <td class="num">${g.ga === 0 ? '<span class="badge badge-l">ShO (0)</span>' : g.ga}</td>
+                <td class="center">${resultBadge(g.res)}</td>
+              </tr>
+            `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No starts in this category.</td></tr>'}
+          </tbody>
+        </table>
+      `;
+
+      wrap.querySelectorAll('[data-ogm-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.ogmSort;
+          gSort = gSort.col === k
+            ? { col: k, dir: gSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: k === 'tm' ? 'asc' : 'desc' };
+          renderLog();
+        });
+      });
+      applyStickyColumns(wrap);
+    };
+
+    openModal(
+      `
+        <h3 class="modal-title">${esc(goalieName)} <span class="badge badge-l">OPP GOALIE</span></h3>
+        <p class="modal-sub">Teams vs Blue Devils: ${summary ? esc(summary.teams.join(', ')) : '—'}</p>
+      `,
+      `
+        ${summary ? `
+          <div class="grid grid-3 mb-16">
+            <div class="kpi-card">
+              <div class="kpi-label">All Starts vs Blue Devils</div>
+              <div class="kpi-value">${summary.all.gaa.toFixed(2)} GAA</div>
+              <div class="kpi-detail">${summary.all.gp} GP • Opp ${summary.all.opp_w}-${summary.all.opp_l}-${summary.all.opp_t} • ${summary.all.ga} GA • ${summary.all.sho} ShO</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Regular Season vs BD</div>
+              <div class="kpi-value">${summary.regular.gp ? `${summary.regular.gaa.toFixed(2)} GAA` : '—'}</div>
+              <div class="kpi-detail">${summary.regular.gp ? `${summary.regular.gp} GP • Opp ${summary.regular.opp_w}-${summary.regular.opp_l}-${summary.regular.opp_t} • ${summary.regular.sho} ShO` : 'No regular-season starts'}</div>
+            </div>
+            <div class="kpi-card gold">
+              <div class="kpi-label">Playoffs vs BD (2024+)</div>
+              <div class="kpi-value">${summary.playoffs.gp ? `${summary.playoffs.gaa.toFixed(2)} GAA` : '—'}</div>
+              <div class="kpi-detail">${summary.playoffs.gp ? `${summary.playoffs.gp} GP • Opp ${summary.playoffs.opp_w}-${summary.playoffs.opp_l}` : 'No 2024+ playoff starts'}</div>
+            </div>
+          </div>
+        ` : ''}
+        <div class="controls-bar" style="margin-bottom:8px">
+          <h4 style="margin:0">Starts vs Blue Devils (${games.length} Games) <small style="color:var(--text-muted);font-weight:400">— click row for box score</small></h4>
+          <div class="pill-group" id="ogm-filter">
+            <button class="pill-btn active" data-f="all">All</button>
+            <button class="pill-btn" data-f="R">Regular</button>
+            <button class="pill-btn" data-f="P">Playoffs</button>
+          </div>
+        </div>
+        <div class="table-wrap" id="ogm-table-wrap"></div>
+      `
+    );
+
+    const fGrp = document.getElementById('ogm-filter');
+    if (fGrp) {
+      fGrp.querySelectorAll('.pill-btn').forEach((b) => {
+        b.addEventListener('click', () => {
+          fGrp.querySelectorAll('.pill-btn').forEach((x) => x.classList.remove('active'));
+          b.classList.add('active');
+          gFilter = b.dataset.f;
+          renderLog();
+        });
+      });
+    }
+    renderLog();
+  }
+
   async function openOpponentTeamModal(teamName) {
     openModal(
       `<h3 class="modal-title">vs. ${esc(teamName)}</h3><p class="modal-sub">Loading head-to-head game log...</p>`,
@@ -3230,6 +3433,12 @@
     if (oppTeamBtn) {
       e.stopPropagation();
       openOpponentTeamModal(oppTeamBtn.dataset.openOppTeam);
+      return;
+    }
+    const oppGoalieBtn = e.target.closest('[data-open-opp-goalie]');
+    if (oppGoalieBtn) {
+      e.stopPropagation();
+      openOpponentGoalieModal(oppGoalieBtn.dataset.openOppGoalie);
       return;
     }
     const oppBtn = e.target.closest('[data-open-opp]');
