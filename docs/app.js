@@ -223,14 +223,35 @@
     return state.opponentsDetail;
   }
 
+  function applyStickyColumns(root) {
+    if (!root) return;
+    root.querySelectorAll('table.data-table').forEach((tbl) => {
+      const ths = tbl.querySelectorAll('thead th');
+      if (ths.length < 5) return; // narrow tables already fit on mobile
+      const firstTxt = (ths[0].textContent || '').trim().toLowerCase();
+      const idx = (firstTxt === '#' || firstTxt === 'pos') && ths.length > 1 ? 1 : 0;
+      ths[idx].classList.add('col-sticky');
+      tbl.querySelectorAll('tbody tr').forEach((tr) => {
+        const td = tr.children[idx];
+        if (td && !td.hasAttribute('colspan')) td.classList.add('col-sticky');
+      });
+    });
+  }
+
   // ---- Navigation & Routing ----
   function switchTab(tab, seasonId = null) {
     state.activeTab = tab;
     if (seasonId) state.selectedSeasonId = seasonId;
 
+    let activeNavBtn = null;
     document.querySelectorAll('.nav-btn').forEach((b) => {
-      b.classList.toggle('active', b.dataset.tab === tab);
+      const isAct = b.dataset.tab === tab;
+      b.classList.toggle('active', isAct);
+      if (isAct) activeNavBtn = b;
     });
+    if (activeNavBtn && activeNavBtn.scrollIntoView) {
+      activeNavBtn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    }
     document.querySelectorAll('.tab-panel').forEach((p) => {
       p.classList.toggle('hidden', p.id !== `tab-${tab}`);
     });
@@ -256,6 +277,7 @@
       case 'rivalries': renderRivalries(); break;
       case 'splits': renderSplits(); break;
     }
+    applyStickyColumns(document.getElementById(`tab-${state.activeTab}`));
   }
 
   function parseHash() {
@@ -1050,6 +1072,7 @@
         });
       }
     }
+    applyStickyColumns(el);
   }
 
   // =========================================================================
@@ -1341,6 +1364,7 @@
         renderMercy();
       });
     });
+    applyStickyColumns(el);
   }
 
   // =========================================================================
@@ -1514,6 +1538,7 @@
         renderBestGames();
       });
     });
+    applyStickyColumns(el);
   }
 
   // =========================================================================
@@ -1747,6 +1772,7 @@
         </div>
       ` : ''}
     `;
+    applyStickyColumns(container);
   }
 
   // =========================================================================
@@ -2002,6 +2028,7 @@
         },
       });
     }
+    applyStickyColumns(el);
   }
 
   // =========================================================================
@@ -2264,7 +2291,9 @@
   // =========================================================================
   function openModal(titleHtml, bodyHtml) {
     document.getElementById('modal-title-wrap').innerHTML = titleHtml;
-    document.getElementById('modal-body').innerHTML = bodyHtml;
+    const body = document.getElementById('modal-body');
+    body.innerHTML = bodyHtml;
+    applyStickyColumns(body);
     document.getElementById('modal-backdrop').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
   }
@@ -2561,6 +2590,7 @@
       });
 
       updateSeasonChart(filtered);
+      applyStickyColumns(wrap);
     };
 
     const renderLogSection = () => {
@@ -2652,6 +2682,7 @@
             renderLogSection();
           });
         });
+        applyStickyColumns(wrap);
         return;
       }
 
@@ -2711,6 +2742,7 @@
           renderLogSection();
         });
       });
+      applyStickyColumns(wrap);
     };
 
     openModal(
