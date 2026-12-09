@@ -1,0 +1,25 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+182108,201709,2017-09-20,"Wednesday Sep 20, 2017",10:45PM,Tire World - Gold,Final,19218,Star Cheks Oldtimers,4,19057,Blue Devils,3,False,19218,Star Cheks Oldtimers,3,4,L,Chad Pettitt,Brian McMartin,Chad Pettitt,67,49,True
+182276,201709,2017-09-27,"Wednesday Sep 27, 2017",7:45PM,Red Rink,Final,19057,Blue Devils,4,19224,Barstars,0,True,19224,Barstars,4,0,W,Chad Pettitt,Chad Pettitt,Dan Won,,,True
+182467,201709,2017-10-04,"Wednesday Oct 4, 2017",8:45PM,Tire World - Gold,Final,19057,Blue Devils,7,19252,Red Wings,3,True,19252,Red Wings,7,3,W,Chad Pettitt,Chad Pettitt,David Stewart,83,67,True
+182578,201709,2017-10-11,"Wednesday Oct 11, 2017",9:00PM,Blue Rink,Final,19276,Sitting Pucks,5,19057,Blue Devils,1,False,19276,Sitting Pucks,1,5,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,,81,True
+,201709,2017-10-18,Oct 18,03:00 AM,Bye Week,Bye Week,19132,Patriots,,19057,Blue Devils,,False,19132,Patriots,,,BYE,,,,,,False
+182975,201709,2017-10-25,"Wednesday Oct 25, 2017",10:30PM,Spectator,Final,19057,Blue Devils,3,19132,Patriots,3,True,19132,Patriots,3,3,T,Chad Pettitt,Chad Pettitt,Jarrett hemmes,22,83,True
+183150,201709,2017-11-01,"Wednesday Nov 1, 2017",7:30PM,Spectator,Final,19218,Star Cheks Oldtimers,8,19057,Blue Devils,3,False,19218,Star Cheks Oldtimers,3,8,L,Chad Pettitt,Brian McMartin,Chad Pettitt,22,,True
+183346,201709,2017-11-08,"Wednesday Nov 8, 2017",8:45PM,Red Rink,Final,19057,Blue Devils,5,19224,Barstars,3,True,19224,Barstars,5,3,W,Chad Pettitt,Chad Pettitt,Dan Won,,83,True
+183546,201709,2017-11-15,"Wednesday Nov 15, 2017",11:00PM,Blue Rink,Final,19057,Blue Devils,9,19252,Red Wings,6,True,19252,Red Wings,9,6,W,Chad Pettitt,Chad Pettitt,David Stewart,43,60,True
+183726,201709,2017-11-22,"Wednesday Nov 22, 2017",9:30PM,Spectator,Final,19276,Sitting Pucks,6,19057,Blue Devils,1,False,19276,Sitting Pucks,1,6,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,23,56,True
+183933,201709,2017-11-29,"Wednesday Nov 29, 2017",10:30PM,Spectator,Final,19132,Patriots,6,19057,Blue Devils,1,False,19132,Patriots,1,6,L,Chad Pettitt,Jarrett hemmes,Chad Pettitt,37,56,True
+184114,201709,2017-12-06,"Wednesday Dec 6, 2017",7:30PM,Spectator,Final,19218,Star Cheks Oldtimers,2,19057,Blue Devils,2,False,19218,Star Cheks Oldtimers,2,2,T,Chad Pettitt,Brian McMartin,Chad Pettitt,81,99,True
+184317,201709,2017-12-13,"Wednesday Dec 13, 2017",8:45PM,Red Rink,Final,19057,Blue Devils,2,19224,Barstars,2,True,19224,Barstars,2,2,T,Chad Pettitt,Chad Pettitt,Dan Won,37,,True
+184515,201709,2017-12-20,"Wednesday Dec 20, 2017",9:00PM,Blue Rink,Final,19057,Blue Devils,5,19252,Red Wings,8,True,19252,Red Wings,5,8,L,Chad Pettitt,Chad Pettitt,David Stewart,,43,True
+184679,201709,2018-01-03,"Wednesday Jan 3, 2018",9:30PM,Spectator,Final,19079,Raiders,7,19057,Blue Devils,2,False,19079,Raiders,2,7,L,Chad Pettitt,emerson calcada,Chad Pettitt,37,83,True
+184891,201709,2018-01-10,"Wednesday Jan 10, 2018",10:30PM,Spectator,Final,19132,Patriots,1,19057,Blue Devils,0,False,19132,Patriots,0,1,L,Chad Pettitt,Jarrett hemmes,Chad Pettitt,30,,True
+185057,201709,2018-01-17,"Wednesday Jan 17, 2018",7:30PM,Spectator,Final,19218,Star Cheks Oldtimers,6,19057,Blue Devils,1,False,19218,Star Cheks Oldtimers,1,6,L,Chad Pettitt,Brian McMartin,Chad Pettitt,43,49,True
+,201709,2018-01-24,Jan 24,03:00 AM,Bye Week,Bye Week,19252,Red Wings,,19057,Blue Devils,,False,19252,Red Wings,,,BYE,,,,,,False
+185459,201709,2018-01-31,"Wednesday Jan 31, 2018",11:00PM,Blue Rink,Final,19057,Blue Devils,8,19224,Barstars,5,True,19224,Barstars,8,5,W,Chad Pettitt,Chad Pettitt,Dan Won,22,43,True
+185649,201709,2018-02-07,"Wednesday Feb 7, 2018",9:45PM,Tire World - Gold,Final,19057,Blue Devils,4,19252,Red Wings,8,True,19252,Red Wings,4,8,L,Chad Pettitt,Chad Pettitt,David Stewart,34,,True
+185850,201709,2018-02-14,"Wednesday Feb 14, 2018",10:30PM,Spectator,Final,19079,Raiders,0,19057,Blue Devils,2,False,19079,Raiders,2,0,W,Chad Pettitt,emerson calcada,Chad Pettitt,,56,True
+185967,201709,2018-02-21,"Wednesday Feb 21, 2018",6:45PM,Red Rink,Final,19132,Patriots,6,19057,Blue Devils,1,False,19132,Patriots,1,6,L,Chad Pettitt,Jarrett hemmes,Chad Pettitt,22,97,True
+186179,201709,2018-02-28,"Wednesday Feb 28, 2018",8:45PM,Tire World - Gold,Final,19057,Blue Devils,1,19218,Star Cheks Oldtimers,4,True,19218,Star Cheks Oldtimers,1,4,L,Chad Pettitt,Chad Pettitt,Brian McMartin,,43,True
+186372,201709,2018-03-07,"Wednesday Mar 7, 2018",9:00PM,Blue Rink,Final,19224,Barstars,6,19057,Blue Devils,1,False,19224,Barstars,1,6,L,Chad Pettitt,Dan Won,Chad Pettitt,22,,True

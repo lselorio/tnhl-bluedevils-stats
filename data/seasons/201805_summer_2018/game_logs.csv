@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+186599,201805,2018-05-02,"Wednesday May 2, 2018",11:00PM,Tire World - Gold,Final,19452,Brampton X-Men,7,19458,Blue Devils,5,False,19452,Brampton X-Men,5,7,L,Chad Pettitt,Jordan Mattie,Chad Pettitt,41,83,True
+186721,201805,2018-05-09,"Wednesday May 9, 2018",7:00PM,Blue Rink,Final,19458,Blue Devils,1,19642,Nationals,2,True,19642,Nationals,1,2,L,Chad Pettitt,Chad Pettitt,Connor Asanin,30,,True
+186860,201805,2018-05-16,"Wednesday May 16, 2018",8:15PM,Red Rink,Final,19680,TN Norsemen,7,19458,Blue Devils,2,False,19680,TN Norsemen,2,7,L,Chad Pettitt,Amrinder Binepal,Chad Pettitt,,56,True
+186963,201805,2018-05-23,"Wednesday May 23, 2018",9:00PM,Tire World - Gold,Final,19458,Blue Devils,4,19574,Sitting Pucks,6,True,19574,Sitting Pucks,4,6,L,Chad Pettitt,Chad Pettitt,Ben Bernatchez,30,38,True
+187114,201805,2018-05-30,"Wednesday May 30, 2018",10:15PM,Red Rink,Final,19460,Storm Troopers,4,19458,Blue Devils,2,False,19460,Storm Troopers,2,4,L,Chad Pettitt,Eric Martel,Chad Pettitt,81,,True
+187240,201805,2018-06-06,"Wednesday Jun 6, 2018",11:00PM,Tire World - Gold,Final,19452,Brampton X-Men,5,19458,Blue Devils,3,False,19452,Brampton X-Men,3,5,L,Peter Suchostawski,Jordan Mattie,Peter Suchostawski,30,60,True
+187351,201805,2018-06-13,"Wednesday Jun 13, 2018",6:00PM,Tire World - Gold,Final,19458,Blue Devils,0,19633,Stingers,5,True,19633,Stingers,0,5,L,Chad Pettitt,Chad Pettitt,Jerry Guidarelli,30,,True
+187494,201805,2018-06-20,"Wednesday Jun 20, 2018",8:15PM,Red Rink,Final,19680,TN Norsemen,6,19458,Blue Devils,5,False,19680,TN Norsemen,5,6,L,Chad Pettitt,Amrinder Binepal,Chad Pettitt,,59,True
+187633,201805,2018-06-27,"Wednesday Jun 27, 2018",9:00PM,Tire World - Gold,Final,19458,Blue Devils,0,19574,Sitting Pucks,3,True,19574,Sitting Pucks,0,3,L,Chad Pettitt,Chad Pettitt,Ben Bernatchez,,98,True
+187741,201805,2018-07-04,"Wednesday Jul 4, 2018",10:15PM,Red Rink,Final,19460,Storm Troopers,2,19458,Blue Devils,1,False,19460,Storm Troopers,1,2,L,Chad Pettitt,Eric Martel,Chad Pettitt,98,43,True
+187884,201805,2018-07-11,"Wednesday Jul 11, 2018",11:00PM,Tire World - Gold,Final,19452,Brampton X-Men,4,19458,Blue Devils,4,False,19452,Brampton X-Men,4,4,T,Chad Pettitt,Jordan Mattie,Chad Pettitt,,83,True
+187995,201805,2018-07-18,"Wednesday Jul 18, 2018",7:00PM,Tire World - Gold,Final,19458,Blue Devils,5,19633,Stingers,4,True,19633,Stingers,5,4,W,Chad Pettitt,Chad Pettitt,Default Goal,,49,True
+188124,201805,2018-07-25,"Wednesday Jul 25, 2018",8:15PM,Red Rink,Final,19680,TN Norsemen,4,19458,Blue Devils,3,False,19680,TN Norsemen,3,4,L,Chad Pettitt,Amrinder Binepal,Chad Pettitt,56,81,True

@@ -1,0 +1,47 @@
+{
+  "season_id": "201209",
+  "dir_name": "201209_winter_2012-13",
+  "label": "Winter 2012-13",
+  "site_season_label": "Winter 2012/13",
+  "year": 2012,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2123,
+  "division_name": "Clancy",
+  "team_id": 15488,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 7,
+    "division_teams": 8,
+    "gp": 22,
+    "w": 6,
+    "l": 14,
+    "t": 2,
+    "gf": 70,
+    "ga": 101,
+    "pts": 14,
+    "pim": 86,
+    "diff": -31
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 2,
+    "ga": 8
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201209&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=15488",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2123",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=2123"
+  }
+}

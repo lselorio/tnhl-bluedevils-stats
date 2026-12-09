@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201109,round_robin,Group A Round Robin,1A,Feb 29 09:15,Red Rink,15041,Sitting Pucks,4,14853,Colts,1,False,(3rd Place - 5th Place),False,
+201109,round_robin,Group A Round Robin,1B,Mar 07 07:15,Red Rink,14847,Sex Panthers,6,14853,Colts,1,False,(1st Place - 5th Place),False,
+201109,round_robin,Group A Round Robin,1C,Mar 14 08:15,Tire World - Gold,14847,Sex Panthers,0,15041,Sitting Pucks,2,False,(1st Place - 3rd Place),False,
+201109,round_robin,Semi-Final,Semi 1,Mar 21 09:15,Red Rink,15041,Sitting Pucks,5,14815,Red Wings,0,False,(1st Group A - 2nd Group B),False,
+201109,round_robin,Final,Final,Mar 28 10:15,Tire World - Gold,15041,Sitting Pucks,0,14847,Sex Panthers,4,False,,False,
+201109,round_robin,Group B Round Robin,2A,Feb 29 10:15,Red Rink,14829,Masked Minions,8,14801,Blue Devils,3,False,(4th Place - 6th Place),True,L
+201109,round_robin,Group B Round Robin,2B,Mar 07 08:15,Red Rink,14815,Red Wings,6,14801,Blue Devils,1,False,(2nd Place - 6th Place),True,L
+201109,round_robin,Group B Round Robin,2C,Mar 14 09:15,Tire World - Gold,14815,Red Wings,0,14829,Masked Minions,3,False,(2nd Place - 4th Place),False,
+201109,round_robin,Semi-Final,Semi 2,Mar 21 09:15,Tire World - Gold,14829,Masked Minions,1,14847,Sex Panthers,3,False,(1st Group B - 2nd Group A),False,

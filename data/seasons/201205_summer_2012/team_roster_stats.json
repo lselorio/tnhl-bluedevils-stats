@@ -1,0 +1,200 @@
+[
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "2",
+    "player_name": "Thomas Anczurowski",
+    "gp": 11,
+    "g": 9,
+    "a": 11,
+    "pts": 20,
+    "pim": 2
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "73",
+    "player_name": "Milan Maharaj",
+    "gp": 11,
+    "g": 8,
+    "a": 6,
+    "pts": 14,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "18",
+    "player_name": "William Rees",
+    "gp": 11,
+    "g": 8,
+    "a": 5,
+    "pts": 13,
+    "pim": 10
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "14",
+    "player_name": "Soto Tsomokos",
+    "gp": 12,
+    "g": 7,
+    "a": 5,
+    "pts": 12,
+    "pim": 6
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "42",
+    "player_name": "Matthew Holton",
+    "gp": 13,
+    "g": 1,
+    "a": 9,
+    "pts": 10,
+    "pim": 6
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "9",
+    "player_name": "Lowell Selorio",
+    "gp": 8,
+    "g": 1,
+    "a": 7,
+    "pts": 8,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "20",
+    "player_name": "Serge Roy",
+    "gp": 13,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 2
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "7",
+    "player_name": "Tony Persaud",
+    "gp": 11,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 6
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "10",
+    "player_name": "Simon Yang",
+    "gp": 13,
+    "g": 2,
+    "a": 3,
+    "pts": 5,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "21",
+    "player_name": "Jamie Taylor",
+    "gp": 8,
+    "g": 2,
+    "a": 3,
+    "pts": 5,
+    "pim": 2
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "4",
+    "player_name": "Jason Fisico",
+    "gp": 12,
+    "g": 2,
+    "a": 2,
+    "pts": 4,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 12,
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "39",
+    "player_name": "Allan MacDonald",
+    "gp": 9,
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 8
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "3",
+    "player_name": "Matthew Thompson",
+    "gp": 11,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 2
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "19",
+    "player_name": "Kevin King",
+    "gp": 7,
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 10
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 13,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "8",
+    "player_name": "Greg Reid",
+    "gp": 2,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+  },
+  {
+    "season_id": "201205",
+    "team_id": 15186,
+    "jersey": "88b",
+    "player_name": "Corey Fung",
+    "gp": 1,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

@@ -1,0 +1,1212 @@
+#!/usr/bin/env python3
+"""
+Exports unified SQLite data (data/bluedevils.sqlite) into compact,
+dashboard-ready static JSON bundles under docs/data/:
+  - docs/data/core.json               (initial dashboard payload)
+  - docs/data/seasons/<season_id>.json (lazy-loaded per-season + box scores)
+  - docs/data/players_detail.json     (lazy-loaded player & opponent profiles)
+
+Usage:
+  python3 scripts/export_dashboard_data.py
+"""
+
+import datetime as dt
+import json
+import re
+import sqlite3
+from collections import defaultdict
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DB_PATH = ROOT_DIR / "data" / "bluedevils.sqlite"
+SEASONS_SRC_DIR = ROOT_DIR / "data" / "seasons"
+OUT_DIR = ROOT_DIR / "docs" / "data"
+
+
+def pct(w: int, t: int, otl: int, gp: int) -> float:
+    if not gp:
+        return 0.0
+    return round(((w * 2 + t + otl) / (gp * 2)) * 100.0, 1)
+
+
+def win_pct(w: int, gp: int) -> float:
+    if not gp:
+        return 0.0
+    return round((w / gp) * 100.0, 1)
+
+
+def per_game(val: int, gp: int) -> float:
+    if not gp:
+        return 0.0
+    return round(val / gp, 2)
+
+
+def parse_hour(time_raw: str | None) -> int | None:
+    if not time_raw:
+        return None
+    s = time_raw.strip().upper()
+    m = re.match(r"^(\d{1,2}):(\d{2})\s*(AM|PM)?$", s)
+    if not m:
+        return None
+    h = int(m.group(1))
+    ampm = m.group(3)
+    if ampm == "PM" and h != 12:
+        h += 12
+    elif ampm == "AM" and h == 12:
+        h = 0
+    elif ampm is None and 5 <= h <= 11:
+        # Evening beer league times without AM/PM (new site format like '08:00', '10:45')
+        h += 12
+    return h
+
+
+def time_bucket(time_raw: str | None) -> str | None:
+    h = parse_hour(time_raw)
+    if h is None:
+        return None
+    if h < 20:
+        return "Early (6:00–7:45 PM)"
+    if h < 22:
+        return "Prime (8:00–9:45 PM)"
+    return "Late (10:00 PM+)"
+
+
+def determine_playoff_finish(season_row: dict, po_games: list[dict]) -> str:
+    sid = season_row["season_id"]
+    if season_row["status"] == "in_progress":
+        return "In Progress"
+    if season_row["status"] in ("not_found", "cancelled_no_games"):
+        return "—"
+    if sid == "201909":
+        return "Cancelled (COVID)"
+    bd_games = [g for g in po_games if g["involves_blue_devils"] and g["home_score"] is not None]
+    if not bd_games:
+        return "No Playoffs"
+
+    last = bd_games[-1]
+    stage = (last["bracket_or_stage"] or "").lower()
+    res = last["bd_result"]
+    fmt = season_row["playoff_format"]
+
+    if fmt == "lose2":
+        if "b division" in stage:
+            if ("round 4" in stage or "round 5" in stage or "final" in stage) and "semi" not in stage:
+                return "B Div Champs" if res == "W" else "B Div Finalist"
+            if "semi" in stage or "round 3" in stage:
+                return "B Div Semi-Final"
+            return "B Div Eliminated"
+        else:
+            if ("round 4" in stage or "round 5" in stage or "final" in stage) and "semi" not in stage:
+                return "A Div Champs" if res == "W" else "A Div Finalist"
+            if "semi" in stage or "round 3" in stage:
+                return "Semi-Final"
+            return "Eliminated"
+    elif fmt == "round_robin":
+        if "final" in stage and "semi" not in stage:
+            return "Champions" if res == "W" else "Finalist"
+        if "semi" in stage:
+            return "Semi-Final"
+        return "Round Robin"
+    return "Playoffs"
+
+
+def make_split_entry(label: str, rows: list[dict]) -> dict:
+    gp = len(rows)
+    w = sum(1 for r in rows if r["result"] == "W")
+    l = sum(1 for r in rows if r["result"] == "L")
+    t = sum(1 for r in rows if r["result"] == "T")
+    otl = sum(1 for r in rows if r["result"] == "OTL")
+    gf = sum(r["gf"] or 0 for r in rows)
+    ga = sum(r["ga"] or 0 for r in rows)
+    return {
+        "label": label,
+        "gp": gp, "w": w, "l": l, "t": t, "otl": otl,
+        "gf": gf, "ga": ga, "diff": gf - ga,
+        "pts_pct": pct(w, t, otl, gp),
+        "win_pct": win_pct(w, gp),
+        "gf_pg": per_game(gf, gp),
+        "ga_pg": per_game(ga, gp),
+    }
+
+
+def write_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+
+
+def main():
+    conn = sqlite3.connect(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    c = conn.cursor()
+
+    seasons_raw = [dict(r) for r in c.execute("SELECT * FROM seasons ORDER BY season_id").fetchall()]
+    all_po_games = [dict(r) for r in c.execute("SELECT * FROM playoff_games ORDER BY season_id, id").fetchall()]
+    po_games_by_sid = defaultdict(list)
+    for pg in all_po_games:
+        po_games_by_sid[pg["season_id"]].append(pg)
+
+    # Enrich seasons with playoff_finish badge
+    seasons = []
+    season_label_map = {}
+    for s in seasons_raw:
+        s["playoff_finish"] = determine_playoff_finish(s, po_games_by_sid[s["season_id"]])
+        seasons.append(s)
+        season_label_map[s["season_id"]] = s["label"]
+
+    # Unified played games list for splits:
+    # - Regular season from `games` (game_type='regular', result in W/L/T)
+    # - Playoffs (all 2010-2026) from `playoff_games` (involves_blue_devils=1)
+    # - Playoffs (boxscore era 2024-2026) from `games` (game_type='playoff')
+    reg_games = [dict(r) for r in c.execute(
+        "SELECT * FROM games WHERE game_type='regular' AND result IN ('W','L','T') ORDER BY date_iso, id"
+    ).fetchall()]
+    po_bs_games = [dict(r) for r in c.execute(
+        "SELECT * FROM games WHERE game_type='playoff' AND result IN ('W','L','T','OTL') ORDER BY date_iso, id"
+    ).fetchall()]
+
+    reg_norm = [{
+        "season_id": g["season_id"],
+        "game_type": "regular",
+        "rink": g["rink"] or "Unknown",
+        "is_home": bool(g["is_blue_devils_home"]),
+        "opponent": g["opponent_name"],
+        "gf": g["bd_score"],
+        "ga": g["opp_score"],
+        "result": g["result"],
+        "time_raw": g["time_raw"],
+        "term": "summer" if g["season_id"].endswith("05") else "winter",
+    } for g in reg_games]
+
+    # Map game_id -> boxscore home/away for 2024+ playoff games (boxscore is authoritative for Home/Away)
+    po_bs_by_gid = {g["game_id"]: g for g in po_bs_games if g.get("game_id")}
+
+    po_all_norm = []
+    for pg in all_po_games:
+        if not pg["involves_blue_devils"] or pg["home_score"] is None or pg["away_score"] is None:
+            continue
+        bs = po_bs_by_gid.get(pg["game_id"])
+        if bs:
+            is_home = bool(bs["is_blue_devils_home"])
+            opp = bs["opponent_name"]
+            gf = bs["bd_score"]
+            ga = bs["opp_score"]
+            res = bs["result"]
+            rink = bs["rink"] or pg["rink"] or "Unknown"
+            traw = bs["time_raw"]
+        else:
+            is_home = "blue devil" in (pg["home_team"] or "").lower()
+            opp = pg["away_team"] if is_home else pg["home_team"]
+            gf = pg["home_score"] if is_home else pg["away_score"]
+            ga = pg["away_score"] if is_home else pg["home_score"]
+            res = pg["bd_result"]
+            rink = pg["rink"] or "Unknown"
+            # extract time from date_raw like "Aug 18 08:15"
+            tm = re.search(r"(\d{1,2}:\d{2})", pg["date_raw"] or "")
+            traw = tm.group(1) if tm else None
+        po_all_norm.append({
+            "season_id": pg["season_id"],
+            "game_type": "playoff",
+            "rink": rink,
+            "is_home": is_home,
+            "opponent": opp,
+            "gf": gf,
+            "ga": ga,
+            "result": res,
+            "time_raw": traw,
+            "term": "summer" if pg["season_id"].endswith("05") else "winter",
+        })
+
+    po_bs_norm = [x for x in po_all_norm if x["season_id"] >= "202405"]
+
+    # Franchise totals
+    franchise_totals = {
+        "regular": make_split_entry("Regular Season", reg_norm),
+        "playoffs_all": make_split_entry("Playoffs (All 2010–2026)", po_all_norm),
+        "playoffs_boxscore_era": make_split_entry("Playoffs (2024–2026 Box Scores)", po_bs_norm),
+        "regular_boxscore_era": make_split_entry("Regular Season (2024–2026-27)", [x for x in reg_norm if x["season_id"] >= "202405"]),
+        "combined": make_split_entry("All Games (2010–2026-27)", reg_norm + po_all_norm),
+    }
+
+    # Banners
+    banners = {
+        "championships": [
+            {"season_id": s["season_id"], "label": s["label"], "division": s["division_name"], "title": s["playoff_finish"]}
+            for s in seasons if "Champs" in s["playoff_finish"] or s["playoff_finish"] == "Champions"
+        ],
+        "finalists": [
+            {"season_id": s["season_id"], "label": s["label"], "division": s["division_name"], "title": s["playoff_finish"]}
+            for s in seasons if "Finalist" in s["playoff_finish"]
+        ],
+        "first_place_regular": [
+            {"season_id": s["season_id"], "label": s["label"], "division": s["division_name"], "status": s["status"],
+             "record": f"{s['w']}-{s['l']}-{s['t']}"}
+            for s in seasons if s["standing_pos"] == 1 and s["status"] in ("played", "in_progress")
+        ],
+    }
+
+    # --- Blue Devils Career Skaters (Regular + Playoff Box Score + 2024+ Regular comparison) ---
+    sk_reg_rows = [dict(r) for r in c.execute("""
+        SELECT player_name,
+               COUNT(DISTINCT season_id) AS seasons,
+               MIN(season_id) AS first_season,
+               MAX(season_id) AS last_season,
+               SUM(COALESCE(gp,0)) AS gp,
+               SUM(COALESCE(g,0)) AS g,
+               SUM(COALESCE(a,0)) AS a,
+               SUM(COALESCE(pts,0)) AS pts,
+               SUM(COALESCE(pim,0)) AS pim
+        FROM player_season_stats
+        WHERE COALESCE(gp,0) > 0
+        GROUP BY player_name
+    """).fetchall()]
+    sk_reg_map = {r["player_name"]: r for r in sk_reg_rows}
+
+    # 2024+ regular season totals (for apples-to-apples playoff riser comparison)
+    sk_reg24_map = {r["player_name"]: dict(r) for r in c.execute("""
+        SELECT player_name,
+               SUM(COALESCE(gp,0)) AS gp,
+               SUM(COALESCE(g,0)) AS g,
+               SUM(COALESCE(a,0)) AS a,
+               SUM(COALESCE(pts,0)) AS pts,
+               SUM(COALESCE(pim,0)) AS pim
+        FROM player_season_stats
+        WHERE COALESCE(gp,0) > 0 AND season_id >= '202405'
+        GROUP BY player_name
+    """).fetchall()}
+
+    # Playoff box score totals (2024-2026)
+    sk_po_map = {r["player_name"]: dict(r) for r in c.execute("""
+        SELECT player_name,
+               COUNT(DISTINCT season_id) AS seasons,
+               COUNT(*) AS gp,
+               SUM(COALESCE(g,0)) AS g,
+               SUM(COALESCE(a,0)) AS a,
+               SUM(COALESCE(pts,0)) AS pts,
+               SUM(COALESCE(pim,0)) AS pim,
+               SUM(CASE WHEN g >= 3 THEN 1 ELSE 0 END) AS hat_tricks
+        FROM game_player_stats
+        WHERE is_blue_devils=1 AND game_type='playoff'
+        GROUP BY player_name
+    """).fetchall()}
+
+    # Hat tricks & multi-point games & best game from regular box scores
+    sk_milestones = {r["player_name"]: dict(r) for r in c.execute("""
+        SELECT player_name,
+               SUM(CASE WHEN g >= 3 THEN 1 ELSE 0 END) AS hat_tricks,
+               SUM(CASE WHEN pts >= 2 THEN 1 ELSE 0 END) AS multi_pt_games,
+               MAX(pts) AS max_pts_game,
+               MAX(g) AS max_g_game
+        FROM game_player_stats
+        WHERE is_blue_devils=1 AND game_type='regular'
+        GROUP BY player_name
+    """).fetchall()}
+
+    all_bd_player_names = sorted(set(sk_reg_map.keys()) | set(sk_po_map.keys()))
+    skaters_career = []
+    for name in all_bd_player_names:
+        reg = sk_reg_map.get(name, {})
+        reg24 = sk_reg24_map.get(name, {})
+        po = sk_po_map.get(name, {})
+        ms = sk_milestones.get(name, {})
+        rgp = reg.get("gp", 0) or 0
+        rpts = reg.get("pts", 0) or 0
+        pgp = po.get("gp", 0) or 0
+        ppts = po.get("pts", 0) or 0
+        r24gp = reg24.get("gp", 0) or 0
+        r24pts = reg24.get("pts", 0) or 0
+        skaters_career.append({
+            "player_name": name,
+            "seasons": reg.get("seasons", 0) or 0,
+            "first_season": reg.get("first_season"),
+            "last_season": reg.get("last_season"),
+            "gp": rgp, "g": reg.get("g", 0) or 0, "a": reg.get("a", 0) or 0,
+            "pts": rpts, "pim": reg.get("pim", 0) or 0,
+            "ppg": round(rpts / rgp, 2) if rgp else 0.0,
+            "gpg": round((reg.get("g", 0) or 0) / rgp, 2) if rgp else 0.0,
+            "hat_tricks": ms.get("hat_tricks", 0) or 0,
+            "multi_pt_games": ms.get("multi_pt_games", 0) or 0,
+            "max_pts_game": ms.get("max_pts_game", 0) or 0,
+            # Playoff box score stats (2024+)
+            "po_seasons": po.get("seasons", 0) or 0,
+            "po_gp": pgp, "po_g": po.get("g", 0) or 0, "po_a": po.get("a", 0) or 0,
+            "po_pts": ppts, "po_pim": po.get("pim", 0) or 0,
+            "po_ppg": round(ppts / pgp, 2) if pgp else 0.0,
+            "po_hat_tricks": po.get("hat_tricks", 0) or 0,
+            # 2024+ regular comparison
+            "reg24_gp": r24gp, "reg24_pts": r24pts,
+            "reg24_ppg": round(r24pts / r24gp, 2) if r24gp else 0.0,
+        })
+    skaters_career.sort(key=lambda x: (-x["pts"], -x["g"], x["player_name"]))
+
+    # --- Blue Devils Career Goalies (Official Season Stats + Game-Log W/L/T + Playoff Box Score Goalies) ---
+    g_wlt_reg = {r["bd_goalie"]: dict(r) for r in c.execute("""
+        SELECT bd_goalie,
+               COUNT(*) AS bs_gp,
+               SUM(CASE WHEN result='W' THEN 1 ELSE 0 END) AS w,
+               SUM(CASE WHEN result='L' THEN 1 ELSE 0 END) AS l,
+               SUM(CASE WHEN result='T' THEN 1 ELSE 0 END) AS t,
+               SUM(CASE WHEN opp_score=0 THEN 1 ELSE 0 END) AS bs_sho
+        FROM games
+        WHERE game_type='regular' AND bd_goalie IS NOT NULL AND result IN ('W','L','T')
+        GROUP BY bd_goalie
+    """).fetchall()}
+
+    g_po_bs = {r["bd_goalie"]: dict(r) for r in c.execute("""
+        SELECT bd_goalie,
+               COUNT(DISTINCT season_id) AS seasons,
+               COUNT(*) AS gp,
+               SUM(CASE WHEN result='W' THEN 1 ELSE 0 END) AS w,
+               SUM(CASE WHEN result='L' THEN 1 ELSE 0 END) AS l,
+               SUM(CASE WHEN result='OTL' THEN 1 ELSE 0 END) AS otl,
+               SUM(COALESCE(opp_score,0)) AS ga,
+               SUM(CASE WHEN opp_score=0 THEN 1 ELSE 0 END) AS sho
+        FROM games
+        WHERE game_type='playoff' AND bd_goalie IS NOT NULL AND result IN ('W','L','T','OTL')
+        GROUP BY bd_goalie
+    """).fetchall()}
+
+    goalies_career = []
+    g_official_rows = [dict(r) for r in c.execute("SELECT * FROM v_goalie_career_stats").fetchall()]
+    seen_goalies = set()
+    for r in g_official_rows:
+        name = r["player_name"]
+        seen_goalies.add(name)
+        wlt = g_wlt_reg.get(name, {})
+        po = g_po_bs.get(name, {})
+        pgp = po.get("gp", 0) or 0
+        goalies_career.append({
+            "player_name": name,
+            "seasons": r["seasons"],
+            "first_season": r["first_season"],
+            "last_season": r["last_season"],
+            "gp": r["gp"], "w": wlt.get("w", 0), "l": wlt.get("l", 0), "t": wlt.get("t", 0),
+            "ga": r["ga"], "gaa": round(r["gaa"] or 0.0, 2), "sho": r["sho"],
+            "po_gp": pgp, "po_w": po.get("w", 0), "po_l": po.get("l", 0), "po_otl": po.get("otl", 0),
+            "po_ga": po.get("ga", 0), "po_gaa": round((po.get("ga", 0) / pgp), 2) if pgp else None,
+            "po_sho": po.get("sho", 0),
+        })
+    # Add any goalie who only appeared in box scores (e.g. emergency sub)
+    for name, wlt in g_wlt_reg.items():
+        if name not in seen_goalies:
+            po = g_po_bs.get(name, {})
+            pgp = po.get("gp", 0) or 0
+            ga_row = c.execute("SELECT SUM(opp_score) FROM games WHERE game_type='regular' AND bd_goalie=?", (name,)).fetchone()[0] or 0
+            goalies_career.append({
+                "player_name": name, "seasons": 1, "first_season": None, "last_season": None,
+                "gp": wlt["bs_gp"], "w": wlt["w"], "l": wlt["l"], "t": wlt["t"],
+                "ga": ga_row, "gaa": round(ga_row / wlt["bs_gp"], 2) if wlt["bs_gp"] else 0.0,
+                "sho": wlt["bs_sho"],
+                "po_gp": pgp, "po_w": po.get("w", 0), "po_l": po.get("l", 0), "po_otl": po.get("otl", 0),
+                "po_ga": po.get("ga", 0), "po_gaa": round((po.get("ga", 0) / pgp), 2) if pgp else None,
+                "po_sho": po.get("sho", 0),
+            })
+    goalies_career.sort(key=lambda x: (-x["gp"], x["gaa"]))
+
+    # --- Single-Season Records (Winter vs Summer vs Overall) ---
+    def build_single_season(term_filter: str | None) -> dict:
+        where_term = f"AND s.term = '{term_filter}'" if term_filter else ""
+        def q_ss(order_sql: str, extra_where: str = "", limit: int = 20) -> list[dict]:
+            return [dict(r) for r in c.execute(f"""
+                SELECT p.season_id, s.label AS season_label, s.division_name, s.term,
+                       p.player_name, p.jersey, p.gp, p.g, p.a, p.pts, p.pim,
+                       ROUND(CAST(p.pts AS REAL)/NULLIF(p.gp,0), 2) AS ppg
+                FROM player_season_stats p
+                JOIN seasons s ON s.season_id = p.season_id
+                WHERE p.gp > 0 {where_term} {extra_where}
+                ORDER BY {order_sql}, p.season_id DESC
+                LIMIT {limit}
+            """).fetchall()]
+        return {
+            "points": q_ss("p.pts DESC, p.g DESC", "AND p.pts > 0"),
+            "goals": q_ss("p.g DESC, p.pts DESC", "AND p.g > 0"),
+            "assists": q_ss("p.a DESC, p.pts DESC", "AND p.a > 0"),
+            "pim": q_ss("p.pim DESC, p.gp ASC", "AND p.pim > 0"),
+        }
+
+    single_season_records = {
+        "winter": build_single_season("winter"),
+        "summer": build_single_season("summer"),
+        "all": build_single_season(None),
+    }
+
+    # --- Playoff Box-Score Games Summary List (2024-2026) ---
+    playoff_boxscore_games = [{
+        "game_id": g["game_id"],
+        "season_id": g["season_id"],
+        "season_label": season_label_map.get(g["season_id"], g["season_id"]),
+        "date_iso": g["date_iso"],
+        "bracket_or_stage": g["bracket_or_stage"],
+        "rink": g["rink"],
+        "is_home": bool(g["is_blue_devils_home"]),
+        "opponent": g["opponent_name"],
+        "bd_score": g["bd_score"],
+        "opp_score": g["opp_score"],
+        "result": g["result"],
+        "is_ot": bool(g["is_ot"]),
+        "bd_goalie": g["bd_goalie"],
+    } for g in po_bs_games]
+
+    # --- Head-to-Head Rivalries (Regular + Playoffs + All) ---
+    opp_buckets = defaultdict(lambda: {"regular": [], "playoffs": []})
+    for x in reg_norm:
+        opp_buckets[x["opponent"]]["regular"].append(x)
+    for x in po_all_norm:
+        opp_buckets[x["opponent"]]["playoffs"].append(x)
+
+    rivalries = []
+    for opp, data in opp_buckets.items():
+        if not opp:
+            continue
+        reg_s = make_split_entry(opp, data["regular"])
+        po_s = make_split_entry(opp, data["playoffs"])
+        all_s = make_split_entry(opp, data["regular"] + data["playoffs"])
+        rivalries.append({
+            "opponent": opp,
+            "all": all_s,
+            "regular": reg_s,
+            "playoffs": po_s,
+        })
+    rivalries.sort(key=lambda x: (-x["all"]["gp"], -x["all"]["w"]))
+
+    # --- Opponent Player Leaderboard ("Blue Devils Killers") ---
+    opp_player_rows = [dict(r) for r in c.execute("""
+        SELECT gps.player_name, gps.game_type, gps.season_id, gps.game_id, gps.date_iso,
+               gps.team_name, gps.g, gps.a, gps.pts, gps.pim, g.bd_score, g.opp_score, g.result
+        FROM game_player_stats gps
+        JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+        WHERE gps.is_blue_devils = 0
+        ORDER BY gps.date_iso, gps.game_id
+    """).fetchall()]
+
+    opp_by_name = defaultdict(lambda: {"regular": [], "playoffs": [], "teams": set(), "seasons": set()})
+    for r in opp_player_rows:
+        name = (r["player_name"] or "").strip()
+        if not name:
+            continue
+        bucket = "playoffs" if r["game_type"] == "playoff" else "regular"
+        opp_by_name[name][bucket].append(r)
+        if r["team_name"]:
+            opp_by_name[name]["teams"].add(r["team_name"])
+        opp_by_name[name]["seasons"].add(r["season_id"])
+
+    def agg_opp_player(rows: list[dict]) -> dict:
+        gp = len(rows)
+        g = sum(r["g"] or 0 for r in rows)
+        a = sum(r["a"] or 0 for r in rows)
+        pts = sum(r["pts"] or 0 for r in rows)
+        pim = sum(r["pim"] or 0 for r in rows)
+        ht = sum(1 for r in rows if (r["g"] or 0) >= 3)
+        return {
+            "gp": gp, "g": g, "a": a, "pts": pts, "pim": pim,
+            "ppg": round(pts / gp, 2) if gp else 0.0,
+            "hat_tricks": ht,
+        }
+
+    opponent_players = []
+    for name, d in opp_by_name.items():
+        all_rows = d["regular"] + d["playoffs"]
+        a_agg = agg_opp_player(all_rows)
+        r_agg = agg_opp_player(d["regular"])
+        p_agg = agg_opp_player(d["playoffs"])
+        opponent_players.append({
+            "player_name": name,
+            "teams": sorted(d["teams"]),
+            "seasons": len(d["seasons"]),
+            "first_season": min(d["seasons"]),
+            "last_season": max(d["seasons"]),
+            "all": a_agg,
+            "regular": r_agg,
+            "playoffs": p_agg,
+        })
+    opponent_players.sort(key=lambda x: (-x["all"]["pts"], -x["all"]["g"], -x["all"]["gp"]))
+
+    # --- Splits: Home/Away, Rink, Term, Start Time, Period Scoring ---
+    def home_away_pair(rows: list[dict]) -> dict:
+        return {
+            "home": make_split_entry("Home", [r for r in rows if r["is_home"]]),
+            "away": make_split_entry("Away", [r for r in rows if not r["is_home"]]),
+        }
+
+    def group_splits(rows: list[dict], key_fn) -> list[dict]:
+        grouped = defaultdict(list)
+        for r in rows:
+            k = key_fn(r)
+            if k:
+                grouped[k].append(r)
+        out = [make_split_entry(k, v) for k, v in grouped.items()]
+        out.sort(key=lambda x: -x["gp"])
+        return out
+
+    # Period scoring (from game_goals across all 526 box scores)
+    period_rows = [dict(r) for r in c.execute("""
+        SELECT game_type, period, is_blue_devils, COUNT(*) AS goals
+        FROM game_goals
+        GROUP BY game_type, period, is_blue_devils
+    """).fetchall()]
+
+    def build_period_split(gtype_filter: set[str]) -> list[dict]:
+        p_map = defaultdict(lambda: {"gf": 0, "ga": 0})
+        for r in period_rows:
+            if r["game_type"] not in gtype_filter:
+                continue
+            per = (r["period"] or "").strip().upper()
+            if per in ("1", "2", "3"):
+                key = f"Period {per}"
+            elif "OT" in per or per == "4":
+                key = "OT"
+            else:
+                continue
+            if r["is_blue_devils"]:
+                p_map[key]["gf"] += r["goals"]
+            else:
+                p_map[key]["ga"] += r["goals"]
+        order = ["Period 1", "Period 2", "Period 3", "OT"]
+        return [
+            {"period": k, "gf": p_map[k]["gf"], "ga": p_map[k]["ga"], "diff": p_map[k]["gf"] - p_map[k]["ga"]}
+            for k in order if p_map[k]["gf"] or p_map[k]["ga"]
+        ]
+
+    def parse_time_parts(time_raw: str | None) -> tuple[int | None, str | None, int | None, str | None]:
+        """Return (minutes_since_midnight, '9:30 PM', hour24, '9 PM Hour')."""
+        if not time_raw:
+            return None, None, None, None
+        s = time_raw.strip().upper()
+        m = re.match(r"^(\d{1,2}):(\d{2})\s*(AM|PM)?$", s)
+        if not m:
+            return None, None, None, None
+        h, mn = int(m.group(1)), int(m.group(2))
+        ampm = m.group(3)
+        if ampm == "PM" and h != 12:
+            h24 = h + 12
+        elif ampm == "AM" and h == 12:
+            h24 = 0
+        elif ampm is None and 5 <= h <= 11:
+            h24 = h + 12
+        else:
+            h24 = h
+        h12 = h24 - 12 if h24 > 12 else (12 if h24 == 0 else h24)
+        suf = "PM" if h24 >= 12 else "AM"
+        return h24 * 60 + mn, f"{h12}:{mn:02d} {suf}", h24, f"{h12}:00–{h12}:59 {suf}"
+
+    def group_time_splits(rows: list[dict], by_exact: bool) -> list[dict]:
+        grouped = defaultdict(list)
+        sort_keys = {}
+        for r in rows:
+            mins, exact_lbl, hr24, hr_lbl = parse_time_parts(r["time_raw"])
+            if mins is None:
+                continue
+            k = exact_lbl if by_exact else hr_lbl
+            sort_keys[k] = mins if by_exact else hr24
+            grouped[k].append(r)
+        out = [make_split_entry(k, v) for k, v in grouped.items()]
+        out.sort(key=lambda x: sort_keys[x["label"]])
+        return out
+
+    splits = {
+        "home_away": {
+            "all": home_away_pair(reg_norm + po_all_norm),
+            "regular": home_away_pair(reg_norm),
+            "playoffs_all": home_away_pair(po_all_norm),
+            "playoffs_boxscore": home_away_pair(po_bs_norm),
+        },
+        "by_rink": {
+            "all": group_splits(reg_norm + po_all_norm, lambda r: r["rink"]),
+            "regular": group_splits(reg_norm, lambda r: r["rink"]),
+            "playoffs_all": group_splits(po_all_norm, lambda r: r["rink"]),
+            "playoffs_boxscore": group_splits(po_bs_norm, lambda r: r["rink"]),
+        },
+        "by_hour": {
+            "all": group_time_splits(reg_norm + po_all_norm, by_exact=False),
+            "regular": group_time_splits(reg_norm, by_exact=False),
+            "playoffs_all": group_time_splits(po_all_norm, by_exact=False),
+            "playoffs_boxscore": group_time_splits(po_bs_norm, by_exact=False),
+        },
+        "by_exact_time": {
+            "all": group_time_splits(reg_norm + po_all_norm, by_exact=True),
+            "regular": group_time_splits(reg_norm, by_exact=True),
+            "playoffs_all": group_time_splits(po_all_norm, by_exact=True),
+            "playoffs_boxscore": group_time_splits(po_bs_norm, by_exact=True),
+        },
+        "by_term": {
+            "regular": group_splits(reg_norm, lambda r: "Summer" if r["term"] == "summer" else "Winter"),
+            "playoffs_all": group_splits(po_all_norm, lambda r: "Summer" if r["term"] == "summer" else "Winter"),
+        },
+        "by_start_time": {
+            "all": group_splits(reg_norm + po_all_norm, lambda r: time_bucket(r["time_raw"])),
+            "regular": group_splits(reg_norm, lambda r: time_bucket(r["time_raw"])),
+            "playoffs_all": group_splits(po_all_norm, lambda r: time_bucket(r["time_raw"])),
+            "playoffs_boxscore": group_splits(po_bs_norm, lambda r: time_bucket(r["time_raw"])),
+        },
+        "by_period": {
+            "all": build_period_split({"regular", "playoff"}),
+            "regular": build_period_split({"regular"}),
+            "playoffs": build_period_split({"playoff"}),
+        },
+    }
+
+    # --- Chemistry (Top Blue Devils Goal/Assist Connections) ---
+    duo_counts = defaultdict(lambda: {"total": 0, "primary": 0, "secondary": 0})
+    player_chem = defaultdict(lambda: defaultdict(int))  # player -> teammate -> connections
+    bd_goals = c.execute("""
+        SELECT scorer_name, assist1_name, assist2_name
+        FROM game_goals
+        WHERE is_blue_devils = 1 AND scorer_name IS NOT NULL
+    """).fetchall()
+    for g in bd_goals:
+        sc = g["scorer_name"]
+        for idx, ast in enumerate([g["assist1_name"], g["assist2_name"]]):
+            if ast and ast != sc:
+                pair = tuple(sorted([sc, ast]))
+                duo_counts[pair]["total"] += 1
+                if idx == 0:
+                    duo_counts[pair]["primary"] += 1
+                else:
+                    duo_counts[pair]["secondary"] += 1
+                player_chem[sc][ast] += 1
+                player_chem[ast][sc] += 1
+
+    top_duos = [
+        {"p1": k[0], "p2": k[1], **v}
+        for k, v in sorted(duo_counts.items(), key=lambda kv: -kv[1]["total"])[:25]
+    ]
+
+    # --- Best Games of All Time (Single-Game Individual & Team Records) ---
+    def build_best_games(gtype_where: str) -> dict:
+        def q_ind(order_sql: str, extra_where: str = "", limit: int = 15) -> list[dict]:
+            sql = f"""
+                SELECT gps.player_name, gps.g, gps.a, gps.pts, gps.pim,
+                       g.game_id, g.season_id, g.game_type, g.date_iso, g.opponent_name,
+                       g.bd_score, g.opp_score, g.result, g.rink, g.bracket_or_stage
+                FROM game_player_stats gps
+                JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+                WHERE gps.is_blue_devils = 1 AND {gtype_where} {extra_where}
+                ORDER BY {order_sql}, g.date_iso DESC
+                LIMIT {limit}
+            """
+            return [{
+                "player_name": r["player_name"],
+                "g": r["g"], "a": r["a"], "pts": r["pts"], "pim": r["pim"],
+                "game_id": r["game_id"], "season_id": r["season_id"],
+                "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+                "game_type": r["game_type"], "date_iso": r["date_iso"],
+                "opponent": r["opponent_name"],
+                "score": f"{r['bd_score']}-{r['opp_score']}",
+                "result": r["result"], "rink": r["rink"],
+            } for r in c.execute(sql).fetchall()]
+
+        def q_team(order_sql: str, extra_where: str = "", limit: int = 15) -> list[dict]:
+            sql = f"""
+                SELECT g.game_id, g.season_id, g.game_type, g.date_iso, g.opponent_name,
+                       g.bd_score, g.opp_score, (g.bd_score - g.opp_score) AS margin,
+                       (g.bd_score + g.opp_score) AS total_goals,
+                       g.result, g.rink, g.bd_goalie, g.is_blue_devils_home,
+                       COALESCE((SELECT SUM(pim) FROM game_player_stats gps
+                                 WHERE gps.game_id = g.game_id AND gps.season_id = g.season_id
+                                   AND gps.is_blue_devils = 1), 0) AS team_pim
+                FROM games g
+                WHERE g.has_gamesheet = 1 AND g.result IN ('W','L','T','OTL') AND {gtype_where} {extra_where}
+                ORDER BY {order_sql}, g.date_iso DESC
+                LIMIT {limit}
+            """
+            return [{
+                "game_id": r["game_id"], "season_id": r["season_id"],
+                "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+                "game_type": r["game_type"], "date_iso": r["date_iso"],
+                "opponent": r["opponent_name"],
+                "bd_score": r["bd_score"], "opp_score": r["opp_score"],
+                "margin": r["margin"], "total_goals": r["total_goals"],
+                "team_pim": r["team_pim"],
+                "result": r["result"], "rink": r["rink"],
+                "bd_goalie": r["bd_goalie"],
+                "is_home": bool(r["is_blue_devils_home"]),
+            } for r in c.execute(sql).fetchall()]
+
+        # Shutouts (regular box scores + historical/current playoff shutouts)
+        shutouts = []
+        if "playoff" not in gtype_where or "1=1" in gtype_where:
+            for r in c.execute("""
+                SELECT g.game_id, g.season_id, g.game_type, g.date_iso, g.opponent_name,
+                       g.bd_score, g.opp_score, g.result, g.rink, g.bd_goalie,
+                       (SELECT COUNT(*) FROM game_goals gg WHERE gg.game_id=g.game_id AND gg.season_id=g.season_id) AS goal_events
+                FROM games g
+                WHERE g.has_gamesheet = 1 AND g.game_type = 'regular' AND g.opp_score = 0 AND g.result = 'W'
+                ORDER BY g.date_iso DESC
+            """).fetchall():
+                gl = r["bd_goalie"] or ""
+                is_forfeit = (r["bd_score"] == 5 and r["goal_events"] == 0)
+                is_rental = ("default" in gl.lower()) and not is_forfeit
+                shutouts.append({
+                    "game_id": r["game_id"], "season_id": r["season_id"],
+                    "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+                    "game_type": "regular", "date_iso": r["date_iso"],
+                    "opponent": r["opponent_name"],
+                    "bd_score": r["bd_score"], "opp_score": 0,
+                    "result": r["result"], "rink": r["rink"],
+                    "bd_goalie": "Forfeit" if is_forfeit else ("Sub / Rental Goalie" if is_rental else gl),
+                    "is_forfeit": is_forfeit,
+                    "is_rental": is_rental,
+                    "has_gamesheet": True,
+                    "stage": "",
+                })
+        if "regular" not in gtype_where or "1=1" in gtype_where:
+            for pg in all_po_games:
+                if not pg["involves_blue_devils"] or pg["bd_result"] != "W":
+                    continue
+                is_home = "blue devil" in (pg["home_team"] or "").lower()
+                opp_sc = pg["away_score"] if is_home else pg["home_score"]
+                bd_sc = pg["home_score"] if is_home else pg["away_score"]
+                if opp_sc != 0:
+                    continue
+                bs = po_bs_by_gid.get(pg["game_id"])
+                opp = bs["opponent_name"] if bs else (pg["away_team"] if is_home else pg["home_team"])
+                # Resolve sole goalie for historical season if no box score
+                gl = bs["bd_goalie"] if bs else ""
+                if not gl:
+                    gs_rows = c.execute("SELECT player_name FROM goalie_season_stats WHERE season_id=? ORDER BY gp DESC", (pg["season_id"],)).fetchall()
+                    if gs_rows:
+                        gl = gs_rows[0]["player_name"]
+                shutouts.append({
+                    "game_id": pg["game_id"], "season_id": pg["season_id"],
+                    "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
+                    "game_type": "playoff",
+                    "date_iso": (bs["date_iso"] if bs else f"{pg['season_id'][:4]} ({pg['date_raw']})"),
+                    "opponent": opp,
+                    "bd_score": bd_sc, "opp_score": 0,
+                    "result": "W", "rink": (bs["rink"] if bs else pg["rink"]) or "",
+                    "bd_goalie": gl,
+                    "is_forfeit": False,
+                    "has_gamesheet": bool(bs),
+                    "stage": pg["bracket_or_stage"] or "Playoffs",
+                })
+        shutouts.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+
+        return {
+            "ind_points": q_ind("gps.pts DESC, gps.g DESC", "AND gps.pts > 0"),
+            "ind_goals": q_ind("gps.g DESC, gps.pts DESC", "AND gps.g > 0"),
+            "ind_assists": q_ind("gps.a DESC, gps.pts DESC", "AND gps.a > 0"),
+            "ind_pim": q_ind("gps.pim DESC, gps.pts DESC", "AND gps.pim > 0"),
+            "team_gf": q_team("g.bd_score DESC, margin DESC"),
+            "team_ga": q_team("g.opp_score DESC, margin ASC"),
+            "team_blowouts": q_team("margin DESC, g.bd_score DESC", "AND g.result = 'W'"),
+            "team_shootouts": q_team("total_goals DESC, g.bd_score DESC"),
+            "team_pim": q_team("team_pim DESC, g.bd_score DESC", "AND team_pim > 0"),
+            "shutouts": shutouts,
+        }
+
+    best_games = {
+        "all": build_best_games("1=1"),
+        "regular": build_best_games("g.game_type = 'regular'"),
+        "playoffs": build_best_games("g.game_type = 'playoff'"),
+    }
+
+    # --- Goalie Goals-Allowed Histograms (Chad Pettitt & other goalies) ---
+    goalie_histograms = {}
+    g_names_hist = [r[0] for r in c.execute("""
+        SELECT DISTINCT bd_goalie FROM games
+        WHERE has_gamesheet=1 AND bd_goalie IS NOT NULL
+          AND lower(bd_goalie) NOT LIKE '%default%' AND bd_goalie != ''
+    """).fetchall()]
+
+    for gname in g_names_hist:
+        hist_modes = {}
+        for mkey, mwhere in [("all", "1=1"), ("regular", "game_type='regular'"), ("playoffs", "game_type='playoff'")]:
+            rows = c.execute(f"""
+                SELECT opp_score AS ga,
+                       COUNT(*) AS gp,
+                       SUM(CASE WHEN result='W' THEN 1 ELSE 0 END) AS w,
+                       SUM(CASE WHEN result='L' THEN 1 ELSE 0 END) AS l,
+                       SUM(CASE WHEN result IN ('T','OTL') THEN 1 ELSE 0 END) AS t
+                FROM games
+                WHERE has_gamesheet=1 AND bd_goalie=? AND result IN ('W','L','T','OTL') AND {mwhere}
+                GROUP BY opp_score ORDER BY opp_score ASC
+            """, (gname,)).fetchall()
+            if not rows:
+                hist_modes[mkey] = {"total_gp": 0, "buckets": [], "le3": None, "ge4": None}
+                continue
+            by_ga = {r["ga"]: dict(r) for r in rows}
+            max_ga = max(by_ga.keys())
+            buckets = [
+                {"ga": k, "gp": by_ga[k]["gp"], "w": by_ga[k]["w"], "l": by_ga[k]["l"], "t": by_ga[k]["t"]}
+                if k in by_ga else {"ga": k, "gp": 0, "w": 0, "l": 0, "t": 0}
+                for k in range(0, max_ga + 1)
+            ]
+            le3_rows = [b for b in buckets if b["ga"] <= 3]
+            ge4_rows = [b for b in buckets if b["ga"] >= 4]
+            def _sum_b(blist):
+                gp = sum(x["gp"] for x in blist)
+                w = sum(x["w"] for x in blist)
+                l = sum(x["l"] for x in blist)
+                t = sum(x["t"] for x in blist)
+                return {"gp": gp, "w": w, "l": l, "t": t, "pts_pct": pct(w, t, 0, gp)}
+            hist_modes[mkey] = {
+                "total_gp": sum(b["gp"] for b in buckets),
+                "buckets": buckets,
+                "le3": _sum_b(le3_rows),
+                "ge4": _sum_b(ge4_rows),
+            }
+        goalie_histograms[gname] = hist_modes
+
+    # --- Goaltending Season History ---
+    goalie_season_history = [dict(r) for r in c.execute("""
+        SELECT g.season_id, s.label AS season_label, s.division_name, s.term,
+               g.player_name, g.gp, g.ga, ROUND(g.gaa, 2) AS gaa, g.sho
+        FROM goalie_season_stats g
+        JOIN seasons s ON s.season_id = g.season_id
+        WHERE COALESCE(g.gp, 0) > 0
+        ORDER BY g.season_id DESC, g.gp DESC
+    """).fetchall()]
+
+    # --- Mercy Rule Games (5+ Goal Wins and 5+ Goal Losses, Regular + Playoffs) ---
+    mercy_wins = []
+    mercy_losses = []
+
+    for r in c.execute("""
+        SELECT g.game_id, g.season_id, g.game_type, g.date_iso, g.opponent_name,
+               g.bd_score, g.opp_score, (g.bd_score - g.opp_score) AS margin,
+               g.result, g.rink, g.bd_goalie, g.is_blue_devils_home, g.bracket_or_stage,
+               (SELECT COUNT(*) FROM game_goals gg WHERE gg.game_id=g.game_id AND gg.season_id=g.season_id) AS goal_events
+        FROM games g
+        WHERE g.has_gamesheet = 1 AND g.result IN ('W','L')
+          AND ABS(g.bd_score - g.opp_score) >= 5
+        ORDER BY g.date_iso DESC, g.game_id DESC
+    """).fetchall():
+        is_forfeit = ((r["bd_score"] == 5 and r["opp_score"] == 0) or (r["bd_score"] == 0 and r["opp_score"] == 5)) and (r["goal_events"] == 0)
+        entry = {
+            "game_id": r["game_id"], "season_id": r["season_id"],
+            "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+            "game_type": r["game_type"], "date_iso": r["date_iso"],
+            "opponent": r["opponent_name"],
+            "bd_score": r["bd_score"], "opp_score": r["opp_score"],
+            "margin": r["margin"], "rink": r["rink"] or "",
+            "bd_goalie": "Forfeit (Default)" if is_forfeit else (r["bd_goalie"] or ""),
+            "is_home": bool(r["is_blue_devils_home"]),
+            "is_forfeit": is_forfeit,
+            "has_gamesheet": True,
+            "stage": r["bracket_or_stage"] or "",
+        }
+        if r["margin"] >= 5:
+            mercy_wins.append(entry)
+        else:
+            mercy_losses.append(entry)
+
+    # Also add historical playoff 5+ goal games (without box scores)
+    for pg in all_po_games:
+        if not pg["involves_blue_devils"] or pg["has_gamesheet"] or pg["home_score"] is None or pg["away_score"] is None:
+            continue
+        is_home = "blue devil" in (pg["home_team"] or "").lower()
+        bd_sc = pg["home_score"] if is_home else pg["away_score"]
+        opp_sc = pg["away_score"] if is_home else pg["home_score"]
+        margin = bd_sc - opp_sc
+        if abs(margin) < 5:
+            continue
+        opp = pg["away_team"] if is_home else pg["home_team"]
+        entry = {
+            "game_id": pg["game_id"], "season_id": pg["season_id"],
+            "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
+            "game_type": "playoff",
+            "date_iso": f"{pg['season_id'][:4]} ({pg['date_raw']})",
+            "opponent": opp,
+            "bd_score": bd_sc, "opp_score": opp_sc,
+            "margin": margin, "rink": pg["rink"] or "",
+            "bd_goalie": "",
+            "is_home": is_home,
+            "is_forfeit": False,
+            "has_gamesheet": False,
+            "stage": pg["bracket_or_stage"] or "Playoffs",
+        }
+        if margin >= 5:
+            mercy_wins.append(entry)
+        else:
+            mercy_losses.append(entry)
+
+    mercy_wins.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+    mercy_losses.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+
+    mercy_opp = defaultdict(lambda: {"wins": 0, "losses": 0})
+    for g in mercy_wins:
+        if not g["is_forfeit"]:
+            mercy_opp[g["opponent"]]["wins"] += 1
+    for g in mercy_losses:
+        if not g["is_forfeit"]:
+            mercy_opp[g["opponent"]]["losses"] += 1
+    mercy_by_opp = [
+        {"opponent": opp, "wins": v["wins"], "losses": v["losses"], "total": v["wins"] + v["losses"]}
+        for opp, v in sorted(mercy_opp.items(), key=lambda kv: (-(kv[1]["wins"] + kv[1]["losses"]), -kv[1]["wins"]))
+    ]
+
+    # Write core.json
+    core_payload = {
+        "generated_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "coverage": {
+            "seasons_checked": len(seasons),
+            "active_seasons": sum(1 for s in seasons if s["status"] in ("played", "in_progress")),
+            "regular_boxscores": sum(s["gamesheets_count"] or 0 for s in seasons),
+            "playoff_boxscores": sum(s["playoff_gamesheets_count"] or 0 for s in seasons),
+            "total_boxscores": sum((s["gamesheets_count"] or 0) + (s["playoff_gamesheets_count"] or 0) for s in seasons),
+        },
+        "franchise_totals": franchise_totals,
+        "banners": banners,
+        "seasons": seasons,
+        "skaters_career": skaters_career,
+        "goalies_career": goalies_career,
+        "goalie_season_history": goalie_season_history,
+        "single_season_records": single_season_records,
+        "best_games": best_games,
+        "goalie_histograms": goalie_histograms,
+        "mercy": {
+            "wins": mercy_wins,
+            "losses": mercy_losses,
+            "by_opponent": mercy_by_opp,
+        },
+        "playoff_boxscore_games": playoff_boxscore_games,
+        "rivalries": rivalries,
+        "opponent_players": opponent_players[:400],  # top 400 opponent players by pts
+        "splits": splits,
+        "chemistry": top_duos,
+    }
+    write_json(OUT_DIR / "core.json", core_payload)
+
+    # --- Per-season lazy bundles: docs/data/seasons/<season_id>.json ---
+    seasons_out = OUT_DIR / "seasons"
+    seasons_out.mkdir(parents=True, exist_ok=True)
+    for s in seasons:
+        sid = s["season_id"]
+        if not s["dir_name"]:
+            continue
+        sdir = SEASONS_SRC_DIR / s["dir_name"]
+        bundle = {
+            "metadata": json.loads((sdir / "metadata.json").read_text(encoding="utf-8")),
+            "playoff_finish": s["playoff_finish"],
+            "standings": json.loads((sdir / "standings.json").read_text(encoding="utf-8")),
+            "skaters": json.loads((sdir / "team_roster_stats.json").read_text(encoding="utf-8")),
+            "goalies": json.loads((sdir / "team_goalie_stats.json").read_text(encoding="utf-8")),
+            "division_leaders": json.loads((sdir / "division_leaders.json").read_text(encoding="utf-8")),
+            "playoff_results": json.loads((sdir / "playoff_results.json").read_text(encoding="utf-8")),
+            "game_logs": json.loads((sdir / "game_logs.json").read_text(encoding="utf-8")),
+            "playoff_game_logs": (
+                json.loads((sdir / "playoff_game_logs.json").read_text(encoding="utf-8"))
+                if (sdir / "playoff_game_logs.json").exists() else []
+            ),
+        }
+        write_json(seasons_out / f"{sid}.json", bundle)
+
+    # --- Lazy Player Detail Bundle: docs/data/players_detail.json ---
+    bd_seasons_by_player = defaultdict(list)
+    for r in c.execute("""
+        SELECT p.player_name, p.season_id, s.label AS season_label, s.division_name, p.jersey, p.gp, p.g, p.a, p.pts, p.pim
+        FROM player_season_stats p
+        JOIN seasons s ON s.season_id = p.season_id
+        WHERE COALESCE(p.gp, 0) > 0
+        ORDER BY p.season_id DESC
+    """).fetchall():
+        bd_seasons_by_player[r["player_name"]].append(dict(r))
+
+    bd_logs_by_player = defaultdict(list)
+    for r in c.execute("""
+        SELECT gps.player_name, gps.season_id, gps.game_id, gps.game_type, gps.date_iso,
+               g.opponent_name, g.bd_score, g.opp_score, g.result, g.rink, g.bracket_or_stage,
+               gps.jersey, gps.g, gps.a, gps.pts, gps.pim
+        FROM game_player_stats gps
+        JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+        WHERE gps.is_blue_devils = 1
+        ORDER BY gps.date_iso DESC, gps.game_id DESC
+    """).fetchall():
+        bd_logs_by_player[r["player_name"]].append({
+            "sid": r["season_id"],
+            "gid": r["game_id"],
+            "gt": "P" if r["game_type"] == "playoff" else "R",
+            "d": r["date_iso"],
+            "opp": r["opponent_name"],
+            "sc": f"{r['bd_score']}-{r['opp_score']}",
+            "res": r["result"],
+            "rk": r["rink"],
+            "st": r["bracket_or_stage"],
+            "g": r["g"], "a": r["a"], "p": r["pts"], "pim": r["pim"],
+        })
+
+    bd_goals_by_player = defaultdict(list)
+    for r in c.execute("""
+        SELECT gl.scorer_name, gl.season_id, gl.game_id, gl.game_type, g.date_iso,
+               g.opponent_name, g.bd_score, g.opp_score, g.result, g.rink,
+               gl.period, gl.time_remaining, gl.assist1_name, gl.assist2_name,
+               gl.assist1_jersey, gl.assist2_jersey
+        FROM game_goals gl
+        JOIN games g ON g.game_id = gl.game_id AND g.season_id = gl.season_id
+        WHERE gl.is_blue_devils = 1 AND gl.scorer_name IS NOT NULL
+        ORDER BY g.date_iso ASC, gl.game_id ASC, gl.period ASC, gl.time_remaining DESC, gl.id ASC
+    """).fetchall():
+        a1 = r["assist1_name"] or (f"#{r['assist1_jersey']}" if r["assist1_jersey"] else "")
+        a2 = r["assist2_name"] or (f"#{r['assist2_jersey']}" if r["assist2_jersey"] else "")
+        bd_goals_by_player[r["scorer_name"]].append({
+            "sid": r["season_id"],
+            "gid": r["game_id"],
+            "gt": "P" if r["game_type"] == "playoff" else "R",
+            "d": r["date_iso"] or "",
+            "opp": r["opponent_name"] or "",
+            "sc": f"{r['bd_score']}-{r['opp_score']}",
+            "res": r["result"] or "",
+            "per": r["period"] or "",
+            "tm": r["time_remaining"] or "",
+            "a1": a1,
+            "a2": a2,
+        })
+
+    bd_players_detail = {}
+    for name in all_bd_player_names:
+        top_mates = [
+            {"name": mate, "count": cnt}
+            for mate, cnt in sorted(player_chem[name].items(), key=lambda kv: -kv[1])[:8]
+        ]
+        glist = bd_goals_by_player[name]
+        for idx, gl in enumerate(glist, 1):
+            gl["n"] = idx
+        bd_players_detail[name] = {
+            "seasons": bd_seasons_by_player[name],
+            "linemates": top_mates,
+            "games": bd_logs_by_player[name],
+            "goals": list(reversed(glist)),
+        }
+
+    # Top 200 opponent players' game logs vs Blue Devils
+    top_opp_names = {p["player_name"] for p in opponent_players[:200]}
+    opp_detail = {}
+    for name in top_opp_names:
+        rows = sorted(opp_by_name[name]["regular"] + opp_by_name[name]["playoffs"],
+                      key=lambda x: (x["date_iso"] or "", x["game_id"] or 0), reverse=True)
+        opp_detail[name] = [{
+            "sid": r["season_id"],
+            "gid": r["game_id"],
+            "gt": "P" if r["game_type"] == "playoff" else "R",
+            "d": r["date_iso"],
+            "tm": r["team_name"],
+            "sc": f"{r['bd_score']}-{r['opp_score']}",
+            "res": r["result"],
+            "g": r["g"], "a": r["a"], "p": r["pts"], "pim": r["pim"],
+        } for r in rows]
+
+    write_json(OUT_DIR / "players_detail.json", {
+        "blue_devils": bd_players_detail,
+        "opponents": opp_detail,
+    })
+
+    # --- Lazy Opponent Team Detail Bundle: docs/data/opponents_detail.json ---
+    opp_team_games = defaultdict(list)
+    for g in reg_games:
+        opp = g["opponent_name"]
+        if not opp:
+            continue
+        opp_team_games[opp].append({
+            "sid": g["season_id"],
+            "slbl": season_label_map.get(g["season_id"], g["season_id"]),
+            "gid": g["game_id"],
+            "gt": "R",
+            "d": g["date_iso"] or g["date_raw"] or "",
+            "rk": g["rink"] or "",
+            "ha": "H" if g["is_blue_devils_home"] else "A",
+            "sc": f"{g['bd_score']}-{g['opp_score']}",
+            "res": g["result"],
+            "ot": 0,
+            "st": "",
+            "gl": g["bd_goalie"] or "",
+            "bs": 1 if g["has_gamesheet"] else 0,
+        })
+
+    for pg in all_po_games:
+        if not pg["involves_blue_devils"] or pg["home_score"] is None or pg["away_score"] is None:
+            continue
+        bs = po_bs_by_gid.get(pg["game_id"])
+        if bs:
+            opp = bs["opponent_name"]
+            is_home = bool(bs["is_blue_devils_home"])
+            bd_sc, opp_sc = bs["bd_score"], bs["opp_score"]
+            res = bs["result"]
+            d_str = bs["date_iso"] or pg["date_raw"] or ""
+            rk = bs["rink"] or pg["rink"] or ""
+            gl = bs["bd_goalie"] or ""
+            has_bs = 1
+        else:
+            is_home = "blue devil" in (pg["home_team"] or "").lower()
+            opp = pg["away_team"] if is_home else pg["home_team"]
+            bd_sc = pg["home_score"] if is_home else pg["away_score"]
+            opp_sc = pg["away_score"] if is_home else pg["home_score"]
+            res = pg["bd_result"]
+            d_str = pg["date_raw"] or ""
+            rk = pg["rink"] or ""
+            gl = ""
+            has_bs = 0
+        if not opp:
+            continue
+        opp_team_games[opp].append({
+            "sid": pg["season_id"],
+            "slbl": season_label_map.get(pg["season_id"], pg["season_id"]),
+            "gid": pg["game_id"],
+            "gt": "P",
+            "d": d_str,
+            "rk": rk,
+            "ha": "H" if is_home else "A",
+            "sc": f"{bd_sc}-{opp_sc}",
+            "res": res,
+            "ot": 1 if pg["is_ot"] else 0,
+            "st": pg["bracket_or_stage"] or "Playoffs",
+            "gl": gl,
+            "bs": has_bs,
+        })
+
+    # Top Blue Devils scorers vs each opponent & Top opposing players on each opponent
+    bd_vs_opp = defaultdict(list)
+    for r in c.execute("""
+        SELECT g.opponent_name, gps.player_name,
+               COUNT(*) AS gp, SUM(gps.g) AS g, SUM(gps.a) AS a, SUM(gps.pts) AS pts
+        FROM game_player_stats gps
+        JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+        WHERE gps.is_blue_devils = 1 AND g.opponent_name IS NOT NULL
+        GROUP BY g.opponent_name, gps.player_name
+        HAVING SUM(gps.pts) > 0
+        ORDER BY g.opponent_name, pts DESC, g DESC
+    """).fetchall():
+        if len(bd_vs_opp[r["opponent_name"]]) < 5:
+            bd_vs_opp[r["opponent_name"]].append({
+                "name": r["player_name"], "gp": r["gp"], "g": r["g"], "a": r["a"], "pts": r["pts"]
+            })
+
+    opp_scorers_by_team = defaultdict(list)
+    for r in c.execute("""
+        SELECT gps.team_name, gps.player_name,
+               COUNT(*) AS gp, SUM(gps.g) AS g, SUM(gps.a) AS a, SUM(gps.pts) AS pts
+        FROM game_player_stats gps
+        WHERE gps.is_blue_devils = 0 AND gps.team_name IS NOT NULL
+        GROUP BY gps.team_name, gps.player_name
+        HAVING SUM(gps.pts) > 0
+        ORDER BY gps.team_name, pts DESC, g DESC
+    """).fetchall():
+        if len(opp_scorers_by_team[r["team_name"]]) < 5:
+            opp_scorers_by_team[r["team_name"]].append({
+                "name": r["player_name"], "gp": r["gp"], "g": r["g"], "a": r["a"], "pts": r["pts"]
+            })
+
+    opponents_detail = {}
+    for opp, glist in opp_team_games.items():
+        # Sort newest season first, then newest date/game_id first
+        glist.sort(key=lambda x: (x["sid"], x["gt"] == "P", x["d"], x["gid"] or 0), reverse=True)
+        opponents_detail[opp] = {
+            "games": glist,
+            "top_bd": bd_vs_opp[opp],
+            "top_opp": opp_scorers_by_team[opp],
+        }
+
+    write_json(OUT_DIR / "opponents_detail.json", opponents_detail)
+
+    # Report sizes
+    core_kb = (OUT_DIR / "core.json").stat().st_size / 1024
+    pl_kb = (OUT_DIR / "players_detail.json").stat().st_size / 1024
+    op_kb = (OUT_DIR / "opponents_detail.json").stat().st_size / 1024
+    s_total_kb = sum(p.stat().st_size for p in seasons_out.glob("*.json")) / 1024
+    print(f"Exported dashboard JSON to {OUT_DIR}:")
+    print(f"  core.json             : {core_kb:6.1f} KB")
+    print(f"  players_detail.json   : {pl_kb:6.1f} KB")
+    print(f"  opponents_detail.json : {op_kb:6.1f} KB ({len(opponents_detail)} teams)")
+    print(f"  seasons/*.json (31)   : {s_total_kb:6.1f} KB total")
+
+
+if __name__ == "__main__":
+    main()

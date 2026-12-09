@@ -1,0 +1,22 @@
+[
+  {
+    "season_id": "201805",
+    "team_id": 19458,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 12,
+    "ga": 54,
+    "gaa": 4.5,
+    "sho": 0
+  },
+  {
+    "season_id": "201805",
+    "team_id": 19458,
+    "jersey": "00",
+    "player_name": "Peter Suchostawski",
+    "gp": 1,
+    "ga": 5,
+    "gaa": 5.0,
+    "sho": 0
+  }
+]

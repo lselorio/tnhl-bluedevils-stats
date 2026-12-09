@@ -1,0 +1,19 @@
+{
+  "season_id": "202605",
+  "dir_name": "202605_summer_2026",
+  "label": "Summer 2026",
+  "year": 2026,
+  "term": "summer",
+  "source_site": "current_tnhl",
+  "in_progress": false,
+  "divGroupId": 46,
+  "divinstanceID": 213,
+  "divteamID": 948,
+  "has_playoff": true,
+  "reg_games_played": 12,
+  "playoff_bd_games": 3,
+  "team_url": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=948",
+  "division_url": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=213",
+  "div_group_url": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=46",
+  "playoff_url": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=213"
+}

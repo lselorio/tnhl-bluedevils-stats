@@ -1,0 +1,19 @@
+{
+  "season_id": "201309",
+  "dir_name": "201309_winter_2013-14",
+  "label": "Winter 2013-14",
+  "year": 2013,
+  "term": "winter",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201309&stats_id=2",
+  "playoff_type": "round_robin",
+  "site_season_label": "Winter 2013/14",
+  "team_name": "Blue Devils",
+  "team_id": 16161,
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "division_id": 2274,
+  "division_name": "Day",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=16161",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2274",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2274"
+}

@@ -1,0 +1,289 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+2648,202409,2024-09-18,Red Wings,T,00,Peter Suchostawski,0,0,0,0
+2648,202409,2024-09-18,Red Wings,T,1,Chad Pettitt,0,0,0,0
+2648,202409,2024-09-18,Red Wings,T,3,Aleks Uzelac,0,0,0,0
+2648,202409,2024-09-18,Red Wings,T,14,Chris Krolick,2,0,2,0
+2648,202409,2024-09-18,Red Wings,T,15,William Rees,0,2,2,0
+2648,202409,2024-09-18,Red Wings,T,18,Simon Yang,0,1,1,0
+2648,202409,2024-09-18,Red Wings,T,20,Michael Zathureczky,0,0,0,0
+2648,202409,2024-09-18,Red Wings,T,24,Lowell Selorio,0,0,0,0
+2648,202409,2024-09-18,Red Wings,T,30,Brett Meiners,0,1,1,0
+2648,202409,2024-09-18,Red Wings,T,39,Kyle Bowie,0,1,1,0
+2648,202409,2024-09-18,Red Wings,T,42,Nick Polito,1,0,1,0
+2648,202409,2024-09-18,Red Wings,T,88,Lemann Fung,0,0,0,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,00,Peter Suchostawski,0,1,1,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,1,Chad Pettitt,0,0,0,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,3,Aleks Uzelac,0,0,0,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,8,Corey Fung,0,5,5,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,10,Jason Fisico,1,0,1,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,14,Chris Krolick,5,2,7,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,15,William Rees,0,1,1,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,18,Simon Yang,0,1,1,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,20,Michael Zathureczky,0,0,0,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,24,Lowell Selorio,1,0,1,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,42,Nick Polito,0,0,0,0
+2661,202409,2024-09-25,Unhandled Exceptions,W,81,Arian Hunt,1,4,5,0
+2670,202409,2024-10-02,True North Stars,L,00,Peter Suchostawski,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,1,Chad Pettitt,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,3,Aleks Uzelac,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,4,Scott Misirlis,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,8,Corey Fung,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,10,Jason Fisico,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,14,Chris Krolick,0,1,1,0
+2670,202409,2024-10-02,True North Stars,L,15,William Rees,2,0,2,0
+2670,202409,2024-10-02,True North Stars,L,18,Simon Yang,0,2,2,0
+2670,202409,2024-10-02,True North Stars,L,20,Michael Zathureczky,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,24,Lowell Selorio,1,0,1,0
+2670,202409,2024-10-02,True North Stars,L,30,Brett Meiners,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,39,Kyle Bowie,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,81,Arian Hunt,0,0,0,0
+2670,202409,2024-10-02,True North Stars,L,88,Lemann Fung,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,00,Peter Suchostawski,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,1,Chad Pettitt,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,3,Aleks Uzelac,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,4,Scott Misirlis,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,7,Marco Daniele,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,8,Corey Fung,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,10,Jason Fisico,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,14,Chris Krolick,2,0,2,0
+2691,202409,2024-10-09,BlockBusters,T,15,William Rees,0,1,1,0
+2691,202409,2024-10-09,BlockBusters,T,18,Simon Yang,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,20,Michael Zathureczky,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,29,Matthew Holton,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,30,Brett Meiners,0,1,1,0
+2691,202409,2024-10-09,BlockBusters,T,39,Kyle Bowie,0,0,0,2
+2691,202409,2024-10-09,BlockBusters,T,42,Nick Polito,0,0,0,0
+2691,202409,2024-10-09,BlockBusters,T,88,Lemann Fung,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,00,Peter Suchostawski,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,1,Chad Pettitt,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,3,Aleks Uzelac,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,10,Jason Fisico,1,0,1,0
+2693,202409,2024-10-16,Grim Reapers,L,14,Chris Krolick,0,1,1,2
+2693,202409,2024-10-16,Grim Reapers,L,15,William Rees,1,0,1,0
+2693,202409,2024-10-16,Grim Reapers,L,18,Simon Yang,0,1,1,0
+2693,202409,2024-10-16,Grim Reapers,L,20,Michael Zathureczky,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,24,Lowell Selorio,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,29,Matthew Holton,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,30,Brett Meiners,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,39,Kyle Bowie,0,0,0,0
+2693,202409,2024-10-16,Grim Reapers,L,88,Lemann Fung,0,0,0,2
+2706,202409,2024-10-23,Raiders,L,00,Peter Suchostawski,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,1,Chad Pettitt,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,3,Aleks Uzelac,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,4,Scott Misirlis,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,7,Marco Daniele,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,14,Chris Krolick,1,0,1,0
+2706,202409,2024-10-23,Raiders,L,15,William Rees,0,2,2,0
+2706,202409,2024-10-23,Raiders,L,18,Simon Yang,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,20,Michael Zathureczky,1,0,1,0
+2706,202409,2024-10-23,Raiders,L,24,Lowell Selorio,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,29,Matthew Holton,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,30,Brett Meiners,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,39,Kyle Bowie,0,0,0,0
+2706,202409,2024-10-23,Raiders,L,42,Nick Polito,1,1,2,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,00,Peter Suchostawski,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,7,Marco Daniele,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,29,Matthew Holton,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,39,Kyle Bowie,0,0,0,2
+2721,202409,2024-10-30,Trailer Park Rangers,L,42,Nick Polito,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,81,Arian Hunt,0,0,0,0
+2721,202409,2024-10-30,Trailer Park Rangers,L,88,Lemann Fung,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,00,Peter Suchostawski,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,1,Chad Pettitt,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,3,Aleks Uzelac,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,4,Scott Misirlis,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,8,Corey Fung,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,10,Jason Fisico,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,15,William Rees,1,0,1,0
+3387,202409,2024-11-06,Red Wings,T,18,Simon Yang,1,0,1,0
+3387,202409,2024-11-06,Red Wings,T,20,Michael Zathureczky,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,24,Lowell Selorio,0,1,1,0
+3387,202409,2024-11-06,Red Wings,T,30,Brett Meiners,1,1,2,0
+3387,202409,2024-11-06,Red Wings,T,42,Nick Polito,0,0,0,0
+3387,202409,2024-11-06,Red Wings,T,88,Lemann Fung,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,00,Peter Suchostawski,0,1,1,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,1,Chad Pettitt,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,3,Aleks Uzelac,1,0,1,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,4,Scott Misirlis,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,8,Corey Fung,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,10,Jason Fisico,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,14,Chris Krolick,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,15,William Rees,1,0,1,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,18,Simon Yang,0,2,2,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,20,Michael Zathureczky,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,24,Lowell Selorio,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,29,Matthew Holton,0,1,1,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,30,Brett Meiners,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,42,Nick Polito,0,0,0,0
+3392,202409,2024-11-13,Unhandled Exceptions,L,88,Lemann Fung,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,00,Peter Suchostawski,0,1,1,0
+3409,202409,2024-11-20,True North Stars,L,1,Chad Pettitt,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,3,Aleks Uzelac,0,1,1,0
+3409,202409,2024-11-20,True North Stars,L,7,Marco Daniele,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,8,Corey Fung,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,15,William Rees,0,1,1,0
+3409,202409,2024-11-20,True North Stars,L,18,Simon Yang,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,20,Michael Zathureczky,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,24,Lowell Selorio,0,0,0,0
+3409,202409,2024-11-20,True North Stars,L,29,Matthew Holton,0,0,0,2
+3409,202409,2024-11-20,True North Stars,L,30,Brett Meiners,2,0,2,0
+3409,202409,2024-11-20,True North Stars,L,42,Nick Polito,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,3,Aleks Uzelac,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,7,Marco Daniele,0,1,1,0
+3426,202409,2024-11-27,BlockBusters,W,10,Jason Fisico,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,14,Chris Krolick,1,2,3,0
+3426,202409,2024-11-27,BlockBusters,W,15,William Rees,0,0,0,2
+3426,202409,2024-11-27,BlockBusters,W,18,Simon Yang,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,24,Lowell Selorio,0,0,0,0
+3426,202409,2024-11-27,BlockBusters,W,30,Brett Meiners,3,0,3,0
+3426,202409,2024-11-27,BlockBusters,W,39,Kyle Bowie,0,0,0,4
+3426,202409,2024-11-27,BlockBusters,W,42,Nick Polito,1,0,1,0
+3426,202409,2024-11-27,BlockBusters,W,88,Lemann Fung,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,00,Peter Suchostawski,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,1,Chad Pettitt,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,3,Aleks Uzelac,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,4,Scott Misirlis,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,10,Jason Fisico,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,14,Chris Krolick,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,18,Simon Yang,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,20,Michael Zathureczky,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,24,Lowell Selorio,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,29,Matthew Holton,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,30,Brett Meiners,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,39,Kyle Bowie,0,0,0,0
+3429,202409,2024-12-04,Grim Reapers,L,42,Nick Polito,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,00,Peter Suchostawski,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,1,Chad Pettitt,0,1,1,0
+3455,202409,2024-12-18,Raiders,W,3,Aleks Uzelac,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,7,Marco Daniele,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,8,Corey Fung,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,10,Jason Fisico,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,15,William Rees,1,0,1,0
+3455,202409,2024-12-18,Raiders,W,18,Simon Yang,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,20,Michael Zathureczky,0,0,0,2
+3455,202409,2024-12-18,Raiders,W,24,Lowell Selorio,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,29,Matthew Holton,0,0,0,0
+3455,202409,2024-12-18,Raiders,W,30,Brett Meiners,1,2,3,0
+3455,202409,2024-12-18,Raiders,W,39,Kyle Bowie,0,0,0,2
+3455,202409,2024-12-18,Raiders,W,42,Nick Polito,1,1,2,0
+3455,202409,2024-12-18,Raiders,W,88,Lemann Fung,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,00,Peter Suchostawski,0,1,1,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,3,Aleks Uzelac,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,4,Scott Misirlis,0,1,1,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,20,Michael Zathureczky,0,1,1,2
+3470,202409,2025-01-08,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,30,Brett Meiners,2,0,2,0
+3470,202409,2025-01-08,Trailer Park Rangers,L,88,Lemann Fung,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,1,Chad Pettitt,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,3,Aleks Uzelac,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,4,Scott Misirlis,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,7,Marco Daniele,0,0,0,4
+5695,202409,2025-01-15,Red Wings,L,10,Jason Fisico,0,1,1,0
+5695,202409,2025-01-15,Red Wings,L,14,Chris Krolick,1,0,1,0
+5695,202409,2025-01-15,Red Wings,L,15,William Rees,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,18,Simon Yang,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,24,Lowell Selorio,0,0,0,0
+5695,202409,2025-01-15,Red Wings,L,30,Brett Meiners,0,1,1,0
+6231,202409,2025-01-22,BlockBusters,W,00,Peter Suchostawski,0,0,0,0
+6231,202409,2025-01-22,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+6231,202409,2025-01-22,BlockBusters,W,3,Aleks Uzelac,1,1,2,0
+6231,202409,2025-01-22,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+6231,202409,2025-01-22,BlockBusters,W,8,Corey Fung,0,0,0,0
+6231,202409,2025-01-22,BlockBusters,W,10,Jason Fisico,0,1,1,0
+6231,202409,2025-01-22,BlockBusters,W,14,Chris Krolick,3,1,4,0
+6231,202409,2025-01-22,BlockBusters,W,15,William Rees,0,2,2,0
+6231,202409,2025-01-22,BlockBusters,W,18,Simon Yang,0,0,0,0
+6231,202409,2025-01-22,BlockBusters,W,20,Michael Zathureczky,1,1,2,0
+6231,202409,2025-01-22,BlockBusters,W,24,Lowell Selorio,0,1,1,0
+6231,202409,2025-01-22,BlockBusters,W,30,Brett Meiners,2,4,6,0
+6231,202409,2025-01-22,BlockBusters,W,39,Kyle Bowie,0,0,0,2
+6231,202409,2025-01-22,BlockBusters,W,42,Nick Polito,0,0,0,2
+6231,202409,2025-01-22,BlockBusters,W,88,Lemann Fung,0,0,0,0
+6247,202409,2025-01-29,Slippery Pucks,L,00,Peter Suchostawski,0,0,0,0
+6247,202409,2025-01-29,Slippery Pucks,L,1,Chad Pettitt,0,0,0,0
+6247,202409,2025-01-29,Slippery Pucks,L,7,Marco Daniele,1,0,1,0
+6247,202409,2025-01-29,Slippery Pucks,L,8,Corey Fung,0,1,1,0
+6247,202409,2025-01-29,Slippery Pucks,L,14,Chris Krolick,1,1,2,2
+6247,202409,2025-01-29,Slippery Pucks,L,15,William Rees,0,3,3,0
+6247,202409,2025-01-29,Slippery Pucks,L,18,Simon Yang,1,2,3,2
+6247,202409,2025-01-29,Slippery Pucks,L,20,Michael Zathureczky,0,2,2,0
+6247,202409,2025-01-29,Slippery Pucks,L,24,Lowell Selorio,1,0,1,0
+6247,202409,2025-01-29,Slippery Pucks,L,30,Brett Meiners,3,2,5,0
+6247,202409,2025-01-29,Slippery Pucks,L,39,Kyle Bowie,1,0,1,4
+6247,202409,2025-01-29,Slippery Pucks,L,81,Arian Hunt,0,1,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,00,Peter Suchostawski,0,1,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,1,Chad Pettitt,0,0,0,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,4,Scott Misirlis,0,0,0,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,7,Marco Daniele,2,0,2,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,8,Corey Fung,0,1,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,14,Chris Krolick,1,0,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,18,Simon Yang,0,0,0,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,20,Michael Zathureczky,0,1,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,24,Lowell Selorio,0,1,1,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,29,Matthew Holton,0,0,0,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,30,Brett Meiners,2,1,3,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,39,Kyle Bowie,0,0,0,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,42,Nick Polito,0,2,2,0
+6261,202409,2025-02-05,Unhandled Exceptions,W,88,Lemann Fung,0,0,0,0
+6276,202409,2025-02-12,True North Stars,L,00,Peter Suchostawski,0,0,0,0
+6276,202409,2025-02-12,True North Stars,L,1,Chad Pettitt,0,0,0,0
+6276,202409,2025-02-12,True North Stars,L,7,Marco Daniele,0,1,1,0
+6276,202409,2025-02-12,True North Stars,L,14,Chris Krolick,0,0,0,2
+6276,202409,2025-02-12,True North Stars,L,15,William Rees,0,0,0,0
+6276,202409,2025-02-12,True North Stars,L,18,Simon Yang,2,1,3,0
+6276,202409,2025-02-12,True North Stars,L,20,Michael Zathureczky,0,0,0,0
+6276,202409,2025-02-12,True North Stars,L,29,Matthew Holton,3,0,3,2
+6276,202409,2025-02-12,True North Stars,L,30,Brett Meiners,2,2,4,0
+6276,202409,2025-02-12,True North Stars,L,39,Kyle Bowie,0,1,1,6
+6276,202409,2025-02-12,True North Stars,L,81,Arian Hunt,0,0,0,2
+6288,202409,2025-02-19,Red Wings,W,00,Peter Suchostawski,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,1,Chad Pettitt,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,3,Aleks Uzelac,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,4,Scott Misirlis,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,7,Marco Daniele,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,8,Corey Fung,2,1,3,0
+6288,202409,2025-02-19,Red Wings,W,10,Jason Fisico,0,1,1,0
+6288,202409,2025-02-19,Red Wings,W,14,Chris Krolick,1,1,2,0
+6288,202409,2025-02-19,Red Wings,W,15,William Rees,0,2,2,0
+6288,202409,2025-02-19,Red Wings,W,18,Simon Yang,0,3,3,0
+6288,202409,2025-02-19,Red Wings,W,20,Michael Zathureczky,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,24,Lowell Selorio,0,1,1,0
+6288,202409,2025-02-19,Red Wings,W,29,Matthew Holton,0,0,0,0
+6288,202409,2025-02-19,Red Wings,W,30,Brett Meiners,3,1,4,0
+6288,202409,2025-02-19,Red Wings,W,42,Nick Polito,1,1,2,0
+6294,202409,2025-02-26,BlockBusters,W,00,Peter Suchostawski,0,1,1,0
+6294,202409,2025-02-26,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+6294,202409,2025-02-26,BlockBusters,W,3,Aleks Uzelac,0,0,0,0
+6294,202409,2025-02-26,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+6294,202409,2025-02-26,BlockBusters,W,10,Jason Fisico,0,0,0,0
+6294,202409,2025-02-26,BlockBusters,W,14,Chris Krolick,0,0,0,0
+6294,202409,2025-02-26,BlockBusters,W,15,William Rees,0,2,2,0
+6294,202409,2025-02-26,BlockBusters,W,18,Simon Yang,0,1,1,0
+6294,202409,2025-02-26,BlockBusters,W,20,Michael Zathureczky,0,0,0,2
+6294,202409,2025-02-26,BlockBusters,W,24,Lowell Selorio,0,1,1,0
+6294,202409,2025-02-26,BlockBusters,W,30,Brett Meiners,5,0,5,2
+6294,202409,2025-02-26,BlockBusters,W,42,Nick Polito,0,1,1,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,00,Peter Suchostawski,0,1,1,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,7,Marco Daniele,0,0,0,2
+6317,202409,2025-03-05,Unhandled Exceptions,W,8,Corey Fung,1,1,2,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,14,Chris Krolick,1,1,2,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,15,William Rees,0,0,0,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,18,Simon Yang,0,2,2,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,24,Lowell Selorio,0,2,2,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,30,Brett Meiners,3,0,3,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,39,Kyle Bowie,0,0,0,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,42,Nick Polito,0,0,0,0
+6317,202409,2025-03-05,Unhandled Exceptions,W,81,Arian Hunt,0,0,0,0

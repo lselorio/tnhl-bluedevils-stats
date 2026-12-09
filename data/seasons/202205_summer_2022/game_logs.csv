@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+201863,202205,2022-05-25,"Wednesday May 25, 2022",10:00PM,Tire World - Gold,Final,21660,Hard 4 Whaletails,4,21557,Blue Devils,1,False,21660,Hard 4 Whaletails,1,4,L,Chad Pettitt,Jason Lien,Chad Pettitt,22,97,True
+201941,202205,2022-06-01,"Wednesday Jun 1, 2022",8:00PM,Blue Rink,Final,21557,Blue Devils,1,21657,Stingers,5,True,21657,Stingers,1,5,L,Chad Pettitt,Chad Pettitt,Domenic Strati,19,,True
+202038,202205,2022-06-08,"Wednesday Jun 8, 2022",9:15PM,Red Rink,Final,21598,BlockBusters,5,21557,Blue Devils,0,False,21598,BlockBusters,0,5,L,Chad Pettitt,John Isted,Chad Pettitt,99,97,True
+202131,202205,2022-06-15,"Wednesday Jun 15, 2022",10:15PM,Red Rink,Final,21557,Blue Devils,2,21556,Patriots,5,True,21556,Patriots,2,5,L,Chad Pettitt,Chad Pettitt,Adam Seravalle,51,97,True
+202207,202205,2022-06-22,"Wednesday Jun 22, 2022",8:15PM,Red Rink,Final,21586,Rangers,6,21557,Blue Devils,4,False,21586,Rangers,4,6,L,Chad Pettitt,Jim Maguire,Chad Pettitt,80,97,True
+202293,202205,2022-06-29,"Wednesday Jun 29, 2022",8:15PM,Red Rink,Final,21716,CCHC,2,21557,Blue Devils,7,False,21716,CCHC,7,2,W,Chad Pettitt,Manraj Sekhon,Chad Pettitt,54,98,True
+202375,202205,2022-07-06,"Wednesday Jul 6, 2022",9:15PM,Red Rink,Final,21557,Blue Devils,3,21657,Stingers,7,True,21657,Stingers,3,7,L,Chad Pettitt,Chad Pettitt,Domenic Strati,98,19,True
+202464,202205,2022-07-13,"Wednesday Jul 13, 2022",10:15PM,Red Rink,Final,21598,BlockBusters,2,21557,Blue Devils,5,False,21598,BlockBusters,5,2,W,Chad Pettitt,John Isted,Chad Pettitt,83,30,True
+202541,202205,2022-07-20,"Wednesday Jul 20, 2022",8:15PM,Red Rink,Final,21557,Blue Devils,2,21556,Patriots,5,True,21556,Patriots,2,5,L,Chad Pettitt,Chad Pettitt,Adam Seravalle,51,99,True
+202631,202205,2022-07-27,"Wednesday Jul 27, 2022",9:15PM,Red Rink,Final,21586,Rangers,4,21557,Blue Devils,4,False,21586,Rangers,4,4,T,Chad Pettitt,Default Goal,Chad Pettitt,68,,True
+202711,202205,2022-08-03,"Wednesday Aug 3, 2022",10:15PM,Red Rink,Final,21557,Blue Devils,5,21598,BlockBusters,2,True,21598,BlockBusters,5,2,W,Chad Pettitt,Chad Pettitt,John Isted,98,80,True
+202789,202205,2022-08-10,"Wednesday Aug 10, 2022",8:15PM,Red Rink,Final,21657,Stingers,6,21557,Blue Devils,3,False,21657,Stingers,3,6,L,Chad Pettitt,Default Goal,Chad Pettitt,51,,True
+202880,202205,2022-08-17,"Wednesday Aug 17, 2022",9:15PM,Red Rink,Final,21557,Blue Devils,2,21716,CCHC,2,True,21716,CCHC,2,2,T,Chad Pettitt,Chad Pettitt,harman sekhon,19,59,True

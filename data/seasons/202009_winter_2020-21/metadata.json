@@ -1,0 +1,47 @@
+{
+  "season_id": "202009",
+  "dir_name": "202009_winter_2020-21",
+  "label": "Winter 2020-21",
+  "site_season_label": "Winter 2020/21",
+  "year": 2020,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "cancelled_no_games",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3152,
+  "division_name": "Divisions TBD",
+  "team_id": 21103,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/1TNHC.png",
+  "playoff_format": "none",
+  "regular_season_record": {
+    "standing_pos": null,
+    "division_teams": 0,
+    "gp": 0,
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0,
+    "pim": 0,
+    "diff": 0
+  },
+  "gamesheets_count": 0,
+  "playoff_record": {
+    "gp": 0,
+    "w": 0,
+    "l": 0,
+    "otl": 0,
+    "t": 0,
+    "gf": 0,
+    "ga": 0
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=202009&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=21103",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3152",
+    "playoff": null
+  }
+}

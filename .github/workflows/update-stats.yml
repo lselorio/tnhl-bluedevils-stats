@@ -1,0 +1,56 @@
+name: Refresh Blue Devils Current Season Stats
+
+on:
+  schedule:
+    # Every Thursday at 14:00 UTC (~9:00 AM EST / 10:00 AM EDT) after Wednesday night games
+    # Re-fetches & overwrites ALL grids and ALL box scores for the current season so stat corrections are picked up automatically.
+    - cron: "0 14 * * 4"
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Season to force-refresh (leave blank for current in-progress season, enter e.g. 202605, or 'all' for all 2024+ seasons)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 lxml
+
+      - name: Fetch latest stats & overwrite box scores (picks up stat corrections)
+        env:
+          TARGET_SEASON: ${{ github.event.inputs.season }}
+        run: |
+          if [ -n "$TARGET_SEASON" ]; then
+            python3 scripts/scrape_current.py fetch --season "$TARGET_SEASON"
+          else
+            python3 scripts/scrape_current.py fetch --current-only --refresh-current
+          fi
+          python3 scripts/scrape_current.py parse
+          python3 scripts/build_database.py
+          python3 scripts/export_dashboard_data.py
+
+      - name: Commit updated stats & dashboard JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update Blue Devils stats ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No stat changes detected."
+          fi

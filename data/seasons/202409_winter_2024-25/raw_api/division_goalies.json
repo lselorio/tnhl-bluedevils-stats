@@ -1,0 +1,116 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 76,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 10,
+  "items": [
+    {
+      "id": 59877,
+      "name": "Peter Suchostawski",
+      "divteamID": 220,
+      "team": "Blue Devils",
+      "gamesPlayed": 1,
+      "goalsAgainst": 0,
+      "gaa": 0,
+      "so": 1
+    },
+    {
+      "id": 62104,
+      "name": "Chris Ruth ",
+      "divteamID": 428,
+      "team": "True North Stars",
+      "gamesPlayed": 22,
+      "goalsAgainst": 44,
+      "gaa": 2,
+      "so": 6
+    },
+    {
+      "id": 65942,
+      "name": "TYLER GROTH",
+      "divteamID": 330,
+      "team": "BlockBusters",
+      "gamesPlayed": 15,
+      "goalsAgainst": 32,
+      "gaa": 2.13,
+      "so": 4
+    },
+    {
+      "id": 64545,
+      "name": "Thao Dam",
+      "divteamID": 396,
+      "team": "Red Wings",
+      "gamesPlayed": 18,
+      "goalsAgainst": 48,
+      "gaa": 2.67,
+      "so": 2
+    },
+    {
+      "id": 66276,
+      "name": "Rino Giudice",
+      "divteamID": 396,
+      "team": "Red Wings",
+      "gamesPlayed": 1,
+      "goalsAgainst": 3,
+      "gaa": 3,
+      "so": 0
+    },
+    {
+      "id": 66570,
+      "name": "Justin Calcada",
+      "divteamID": 396,
+      "team": "Red Wings",
+      "gamesPlayed": 1,
+      "goalsAgainst": 3,
+      "gaa": 3,
+      "so": 0
+    },
+    {
+      "id": 63711,
+      "name": "Michael Galey",
+      "divteamID": 300,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 21,
+      "goalsAgainst": 76,
+      "gaa": 3.62,
+      "so": 0
+    },
+    {
+      "id": 62071,
+      "name": "Andrew Morris",
+      "divteamID": 466,
+      "team": "Unhandled Exceptions",
+      "gamesPlayed": 22,
+      "goalsAgainst": 82,
+      "gaa": 3.73,
+      "so": 1
+    },
+    {
+      "id": 60523,
+      "name": "John Isted",
+      "divteamID": 330,
+      "team": "BlockBusters",
+      "gamesPlayed": 4,
+      "goalsAgainst": 15,
+      "gaa": 3.75,
+      "so": 0
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 220,
+      "team": "Blue Devils",
+      "gamesPlayed": 21,
+      "goalsAgainst": 85,
+      "gaa": 4.05,
+      "so": 0
+    }
+  ]
+}

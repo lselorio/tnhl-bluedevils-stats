@@ -1,0 +1,324 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+207314,202309,2023-09-20,Red Wings,T,00,Peter Suchostawski,0,1,1,0
+207314,202309,2023-09-20,Red Wings,T,1,Chad Pettitt,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,3,Aleks Uzelac,0,1,1,0
+207314,202309,2023-09-20,Red Wings,T,4,Scott Misirlis,1,0,1,0
+207314,202309,2023-09-20,Red Wings,T,8,Corey Fung,2,0,2,0
+207314,202309,2023-09-20,Red Wings,T,10,Jason Fisico,0,1,1,0
+207314,202309,2023-09-20,Red Wings,T,14,Chris Krolick,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,15,William Rees,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,18,Simon Yang,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,20,Michael Zathureczky,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,42,Nick Polito,0,0,0,0
+207314,202309,2023-09-20,Red Wings,T,81,Arian Hunt,0,1,1,0
+207314,202309,2023-09-20,Red Wings,T,88,Lemann Fung,0,0,0,2
+207391,202309,2023-09-27,Unhandled Exceptions,L,00,Peter Suchostawski,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,1,Chad Pettitt,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,3,Aleks Uzelac,0,1,1,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,4,Scott Misirlis,0,1,1,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,8,Corey Fung,1,0,1,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,9,Marco Daniele,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,14,Chris Krolick,1,1,2,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,15,William Rees,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,18,Simon Yang,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,20,Michael Zathureczky,0,1,1,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,24,Lowell Selorio,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,42,Nick Polito,0,0,0,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,81,Arian Hunt,0,2,2,0
+207391,202309,2023-09-27,Unhandled Exceptions,L,86,Wayne Andrejek,1,0,1,0
+207527,202309,2023-10-04,All Blacks,L,00,Peter Suchostawski,0,0,0,0
+207527,202309,2023-10-04,All Blacks,L,1,Chad Pettitt,0,0,0,0
+207527,202309,2023-10-04,All Blacks,L,3,Aleks Uzelac,0,1,1,0
+207527,202309,2023-10-04,All Blacks,L,4,Scott Misirlis,0,0,0,2
+207527,202309,2023-10-04,All Blacks,L,8,Corey Fung,1,0,1,0
+207527,202309,2023-10-04,All Blacks,L,9,Marco Daniele,0,0,0,2
+207527,202309,2023-10-04,All Blacks,L,10,Jason Fisico,0,0,0,2
+207527,202309,2023-10-04,All Blacks,L,14,Chris Krolick,0,0,0,0
+207527,202309,2023-10-04,All Blacks,L,15,William Rees,0,0,0,0
+207527,202309,2023-10-04,All Blacks,L,20,Michael Zathureczky,0,1,1,0
+207527,202309,2023-10-04,All Blacks,L,24,Lowell Selorio,0,1,1,0
+207527,202309,2023-10-04,All Blacks,L,29,Matthew Holton,0,1,1,0
+207527,202309,2023-10-04,All Blacks,L,42,Nick Polito,1,0,1,0
+207527,202309,2023-10-04,All Blacks,L,81,Arian Hunt,0,1,1,0
+207527,202309,2023-10-04,All Blacks,L,86,Wayne Andrejek,1,0,1,0
+207617,202309,2023-10-11,BlockBusters,W,00,Peter Suchostawski,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,8,Corey Fung,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,9,Marco Daniele,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,10,Jason Fisico,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,14,Chris Krolick,0,1,1,0
+207617,202309,2023-10-11,BlockBusters,W,15,William Rees,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,18,Simon Yang,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,20,Michael Zathureczky,1,1,2,0
+207617,202309,2023-10-11,BlockBusters,W,24,Lowell Selorio,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,42,Nick Polito,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,81,Arian Hunt,0,0,0,0
+207617,202309,2023-10-11,BlockBusters,W,86,Wayne Andrejek,2,1,3,0
+207617,202309,2023-10-11,BlockBusters,W,997,Default Penalties,0,0,0,2
+207766,202309,2023-10-18,CCHC,L,00,Peter Suchostawski,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,1,Chad Pettitt,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,3,Aleks Uzelac,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,8,Corey Fung,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,10,Jason Fisico,0,1,1,0
+207766,202309,2023-10-18,CCHC,L,14,Chris Krolick,1,0,1,0
+207766,202309,2023-10-18,CCHC,L,15,William Rees,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,18,Simon Yang,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,20,Michael Zathureczky,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,29,Matthew Holton,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,42,Nick Polito,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,81,Arian Hunt,1,1,2,0
+207766,202309,2023-10-18,CCHC,L,86,Wayne Andrejek,1,0,1,0
+207766,202309,2023-10-18,CCHC,L,997,Default Penalties,0,0,0,0
+207766,202309,2023-10-18,CCHC,L,998,Default Goal,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,00,Peter Suchostawski,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,1,Chad Pettitt,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,3,Aleks Uzelac,0,1,1,0
+207896,202309,2023-10-25,Slippery Pucks,W,9,Marco Daniele,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,10,Jason Fisico,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,14,Chris Krolick,1,0,1,2
+207896,202309,2023-10-25,Slippery Pucks,W,15,William Rees,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,18,Simon Yang,0,1,1,0
+207896,202309,2023-10-25,Slippery Pucks,W,20,Michael Zathureczky,0,0,0,0
+207896,202309,2023-10-25,Slippery Pucks,W,24,Lowell Selorio,2,0,2,0
+207896,202309,2023-10-25,Slippery Pucks,W,42,Nick Polito,0,1,1,2
+207896,202309,2023-10-25,Slippery Pucks,W,81,Arian Hunt,0,1,1,0
+207896,202309,2023-10-25,Slippery Pucks,W,86,Wayne Andrejek,1,2,3,0
+207896,202309,2023-10-25,Slippery Pucks,W,88,Lemann Fung,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,00,Peter Suchostawski,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,3,Aleks Uzelac,0,2,2,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,8,Corey Fung,1,0,1,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,14,Chris Krolick,1,0,1,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,20,Michael Zathureczky,1,0,1,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,42,Nick Polito,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,81,Arian Hunt,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,88,Lemann Fung,0,1,1,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,997,Default Penalties,0,0,0,0
+208014,202309,2023-11-01,Trailer Park Rangers,L,998,Default Goal,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,00,Peter Suchostawski,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,SUB 1,Kyle Bowie,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,1,Chad Pettitt,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,3,Aleks Uzelac,1,1,2,0
+208160,202309,2023-11-08,Red Wings,T,8,Corey Fung,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,10,Jason Fisico,0,1,1,0
+208160,202309,2023-11-08,Red Wings,T,14,Chris Krolick,1,0,1,0
+208160,202309,2023-11-08,Red Wings,T,15,William Rees,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,18,Simon Yang,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,20,Michael Zathureczky,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,24,Lowell Selorio,1,0,1,0
+208160,202309,2023-11-08,Red Wings,T,81,Arian Hunt,1,0,1,0
+208160,202309,2023-11-08,Red Wings,T,86,Wayne Andrejek,0,1,1,0
+208160,202309,2023-11-08,Red Wings,T,88,Lemann Fung,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,997,Default Penalties,0,0,0,0
+208160,202309,2023-11-08,Red Wings,T,998,Default Goal,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,00,Peter Suchostawski,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,1,Chad Pettitt,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,3,Aleks Uzelac,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,4,Scott Misirlis,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,8,Corey Fung,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,9,Marco Daniele,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,10,Jason Fisico,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,14,Chris Krolick,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,15,William Rees,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,18,Simon Yang,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,20,Michael Zathureczky,0,0,0,2
+208282,202309,2023-11-15,Unhandled Exceptions,L,24,Lowell Selorio,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,42,Nick Polito,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,81,Arian Hunt,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,997,Default Penalties,0,0,0,0
+208282,202309,2023-11-15,Unhandled Exceptions,L,998,Default Goal,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,00,Peter Suchostawski,0,0,0,2
+208421,202309,2023-11-22,All Blacks,T,1,Chad Pettitt,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,3,Aleks Uzelac,1,0,1,0
+208421,202309,2023-11-22,All Blacks,T,8,Corey Fung,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,9,Marco Daniele,0,1,1,2
+208421,202309,2023-11-22,All Blacks,T,10,Jason Fisico,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,14,Chris Krolick,0,0,0,6
+208421,202309,2023-11-22,All Blacks,T,18,Simon Yang,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,20,Michael Zathureczky,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,24,Lowell Selorio,0,0,0,0
+208421,202309,2023-11-22,All Blacks,T,42,Nick Polito,1,0,1,0
+208421,202309,2023-11-22,All Blacks,T,81,Arian Hunt,0,2,2,0
+208421,202309,2023-11-22,All Blacks,T,86,Wayne Andrejek,3,2,5,0
+208421,202309,2023-11-22,All Blacks,T,88,Lemann Fung,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,SUB 1,Kyle Bowie,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,00,Peter Suchostawski,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,4,Scott Misirlis,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,9,Marco Daniele,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,10,Jason Fisico,0,1,1,0
+208551,202309,2023-11-29,BlockBusters,L,14,Chris Krolick,2,0,2,0
+208551,202309,2023-11-29,BlockBusters,L,15,William Rees,1,2,3,0
+208551,202309,2023-11-29,BlockBusters,L,18,Simon Yang,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,20,Michael Zathureczky,0,0,0,0
+208551,202309,2023-11-29,BlockBusters,L,24,Lowell Selorio,0,1,1,0
+208551,202309,2023-11-29,BlockBusters,L,42,Nick Polito,0,1,1,0
+208551,202309,2023-11-29,BlockBusters,L,81,Arian Hunt,0,1,1,0
+208551,202309,2023-11-29,BlockBusters,L,86,Wayne Andrejek,1,1,2,0
+208699,202309,2023-12-06,CCHC,W,00,Peter Suchostawski,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,SUB GOAL,Eric Meiners,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,3,Aleks Uzelac,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,4,Scott Misirlis,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,8,Corey Fung,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,9,Marco Daniele,0,0,0,2
+208699,202309,2023-12-06,CCHC,W,14,Chris Krolick,2,2,4,0
+208699,202309,2023-12-06,CCHC,W,15,William Rees,0,1,1,2
+208699,202309,2023-12-06,CCHC,W,18,Simon Yang,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,20,Michael Zathureczky,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,24,Lowell Selorio,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,42,Nick Polito,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,81,Arian Hunt,0,0,0,0
+208699,202309,2023-12-06,CCHC,W,86,Wayne Andrejek,2,1,3,2
+208815,202309,2023-12-13,Slippery Pucks,T,SUB GOAL,Eric Meiners,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,00,Peter Suchostawski,0,1,1,0
+208815,202309,2023-12-13,Slippery Pucks,T,SUB 1,Kyle Bowie,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,4,Scott Misirlis,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,8,Corey Fung,0,1,1,0
+208815,202309,2023-12-13,Slippery Pucks,T,10,Jason Fisico,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,14,Chris Krolick,1,0,1,0
+208815,202309,2023-12-13,Slippery Pucks,T,15,William Rees,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,18,Simon Yang,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,20,Michael Zathureczky,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,29,Matthew Holton,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,42,Nick Polito,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,81,Arian Hunt,0,0,0,0
+208815,202309,2023-12-13,Slippery Pucks,T,88,Lemann Fung,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,SUB 1,Kyle Bowie,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,00,Peter Suchostawski,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,1,Chad Pettitt,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,7,Kyle Hunt,0,1,1,4
+208965,202309,2023-12-20,Trailer Park Rangers,T,8,Corey Fung,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,10,Jason Fisico,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,14,Chris Krolick,1,0,1,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,15,William Rees,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,18,Simon Yang,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,20,Michael Zathureczky,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,24,Lowell Selorio,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,42,Nick Polito,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,81,Arian Hunt,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,86,Wayne Andrejek,0,0,0,0
+208965,202309,2023-12-20,Trailer Park Rangers,T,997,Default Penalties,0,0,0,4
+209055,202309,2024-01-03,Red Wings,W,00,Peter Suchostawski,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,1,Chad Pettitt,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,3,Aleks Uzelac,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,8,Corey Fung,0,1,1,0
+209055,202309,2024-01-03,Red Wings,W,9,Marco Daniele,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,10,Jason Fisico,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,14,Chris Krolick,2,4,6,0
+209055,202309,2024-01-03,Red Wings,W,15,William Rees,1,3,4,0
+209055,202309,2024-01-03,Red Wings,W,18,Simon Yang,2,1,3,0
+209055,202309,2024-01-03,Red Wings,W,20,Michael Zathureczky,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,29,Matthew Holton,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,42,Nick Polito,0,1,1,0
+209055,202309,2024-01-03,Red Wings,W,81,Arian Hunt,2,1,3,0
+209055,202309,2024-01-03,Red Wings,W,86,Wayne Andrejek,2,3,5,0
+209055,202309,2024-01-03,Red Wings,W,88,Lemann Fung,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,997,Default Penalties,0,0,0,0
+209055,202309,2024-01-03,Red Wings,W,998,Default Goal,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,00,Peter Suchostawski,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,SUB 1,Kyle Bowie,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,1,Chad Pettitt,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,3,Aleks Uzelac,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,4,Scott Misirlis,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,8,Corey Fung,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,9,Marco Daniele,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,10,Jason Fisico,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,14,Chris Krolick,1,0,1,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,15,William Rees,0,2,2,2
+209190,202309,2024-01-10,Unhandled Exceptions,L,18,Simon Yang,0,1,1,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,20,Michael Zathureczky,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,24,Lowell Selorio,0,1,1,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,29,Matthew Holton,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,42,Nick Polito,1,0,1,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,81,Arian Hunt,0,0,0,0
+209190,202309,2024-01-10,Unhandled Exceptions,L,88,Lemann Fung,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,SUB 1,Kyle Bowie,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,00,Peter Suchostawski,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,1,Chad Pettitt,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,4,Scott Misirlis,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,8,Corey Fung,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,10,Jason Fisico,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,14,Chris Krolick,0,1,1,0
+209325,202309,2024-01-17,All Blacks,L,15,William Rees,1,0,1,2
+209325,202309,2024-01-17,All Blacks,L,18,Simon Yang,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,20,Michael Zathureczky,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,24,Lowell Selorio,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,29,Matthew Holton,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,42,Nick Polito,0,0,0,0
+209325,202309,2024-01-17,All Blacks,L,81,Arian Hunt,0,1,1,0
+209325,202309,2024-01-17,All Blacks,L,86,Wayne Andrejek,2,0,2,0
+209325,202309,2024-01-17,All Blacks,L,88,Lemann Fung,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,00,Peter Suchostawski,1,0,1,0
+209454,202309,2024-01-24,BlockBusters,L,SUB 1,Kyle Bowie,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,7,Kyle Hunt,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,8,Corey Fung,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,14,Chris Krolick,0,0,0,2
+209454,202309,2024-01-24,BlockBusters,L,15,William Rees,0,1,1,0
+209454,202309,2024-01-24,BlockBusters,L,18,Simon Yang,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,20,Michael Zathureczky,0,1,1,0
+209454,202309,2024-01-24,BlockBusters,L,24,Lowell Selorio,1,0,1,0
+209454,202309,2024-01-24,BlockBusters,L,29,Matthew Holton,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,42,Nick Polito,0,0,0,0
+209454,202309,2024-01-24,BlockBusters,L,81,Arian Hunt,0,1,1,0
+209454,202309,2024-01-24,BlockBusters,L,86,Wayne Andrejek,1,2,3,0
+209454,202309,2024-01-24,BlockBusters,L,88,Lemann Fung,0,1,1,0
+209598,202309,2024-01-31,CCHC,L,00,Peter Suchostawski,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,1,Chad Pettitt,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,4,Scott Misirlis,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,8,Corey Fung,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,10,Jason Fisico,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,14,Chris Krolick,0,0,0,4
+209598,202309,2024-01-31,CCHC,L,15,William Rees,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,18,Simon Yang,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,20,Michael Zathureczky,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,24,Lowell Selorio,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,29,Matthew Holton,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,42,Nick Polito,0,0,0,0
+209598,202309,2024-01-31,CCHC,L,81,Arian Hunt,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,00,Peter Suchostawski,0,2,2,0
+209730,202309,2024-02-07,Slippery Pucks,W,1,Chad Pettitt,0,0,0,2
+209730,202309,2024-02-07,Slippery Pucks,W,3,Aleks Uzelac,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,10,Jason Fisico,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,14,Chris Krolick,1,0,1,0
+209730,202309,2024-02-07,Slippery Pucks,W,15,William Rees,2,1,3,0
+209730,202309,2024-02-07,Slippery Pucks,W,18,Simon Yang,1,1,2,0
+209730,202309,2024-02-07,Slippery Pucks,W,20,Michael Zathureczky,1,1,2,0
+209730,202309,2024-02-07,Slippery Pucks,W,29,Matthew Holton,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,81,Arian Hunt,1,0,1,10
+209730,202309,2024-02-07,Slippery Pucks,W,86,Wayne Andrejek,1,1,2,2
+209730,202309,2024-02-07,Slippery Pucks,W,88,Lemann Fung,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,997,Default Penalties,0,0,0,0
+209730,202309,2024-02-07,Slippery Pucks,W,998,Default Goal,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,SUB 1,Kyle Bowie,0,0,0,4
+209874,202309,2024-02-14,Trailer Park Rangers,L,00,Peter Suchostawski,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,3,Aleks Uzelac,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,4,Scott Misirlis,0,1,1,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,7,Kyle Hunt,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,8,Corey Fung,1,1,2,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,9,Marco Daniele,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,14,Chris Krolick,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,15,William Rees,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,18,Simon Yang,1,1,2,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,29,Matthew Holton,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,42,Nick Polito,0,1,1,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,997,Default Penalties,0,0,0,0
+209874,202309,2024-02-14,Trailer Park Rangers,L,998,Default Goal,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,1,Chad Pettitt,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,3,Aleks Uzelac,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,4,Scott Misirlis,0,0,0,2
+209965,202309,2024-02-21,Red Wings,W,10,Jason Fisico,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,14,Chris Krolick,0,1,1,4
+209965,202309,2024-02-21,Red Wings,W,15,William Rees,0,1,1,0
+209965,202309,2024-02-21,Red Wings,W,18,Simon Yang,1,0,1,0
+209965,202309,2024-02-21,Red Wings,W,20,Michael Zathureczky,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,24,Lowell Selorio,0,0,0,0
+209965,202309,2024-02-21,Red Wings,W,29,Matthew Holton,0,1,1,0
+209965,202309,2024-02-21,Red Wings,W,42,Nick Polito,1,1,2,0
+209965,202309,2024-02-21,Red Wings,W,86,Wayne Andrejek,1,0,1,0
+209965,202309,2024-02-21,Red Wings,W,88,Lemann Fung,0,0,0,0

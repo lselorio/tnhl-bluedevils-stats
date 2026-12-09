@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201609,round_robin,Group A Round Robin,1A,Mar 08 08:45,Tire World - Gold,18363,Raiders,2,18522,Star Cheks Oldtimers,3,True,(3rd Place - 5th Place),False,
+201609,round_robin,Group A Round Robin,1B,Mar 15 09:30,Spectator,18589,Stingers,2,18522,Star Cheks Oldtimers,3,False,(1st Place - 5th Place),False,
+201609,round_robin,Group A Round Robin,1C,Mar 22 09:45,Tire World - Gold,18589,Stingers,7,18363,Raiders,2,False,(1st Place - 3rd Place),False,
+201609,round_robin,Semi-Final,Semi 1,Mar 29 09:45,Tire World - Gold,18522,Star Cheks Oldtimers,4,18362,Blue Devils,3,False,(1st Group A - 2nd Group B),True,L
+201609,round_robin,Final,Final,Apr 05 08:45,Red Rink,18522,Star Cheks Oldtimers,1,18589,Stingers,2,False,,False,
+201609,round_robin,Group B Round Robin,2A,Mar 08 08:45,Red Rink,18460,Barstars,4,18476,Brampton X-Men,2,False,(4th Place - 6th Place),False,
+201609,round_robin,Group B Round Robin,2B,Mar 15 10:30,Spectator,18362,Blue Devils,4,18476,Brampton X-Men,2,False,(2nd Place - 6th Place),True,W
+201609,round_robin,Group B Round Robin,2C,Mar 22 09:45,Red Rink,18362,Blue Devils,3,18460,Barstars,4,False,(2nd Place - 4th Place),True,L
+201609,round_robin,Semi-Final,Semi 2,Mar 29 09:45,Red Rink,18460,Barstars,0,18589,Stingers,5,False,(1st Group B - 2nd Group A),False,

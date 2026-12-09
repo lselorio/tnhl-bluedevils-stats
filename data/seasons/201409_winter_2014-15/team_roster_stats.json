@@ -1,0 +1,200 @@
+[
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "10",
+    "player_name": "Jeff Stephenson",
+    "gp": 19,
+    "g": 19,
+    "a": 12,
+    "pts": 31,
+    "pim": 16
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "30",
+    "player_name": "Ryan Homem",
+    "gp": 22,
+    "g": 10,
+    "a": 19,
+    "pts": 29,
+    "pim": 8
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "40",
+    "player_name": "Darren Chapman",
+    "gp": 20,
+    "g": 10,
+    "a": 17,
+    "pts": 27,
+    "pim": 10
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "42",
+    "player_name": "Matthew Holton",
+    "gp": 19,
+    "g": 13,
+    "a": 11,
+    "pts": 24,
+    "pim": 33
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "00",
+    "player_name": "Lucas Moniz",
+    "gp": 21,
+    "g": 10,
+    "a": 11,
+    "pts": 21,
+    "pim": 10
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "20",
+    "player_name": "Serge Roy",
+    "gp": 20,
+    "g": 6,
+    "a": 7,
+    "pts": 13,
+    "pim": 10
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "9",
+    "player_name": "Lowell Selorio",
+    "gp": 17,
+    "g": 2,
+    "a": 11,
+    "pts": 13,
+    "pim": 0
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 14,
+    "g": 0,
+    "a": 12,
+    "pts": 12,
+    "pim": 0
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "3",
+    "player_name": "Matthew Thompson",
+    "gp": 14,
+    "g": 5,
+    "a": 6,
+    "pts": 11,
+    "pim": 4
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "4",
+    "player_name": "Jason Fisico",
+    "gp": 20,
+    "g": 6,
+    "a": 4,
+    "pts": 10,
+    "pim": 0
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "67",
+    "player_name": "Jason Walsh",
+    "gp": 15,
+    "g": 3,
+    "a": 6,
+    "pts": 9,
+    "pim": 2
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "7",
+    "player_name": "anthony persaud",
+    "gp": 15,
+    "g": 4,
+    "a": 4,
+    "pts": 8,
+    "pim": 2
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "88b",
+    "player_name": "Corey Fung",
+    "gp": 7,
+    "g": 1,
+    "a": 6,
+    "pts": 7,
+    "pim": 0
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "39",
+    "player_name": "Allan MacDonald",
+    "gp": 20,
+    "g": 0,
+    "a": 7,
+    "pts": 7,
+    "pim": 12
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "73",
+    "player_name": "Milan Maharaj",
+    "gp": 15,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 6
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "2",
+    "player_name": "Thomas Anczurowski",
+    "gp": 8,
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "18",
+    "player_name": "William Rees",
+    "gp": 11,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 4
+  },
+  {
+    "season_id": "201409",
+    "team_id": 16875,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 22,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

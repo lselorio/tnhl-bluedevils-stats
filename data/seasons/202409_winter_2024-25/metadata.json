@@ -1,0 +1,48 @@
+{
+  "season_id": "202409",
+  "dir_name": "202409_winter_2024-25",
+  "label": "Winter 2024-25",
+  "site_season_label": "Winter 2024/25",
+  "year": 2024,
+  "term": "winter",
+  "source_site": "current_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 76,
+  "division_group_id": 14,
+  "division_name": "Recreational Group 4",
+  "team_id": 220,
+  "team_name": "Blue Devils",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 2,
+    "division_teams": 6,
+    "gp": 22,
+    "w": 8,
+    "l": 11,
+    "t": 3,
+    "gf": 83,
+    "ga": 85,
+    "pts": 19,
+    "pim": 58,
+    "diff": -2
+  },
+  "gamesheets_count": 22,
+  "playoff_gamesheets_count": 3,
+  "playoff_record": {
+    "gp": 3,
+    "w": 2,
+    "l": 1,
+    "otl": 0,
+    "t": 0,
+    "gf": 15,
+    "ga": 8
+  },
+  "source_urls": {
+    "stats": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=14",
+    "team": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=220",
+    "division": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=76",
+    "playoff": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=76"
+  }
+}

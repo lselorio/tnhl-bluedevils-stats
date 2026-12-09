@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+143388,201105,2011-05-04,"Wednesday May 4, 2011",10:15PM,Red Rink,Final,14526,Blue Devils,2,14653,Playaz,2,True,14653,Playaz,2,2,T,Chad Pettitt,Chad Pettitt,Don Barnetson,29,,True
+143555,201105,2011-05-11,"Wednesday May 11, 2011",6:00PM,Tire World - Gold,Final,14584,Thunderbirds,2,14526,Blue Devils,5,False,14584,Thunderbirds,5,2,W,Chad Pettitt,NEIL SANTOS,Chad Pettitt,,,True
+143654,201105,2011-05-18,"Wednesday May 18, 2011",7:00PM,Blue Rink,Final,14526,Blue Devils,4,14568,Goon Squad,3,True,14568,Goon Squad,4,3,W,Chad Pettitt,Chad Pettitt,Kirill Bazhenov,,,True
+143792,201105,2011-05-25,"Wednesday May 25, 2011",11:00PM,Tire World - Gold,Final,14585,Masked Minions,1,14526,Blue Devils,2,False,14585,Masked Minions,2,1,W,Chad Pettitt,Jeffrey Leung,Chad Pettitt,,82,True
+143863,201105,2011-06-01,"Wednesday Jun 1, 2011",7:00PM,Blue Rink,Final,14721,Brampton Storm,5,14526,Blue Devils,3,False,14721,Brampton Storm,3,5,L,Chad Pettitt,Nav Grewal,Chad Pettitt,29,97,True
+144015,201105,2011-06-08,"Wednesday Jun 8, 2011",10:00PM,Tire World - Gold,Final,14526,Blue Devils,5,14516,Colts,2,True,14516,Colts,5,2,W,Chad Pettitt,Chad Pettitt,Chris Deichsel,,82,True
+144114,201105,2011-06-15,"Wednesday Jun 15, 2011",6:00PM,Blue Rink,Final,14526,Blue Devils,3,14647,Patriots,1,True,14647,Patriots,3,1,W,Chad Pettitt,Chad Pettitt,Josh Matier,83,,True
+144255,201105,2011-06-22,"Wednesday Jun 22, 2011",9:15PM,Red Rink,Final,14653,Playaz,1,14526,Blue Devils,6,False,14653,Playaz,6,1,W,Default Goal,Don Barnetson,Default Goal,83,,True
+144403,201105,2011-06-29,"Wednesday Jun 29, 2011",11:00PM,Tire World - Gold,Final,14526,Blue Devils,8,14584,Thunderbirds,4,True,14584,Thunderbirds,8,4,W,Chad Pettitt,Chad Pettitt,NEIL SANTOS,97,82,True
+144492,201105,2011-07-06,"Wednesday Jul 6, 2011",7:00PM,Blue Rink,Final,14568,Goon Squad,2,14526,Blue Devils,4,False,14568,Goon Squad,4,2,W,Chad Pettitt,Kirill Bazhenov,Chad Pettitt,32,,True
+144640,201105,2011-07-13,"Wednesday Jul 13, 2011",10:00PM,Tire World - Gold,Final,14526,Blue Devils,3,14585,Masked Minions,3,True,14585,Masked Minions,3,3,T,Default Goal,Default Goal,Jeffrey Leung,82,85,True
+144751,201105,2011-07-20,"Wednesday Jul 20, 2011",7:00PM,Blue Rink,Final,14526,Blue Devils,6,14721,Brampton Storm,4,True,14721,Brampton Storm,6,4,W,Chad Pettitt,Chad Pettitt,Nav Grewal,,17,True
+144880,201105,2011-07-27,"Wednesday Jul 27, 2011",9:00PM,Tire World - Gold,Final,14516,Colts,1,14526,Blue Devils,0,False,14516,Colts,0,1,L,Chad Pettitt,Chris Deichsel,Chad Pettitt,85,82,True

@@ -1,0 +1,332 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+202995,202209,2022-09-28,BlockBusters,L,00,Peter Suchostawski,0,1,1,0
+202995,202209,2022-09-28,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+202995,202209,2022-09-28,BlockBusters,L,3,Kyle Bowie,0,1,1,4
+202995,202209,2022-09-28,BlockBusters,L,7,Chris Krokick,1,0,1,0
+202995,202209,2022-09-28,BlockBusters,L,8,Corey Fung,0,1,1,0
+202995,202209,2022-09-28,BlockBusters,L,10,Jason Fisico,0,1,1,0
+202995,202209,2022-09-28,BlockBusters,L,15,William Rees,1,0,1,0
+202995,202209,2022-09-28,BlockBusters,L,20,MICHAEL ZATHURECZKY,0,0,0,0
+202995,202209,2022-09-28,BlockBusters,L,30,Matt Roberts,0,0,0,0
+202995,202209,2022-09-28,BlockBusters,L,88,Lemann Fung,0,0,0,0
+202995,202209,2022-09-28,BlockBusters,L,997,Default Penalties,0,0,0,0
+202995,202209,2022-09-28,BlockBusters,L,998,Default Goal,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,00,Peter Suchostawski,0,1,1,0
+203142,202209,2022-10-05,CCHC,L,SUB 1,Peter Hui,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,1,Chad Pettitt,0,1,1,0
+203142,202209,2022-10-05,CCHC,L,3,Kyle Bowie,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,4,Scott Misirlis,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,7,Chris Krokick,3,0,3,0
+203142,202209,2022-10-05,CCHC,L,8,Corey Fung,1,2,3,0
+203142,202209,2022-10-05,CCHC,L,9,Marco Daniele,0,1,1,0
+203142,202209,2022-10-05,CCHC,L,15,William Rees,1,2,3,0
+203142,202209,2022-10-05,CCHC,L,18,Simon Yang,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,20,MICHAEL ZATHURECZKY,0,0,0,0
+203142,202209,2022-10-05,CCHC,L,30,Matt Roberts,0,3,3,0
+203142,202209,2022-10-05,CCHC,L,42,Nick Polito,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,00,Peter Suchostawski,0,2,2,0
+203235,202209,2022-10-12,Stingers,L,1,Chad Pettitt,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,7,Chris Krokick,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,8,Corey Fung,0,2,2,0
+203235,202209,2022-10-12,Stingers,L,9,Marco Daniele,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,10,Jason Fisico,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,15,William Rees,1,0,1,0
+203235,202209,2022-10-12,Stingers,L,18,Simon Yang,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,24,Lowell Selorio,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,29,Matthew Holton,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,30,Matt Roberts,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,42,Nick Polito,2,0,2,0
+203235,202209,2022-10-12,Stingers,L,997,Default Penalties,0,0,0,0
+203235,202209,2022-10-12,Stingers,L,998,Default Goal,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,SUB 3,Josh Pembleton,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,3,Kyle Bowie,0,1,1,2
+203367,202209,2022-10-19,Trailer Park Rangers,W,4,Scott Misirlis,0,1,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,7,Chris Krokick,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,8,Corey Fung,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,9,Marco Daniele,1,0,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,10,Jason Fisico,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,15,William Rees,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,18,Simon Yang,1,2,3,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,24,Lowell Selorio,0,1,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,30,Matt Roberts,0,1,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,42,Nick Polito,1,0,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,88,Lemann Fung,1,0,1,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,997,Default Penalties,0,0,0,0
+203367,202209,2022-10-19,Trailer Park Rangers,W,998,Default Goal,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,00,Peter Suchostawski,0,2,2,0
+203508,202209,2022-10-26,Red Wings,W,1,Chad Pettitt,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,3,Kyle Bowie,0,0,0,4
+203508,202209,2022-10-26,Red Wings,W,4,Scott Misirlis,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,7,Chris Krokick,1,1,2,0
+203508,202209,2022-10-26,Red Wings,W,8,Corey Fung,0,1,1,2
+203508,202209,2022-10-26,Red Wings,W,10,Jason Fisico,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,15,William Rees,1,2,3,0
+203508,202209,2022-10-26,Red Wings,W,18,Simon Yang,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,20,MICHAEL ZATHURECZKY,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,29,Matthew Holton,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,30,Matt Roberts,0,0,0,0
+203508,202209,2022-10-26,Red Wings,W,42,Nick Polito,2,0,2,0
+203508,202209,2022-10-26,Red Wings,W,73,Matt Smith,1,1,2,0
+203508,202209,2022-10-26,Red Wings,W,88,Lemann Fung,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,00,Peter Suchostawski,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,1,Chad Pettitt,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,3,Kyle Bowie,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,7,Chris Krokick,1,0,1,0
+203752,202209,2022-11-09,TN Ice Buckets,W,8,Corey Fung,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,9,Marco Daniele,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,15,William Rees,1,0,1,0
+203752,202209,2022-11-09,TN Ice Buckets,W,18,Simon Yang,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,20,MICHAEL ZATHURECZKY,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,24,Lowell Selorio,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,30,Matt Roberts,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,42,Nick Polito,0,0,0,0
+203752,202209,2022-11-09,TN Ice Buckets,W,73,Matt Smith,1,0,1,0
+203902,202209,2022-11-16,Patriots,W,SUB 2,Noah Gruneir,2,0,2,0
+203902,202209,2022-11-16,Patriots,W,00,Peter Suchostawski,1,1,2,0
+203902,202209,2022-11-16,Patriots,W,1,Chad Pettitt,0,0,0,0
+203902,202209,2022-11-16,Patriots,W,3,Kyle Bowie,0,1,1,0
+203902,202209,2022-11-16,Patriots,W,4,Scott Misirlis,0,0,0,0
+203902,202209,2022-11-16,Patriots,W,7,Chris Krokick,2,1,3,0
+203902,202209,2022-11-16,Patriots,W,8,Corey Fung,2,0,2,0
+203902,202209,2022-11-16,Patriots,W,15,William Rees,2,1,3,0
+203902,202209,2022-11-16,Patriots,W,18,Simon Yang,0,1,1,0
+203902,202209,2022-11-16,Patriots,W,20,MICHAEL ZATHURECZKY,0,1,1,0
+203902,202209,2022-11-16,Patriots,W,30,Matt Roberts,0,1,1,0
+203902,202209,2022-11-16,Patriots,W,73,Matt Smith,0,0,0,0
+203902,202209,2022-11-16,Patriots,W,88,Lemann Fung,0,2,2,0
+204033,202209,2022-11-23,BlockBusters,W,00,Peter Suchostawski,0,0,0,2
+204033,202209,2022-11-23,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,7,Chris Krokick,2,1,3,0
+204033,202209,2022-11-23,BlockBusters,W,8,Corey Fung,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,9,Marco Daniele,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,10,Jason Fisico,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,15,William Rees,1,1,2,0
+204033,202209,2022-11-23,BlockBusters,W,18,Simon Yang,0,1,1,0
+204033,202209,2022-11-23,BlockBusters,W,20,MICHAEL ZATHURECZKY,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,24,Lowell Selorio,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,30,Matt Roberts,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,42,Nick Polito,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,73,Matt Smith,1,1,2,0
+204033,202209,2022-11-23,BlockBusters,W,997,Default Penalties,0,0,0,0
+204033,202209,2022-11-23,BlockBusters,W,998,Default Goal,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,00,Peter Suchostawski,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,1,Chad Pettitt,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,3,Kyle Bowie,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,4,Scott Misirlis,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,7,Chris Krokick,1,1,2,0
+204151,202209,2022-11-30,CCHC,T,8,Corey Fung,1,0,1,0
+204151,202209,2022-11-30,CCHC,T,9,Marco Daniele,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,15,William Rees,0,2,2,0
+204151,202209,2022-11-30,CCHC,T,18,Simon Yang,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,20,MICHAEL ZATHURECZKY,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,24,Lowell Selorio,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,29,Matthew Holton,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,30,Matt Roberts,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,42,Nick Polito,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,73,Matt Smith,1,1,2,0
+204151,202209,2022-11-30,CCHC,T,88,Lemann Fung,0,0,0,0
+204151,202209,2022-11-30,CCHC,T,997,Default Penalties,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,SUB 1,Peter Hui,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,SUB 2,Noah Gruneir,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,00,Peter Suchostawski,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,SUB GOAL,Eric Meiners,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,SUB 3,Josh Pembleton,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,4,Scott Misirlis,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,7,Chris Krokick,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,8,Corey Fung,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,9,Marco Daniele,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,10,Jason Fisico,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,15,William Rees,1,0,1,0
+204285,202209,2022-12-07,Slippery Pucks,T,20,MICHAEL ZATHURECZKY,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,24,Lowell Selorio,0,1,1,0
+204285,202209,2022-12-07,Slippery Pucks,T,29,Matthew Holton,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,30,Matt Roberts,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,42,Nick Polito,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,73,Matt Smith,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,88,Lemann Fung,0,0,0,0
+204285,202209,2022-12-07,Slippery Pucks,T,997,Default Penalties,0,0,0,2
+204285,202209,2022-12-07,Slippery Pucks,T,998,Default Goal,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,SUB 1,Peter Hui,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,00,Peter Suchostawski,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,4,Scott Misirlis,0,1,1,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,7,Chris Krokick,2,0,2,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,8,Corey Fung,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,9,Marco Daniele,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,10,Jason Fisico,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,15,William Rees,2,1,3,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,18,Simon Yang,0,2,2,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,20,MICHAEL ZATHURECZKY,0,1,1,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,24,Lowell Selorio,0,1,1,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,30,Matt Roberts,0,2,2,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,73,Matt Smith,2,0,2,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,997,Default Penalties,0,0,0,0
+204424,202209,2022-12-14,Trailer Park Rangers,W,998,Default Goal,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,SUB 2,Noah Gruneir,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,SUB 1,Peter Hui,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,SUB 3,Josh Pembleton,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,1,Chad Pettitt,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,4,Scott Misirlis,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,7,Chris Krokick,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,8,Corey Fung,1,0,1,0
+204564,202209,2022-12-21,Red Wings,L,9,Marco Daniele,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,10,Jason Fisico,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,15,William Rees,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,18,Simon Yang,0,1,1,0
+204564,202209,2022-12-21,Red Wings,L,30,Matt Roberts,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,73,Matt Smith,0,0,0,0
+204564,202209,2022-12-21,Red Wings,L,88,Lemann Fung,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,SUB 3,Josh Pembleton,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,00,Peter Suchostawski,1,1,2,0
+204707,202209,2023-01-04,TN Ice Buckets,T,SUB 2,Noah Gruneir,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,1,Chad Pettitt,0,1,1,0
+204707,202209,2023-01-04,TN Ice Buckets,T,3,Kyle Bowie,0,0,0,2
+204707,202209,2023-01-04,TN Ice Buckets,T,4,Scott Misirlis,0,0,0,2
+204707,202209,2023-01-04,TN Ice Buckets,T,7,Chris Krokick,1,1,2,0
+204707,202209,2023-01-04,TN Ice Buckets,T,9,Marco Daniele,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,10,Jason Fisico,0,1,1,0
+204707,202209,2023-01-04,TN Ice Buckets,T,15,William Rees,2,3,5,0
+204707,202209,2023-01-04,TN Ice Buckets,T,18,Simon Yang,0,1,1,2
+204707,202209,2023-01-04,TN Ice Buckets,T,20,MICHAEL ZATHURECZKY,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,29,Matthew Holton,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,30,Matt Roberts,0,1,1,0
+204707,202209,2023-01-04,TN Ice Buckets,T,73,Matt Smith,1,1,2,0
+204707,202209,2023-01-04,TN Ice Buckets,T,88,Lemann Fung,0,0,0,0
+204707,202209,2023-01-04,TN Ice Buckets,T,997,Default Penalties,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,00,Peter Suchostawski,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,1,Chad Pettitt,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,3,Kyle Bowie,0,1,1,2
+204840,202209,2023-01-11,Patriots,L,4,Scott Misirlis,1,0,1,0
+204840,202209,2023-01-11,Patriots,L,10,Jason Fisico,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,15,William Rees,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,18,Simon Yang,0,0,0,2
+204840,202209,2023-01-11,Patriots,L,20,MICHAEL ZATHURECZKY,0,0,0,2
+204840,202209,2023-01-11,Patriots,L,24,Lowell Selorio,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,30,Matt Roberts,1,1,2,0
+204840,202209,2023-01-11,Patriots,L,73,Matt Smith,1,1,2,0
+204840,202209,2023-01-11,Patriots,L,88,Lemann Fung,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,997,Default Penalties,0,0,0,0
+204840,202209,2023-01-11,Patriots,L,998,Default Goal,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,SUB 2,Noah Gruneir,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,00,Peter Suchostawski,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,3,Kyle Bowie,0,0,0,2
+204971,202209,2023-01-18,BlockBusters,W,7,Chris Krokick,0,1,1,0
+204971,202209,2023-01-18,BlockBusters,W,9,Marco Daniele,0,1,1,0
+204971,202209,2023-01-18,BlockBusters,W,10,Jason Fisico,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,15,William Rees,2,1,3,0
+204971,202209,2023-01-18,BlockBusters,W,18,Simon Yang,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,20,MICHAEL ZATHURECZKY,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,24,Lowell Selorio,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,29,Matthew Holton,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,30,Matt Roberts,0,1,1,0
+204971,202209,2023-01-18,BlockBusters,W,42,Nick Polito,0,1,1,0
+204971,202209,2023-01-18,BlockBusters,W,73,Matt Smith,1,0,1,0
+204971,202209,2023-01-18,BlockBusters,W,88,Lemann Fung,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,997,Default Penalties,0,0,0,0
+204971,202209,2023-01-18,BlockBusters,W,998,Default Goal,0,0,0,0
+205121,202209,2023-01-25,CCHC,W,SUB 2,Noah Gruneir,1,0,1,0
+205121,202209,2023-01-25,CCHC,W,00,Peter Suchostawski,0,2,2,2
+205121,202209,2023-01-25,CCHC,W,1,Chad Pettitt,0,0,0,0
+205121,202209,2023-01-25,CCHC,W,4,Scott Misirlis,0,1,1,0
+205121,202209,2023-01-25,CCHC,W,15,William Rees,1,2,3,0
+205121,202209,2023-01-25,CCHC,W,18,Simon Yang,0,0,0,0
+205121,202209,2023-01-25,CCHC,W,30,Matt Roberts,3,0,3,0
+205121,202209,2023-01-25,CCHC,W,73,Matt Smith,5,1,6,0
+205121,202209,2023-01-25,CCHC,W,997,Default Penalties,0,0,0,0
+205121,202209,2023-01-25,CCHC,W,998,Default Goal,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,00,Peter Suchostawski,1,0,1,0
+205234,202209,2023-02-01,Slippery Pucks,T,SUB 3,Josh Pembleton,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,1,Chad Pettitt,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,3,Kyle Bowie,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,4,Scott Misirlis,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,7,Chris Krokick,0,2,2,0
+205234,202209,2023-02-01,Slippery Pucks,T,9,Marco Daniele,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,15,William Rees,0,0,0,0
+205234,202209,2023-02-01,Slippery Pucks,T,18,Simon Yang,0,2,2,0
+205234,202209,2023-02-01,Slippery Pucks,T,20,MICHAEL ZATHURECZKY,0,1,1,2
+205234,202209,2023-02-01,Slippery Pucks,T,24,Lowell Selorio,0,1,1,0
+205234,202209,2023-02-01,Slippery Pucks,T,29,Matthew Holton,0,1,1,0
+205234,202209,2023-02-01,Slippery Pucks,T,30,Matt Roberts,1,0,1,0
+205234,202209,2023-02-01,Slippery Pucks,T,42,Nick Polito,0,0,0,2
+205234,202209,2023-02-01,Slippery Pucks,T,73,Matt Smith,3,0,3,0
+205234,202209,2023-02-01,Slippery Pucks,T,997,Default Penalties,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,SUB 2,Noah Gruneir,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,3,Kyle Bowie,0,2,2,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,4,Scott Misirlis,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,7,Chris Krokick,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,9,Marco Daniele,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,10,Jason Fisico,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,15,William Rees,1,1,2,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,18,Simon Yang,1,0,1,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,20,MICHAEL ZATHURECZKY,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,24,Lowell Selorio,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,29,Matthew Holton,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,30,Matt Roberts,1,1,2,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,42,Nick Polito,0,1,1,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,73,Matt Smith,1,0,1,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,88,Lemann Fung,0,1,1,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,997,Default Penalties,0,0,0,0
+205368,202209,2023-02-08,Trailer Park Rangers,W,998,Default Goal,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,00,Peter Suchostawski,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,1,Chad Pettitt,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,3,Kyle Bowie,0,1,1,4
+205517,202209,2023-02-15,Red Wings,T,4,Scott Misirlis,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,7,Chris Krokick,0,0,0,2
+205517,202209,2023-02-15,Red Wings,T,10,Jason Fisico,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,15,William Rees,0,1,1,2
+205517,202209,2023-02-15,Red Wings,T,18,Simon Yang,1,0,1,2
+205517,202209,2023-02-15,Red Wings,T,20,MICHAEL ZATHURECZKY,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,24,Lowell Selorio,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,30,Matt Roberts,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,73,Matt Smith,2,0,2,0
+205517,202209,2023-02-15,Red Wings,T,88,Lemann Fung,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,997,Default Penalties,0,0,0,0
+205517,202209,2023-02-15,Red Wings,T,998,Default Goal,0,0,0,0
+205599,202209,2023-02-22,TN Ice Buckets,W,1,Chad Pettitt,0,0,0,0
+205599,202209,2023-02-22,TN Ice Buckets,W,3,Kyle Bowie,0,1,1,0
+205599,202209,2023-02-22,TN Ice Buckets,W,4,Scott Misirlis,0,1,1,0
+205599,202209,2023-02-22,TN Ice Buckets,W,7,Chris Krokick,1,1,2,0
+205599,202209,2023-02-22,TN Ice Buckets,W,15,William Rees,0,2,2,0
+205599,202209,2023-02-22,TN Ice Buckets,W,18,Simon Yang,2,0,2,2
+205599,202209,2023-02-22,TN Ice Buckets,W,20,MICHAEL ZATHURECZKY,0,1,1,0
+205599,202209,2023-02-22,TN Ice Buckets,W,24,Lowell Selorio,0,0,0,0
+205599,202209,2023-02-22,TN Ice Buckets,W,29,Matthew Holton,0,0,0,0
+205599,202209,2023-02-22,TN Ice Buckets,W,30,Matt Roberts,0,0,0,0
+205599,202209,2023-02-22,TN Ice Buckets,W,42,Nick Polito,1,1,2,0
+205599,202209,2023-02-22,TN Ice Buckets,W,88,Lemann Fung,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,00,Peter Suchostawski,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,1,Chad Pettitt,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,3,Kyle Bowie,0,1,1,0
+205746,202209,2023-03-01,Patriots,W,4,Scott Misirlis,0,1,1,0
+205746,202209,2023-03-01,Patriots,W,7,Chris Krokick,1,0,1,0
+205746,202209,2023-03-01,Patriots,W,9,Marco Daniele,0,1,1,0
+205746,202209,2023-03-01,Patriots,W,10,Jason Fisico,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,15,William Rees,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,20,MICHAEL ZATHURECZKY,0,1,1,0
+205746,202209,2023-03-01,Patriots,W,24,Lowell Selorio,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,29,Matthew Holton,0,0,0,2
+205746,202209,2023-03-01,Patriots,W,30,Matt Roberts,0,0,0,0
+205746,202209,2023-03-01,Patriots,W,42,Nick Polito,1,1,2,0
+205746,202209,2023-03-01,Patriots,W,73,Matt Smith,2,0,2,0
+205746,202209,2023-03-01,Patriots,W,88,Lemann Fung,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,00,Peter Suchostawski,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,1,Chad Pettitt,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,3,Kyle Bowie,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,4,Scott Misirlis,0,0,0,2
+205886,202209,2023-03-08,BlockBusters,T,7,Chris Krokick,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,9,Marco Daniele,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,10,Jason Fisico,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,15,William Rees,1,0,1,0
+205886,202209,2023-03-08,BlockBusters,T,20,MICHAEL ZATHURECZKY,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,24,Lowell Selorio,0,1,1,0
+205886,202209,2023-03-08,BlockBusters,T,29,Matthew Holton,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,30,Matt Roberts,1,0,1,0
+205886,202209,2023-03-08,BlockBusters,T,42,Nick Polito,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,73,Matt Smith,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,88,Lemann Fung,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,997,Default Penalties,0,0,0,0
+205886,202209,2023-03-08,BlockBusters,T,998,Default Goal,0,0,0,0

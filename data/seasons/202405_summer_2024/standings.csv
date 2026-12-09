@@ -1,0 +1,5 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202405,1,90,Stan Lee Cups,False,13,6,7,0,38,53,12,28,-15
+202405,2,36,Trailer Park Rangers,False,13,5,7,1,22,33,11,48,-11
+202405,3,9,Blue Devils,True,13,3,10,0,32,60,6,34,-28
+202405,4,111,BlockBusters,False,13,1,12,0,16,51,2,50,-35

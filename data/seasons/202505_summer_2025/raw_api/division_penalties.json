@@ -1,0 +1,196 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPenaltyStatsGrid",
+  "params": {
+    "divinstanceID": 123,
+    "pageSize": 200,
+    "sortNames": [
+      "pim"
+    ],
+    "sortDirections": [
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 60784,
+      "number": "23",
+      "name": "Jeff Lorenz",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 11,
+      "pim": 18
+    },
+    {
+      "id": 61940,
+      "number": "7",
+      "name": "Clarke White",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 16,
+      "pim": 16
+    },
+    {
+      "id": 62317,
+      "number": "19",
+      "name": "Chris Seaton",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 16,
+      "pim": 10
+    },
+    {
+      "id": 59517,
+      "number": "39",
+      "name": "Kyle Bowie",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 8,
+      "pim": 6
+    },
+    {
+      "id": 61632,
+      "number": "22",
+      "name": "Anthony Verzini",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 9,
+      "pim": 6
+    },
+    {
+      "id": 62207,
+      "number": "34",
+      "name": "Domenic Falcone",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 11,
+      "pim": 6
+    },
+    {
+      "id": 61248,
+      "number": "44",
+      "name": "Katie Lorenz",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 12,
+      "pim": 6
+    },
+    {
+      "id": 61009,
+      "number": "10",
+      "name": "Anthony Vertolli",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 12,
+      "pim": 6
+    },
+    {
+      "id": 61948,
+      "number": "81",
+      "name": "Andrew Marangoni",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "pim": 6
+    },
+    {
+      "id": 61620,
+      "number": "16",
+      "name": "Jenna Toguri",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 15,
+      "pim": 6
+    },
+    {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 16,
+      "pim": 6
+    },
+    {
+      "id": 62177,
+      "number": "51",
+      "name": "Vince Strati",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 16,
+      "pim": 6
+    },
+    {
+      "id": 61269,
+      "number": "5",
+      "name": "John Rovers",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 9,
+      "pim": 4
+    },
+    {
+      "id": 61520,
+      "number": "15",
+      "name": "William Rees",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 10,
+      "pim": 4
+    },
+    {
+      "id": 60210,
+      "number": "20",
+      "name": "Michael Zathureczky",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 12,
+      "pim": 4
+    },
+    {
+      "id": 60778,
+      "number": "3",
+      "name": "Dave Starrett",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 12,
+      "pim": 4
+    },
+    {
+      "id": 61630,
+      "number": "26",
+      "name": "Paul Giacomoni",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 13,
+      "pim": 4
+    },
+    {
+      "id": 62734,
+      "number": "2",
+      "name": "Kevin Porter",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 13,
+      "pim": 4
+    },
+    {
+      "id": 59780,
+      "number": "88",
+      "name": "Lemann Fung",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 7,
+      "pim": 2
+    },
+    {
+      "id": 64698,
+      "number": "13",
+      "name": "Paul Hogan",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 9,
+      "pim": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+17050,202609,2026-09-16,"Wednesday, September 16, 2026",10:30 PM,Spectator,Finished - Final,1151,Blue Devils,5,1251,Minotaurs,7,True,1251,Minotaurs,5,7,L,Chad Pettitt,Chad Pettitt,Kirill Bazhenov,41,76,True
+17054,202609,2026-09-23,"Wednesday, September 23, 2026",7:30 PM,Spectator,Finished - Final,1309,BlockBusters,4,1151,Blue Devils,6,False,1309,BlockBusters,6,4,W,Chad Pettitt,TYLER GROTH,Chad Pettitt,90,32,True
+17070,202609,2026-09-30,"Wednesday, September 30, 2026",8:30 PM,Spectator,Finished - Final,1151,Blue Devils,1,1176,Patriots,6,True,1176,Patriots,1,6,L,Chad Pettitt,Chad Pettitt,James Belford,67,79,True
+17088,202609,2026-10-07,"Wednesday, October 07, 2026",9:30 PM,Spectator,Finished - Final,1224,Snipers HC,0,1151,Blue Devils,5,False,1224,Snipers HC,5,0,W,Chad Pettitt,Gursharan Saini,Chad Pettitt,90,14,True
+17095,202609,2026-10-14,Oct 14,12:01,Bye Week,Bye Week,1151,Blue Devils,,1277,Stingers,,True,1277,Stingers,,,BYE,,,,,,False
+17120,202609,2026-10-21,"Wednesday, October 21, 2026",10:30 PM,Blue Rink,Finished - Final,1375,Sitting Pucks,2,1151,Blue Devils,3,False,1375,Sitting Pucks,3,2,W,Chad Pettitt,Ben Bernatchez,Chad Pettitt,81,67,True
+17963,202609,2026-10-28,"Wednesday, October 28, 2026",8:30 PM,Blue Rink,Finished - Final,1151,Blue Devils,7,1246,Dark Knights,6,True,1246,Dark Knights,7,6,W,Chad Pettitt,Chad Pettitt,Richard Veldhoen,41,18,True
+18666,202609,2026-11-04,"Wednesday, November 04, 2026",8:30 PM,Spectator,Finished - Final,1277,Stingers,4,1151,Blue Devils,6,False,1277,Stingers,6,4,W,Chad Pettitt,Domenic Strati,Chad Pettitt,80,32,True
+18685,202609,2026-11-11,"Wednesday, November 11, 2026",9:30 PM,Blue Rink,Finished - Final,1151,Blue Devils,5,1176,Patriots,4,True,1176,Patriots,5,4,W,Chad Pettitt,Chad Pettitt,Adam Seravalle,78,76,True
+18704,202609,2026-11-18,"Wednesday, November 18, 2026",10:45 PM,Tire World - Gold,Finished - Final,1246,Dark Knights,2,1151,Blue Devils,6,False,1246,Dark Knights,6,2,W,Chad Pettitt,Richard Veldhoen,Chad Pettitt,79,24,True
+18708,202609,2026-11-25,"Wednesday, November 25, 2026",8:30 PM,Spectator,Finished - Final,1151,Blue Devils,4,1375,Sitting Pucks,0,True,1375,Sitting Pucks,4,0,W,Chad Pettitt,Chad Pettitt,Nick Maguire,90,18,True
+18728,202609,2026-12-02,"Wednesday, December 02, 2026",9:45 PM,Red Rink,Finished - Final,1319,ReapStars,2,1151,Blue Devils,5,False,1319,ReapStars,5,2,W,Eric Meiners,Vince Vun,Eric Meiners,10,78,True
+18744,202609,2026-12-09,Dec 09,10:30,Spectator,Scheduled,1151,Blue Devils,,1277,Stingers,,True,1277,Stingers,,,SCHEDULED,,,,,,False
+18750,202609,2026-12-16,Dec 16,08:30,Blue Rink,Scheduled,1176,Patriots,,1151,Blue Devils,,False,1176,Patriots,,,SCHEDULED,,,,,,False
+18770,202609,2026-12-23,Dec 23,09:45,Red Rink,Scheduled,1151,Blue Devils,,1246,Dark Knights,,True,1246,Dark Knights,,,SCHEDULED,,,,,,False
+18788,202609,2027-01-06,Jan 06,10:45,Tire World - Gold,Scheduled,1375,Sitting Pucks,,1151,Blue Devils,,False,1375,Sitting Pucks,,,SCHEDULED,,,,,,False

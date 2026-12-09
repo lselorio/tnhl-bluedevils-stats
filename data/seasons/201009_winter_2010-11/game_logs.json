@@ -1,0 +1,8500 @@
+[
+  {
+    "game_id": 139103,
+    "season_id": "201009",
+    "date_iso": "2010-09-22",
+    "date_raw": "Wednesday Sep 22, 2010",
+    "time_raw": "10:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 14351,
+    "away_team": "Goon Squad",
+    "away_score": 2,
+    "is_blue_devils_home": true,
+    "opponent_id": 14351,
+    "opponent_name": "Goon Squad",
+    "bd_score": 3,
+    "opp_score": 2,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Kirill Bazhenov ( Goalie )",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Craig Emick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Mike Nicholls",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Mike Shuryn",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ted Gonsalves",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Manesh Mistry",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Rayan Dumasia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jonathan Sharpe",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirill Bazhenov ( Goalie )",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Aatir Butt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Simon Leung",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Harry Ngo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Komeil Khalfan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "68",
+        "player_name": "Dan Bozzelli",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "David Yee",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Raymond Teng",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Persaud",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Leung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ted Gonsalves",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "John Costa",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Andrew Chung",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 139299,
+    "season_id": "201009",
+    "date_iso": "2010-09-29",
+    "date_raw": "Wednesday Sep 29, 2010",
+    "time_raw": "7:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14363,
+    "home_team": "TN Thundercats",
+    "home_score": 6,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 3,
+    "is_blue_devils_home": false,
+    "opponent_id": 14363,
+    "opponent_name": "TN Thundercats",
+    "bd_score": 3,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Julie Labelle",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "05",
+        "player_name": "Brian Pulis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Jose Baldizon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Donna Lillie",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren MacGibbon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Beaudry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Mark Sevsek",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "20",
+        "player_name": "John Armstrong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "brian chase",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Angelo Paglione",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Glen Jackson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Julie Labelle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Brad Goodison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "83",
+        "player_name": "Rick Stanton",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Ray Goldmann",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Rob Ryder",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Donna Lillie",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Armstrong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Armstrong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rob Ryder",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "17",
+        "player_name": "Mark Sevsek",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Andrew Chung",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "John Costa",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 139480,
+    "season_id": "201009",
+    "date_iso": "2010-10-06",
+    "date_raw": "Wednesday Oct 6, 2010",
+    "time_raw": "11:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": "29",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 1,
+    "away_team_id": 14352,
+    "away_team": "Ice Rangers",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14352,
+    "opponent_name": "Ice Rangers",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "David Hirano - Goalie",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Chris Kiehn",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Kevin Davison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Keith Majchrowski",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Mike Sassano",
+        "g": 4,
+        "a": 1,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Geoff Litner",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Domenic Nesci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jack Moussadji",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Tom Schatzky",
+        "g": 1,
+        "a": 4,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Vince Calvaruso",
+        "g": 0,
+        "a": 4,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Ken Engelhart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Ramgee Murthy",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Keith Major",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Jeff Ullman - Sub",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Bancheri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Neil Arora",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "99",
+        "player_name": "David Hirano - Goalie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Keith Majchrowski",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Tom Schatzky",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 139592,
+    "season_id": "201009",
+    "date_iso": "2010-10-13",
+    "date_raw": "Wednesday Oct 13, 2010",
+    "time_raw": "9:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14347,
+    "home_team": "Colts",
+    "home_score": 3,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 14347,
+    "opponent_name": "Colts",
+    "bd_score": 5,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Tim Ip",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Tim Ip",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Rick Menanno",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Darin Ahing",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Andrew Moffett",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kathleen Secenj",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Pavel Beri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anil Gosine",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Sanjay Soni",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Marcello Carbone",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Stephanie Langan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "John Bisante",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Claudio Lentini",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Carbone",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Menanno",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Pavel Beri",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "67",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Bisante",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gene Ng - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "44",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 139789,
+    "season_id": "201009",
+    "date_iso": "2010-10-20",
+    "date_raw": "Wednesday Oct 20, 2010",
+    "time_raw": "9:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Day",
+    "ref1": "82",
+    "ref2": null,
+    "home_team_id": 14355,
+    "home_team": "Playaz",
+    "home_score": 4,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 14355,
+    "opponent_name": "Playaz",
+    "bd_score": 2,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Nick Sousa - Goalie",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bruce Piercey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Luke Sitarz",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Adrian MacMillan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kevin Collins",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "David Frade",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Joe DaSilva",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Dean Hrenar",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kyle Wehrle",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Antonio Valenti",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Joe McNally",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Dave DaSilva",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Chris McCanna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Nick Sousa - Goalie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Evgeny Koloda",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Stephen Loh",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Rob Szekszer - Sub",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave DaSilva",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joe DaSilva",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave DaSilva",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Antonio Valenti",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "91",
+        "player_name": "Rob Szekszer - Sub",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Bench Minor"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 139992,
+    "season_id": "201009",
+    "date_iso": "2010-10-27",
+    "date_raw": "Wednesday Oct 27, 2010",
+    "time_raw": "10:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 2,
+    "away_team_id": 14351,
+    "away_team": "Goon Squad",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 14351,
+    "opponent_name": "Goon Squad",
+    "bd_score": 2,
+    "opp_score": 3,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Kirill Bazhenov ( Goalie )",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Craig Emick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Mike Nicholls",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Mike Shuryn",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "9",
+        "player_name": "Manesh Mistry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Rayan Dumasia",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jonathan Sharpe",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirill Bazhenov ( Goalie )",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "James Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Aatir Butt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Simon Leung",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Harry Ngo",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Neil Berger",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Komeil Khalfan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "68",
+        "player_name": "Dan Bozzelli",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "David Yee",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Raymond Teng",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Harry Ngo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Leung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Leung",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "John Costa",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6",
+        "player_name": "Terry Anstey",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Pucks on the Ice"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6",
+        "player_name": "Terry Anstey",
+        "pim": 2,
+        "infraction": "Leaving Penalty Gate Open"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Mike Shuryn",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Mike Shuryn",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      }
+    ]
+  },
+  {
+    "game_id": 140170,
+    "season_id": "201009",
+    "date_iso": "2010-11-03",
+    "date_raw": "Wednesday Nov 3, 2010",
+    "time_raw": "7:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14363,
+    "home_team": "TN Thundercats",
+    "home_score": 5,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 14363,
+    "opponent_name": "TN Thundercats",
+    "bd_score": 5,
+    "opp_score": 5,
+    "result": "T",
+    "home_goalie": "Julie Labelle",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "04",
+        "player_name": "Steven Hagerman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "05",
+        "player_name": "Brian Pulis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Jose Baldizon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Donna Lillie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren MacGibbon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Beaudry",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "John Armstrong",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "brian chase",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Angelo Paglione",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Glen Jackson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Julie Labelle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "83",
+        "player_name": "Rick Stanton",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Ray Goldmann",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Rob Ryder",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Paula Lombardi - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "7b",
+        "player_name": "Scott Carmichael - SUB",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Armstrong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Angelo Paglione",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Angelo Paglione",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Persaud",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "20",
+        "player_name": "John Armstrong",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "25",
+        "player_name": "Angelo Paglione",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Anthony Persaud",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 140382,
+    "season_id": "201009",
+    "date_iso": "2010-11-10",
+    "date_raw": "Wednesday Nov 10, 2010",
+    "time_raw": "11:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": "85",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 5,
+    "away_team_id": 14352,
+    "away_team": "Ice Rangers",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 14352,
+    "opponent_name": "Ice Rangers",
+    "bd_score": 5,
+    "opp_score": 5,
+    "result": "T",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "David Hirano - Goalie",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 3,
+        "a": 2,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Chris Kiehn",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Kevin Davison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Keith Majchrowski",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Mike Sassano",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Geoff Litner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Domenic Nesci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jack Moussadji",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Tom Schatzky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Vince Calvaruso",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "Ken Engelhart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Ramgee Murthy",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Keith Major",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Bancheri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "96",
+        "player_name": "Neil Arora",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "99",
+        "player_name": "David Hirano - Goalie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Vince Calvaruso",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Keith Majchrowski",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Vince Calvaruso",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Bancheri",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "88",
+        "player_name": "Michael Bancheri",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Vince Calvaruso",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 140554,
+    "season_id": "201009",
+    "date_iso": "2010-11-17",
+    "date_raw": "Wednesday Nov 17, 2010",
+    "time_raw": "10:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "49",
+    "ref2": "82",
+    "home_team_id": 14347,
+    "home_team": "Colts",
+    "home_score": 4,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 6,
+    "is_blue_devils_home": false,
+    "opponent_id": 14347,
+    "opponent_name": "Colts",
+    "bd_score": 6,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Rick Menanno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Darin Ahing",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Riaz Rahaman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kathleen Secenj",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Pavel Beri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Matthew Lane",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anil Gosine",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Sanjay Soni",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "14",
+        "player_name": "Stephanie Langan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Luca Rotondi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Claudio Lentini",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Carbone",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Marco Daniele",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7b",
+        "player_name": "Scott Carmichael - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 4
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marco Daniele",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Claudio Lentini",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Martin Carrera",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kathleen Secenj",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Sanjay Soni",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 140741,
+    "season_id": "201009",
+    "date_iso": "2010-11-24",
+    "date_raw": "Wednesday Nov 24, 2010",
+    "time_raw": "9:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Day",
+    "ref1": null,
+    "ref2": "82",
+    "home_team_id": 14355,
+    "home_team": "Playaz",
+    "home_score": 6,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 14355,
+    "opponent_name": "Playaz",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Nick Sousa - Goalie",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bruce Piercey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Luke Sitarz",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Adrian MacMillan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kevin Collins",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "David Frade",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Dean Hrenar",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Don Barnetson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kyle Wehrle",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Antonio Valenti",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Joe McNally",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Dave DaSilva",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Chris McCanna",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Nick Sousa - Goalie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Evgeny Koloda",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Stephen Loh",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joe McNally",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Antonio Valenti",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Luke Sitarz",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Frade",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris McCanna",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "71",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Evgeny Koloda",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 140942,
+    "season_id": "201009",
+    "date_iso": "2010-12-01",
+    "date_raw": "Wednesday Dec 1, 2010",
+    "time_raw": "10:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14351,
+    "home_team": "Goon Squad",
+    "home_score": 3,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 14351,
+    "opponent_name": "Goon Squad",
+    "bd_score": 2,
+    "opp_score": 3,
+    "result": "L",
+    "home_goalie": "Kirill Bazhenov ( Goalie )",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Craig Emick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ted Gonsalves",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Manesh Mistry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Rayan Dumasia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jonathan Sharpe",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirill Bazhenov ( Goalie )",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "James Lee",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Harry Ngo",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Neil Berger",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Komeil Khalfan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "68",
+        "player_name": "Dan Bozzelli",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "David Yee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Raymond Teng",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ted Gonsalves",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jonathan Sharpe",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Harry Ngo",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Trevor Thatcher",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Allison Hogan",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 141122,
+    "season_id": "201009",
+    "date_iso": "2010-12-08",
+    "date_raw": "Wednesday Dec 8, 2010",
+    "time_raw": "8:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": "64",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 2,
+    "away_team_id": 14363,
+    "away_team": "TN Thundercats",
+    "away_score": 7,
+    "is_blue_devils_home": true,
+    "opponent_id": 14363,
+    "opponent_name": "TN Thundercats",
+    "bd_score": 2,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Julie Labelle",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "04",
+        "player_name": "Steven Hagerman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "05",
+        "player_name": "Brian Pulis",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren MacGibbon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Beaudry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "John Armstrong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "brian chase",
+        "g": 1,
+        "a": 4,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Angelo Paglione",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Glen Jackson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Julie Labelle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Brad Goodison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "83",
+        "player_name": "Rick Stanton",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Rob Ryder",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Armstrong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "05",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brian Pulis",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rob Ryder",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 141325,
+    "season_id": "201009",
+    "date_iso": "2010-12-15",
+    "date_raw": "Wednesday Dec 15, 2010",
+    "time_raw": "11:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "64",
+    "ref2": "85",
+    "home_team_id": 14352,
+    "home_team": "Ice Rangers",
+    "home_score": 5,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 14352,
+    "opponent_name": "Ice Rangers",
+    "bd_score": 4,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "David Hirano - Goalie",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Chris Kiehn",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "4",
+        "player_name": "Keith Majchrowski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Mike Sassano",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Geoff Litner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Domenic Nesci",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Eugene Cartini",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jack Moussadji",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Tom Schatzky",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Vince Calvaruso",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Ramgee Murthy",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Keith Major",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Bancheri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Neil Arora",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "99",
+        "player_name": "David Hirano - Goalie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung - SUB",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "96",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Neil Arora",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jack Moussadji",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Vince Calvaruso",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Sassano",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "28",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Chung - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "28",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Chung - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "2",
+        "player_name": "Chris Kiehn",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "96",
+        "player_name": "Neil Arora",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 141505,
+    "season_id": "201009",
+    "date_iso": "2010-12-22",
+    "date_raw": "Wednesday Dec 22, 2010",
+    "time_raw": "8:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "24",
+    "ref2": "29",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 1,
+    "away_team_id": 14347,
+    "away_team": "Colts",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 14347,
+    "opponent_name": "Colts",
+    "bd_score": 1,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Tim Ip",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Paula Lombardi - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7b",
+        "player_name": "Scott Carmichael - SUB",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Tim Ip",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Darin Ahing",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "5",
+        "player_name": "Riaz Rahaman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kathleen Secenj",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Matthew Lane",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anil Gosine",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Sanjay Soni",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Marcello Carbone",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4
+      },
+      {
+        "jersey": "14",
+        "player_name": "Stephanie Langan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Luca Rotondi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Claudio Lentini",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Carbone",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gene Ng - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anil Gosine",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Claudio Lentini",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Martin Carrera",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sanjay Soni",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marcello Carbone",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Anthony Persaud",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Bench Minor"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "3",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Andrew Chung",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Andrew Chung",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Andrew Chung",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "4",
+        "player_name": "Darin Ahing",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Marcello Carbone",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Marcello Carbone",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "73",
+        "player_name": "Claudio Lentini",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "73",
+        "player_name": "Claudio Lentini",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 141787,
+    "season_id": "201009",
+    "date_iso": "2011-01-05",
+    "date_raw": "Wednesday Jan 5, 2011",
+    "time_raw": "9:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "10",
+    "ref2": null,
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 1,
+    "away_team_id": 14367,
+    "away_team": "Battalion",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14367,
+    "opponent_name": "Battalion",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Default Goal",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "John Kirec",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Rob Straume",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Jerry Chaulk",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Lorne Gilbert",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "John Driscoll",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Justin Hand",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Clint Philp",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Jeremy McElhinney",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steven Godin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Ian Howe",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Charlie Lucia",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Michael Waters",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Mark Hill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Trevor Thatcher",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Kirec",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Driscoll",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Justin Hand",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ian Howe",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Driscoll",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Justin Hand",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "23",
+        "player_name": "Mark Hill",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      }
+    ]
+  },
+  {
+    "game_id": 141983,
+    "season_id": "201009",
+    "date_iso": "2011-01-12",
+    "date_raw": "Wednesday Jan 12, 2011",
+    "time_raw": "10:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "29",
+    "ref2": "82",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 6,
+    "away_team_id": 14351,
+    "away_team": "Goon Squad",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 14351,
+    "opponent_name": "Goon Squad",
+    "bd_score": 6,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Kirill Bazhenov ( Goalie )",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Craig Emick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Mike Nicholls",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Manesh Mistry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirill Bazhenov ( Goalie )",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "James Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Aatir Butt",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "68",
+        "player_name": "Dan Bozzelli",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Raymond Teng",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Costa",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Costa",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "39",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Allan MacDonald",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Raymond Teng",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Anthony Persaud",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "4",
+        "player_name": "Mike Nicholls",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 142154,
+    "season_id": "201009",
+    "date_iso": "2011-01-19",
+    "date_raw": "Wednesday Jan 19, 2011",
+    "time_raw": "7:00PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14363,
+    "home_team": "TN Thundercats",
+    "home_score": 3,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 3,
+    "is_blue_devils_home": false,
+    "opponent_id": 14363,
+    "opponent_name": "TN Thundercats",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "04",
+        "player_name": "Steven Hagerman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "05",
+        "player_name": "Brian Pulis",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Jose Baldizon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Donna Lillie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren MacGibbon",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Beaudry",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Mark Sevsek",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "John Armstrong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "brian chase",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Angelo Paglione",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Glen Jackson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "77",
+        "player_name": "Brad Goodison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Ray Goldmann",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Rob Ryder",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "05",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brian Pulis",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Armstrong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "06",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jose Baldizon",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "27",
+        "player_name": "Glen Jackson",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 142356,
+    "season_id": "201009",
+    "date_iso": "2011-01-26",
+    "date_raw": "Wednesday Jan 26, 2011",
+    "time_raw": "11:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "22",
+    "ref2": null,
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 1,
+    "away_team_id": 14352,
+    "away_team": "Ice Rangers",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14352,
+    "opponent_name": "Ice Rangers",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "David Hirano - Goalie",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Chris Kiehn",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Kevin Davison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Keith Majchrowski",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Mike Sassano",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Geoff Litner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Domenic Nesci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Eugene Cartini",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jack Moussadji",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Tom Schatzky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Vince Calvaruso",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Ramgee Murthy",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Jeff Ullman - Sub",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Bancheri",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Neil Arora",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "99",
+        "player_name": "David Hirano - Goalie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "44",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brian Ritchie",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Bancheri",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Vince Calvaruso",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Keith Majchrowski",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jeff Ullman - Sub",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Kiehn",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Bancheri",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Anthony Persaud",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 142512,
+    "season_id": "201009",
+    "date_iso": "2011-02-02",
+    "date_raw": "Wednesday Feb 2, 2011",
+    "time_raw": "8:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": "83",
+    "home_team_id": 14347,
+    "home_team": "Colts",
+    "home_score": 4,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 14347,
+    "opponent_name": "Colts",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Tim Ip",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Tim Ip",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Riaz Rahaman",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Andrew Moffett",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kathleen Secenj",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Pavel Beri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Matthew Lane",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anil Gosine",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Sanjay Soni",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Stephanie Langan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Claudio Lentini",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Carbone",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Marco Daniele",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Alex Carbone",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marco Daniele",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kathleen Secenj",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sanjay Soni",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gene Ng - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 142746,
+    "season_id": "201009",
+    "date_iso": "2011-02-09",
+    "date_raw": "Wednesday Feb 9, 2011",
+    "time_raw": "9:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "29",
+    "ref2": null,
+    "home_team_id": 14367,
+    "home_team": "Battalion",
+    "home_score": 6,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 14367,
+    "opponent_name": "Battalion",
+    "bd_score": 2,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Michael Wykowski",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Michael Wykowski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Rob Straume",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Jerry Chaulk",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Lorne Gilbert",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "John Driscoll",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Justin Hand",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Clint Philp",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Jeremy McElhinney",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steven Godin",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Charlie Lucia",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Michael Waters",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gene Ng - SUB",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lorne Gilbert",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lorne Gilbert",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Driscoll",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Charlie Lucia",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Charlie Lucia",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Waters",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gene Ng - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Enzo Lombardi",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 142943,
+    "season_id": "201009",
+    "date_iso": "2011-02-16",
+    "date_raw": "Wednesday Feb 16, 2011",
+    "time_raw": "10:15PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": "83",
+    "ref2": null,
+    "home_team_id": 14351,
+    "home_team": "Goon Squad",
+    "home_score": 4,
+    "away_team_id": 14344,
+    "away_team": "Blue Devils",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 14351,
+    "opponent_name": "Goon Squad",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Kirill Bazhenov ( Goalie )",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Craig Emick",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Mike Nicholls",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Mike Shuryn",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ted Gonsalves",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Rayan Dumasia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirill Bazhenov ( Goalie )",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "James Lee",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "Aatir Butt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Harry Ngo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Neil Berger",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Komeil Khalfan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "68",
+        "player_name": "Dan Bozzelli",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Raymond Teng",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Terry Anstey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Shuryn",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Shuryn",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Raymond Teng",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Shuryn",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "39",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Allan MacDonald",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "16",
+        "player_name": "James Lee",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Ted Gonsalves",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Anthony Persaud",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "3",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "3",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 143124,
+    "season_id": "201009",
+    "date_iso": "2011-02-23",
+    "date_raw": "Wednesday Feb 23, 2011",
+    "time_raw": "7:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 905 - Wednesday - Ellis",
+    "ref1": null,
+    "ref2": "97",
+    "home_team_id": 14344,
+    "home_team": "Blue Devils",
+    "home_score": 2,
+    "away_team_id": 14363,
+    "away_team": "TN Thundercats",
+    "away_score": 7,
+    "is_blue_devils_home": true,
+    "opponent_id": 14363,
+    "opponent_name": "TN Thundercats",
+    "bd_score": 2,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Julie Labelle",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Allison Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Anthony Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Costa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Soto Tsomokos - SUB",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "39",
+        "player_name": "Allan MacDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "40",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Ritchie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Robert Rabey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "04",
+        "player_name": "Steven Hagerman",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Donna Lillie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren MacGibbon",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Beaudry",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Mark Sevsek",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "brian chase",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Angelo Paglione",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Glen Jackson",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "30",
+        "player_name": "Julie Labelle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "83",
+        "player_name": "Rick Stanton",
+        "g": 3,
+        "a": 3,
+        "pts": 6,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Rob Ryder",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Soto Tsomokos - SUB",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rob Ryder",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "brian chase",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "83",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stanton",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "39",
+        "player_name": "Allan MacDonald",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "29",
+        "player_name": "Enzo Lombardi",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "17",
+        "player_name": "Mark Sevsek",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "27",
+        "player_name": "Glen Jackson",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "93",
+        "player_name": "Rob Ryder",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "93",
+        "player_name": "Rob Ryder",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "93",
+        "player_name": "Rob Ryder",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      }
+    ]
+  }
+]

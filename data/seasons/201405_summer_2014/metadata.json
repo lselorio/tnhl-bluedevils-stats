@@ -1,0 +1,47 @@
+{
+  "season_id": "201405",
+  "dir_name": "201405_summer_2014",
+  "label": "Summer 2014",
+  "site_season_label": "Summer 2014",
+  "year": 2014,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2361,
+  "division_name": "Ellis",
+  "team_id": 16573,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 1,
+    "division_teams": 6,
+    "gp": 13,
+    "w": 9,
+    "l": 4,
+    "t": 0,
+    "gf": 50,
+    "ga": 35,
+    "pts": 18,
+    "pim": 50,
+    "diff": 15
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 3,
+    "w": 2,
+    "l": 1,
+    "otl": 0,
+    "t": 0,
+    "gf": 10,
+    "ga": 8
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201405&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=16573",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2361",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2361"
+  }
+}

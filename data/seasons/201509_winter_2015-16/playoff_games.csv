@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201509,round_robin,Group A Round Robin,1A,Mar 09 07:30,Spectator,17738,Angry Pirates,5,17701,Barstars,0,False,(3rd Place - 5th Place),False,
+201509,round_robin,Group A Round Robin,1B,Mar 16 08:45,Tire World - Gold,17854,Total Mayhem,6,17701,Barstars,1,False,(1st Place - 5th Place),False,
+201509,round_robin,Group A Round Robin,1C,Mar 23 09:45,Tire World - Gold,17854,Total Mayhem,4,17738,Angry Pirates,1,False,(1st Place - 3rd Place),False,
+201509,round_robin,Semi-Final,Semi 1,Mar 30 09:30,Spectator,17854,Total Mayhem,6,17977,Plow Kings,1,False,(1st Group A - 2nd Group B),False,
+201509,round_robin,Final,Final,Apr 06 07:45,Red Rink,17854,Total Mayhem,1,17910,Keith's Cubs,4,False,,False,
+201509,round_robin,Group B Round Robin,2A,Mar 09 07:45,Red Rink,17977,Plow Kings,6,17618,Blue Devils,5,False,(4th Place - 6th Place),True,L
+201509,round_robin,Group B Round Robin,2B,Mar 16 08:45,Red Rink,17910,Keith's Cubs,7,17618,Blue Devils,2,False,(2nd Place - 6th Place),True,L
+201509,round_robin,Group B Round Robin,2C,Mar 23 09:45,Red Rink,17910,Keith's Cubs,4,17977,Plow Kings,1,False,(2nd Place - 4th Place),False,
+201509,round_robin,Semi-Final,Semi 2,Mar 30 10:30,Spectator,17910,Keith's Cubs,3,17738,Angry Pirates,0,False,(1st Group B - 2nd Group A),False,

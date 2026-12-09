@@ -1,0 +1,184 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+143388,201105,2011-05-04,Playaz,T,1,Chad Pettitt,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,2,Thomas Anczurowski,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,4,Jason Fisico,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,6,Terry Anstey,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,7,Anthony Persaud,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,9,Lowell Selorio,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,10,Greg Reid,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,12,Andrew Chung,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,13,john costa,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,14,Soto Tsomokos,1,1,2,0
+143388,201105,2011-05-04,Playaz,T,18,William Rees,1,1,2,0
+143388,201105,2011-05-04,Playaz,T,21,jamie taylor,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,21?,Gene Ng,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,29,Enzo Lombardi,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,42,Matthew Holton,0,0,0,0
+143388,201105,2011-05-04,Playaz,T,88,Lemann Fung,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,1,Chad Pettitt,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,2,Thomas Anczurowski,1,1,2,0
+143555,201105,2011-05-11,Thunderbirds,W,4,Jason Fisico,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,7,Anthony Persaud,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,9,Lowell Selorio,1,0,1,0
+143555,201105,2011-05-11,Thunderbirds,W,10,Greg Reid,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,13,john costa,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,14,Soto Tsomokos,1,1,2,0
+143555,201105,2011-05-11,Thunderbirds,W,18,William Rees,2,1,3,0
+143555,201105,2011-05-11,Thunderbirds,W,21?,Gene Ng,0,1,1,0
+143555,201105,2011-05-11,Thunderbirds,W,21,jamie taylor,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,29,Enzo Lombardi,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,39,Allan MacDonald,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,42,Matthew Holton,0,1,1,0
+143555,201105,2011-05-11,Thunderbirds,W,88,Lemann Fung,0,0,0,0
+143555,201105,2011-05-11,Thunderbirds,W,997,Default Penalties,0,0,0,2
+143654,201105,2011-05-18,Goon Squad,W,1,Chad Pettitt,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,2,Thomas Anczurowski,1,2,3,0
+143654,201105,2011-05-18,Goon Squad,W,4,Jason Fisico,0,1,1,0
+143654,201105,2011-05-18,Goon Squad,W,6,Terry Anstey,0,1,1,0
+143654,201105,2011-05-18,Goon Squad,W,7,Anthony Persaud,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,9,Lowell Selorio,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,10,Greg Reid,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,13,john costa,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,14,Soto Tsomokos,2,0,2,0
+143654,201105,2011-05-18,Goon Squad,W,18,William Rees,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,19,Kevin King,0,0,0,2
+143654,201105,2011-05-18,Goon Squad,W,21,jamie taylor,1,0,1,0
+143654,201105,2011-05-18,Goon Squad,W,29,Enzo Lombardi,0,0,0,2
+143654,201105,2011-05-18,Goon Squad,W,39,Allan MacDonald,0,1,1,0
+143654,201105,2011-05-18,Goon Squad,W,88,Lemann Fung,0,0,0,0
+143654,201105,2011-05-18,Goon Squad,W,997,Default Penalties,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,1,Chad Pettitt,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,2,Thomas Anczurowski,0,1,1,0
+143792,201105,2011-05-25,Masked Minions,W,6,Terry Anstey,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,7,Anthony Persaud,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,9,Lowell Selorio,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,10,Greg Reid,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,12,Andrew Chung,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,14,Soto Tsomokos,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,18,William Rees,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,19,Kevin King,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,21,jamie taylor,0,0,0,0
+143792,201105,2011-05-25,Masked Minions,W,28,Simon Chung - SUB,1,0,1,0
+143792,201105,2011-05-25,Masked Minions,W,29,Enzo Lombardi,1,0,1,0
+143792,201105,2011-05-25,Masked Minions,W,39,Allan MacDonald,0,2,2,2
+143792,201105,2011-05-25,Masked Minions,W,88,Lemann Fung,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,1,Chad Pettitt,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,2,Thomas Anczurowski,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,4,Jason Fisico,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,6,Terry Anstey,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,7,Anthony Persaud,0,1,1,0
+143863,201105,2011-06-01,Brampton Storm,L,10,Greg Reid,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,14,Soto Tsomokos,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,18,William Rees,1,0,1,2
+143863,201105,2011-06-01,Brampton Storm,L,19,Kevin King,1,0,1,0
+143863,201105,2011-06-01,Brampton Storm,L,21,jamie taylor,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,21?,Gene Ng,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,29,Enzo Lombardi,1,0,1,0
+143863,201105,2011-06-01,Brampton Storm,L,39,Allan MacDonald,0,0,0,0
+143863,201105,2011-06-01,Brampton Storm,L,88,Lemann Fung,0,1,1,0
+143863,201105,2011-06-01,Brampton Storm,L,997,Default Penalties,0,0,0,0
+144015,201105,2011-06-08,Colts,W,1,Chad Pettitt,0,0,0,0
+144015,201105,2011-06-08,Colts,W,4,Jason Fisico,0,1,1,0
+144015,201105,2011-06-08,Colts,W,7,Anthony Persaud,0,0,0,0
+144015,201105,2011-06-08,Colts,W,9,Lowell Selorio,0,1,1,0
+144015,201105,2011-06-08,Colts,W,10,Greg Reid,0,0,0,0
+144015,201105,2011-06-08,Colts,W,14,Soto Tsomokos,4,0,4,0
+144015,201105,2011-06-08,Colts,W,19,Kevin King,0,1,1,4
+144015,201105,2011-06-08,Colts,W,28,Simon Chung - SUB,1,0,1,2
+144015,201105,2011-06-08,Colts,W,29,Enzo Lombardi,0,1,1,2
+144015,201105,2011-06-08,Colts,W,42,Matthew Holton,0,2,2,0
+144015,201105,2011-06-08,Colts,W,88,Lemann Fung,0,2,2,0
+144114,201105,2011-06-15,Patriots,W,1,Chad Pettitt,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,4,Jason Fisico,0,1,1,0
+144114,201105,2011-06-15,Patriots,W,6,Terry Anstey,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,7,Anthony Persaud,1,0,1,2
+144114,201105,2011-06-15,Patriots,W,9,Lowell Selorio,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,10,Greg Reid,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,12,Andrew Chung,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,18,William Rees,2,0,2,0
+144114,201105,2011-06-15,Patriots,W,19,Kevin King,0,1,1,0
+144114,201105,2011-06-15,Patriots,W,21,jamie taylor,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,29,Enzo Lombardi,0,1,1,0
+144114,201105,2011-06-15,Patriots,W,39,Allan MacDonald,0,0,0,2
+144114,201105,2011-06-15,Patriots,W,88,Lemann Fung,0,0,0,0
+144114,201105,2011-06-15,Patriots,W,997,Default Penalties,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,4,Jason Fisico,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,6,Terry Anstey,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,7,Anthony Persaud,1,0,1,0
+144255,201105,2011-06-22,Playaz,W,9,Lowell Selorio,1,0,1,0
+144255,201105,2011-06-22,Playaz,W,10,Greg Reid,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,14,Soto Tsomokos,1,0,1,0
+144255,201105,2011-06-22,Playaz,W,18,William Rees,2,0,2,0
+144255,201105,2011-06-22,Playaz,W,19,Kevin King,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,21,jamie taylor,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,29,Enzo Lombardi,0,0,0,0
+144255,201105,2011-06-22,Playaz,W,42,Matthew Holton,1,0,1,0
+144255,201105,2011-06-22,Playaz,W,998,Default Goal,0,0,0,0
+144403,201105,2011-06-29,Thunderbirds,W,1,Chad Pettitt,0,0,0,0
+144403,201105,2011-06-29,Thunderbirds,W,2,Thomas Anczurowski,0,2,2,0
+144403,201105,2011-06-29,Thunderbirds,W,7,Anthony Persaud,0,2,2,0
+144403,201105,2011-06-29,Thunderbirds,W,9,Lowell Selorio,0,0,0,0
+144403,201105,2011-06-29,Thunderbirds,W,10,Greg Reid,0,0,0,0
+144403,201105,2011-06-29,Thunderbirds,W,14,Soto Tsomokos,2,1,3,0
+144403,201105,2011-06-29,Thunderbirds,W,18,William Rees,3,1,4,0
+144403,201105,2011-06-29,Thunderbirds,W,19,Kevin King,2,2,4,0
+144403,201105,2011-06-29,Thunderbirds,W,21,jamie taylor,1,1,2,0
+144403,201105,2011-06-29,Thunderbirds,W,29,Enzo Lombardi,0,2,2,0
+144403,201105,2011-06-29,Thunderbirds,W,39,Allan MacDonald,0,0,0,0
+144403,201105,2011-06-29,Thunderbirds,W,42,Matthew Holton,0,2,2,0
+144403,201105,2011-06-29,Thunderbirds,W,88,Lemann Fung,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,1,Chad Pettitt,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,2,Thomas Anczurowski,0,1,1,0
+144492,201105,2011-07-06,Goon Squad,W,4,Jason Fisico,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,7,Anthony Persaud,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,9,Lowell Selorio,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,10,Greg Reid,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,14,Soto Tsomokos,2,0,2,0
+144492,201105,2011-07-06,Goon Squad,W,18,William Rees,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,19,Kevin King,0,2,2,2
+144492,201105,2011-07-06,Goon Squad,W,21,jamie taylor,1,0,1,0
+144492,201105,2011-07-06,Goon Squad,W,29,Enzo Lombardi,1,0,1,0
+144492,201105,2011-07-06,Goon Squad,W,39,Allan MacDonald,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,42,Matthew Holton,0,2,2,0
+144492,201105,2011-07-06,Goon Squad,W,88,Lemann Fung,0,0,0,0
+144492,201105,2011-07-06,Goon Squad,W,997,Default Penalties,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,2,Thomas Anczurowski,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,4,Jason Fisico,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,6,Terry Anstey,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,7,Anthony Persaud,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,9,Lowell Selorio,0,0,0,2
+144640,201105,2011-07-13,Masked Minions,T,10,Greg Reid,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,13,john costa,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,14,Soto Tsomokos,1,0,1,2
+144640,201105,2011-07-13,Masked Minions,T,18,William Rees,1,0,1,0
+144640,201105,2011-07-13,Masked Minions,T,19,Kevin King,1,0,1,0
+144640,201105,2011-07-13,Masked Minions,T,29,Enzo Lombardi,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,39,Allan MacDonald,0,0,0,0
+144640,201105,2011-07-13,Masked Minions,T,42,Matthew Holton,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,1,Chad Pettitt,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,2,Thomas Anczurowski,1,1,2,0
+144751,201105,2011-07-20,Brampton Storm,W,4,Jason Fisico,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,6,Terry Anstey,0,1,1,0
+144751,201105,2011-07-20,Brampton Storm,W,7,Anthony Persaud,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,9,Lowell Selorio,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,10,Greg Reid,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,14,Soto Tsomokos,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,18,William Rees,4,0,4,0
+144751,201105,2011-07-20,Brampton Storm,W,19,Kevin King,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,21,jamie taylor,1,0,1,0
+144751,201105,2011-07-20,Brampton Storm,W,29,Enzo Lombardi,0,3,3,4
+144751,201105,2011-07-20,Brampton Storm,W,39,Allan MacDonald,0,0,0,0
+144751,201105,2011-07-20,Brampton Storm,W,42,Matthew Holton,0,2,2,2
+144880,201105,2011-07-27,Colts,L,1,Chad Pettitt,0,0,0,0
+144880,201105,2011-07-27,Colts,L,2,Thomas Anczurowski,0,0,0,0
+144880,201105,2011-07-27,Colts,L,4,Jason Fisico,0,0,0,0
+144880,201105,2011-07-27,Colts,L,6,Terry Anstey,0,0,0,0
+144880,201105,2011-07-27,Colts,L,7,Anthony Persaud,0,0,0,0
+144880,201105,2011-07-27,Colts,L,10,Greg Reid,0,0,0,0
+144880,201105,2011-07-27,Colts,L,14,Soto Tsomokos,0,0,0,0
+144880,201105,2011-07-27,Colts,L,18,William Rees,0,0,0,0
+144880,201105,2011-07-27,Colts,L,19,Kevin King,0,0,0,0
+144880,201105,2011-07-27,Colts,L,21,jamie taylor,0,0,0,0
+144880,201105,2011-07-27,Colts,L,29,Enzo Lombardi,0,0,0,6
+144880,201105,2011-07-27,Colts,L,39,Allan MacDonald,0,0,0,0
+144880,201105,2011-07-27,Colts,L,42,Matthew Holton,0,0,0,4

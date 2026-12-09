@@ -1,0 +1,187 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+206129,202305,2023-05-10,Minotaurs,W,00,Peter Suchostawski,0,0,0,0
+206129,202305,2023-05-10,Minotaurs,W,1,Chad Pettitt,0,0,0,0
+206129,202305,2023-05-10,Minotaurs,W,3,Kyle Bowie,0,0,0,0
+206129,202305,2023-05-10,Minotaurs,W,7,Chris Krolick,0,0,0,2
+206129,202305,2023-05-10,Minotaurs,W,8,Corey Fung,2,0,2,0
+206129,202305,2023-05-10,Minotaurs,W,10,Jason Fisico,0,1,1,0
+206129,202305,2023-05-10,Minotaurs,W,15,William Rees,1,1,2,0
+206129,202305,2023-05-10,Minotaurs,W,20,Michael Zathureczky,0,0,0,0
+206129,202305,2023-05-10,Minotaurs,W,24,Lowell Selorio,1,0,1,0
+206129,202305,2023-05-10,Minotaurs,W,29,Matthew Holton,0,1,1,0
+206129,202305,2023-05-10,Minotaurs,W,30,Noah Gruneir,0,1,1,0
+206129,202305,2023-05-10,Minotaurs,W,42,George James,0,0,0,0
+206129,202305,2023-05-10,Minotaurs,W,73,Milan Maharaj,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,00,Peter Suchostawski,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,7,Chris Krolick,0,0,0,2
+206215,202305,2023-05-17,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,15,William Rees,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,30,Noah Gruneir,2,0,2,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,42,George James,1,1,2,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,73,Milan Maharaj,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,88,Lemann Fung,0,0,0,0
+206215,202305,2023-05-17,Trailer Park Rangers,L,997,Default Penalties,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,00,Peter Suchostawski,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,1,Chad Pettitt,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,4,Scott Misirlis,0,0,0,2
+206306,202305,2023-05-24,Dirty Trash Pandas,L,7,Chris Krolick,1,0,1,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,8,Corey Fung,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,9,Marco Daniele,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,10,Jason Fisico,0,0,0,2
+206306,202305,2023-05-24,Dirty Trash Pandas,L,15,William Rees,0,1,1,2
+206306,202305,2023-05-24,Dirty Trash Pandas,L,18,Simon Yang,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,20,Michael Zathureczky,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,30,Noah Gruneir,0,0,0,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,42,George James,0,1,1,0
+206306,202305,2023-05-24,Dirty Trash Pandas,L,73,Milan Maharaj,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,SUB 1,Jamie Gulliver,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,00,Peter Suchostawski,0,1,1,0
+206384,202305,2023-05-31,CCHC,L,1,Chad Pettitt,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,3,Kyle Bowie,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,4,Scott Misirlis,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,7,Chris Krolick,1,0,1,2
+206384,202305,2023-05-31,CCHC,L,8,Corey Fung,1,0,1,0
+206384,202305,2023-05-31,CCHC,L,9,Marco Daniele,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,10,Jason Fisico,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,15,William Rees,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,20,Michael Zathureczky,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,24,Lowell Selorio,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,29,Matthew Holton,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,30,Noah Gruneir,0,1,1,0
+206384,202305,2023-05-31,CCHC,L,42,George James,0,0,0,4
+206384,202305,2023-05-31,CCHC,L,73,Milan Maharaj,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,88,Lemann Fung,0,0,0,0
+206384,202305,2023-05-31,CCHC,L,997,Default Penalties,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,00,Peter Suchostawski,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,3,Kyle Bowie,0,0,0,2
+206476,202305,2023-06-07,BlockBusters,L,4,Scott Misirlis,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,7,Chris Krolick,1,0,1,0
+206476,202305,2023-06-07,BlockBusters,L,10,Jason Fisico,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,15,William Rees,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,18,Simon Yang,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,20,Michael Zathureczky,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,24,Lowell Selorio,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,29,Matthew Holton,0,0,0,2
+206476,202305,2023-06-07,BlockBusters,L,30,Noah Gruneir,0,0,0,0
+206476,202305,2023-06-07,BlockBusters,L,42,George James,0,1,1,0
+206476,202305,2023-06-07,BlockBusters,L,73,Milan Maharaj,1,0,1,0
+206476,202305,2023-06-07,BlockBusters,L,88,Lemann Fung,0,1,1,0
+206563,202305,2023-06-14,Minotaurs,L,00,Peter Suchostawski,0,1,1,0
+206563,202305,2023-06-14,Minotaurs,L,SUB 1,Jamie Gulliver,2,2,4,0
+206563,202305,2023-06-14,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,4,Scott Misirlis,0,1,1,0
+206563,202305,2023-06-14,Minotaurs,L,7,Chris Krolick,1,0,1,0
+206563,202305,2023-06-14,Minotaurs,L,8,Corey Fung,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,10,Jason Fisico,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,15,William Rees,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,20,Michael Zathureczky,0,1,1,0
+206563,202305,2023-06-14,Minotaurs,L,24,Lowell Selorio,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,29,Matthew Holton,1,0,1,0
+206563,202305,2023-06-14,Minotaurs,L,30,Noah Gruneir,1,1,2,0
+206563,202305,2023-06-14,Minotaurs,L,42,George James,0,1,1,0
+206563,202305,2023-06-14,Minotaurs,L,73,Milan Maharaj,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,88,Lemann Fung,0,0,0,0
+206563,202305,2023-06-14,Minotaurs,L,997,Default Penalties,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,00,Peter Suchostawski,0,1,1,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,SUB 1,Jamie Gulliver,0,1,1,2
+206654,202305,2023-06-21,Unhandled Exceptions,W,1,Chad Pettitt,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,3,Kyle Bowie,0,0,0,2
+206654,202305,2023-06-21,Unhandled Exceptions,W,4,Scott Misirlis,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,7,Chris Krolick,3,0,3,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,8,Corey Fung,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,15,William Rees,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,18,Simon Yang,0,2,2,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,30,Noah Gruneir,0,0,0,2
+206654,202305,2023-06-21,Unhandled Exceptions,W,42,George James,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,73,Milan Maharaj,0,0,0,0
+206654,202305,2023-06-21,Unhandled Exceptions,W,88,Lemann Fung,1,0,1,0
+206717,202305,2023-06-28,BlockBusters,L,00,Peter Suchostawski,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,3,Kyle Bowie,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,4,Scott Misirlis,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,7,Chris Krolick,1,0,1,0
+206717,202305,2023-06-28,BlockBusters,L,8,Corey Fung,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,10,Jason Fisico,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,15,William Rees,0,0,0,2
+206717,202305,2023-06-28,BlockBusters,L,18,Simon Yang,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,20,Michael Zathureczky,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,24,Lowell Selorio,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,30,Noah Gruneir,1,0,1,2
+206717,202305,2023-06-28,BlockBusters,L,42,George James,0,0,0,0
+206717,202305,2023-06-28,BlockBusters,L,73,Milan Maharaj,0,1,1,0
+206717,202305,2023-06-28,BlockBusters,L,997,Default Penalties,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,3,Kyle Bowie,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,4,Scott Misirlis,0,1,1,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,7,Chris Krolick,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,8,Corey Fung,0,1,1,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,18,Simon Yang,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,30,Noah Gruneir,2,0,2,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,42,George James,0,2,2,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,73,Milan Maharaj,0,0,0,0
+206789,202305,2023-07-05,Trailer Park Rangers,W,88,Lemann Fung,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,00,Peter Suchostawski,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,1,Chad Pettitt,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,3,Kyle Bowie,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,4,Scott Misirlis,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,7,Chris Krolick,3,1,4,0
+206882,202305,2023-07-12,CCHC,W,8,Corey Fung,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,9,Marco Daniele,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,10,Jason Fisico,0,1,1,0
+206882,202305,2023-07-12,CCHC,W,18,Simon Yang,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,20,Michael Zathureczky,0,1,1,0
+206882,202305,2023-07-12,CCHC,W,24,Lowell Selorio,0,0,0,0
+206882,202305,2023-07-12,CCHC,W,30,Noah Gruneir,1,1,2,0
+206882,202305,2023-07-12,CCHC,W,42,George James,0,1,1,0
+206882,202305,2023-07-12,CCHC,W,73,Milan Maharaj,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,00,Peter Suchostawski,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,SUB 1,Jamie Gulliver,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,3,Kyle Bowie,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,4,Scott Misirlis,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,7,Chris Krolick,1,0,1,0
+206963,202305,2023-07-19,Minotaurs,L,8,Corey Fung,0,1,1,0
+206963,202305,2023-07-19,Minotaurs,L,10,Jason Fisico,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,15,William Rees,0,1,1,0
+206963,202305,2023-07-19,Minotaurs,L,24,Lowell Selorio,1,0,1,0
+206963,202305,2023-07-19,Minotaurs,L,29,Matthew Holton,0,0,0,0
+206963,202305,2023-07-19,Minotaurs,L,30,Noah Gruneir,0,1,1,0
+206963,202305,2023-07-19,Minotaurs,L,42,George James,0,0,0,2
+206963,202305,2023-07-19,Minotaurs,L,73,Milan Maharaj,1,0,1,0
+206963,202305,2023-07-19,Minotaurs,L,88,Lemann Fung,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,SUB 1,Jamie Gulliver,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,00,Peter Suchostawski,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,3,Kyle Bowie,0,0,0,2
+207057,202305,2023-07-26,Unhandled Exceptions,L,4,Scott Misirlis,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,7,Chris Krolick,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,10,Jason Fisico,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,15,William Rees,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,18,Simon Yang,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,20,Michael Zathureczky,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,29,Matthew Holton,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,30,Noah Gruneir,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,42,George James,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,73,Milan Maharaj,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,88,Lemann Fung,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,997,Default Penalties,0,0,0,0
+207057,202305,2023-07-26,Unhandled Exceptions,L,998,Default Goal,0,0,0,0
+207137,202305,2023-08-02,BlockBusters,W,00,Peter Suchostawski,1,0,1,0
+207137,202305,2023-08-02,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+207137,202305,2023-08-02,BlockBusters,W,3,Kyle Bowie,0,0,0,0
+207137,202305,2023-08-02,BlockBusters,W,7,Chris Krolick,1,1,2,0
+207137,202305,2023-08-02,BlockBusters,W,10,Jason Fisico,0,0,0,0
+207137,202305,2023-08-02,BlockBusters,W,15,William Rees,0,1,1,0
+207137,202305,2023-08-02,BlockBusters,W,18,Simon Yang,1,0,1,0
+207137,202305,2023-08-02,BlockBusters,W,20,Michael Zathureczky,0,1,1,0
+207137,202305,2023-08-02,BlockBusters,W,24,Lowell Selorio,1,0,1,0
+207137,202305,2023-08-02,BlockBusters,W,30,Noah Gruneir,1,1,2,2
+207137,202305,2023-08-02,BlockBusters,W,42,George James,0,1,1,0
+207137,202305,2023-08-02,BlockBusters,W,73,Milan Maharaj,0,1,1,0
+207137,202305,2023-08-02,BlockBusters,W,88,Lemann Fung,0,0,0,0

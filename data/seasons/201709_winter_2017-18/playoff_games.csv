@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201709,round_robin,Group A Round Robin,1A,Mar 14 09:45,Tire World - Gold,19224,Barstars,0,19079,Raiders,3,False,(3rd Place - 5th Place),False,
+201709,round_robin,Group A Round Robin,1B,Mar 21 10:45,Tire World - Gold,19218,Star Cheks Oldtimers,5,19079,Raiders,4,True,(1st Place - 5th Place),False,
+201709,round_robin,Group A Round Robin,1C,Mar 28 07:30,Spectator,19218,Star Cheks Oldtimers,6,19224,Barstars,1,False,(1st Place - 3rd Place),False,
+201709,round_robin,Semi-Final,Semi 1,Apr 04 08:45,Tire World - Gold,19218,Star Cheks Oldtimers,6,19252,Red Wings,4,False,(1st Group A - 2nd Group B),False,
+201709,round_robin,Final,Final,Apr 11 08:45,Red Rink,19218,Star Cheks Oldtimers,2,19132,Patriots,3,False,,False,
+201709,round_robin,Group B Round Robin,2A,Mar 14 09:45,Red Rink,19057,Blue Devils,3,19252,Red Wings,6,False,(4th Place - 6th Place),True,L
+201709,round_robin,Group B Round Robin,2B,Mar 21 10:45,Red Rink,19132,Patriots,6,19252,Red Wings,3,False,(2nd Place - 6th Place),False,
+201709,round_robin,Group B Round Robin,2C,Mar 28 08:30,Spectator,19132,Patriots,1,19057,Blue Devils,3,False,(2nd Place - 4th Place),True,W
+201709,round_robin,Semi-Final,Semi 2,Apr 04 08:45,Red Rink,19132,Patriots,5,19079,Raiders,1,False,(1st Group B - 2nd Group A),False,

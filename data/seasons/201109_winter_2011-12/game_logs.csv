@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+145119,201109,2011-09-21,"Wednesday Sep 21, 2011",9:00PM,Blue Rink,Final,14801,Blue Devils,4,14927,True North Stars,2,True,14927,True North Stars,4,2,W,Chad Pettitt,Chad Pettitt,David Hirano,82,,True
+145273,201109,2011-09-28,"Wednesday Sep 28, 2011",10:15PM,Red Rink,Final,15047,Vital Signs Absent,9,14801,Blue Devils,8,False,15047,Vital Signs Absent,8,9,L,Chad Pettitt,Jon Ling,Chad Pettitt,82,,True
+145488,201109,2011-10-05,"Wednesday Oct 5, 2011",7:00PM,Spectator,Final,14801,Blue Devils,1,14956,Bullies,6,True,14956,Bullies,1,6,L,Chad Pettitt,Chad Pettitt,Steve Germana,23,,True
+145605,201109,2011-10-12,"Wednesday Oct 12, 2011",11:00PM,Blue Rink,Final,15041,Sitting Pucks,5,14801,Blue Devils,0,False,15041,Sitting Pucks,0,5,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,10,49,True
+145783,201109,2011-10-19,"Wednesday Oct 19, 2011",8:15PM,Tire World - Gold,Final,14801,Blue Devils,4,15030,Barstars,2,True,15030,Barstars,4,2,W,Chad Pettitt,Chad Pettitt,Sean Spriggs,64,,True
+145982,201109,2011-10-26,"Wednesday Oct 26, 2011",9:00PM,Blue Rink,Final,14801,Blue Devils,0,14847,Sex Panthers,5,True,14847,Sex Panthers,0,5,L,Chad Pettitt,Chad Pettitt,Josh Matier,10,,True
+146164,201109,2011-11-02,"Wednesday Nov 2, 2011",10:15PM,Red Rink,Final,14870,Star Cheks,7,14801,Blue Devils,2,False,14870,Star Cheks,2,7,L,Chad Pettitt,Brian McMartin,Chad Pettitt,,,True
+146336,201109,2011-11-09,"Wednesday Nov 9, 2011",8:00PM,Spectator,Final,14801,Blue Devils,2,14956,Bullies,9,True,14956,Bullies,2,9,L,Chad Pettitt,Chad Pettitt,Steve Germana,23,,True
+146545,201109,2011-11-16,"Wednesday Nov 16, 2011",11:00PM,Blue Rink,Final,15041,Sitting Pucks,8,14801,Blue Devils,4,False,15041,Sitting Pucks,4,8,L,Chad Pettitt,Default Goal,Chad Pettitt,,32,True
+146723,201109,2011-11-23,"Wednesday Nov 23, 2011",9:00PM,Spectator,Final,14801,Blue Devils,3,15030,Barstars,3,True,15030,Barstars,3,3,T,Chad Pettitt,Chad Pettitt,Sean Spriggs,49,,True
+146919,201109,2011-11-30,"Wednesday Nov 30, 2011",9:00PM,Blue Rink,Final,14801,Blue Devils,3,14847,Sex Panthers,3,True,14847,Sex Panthers,3,3,T,Chad Pettitt,Chad Pettitt,Josh Matier,,82,True
+147114,201109,2011-12-07,"Wednesday Dec 7, 2011",10:15PM,Red Rink,Final,14853,Colts,5,14801,Blue Devils,3,False,14853,Colts,3,5,L,Chad Pettitt,Chris Deichsel,Chad Pettitt,82,,True
+147299,201109,2011-12-14,"Wednesday Dec 14, 2011",7:00PM,Spectator,Final,14801,Blue Devils,2,14815,Red Wings,5,True,14815,Red Wings,2,5,L,Chad Pettitt,Chad Pettitt,Chris Kimble,,,True
+147512,201109,2011-12-21,"Wednesday Dec 21, 2011",11:15PM,Tire World - Gold,Final,15041,Sitting Pucks,5,14801,Blue Devils,0,False,15041,Sitting Pucks,0,5,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,,,True
+147686,201109,2012-01-04,"Wednesday Jan 4, 2012",8:15PM,Red Rink,Final,14801,Blue Devils,4,14829,Masked Minions,3,True,14829,Masked Minions,4,3,W,Chad Pettitt,Chad Pettitt,Jeffrey Leung,,,True
+147889,201109,2012-01-11,"Wednesday Jan 11, 2012",9:15PM,Tire World - Gold,Final,14801,Blue Devils,3,14847,Sex Panthers,8,True,14847,Sex Panthers,3,8,L,Chad Pettitt,Chad Pettitt,Josh Matier,,82,True
+148067,201109,2012-01-18,"Wednesday Jan 18, 2012",10:00PM,Blue Rink,Final,14853,Colts,6,14801,Blue Devils,1,False,14853,Colts,1,6,L,Chad Pettitt,Chris Deichsel,Chad Pettitt,82,,True
+148236,201109,2012-01-25,"Wednesday Jan 25, 2012",8:00PM,Spectator,Final,14801,Blue Devils,2,14815,Red Wings,3,True,14815,Red Wings,2,3,L,Chad Pettitt,Chad Pettitt,Chris Kimble,83,23,True
+148454,201109,2012-02-01,"Wednesday Feb 1, 2012",11:00PM,Blue Rink,Final,15041,Sitting Pucks,2,14801,Blue Devils,1,False,15041,Sitting Pucks,1,2,L,Default Goal,Ben Bernatchez,Default Goal,64,,True
+148637,201109,2012-02-08,"Wednesday Feb 8, 2012",9:00PM,Spectator,Final,14801,Blue Devils,5,14829,Masked Minions,5,True,14829,Masked Minions,5,5,T,Chad Pettitt,Chad Pettitt,Jeffrey Leung,19,49,True
+148822,201109,2012-02-15,"Wednesday Feb 15, 2012",9:15PM,Red Rink,Final,14801,Blue Devils,5,14847,Sex Panthers,6,True,14847,Sex Panthers,5,6,L,Chad Pettitt,Chad Pettitt,Josh Matier,24,,True
+149038,201109,2012-02-22,"Wednesday Feb 22, 2012",10:15PM,Tire World - Gold,Final,14853,Colts,5,14801,Blue Devils,6,False,14853,Colts,6,5,W,Chad Pettitt,Default Goal,Chad Pettitt,82,,True

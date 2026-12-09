@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202109,round_robin,Group A Round Robin,1A,Apr 06 08:30,Spectator,21295,Blue Devils,2,21538,TN Demons,3,False,(3rd Place - 5th Place),True,L
+202109,round_robin,Group A Round Robin,1B,Apr 13 09:30,Spectator,21312,Stingers,5,21538,TN Demons,2,False,(1st Place - 5th Place),False,
+202109,round_robin,Group A Round Robin,1C,Apr 20 08:30,Spectator,21312,Stingers,3,21295,Blue Devils,1,False,(1st Place - 3rd Place),True,L
+202109,round_robin,Semi-Final,Semi 1,Apr 27 09:30,Spectator,21312,Stingers,7,21298,Red Wings,3,False,(1st Group A - 2nd Group B),False,
+202109,round_robin,Final,Final,May 04 08:45,Tire World - Gold,21312,Stingers,5,21287,Patriots,4,False,,False,
+202109,round_robin,Group B Round Robin,2A,Apr 06 09:30,Spectator,21298,Red Wings,2,21512,TN Bulls,0,False,(4th Place - 6th Place),False,
+202109,round_robin,Group B Round Robin,2B,Apr 13 08:30,Spectator,21287,Patriots,4,21512,TN Bulls,2,False,(2nd Place - 6th Place),False,
+202109,round_robin,Group B Round Robin,2C,Apr 20 08:45,Red Rink,21287,Patriots,2,21298,Red Wings,1,False,(2nd Place - 4th Place),False,
+202109,round_robin,Semi-Final,Semi 2,Apr 27 09:45,Red Rink,21287,Patriots,3,21538,TN Demons,1,False,(1st Group B - 2nd Group A),False,

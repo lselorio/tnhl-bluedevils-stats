@@ -1,0 +1,18 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetGoalieStatsGrid",
+  "params": {
+    "divteamID": 477,
+    "pageSize": 200
+  },
+  "count": 1,
+  "items": [
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "gamesPlayed": 12,
+      "goalsAgainst": 48,
+      "gaa": 4,
+      "so": 0
+    }
+  ]
+}

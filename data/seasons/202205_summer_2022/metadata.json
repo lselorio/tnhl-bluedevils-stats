@@ -1,0 +1,47 @@
+{
+  "season_id": "202205",
+  "dir_name": "202205_summer_2022",
+  "label": "Summer 2022",
+  "site_season_label": "Summer 2022",
+  "year": 2022,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3288,
+  "division_name": "Recreational Group 4",
+  "team_id": 21557,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/1TNHC.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 5,
+    "division_teams": 6,
+    "gp": 13,
+    "w": 3,
+    "l": 8,
+    "t": 2,
+    "gf": 39,
+    "ga": 55,
+    "pts": 8,
+    "pim": 16,
+    "diff": -16
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 3,
+    "w": 1,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 5,
+    "ga": 10
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=202205&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=21557",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3288",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3288"
+  }
+}

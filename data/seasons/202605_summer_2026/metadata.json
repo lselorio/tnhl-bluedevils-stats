@@ -1,0 +1,48 @@
+{
+  "season_id": "202605",
+  "dir_name": "202605_summer_2026",
+  "label": "Summer 2026",
+  "site_season_label": "Summer 2026",
+  "year": 2026,
+  "term": "summer",
+  "source_site": "current_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 213,
+  "division_group_id": 46,
+  "division_name": "Recreational Group 3",
+  "team_id": 948,
+  "team_name": "Blue Devils",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 8,
+    "division_teams": 8,
+    "gp": 12,
+    "w": 3,
+    "l": 9,
+    "t": 0,
+    "gf": 54,
+    "ga": 69,
+    "pts": 6,
+    "pim": 28,
+    "diff": -15
+  },
+  "gamesheets_count": 12,
+  "playoff_gamesheets_count": 3,
+  "playoff_record": {
+    "gp": 3,
+    "w": 2,
+    "l": 1,
+    "otl": 0,
+    "t": 0,
+    "gf": 15,
+    "ga": 14
+  },
+  "source_urls": {
+    "stats": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=46",
+    "team": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=948",
+    "division": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=213",
+    "playoff": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=213"
+  }
+}

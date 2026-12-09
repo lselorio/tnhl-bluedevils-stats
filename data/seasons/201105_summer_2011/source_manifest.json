@@ -1,0 +1,19 @@
+{
+  "season_id": "201105",
+  "dir_name": "201105_summer_2011",
+  "label": "Summer 2011",
+  "year": 2011,
+  "term": "summer",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201105&stats_id=2",
+  "playoff_type": "lose2",
+  "site_season_label": "Summer 2011",
+  "team_name": "Blue Devils",
+  "team_id": 14526,
+  "logo_src": "/TeamLogos/BlueDevils1.gif\n",
+  "division_id": 1946,
+  "division_name": "Ellis",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=14526",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=1946",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=1946"
+}

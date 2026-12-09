@@ -1,0 +1,172 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+267,202405,2024-05-08,Raiders,L,00,Peter Suchostawski,0,0,0,0
+267,202405,2024-05-08,Raiders,L,1,Chad Pettitt,0,0,0,0
+267,202405,2024-05-08,Raiders,L,10,Jason Fisico,0,1,1,0
+267,202405,2024-05-08,Raiders,L,14,Chris Krolick,1,0,1,0
+267,202405,2024-05-08,Raiders,L,15,William Rees,0,0,0,2
+267,202405,2024-05-08,Raiders,L,17,Noah Gruneir,1,0,1,2
+267,202405,2024-05-08,Raiders,L,18,Simon Yang,1,1,2,0
+267,202405,2024-05-08,Raiders,L,20,Michael Zathureczky,0,0,0,0
+267,202405,2024-05-08,Raiders,L,24,Lowell Selorio,0,0,0,0
+267,202405,2024-05-08,Raiders,L,29,Matthew Holton,0,1,1,0
+267,202405,2024-05-08,Raiders,L,39,Kyle Bowie,0,1,1,4
+267,202405,2024-05-08,Raiders,L,81,Arian Hunt,0,0,0,0
+267,202405,2024-05-08,Raiders,L,88,Lemann Fung,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,3,Aleks Uzelac,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,4,Scott Misirlis,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,8,Corey Fung,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,9,Marco Daniele,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,10,Jason Fisico,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,14,Chris Krolick,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,15,William Rees,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,18,Simon Yang,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,20,Michael Zathureczky,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,24,Lowell Selorio,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,29,Matthew Holton,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,39,Kyle Bowie,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,81,Arian Hunt,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,86,Wayne Andrejek,0,0,0,0
+271,202405,2024-05-15,Minotaurs,L,88,Lemann Fung,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,4,Scott Misirlis,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,8,Corey Fung,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,9,Marco Daniele,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,10,Jason Fisico,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,15,William Rees,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,18,Simon Yang,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,20,Michael Zathureczky,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,29,Matthew Holton,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,39,Kyle Bowie,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,81,Arian Hunt,0,0,0,0
+286,202405,2024-05-22,BlockBusters,L,88,Lemann Fung,0,0,0,0
+301,202405,2024-05-29,CCHC,L,1,Chad Pettitt,0,0,0,0
+301,202405,2024-05-29,CCHC,L,3,Aleks Uzelac,0,0,0,0
+301,202405,2024-05-29,CCHC,L,4,Scott Misirlis,0,0,0,0
+301,202405,2024-05-29,CCHC,L,8,Corey Fung,0,0,0,0
+301,202405,2024-05-29,CCHC,L,9,Marco Daniele,0,0,0,0
+301,202405,2024-05-29,CCHC,L,10,Jason Fisico,0,0,0,0
+301,202405,2024-05-29,CCHC,L,14,Chris Krolick,1,0,1,0
+301,202405,2024-05-29,CCHC,L,18,Simon Yang,0,0,0,0
+301,202405,2024-05-29,CCHC,L,20,Michael Zathureczky,1,0,1,0
+301,202405,2024-05-29,CCHC,L,24,Lowell Selorio,0,0,0,0
+301,202405,2024-05-29,CCHC,L,29,Matthew Holton,0,0,0,0
+301,202405,2024-05-29,CCHC,L,39,Kyle Bowie,0,0,0,0
+301,202405,2024-05-29,CCHC,L,81,Arian Hunt,0,0,0,0
+301,202405,2024-05-29,CCHC,L,86,Wayne Andrejek,0,0,0,0
+301,202405,2024-05-29,CCHC,L,88,Lemann Fung,0,0,0,0
+305,202405,2024-06-05,Stingers,L,00,Peter Suchostawski,0,0,0,0
+305,202405,2024-06-05,Stingers,L,1,Chad Pettitt,0,0,0,0
+305,202405,2024-06-05,Stingers,L,4,Scott Misirlis,0,0,0,0
+305,202405,2024-06-05,Stingers,L,8,Corey Fung,0,0,0,0
+305,202405,2024-06-05,Stingers,L,9,Marco Daniele,0,0,0,0
+305,202405,2024-06-05,Stingers,L,10,Jason Fisico,0,0,0,0
+305,202405,2024-06-05,Stingers,L,14,Chris Krolick,0,0,0,0
+305,202405,2024-06-05,Stingers,L,17,Noah Gruneir,0,0,0,0
+305,202405,2024-06-05,Stingers,L,18,Simon Yang,0,0,0,0
+305,202405,2024-06-05,Stingers,L,20,Michael Zathureczky,0,0,0,0
+305,202405,2024-06-05,Stingers,L,24,Lowell Selorio,0,0,0,0
+305,202405,2024-06-05,Stingers,L,29,Matthew Holton,0,0,0,0
+305,202405,2024-06-05,Stingers,L,39,Kyle Bowie,0,0,0,0
+305,202405,2024-06-05,Stingers,L,81,Arian Hunt,0,0,0,0
+305,202405,2024-06-05,Stingers,L,88,Lemann Fung,0,0,0,0
+876,202405,2024-06-12,Unhandled Exceptions,L,00,Peter Suchostawski,0,0,0,0
+876,202405,2024-06-12,Unhandled Exceptions,L,1,Chad Pettitt,0,1,1,0
+876,202405,2024-06-12,Unhandled Exceptions,L,9,Marco Daniele,1,0,1,2
+876,202405,2024-06-12,Unhandled Exceptions,L,10,Jason Fisico,0,1,1,0
+876,202405,2024-06-12,Unhandled Exceptions,L,14,Chris Krolick,1,2,3,0
+876,202405,2024-06-12,Unhandled Exceptions,L,17,Noah Gruneir,0,1,1,0
+876,202405,2024-06-12,Unhandled Exceptions,L,18,Simon Yang,4,0,4,0
+876,202405,2024-06-12,Unhandled Exceptions,L,20,Michael Zathureczky,0,0,0,0
+876,202405,2024-06-12,Unhandled Exceptions,L,24,Lowell Selorio,0,2,2,0
+876,202405,2024-06-12,Unhandled Exceptions,L,39,Kyle Bowie,0,1,1,0
+876,202405,2024-06-12,Unhandled Exceptions,L,88,Lemann Fung,0,1,1,0
+879,202405,2024-06-19,Trailer Park Rangers,W,00,Peter Suchostawski,0,1,1,0
+879,202405,2024-06-19,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,3,Aleks Uzelac,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,8,Corey Fung,1,0,1,0
+879,202405,2024-06-19,Trailer Park Rangers,W,9,Marco Daniele,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,10,Jason Fisico,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,14,Chris Krolick,2,1,3,0
+879,202405,2024-06-19,Trailer Park Rangers,W,15,William Rees,0,3,3,0
+879,202405,2024-06-19,Trailer Park Rangers,W,18,Simon Yang,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,20,Michael Zathureczky,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,24,Lowell Selorio,1,0,1,0
+879,202405,2024-06-19,Trailer Park Rangers,W,29,Matthew Holton,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,39,Kyle Bowie,0,0,0,2
+879,202405,2024-06-19,Trailer Park Rangers,W,81,Arian Hunt,0,0,0,0
+879,202405,2024-06-19,Trailer Park Rangers,W,86,Wayne Andrejek,3,2,5,0
+879,202405,2024-06-19,Trailer Park Rangers,W,88,Lemann Fung,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,00,Peter Suchostawski,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,1,Chad Pettitt,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,3,Aleks Uzelac,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,8,Corey Fung,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,14,Chris Krolick,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,15,William Rees,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,18,Simon Yang,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,20,Michael Zathureczky,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,24,Lowell Selorio,0,0,0,0
+1261,202405,2024-06-26,Raiders,L,86,Wayne Andrejek,1,0,1,0
+1261,202405,2024-06-26,Raiders,L,88,Lemann Fung,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,00,Peter Suchostawski,1,0,1,0
+1268,202405,2024-07-03,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,8,Corey Fung,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,9,Marco Daniele,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,10,Jason Fisico,0,1,1,0
+1268,202405,2024-07-03,Minotaurs,L,14,Chris Krolick,2,1,3,0
+1268,202405,2024-07-03,Minotaurs,L,15,William Rees,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,17,Noah Gruneir,0,1,1,0
+1268,202405,2024-07-03,Minotaurs,L,18,Simon Yang,0,1,1,0
+1268,202405,2024-07-03,Minotaurs,L,20,Michael Zathureczky,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,24,Lowell Selorio,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,39,Kyle Bowie,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,81,Arian Hunt,0,0,0,0
+1268,202405,2024-07-03,Minotaurs,L,86,Wayne Andrejek,2,2,4,0
+1268,202405,2024-07-03,Minotaurs,L,88,Lemann Fung,0,0,0,0
+1281,202405,2024-07-10,BlockBusters,W,00,Peter Suchostawski,0,1,1,0
+1281,202405,2024-07-10,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+1281,202405,2024-07-10,BlockBusters,W,3,Aleks Uzelac,0,0,0,0
+1281,202405,2024-07-10,BlockBusters,W,9,Marco Daniele,0,0,0,0
+1281,202405,2024-07-10,BlockBusters,W,10,Jason Fisico,0,1,1,0
+1281,202405,2024-07-10,BlockBusters,W,18,Simon Yang,1,0,1,2
+1281,202405,2024-07-10,BlockBusters,W,20,Michael Zathureczky,0,0,0,2
+1281,202405,2024-07-10,BlockBusters,W,29,Matthew Holton,0,0,0,0
+1281,202405,2024-07-10,BlockBusters,W,39,Kyle Bowie,0,0,0,6
+1281,202405,2024-07-10,BlockBusters,W,86,Wayne Andrejek,3,0,3,0
+1524,202405,2024-07-17,Stan Lee Cups,L,00,Peter Suchostawski,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,1,Chad Pettitt,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,3,Aleks Uzelac,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,4,Scott Misirlis,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,8,Corey Fung,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,10,Jason Fisico,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,14,Chris Krolick,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,15,William Rees,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,18,Simon Yang,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,20,Michael Zathureczky,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,24,Lowell Selorio,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,39,Kyle Bowie,0,0,0,2
+1524,202405,2024-07-17,Stan Lee Cups,L,81,Arian Hunt,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,86,Wayne Andrejek,0,0,0,0
+1524,202405,2024-07-17,Stan Lee Cups,L,88,Lemann Fung,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,14,Chris Krolick,0,0,0,2
+1525,202405,2024-07-24,Trailer Park Rangers,L,15,William Rees,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,18,Simon Yang,0,0,0,4
+1525,202405,2024-07-24,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+1525,202405,2024-07-24,Trailer Park Rangers,L,88,Lemann Fung,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,00,Peter Suchostawski,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,3,Aleks Uzelac,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,8,Corey Fung,0,1,1,0
+1535,202405,2024-07-31,BlockBusters,W,10,Jason Fisico,0,1,1,0
+1535,202405,2024-07-31,BlockBusters,W,14,Chris Krolick,1,1,2,0
+1535,202405,2024-07-31,BlockBusters,W,15,William Rees,0,1,1,0
+1535,202405,2024-07-31,BlockBusters,W,18,Simon Yang,2,0,2,2
+1535,202405,2024-07-31,BlockBusters,W,24,Lowell Selorio,0,0,0,0
+1535,202405,2024-07-31,BlockBusters,W,39,Kyle Bowie,0,1,1,0
+1535,202405,2024-07-31,BlockBusters,W,86,Wayne Andrejek,1,1,2,0

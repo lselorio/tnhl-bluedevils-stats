@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201009,round_robin,Group A Round Robin,1A,Mar 02 10:00,Spectator,14363,TN Thundercats,6,14351,Goon Squad,2,False,(3rd Place - 5th Place),False,
+201009,round_robin,Group A Round Robin,1B,Mar 09 07:00,Spectator,14352,Ice Rangers,3,14351,Goon Squad,1,False,(1st Place - 5th Place),False,
+201009,round_robin,Group A Round Robin,1C,Mar 16 07:15,Red Rink,14352,Ice Rangers,4,14363,TN Thundercats,3,False,(1st Place - 3rd Place),False,
+201009,round_robin,Semi-Final,Semi 1,Mar 23 09:15,Tire World - Gold,14352,Ice Rangers,4,14347,Colts,0,False,(1st Group A - 2nd Group B),False,
+201009,round_robin,Final,Final,Mar 30 07:15,Red Rink,14352,Ice Rangers,3,14367,Battalion,1,False,,False,
+201009,round_robin,Group B Round Robin,2A,Mar 02 11:00,Spectator,14367,Battalion,6,14344,Blue Devils,1,False,(4th Place - 6th Place),True,L
+201009,round_robin,Group B Round Robin,2B,Mar 09 07:15,Red Rink,14347,Colts,4,14344,Blue Devils,3,False,(2nd Place - 6th Place),True,L
+201009,round_robin,Group B Round Robin,2C,Mar 16 09:00,Spectator,14347,Colts,2,14367,Battalion,3,False,(2nd Place - 4th Place),False,
+201009,round_robin,Semi-Final,Semi 2,Mar 23 10:15,Tire World - Gold,14367,Battalion,3,14363,TN Thundercats,1,False,(1st Group B - 2nd Group A),False,

@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202305,1,22030,Minotaurs,False,13,7,5,1,45,38,15,38,7
+202305,2,22028,CCHC,False,13,7,5,1,39,36,15,40,3
+202305,3,22090,BlockBusters,False,13,7,6,0,45,39,14,52,6
+202305,4,22042,Blue Devils,True,13,5,8,0,37,52,10,36,-15
+202305,5,22087,Trailer Park Rangers,False,13,4,8,1,28,48,9,58,-20
+202305,6,22140,Unhandled Exceptions,False,13,2,9,2,30,48,6,46,-18

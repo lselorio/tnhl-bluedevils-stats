@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+15307,202605,2026-05-06,"Wednesday, May 06, 2026",9:00 PM,Blue Rink,Finished - Final,949,CCHC,4,948,Blue Devils,0,False,949,CCHC,0,4,L,Chad Pettitt,Rohit Mohan,Chad Pettitt,79,33,True
+15325,202605,2026-05-13,"Wednesday, May 13, 2026",11:00 PM,Blue Rink,Finished - Final,948,Blue Devils,9,971,Bardown,8,True,971,Bardown,9,8,W,Chad Pettitt,Chad Pettitt,Gursharan Saini,80,99,True
+15328,202605,2026-05-20,"Wednesday, May 20, 2026",7:15 PM,Red Rink,Finished - Final,1051,Hockey Socks,6,948,Blue Devils,5,False,1051,Hockey Socks,5,6,L,Chad Pettitt,Jana Emond,Chad Pettitt,41,17,True
+15339,202605,2026-05-27,May 27,12:01,Bye Week,Bye Week,948,Blue Devils,,1036,Minotaurs,,True,1036,Minotaurs,,,BYE,,,,,,False
+15361,202605,2026-06-03,"Wednesday, June 03, 2026",10:00 PM,Tire World - Gold,Finished - Final,954,Patriots,7,948,Blue Devils,5,False,954,Patriots,5,7,L,Chad Pettitt,Adam Seravalle,Chad Pettitt,96,90,True
+15373,202605,2026-06-10,"Wednesday, June 10, 2026",9:15 PM,Red Rink,Finished - Final,948,Blue Devils,1,988,Trailer Park Rangers,5,True,988,Trailer Park Rangers,1,5,L,Chad Pettitt,Chad Pettitt,Stewart Jozsa,30,80,True
+15380,202605,2026-06-17,"Wednesday, June 17, 2026",7:00 PM,Tire World - Gold,Finished - Final,948,Blue Devils,8,1104,Stingers,3,True,1104,Stingers,8,3,W,Chad Pettitt,Chad Pettitt,Domenic Strati,18,33,True
+15396,202605,2026-06-24,"Wednesday, June 24, 2026",8:00 PM,Blue Rink,Finished - Final,948,Blue Devils,4,1036,Minotaurs,8,True,1036,Minotaurs,4,8,L,Chad Pettitt,Chad Pettitt,Kirill Bazhenov,41,80,True
+15414,202605,2026-07-08,"Wednesday, July 08, 2026",10:00 PM,Tire World - Gold,Finished - Final,948,Blue Devils,3,949,CCHC,6,True,949,CCHC,3,6,L,Chad Pettitt,Chad Pettitt,Rohit Mohan,18,66,True
+15426,202605,2026-07-15,"Wednesday, July 15, 2026",9:15 PM,Red Rink,Finished - Final,971,Bardown,11,948,Blue Devils,8,False,971,Bardown,8,11,L,Chad Pettitt,Gursharan Saini,Chad Pettitt,96,30,True
+15433,202605,2026-07-22,"Wednesday, July 22, 2026",7:15 PM,Red Rink,Finished - Final,948,Blue Devils,2,994,Coopers Pub,4,True,994,Coopers Pub,2,4,L,Chad Pettitt,Chad Pettitt,Del Cherry,80,18,True
+15448,202605,2026-07-29,"Wednesday, July 29, 2026",8:00 PM,Blue Rink,Finished - Final,1036,Minotaurs,3,948,Blue Devils,2,False,1036,Minotaurs,2,3,L,Chad Pettitt,Kirill Bazhenov,Chad Pettitt,87,18,True
+15459,202605,2026-08-05,"Wednesday, August 05, 2026",7:15 PM,Red Rink,Finished - Final,948,Blue Devils,7,954,Patriots,4,True,954,Patriots,7,4,W,Chad Pettitt,Chad Pettitt,Adam Seravalle,27,99,True

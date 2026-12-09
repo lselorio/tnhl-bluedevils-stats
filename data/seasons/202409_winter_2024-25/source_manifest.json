@@ -1,0 +1,19 @@
+{
+  "season_id": "202409",
+  "dir_name": "202409_winter_2024-25",
+  "label": "Winter 2024-25",
+  "year": 2024,
+  "term": "winter",
+  "source_site": "current_tnhl",
+  "in_progress": false,
+  "divGroupId": 14,
+  "divinstanceID": 76,
+  "divteamID": 220,
+  "has_playoff": true,
+  "reg_games_played": 22,
+  "playoff_bd_games": 3,
+  "team_url": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=220",
+  "division_url": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=76",
+  "div_group_url": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=14",
+  "playoff_url": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=76"
+}

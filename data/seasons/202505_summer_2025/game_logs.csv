@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+7862,202505,2025-05-07,"Wednesday, May 07, 2025",7:15 PM,Red Rink,Finished - Final,568,True North Stars,5,477,Blue Devils,0,False,568,True North Stars,0,5,L,Chad Pettitt,Chris Ruth,Chad Pettitt,24,27,True
+7877,202505,2025-05-14,"Wednesday, May 14, 2025",8:15 PM,Red Rink,Finished - Final,477,Blue Devils,5,550,NoDekes,0,True,550,NoDekes,5,0,W,Default Goalie,Default Goalie,Amrinder Binepal,60,80,True
+7890,202505,2025-05-21,"Wednesday, May 21, 2025",9:00 PM,Blue Rink,Finished - Final,477,Blue Devils,7,520,BlockBusters,3,True,520,BlockBusters,7,3,W,Chad Pettitt,Chad Pettitt,TYLER GROTH,24,28,True
+7905,202505,2025-05-28,"Wednesday, May 28, 2025",10:00 PM,Tire World - Gold,Finished - Final,537,Blades,2,477,Blue Devils,7,False,537,Blades,7,2,W,Chad Pettitt,Ian Fragomeni,Chad Pettitt,57,32,True
+7920,202505,2025-06-04,"Wednesday, June 04, 2025",11:00 PM,Blue Rink,Finished - Final,618,Unhandled Exceptions,1,477,Blue Devils,6,False,618,Unhandled Exceptions,6,1,W,Chad Pettitt,Mario Laurelli,Chad Pettitt,97,57,True
+8629,202505,2025-06-11,"Wednesday, June 11, 2025",8:00 PM,Tire World - Gold,Finished - Final,568,True North Stars,8,477,Blue Devils,3,False,568,True North Stars,3,8,L,Chad Pettitt,Chris Ruth,Chad Pettitt,30,30,True
+8648,202505,2025-06-18,"Wednesday, June 18, 2025",10:00 PM,Blue Rink,Finished - Final,477,Blue Devils,6,493,Patriots,2,True,493,Patriots,6,2,W,Chad Pettitt,Chad Pettitt,Adam Seravalle,32,80,True
+8656,202505,2025-06-25,"Wednesday, June 25, 2025",9:00 PM,Blue Rink,Finished - Final,513,Raiders,9,477,Blue Devils,6,False,513,Raiders,6,9,L,Chad Pettitt,Justin Calcada,Chad Pettitt,28,79,True
+8663,202505,2025-07-02,"Wednesday, July 02, 2025",7:00 PM,Tire World - Gold,Finished - Final,477,Blue Devils,7,584,Sitting Pucks,2,True,584,Sitting Pucks,7,2,W,Chad Pettitt,Chad Pettitt,Ben Bernatchez,51,97,True
+8683,202505,2025-07-09,"Wednesday, July 09, 2025",10:00 PM,Tire World - Gold,Finished - Final,553,Strikers,7,477,Blue Devils,3,False,553,Strikers,3,7,L,Chad Pettitt,Jaspal Singh,Chad Pettitt,90,96,True
+8693,202505,2025-07-16,"Wednesday, July 16, 2025",9:15 PM,Red Rink,Finished - Final,477,Blue Devils,2,512,Trailer Park Rangers,3,True,512,Trailer Park Rangers,2,3,L,Chad Pettitt,Chad Pettitt,Mac Machado,51,97,True
+8700,202505,2025-07-23,"Wednesday, July 23, 2025",8:00 PM,Tire World - Gold,Finished - Final,477,Blue Devils,1,588,Stingers,3,True,588,Stingers,1,3,L,Chad Pettitt,Chad Pettitt,Domenic Strati,80,96,True
+8718,202505,2025-07-30,"Wednesday, July 30, 2025",10:00 PM,Blue Rink,Finished - Final,477,Blue Devils,4,568,True North Stars,3,True,568,True North Stars,4,3,W,Chad Pettitt,Chad Pettitt,Chris Ruth,51,92,True

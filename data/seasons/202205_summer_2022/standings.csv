@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202205,1,21657,Stingers,False,13,9,2,2,58,32,20,34,26
+202205,2,21586,Rangers,False,13,7,4,2,44,32,16,36,12
+202205,3,21556,Patriots,False,13,4,6,3,31,28,11,32,3
+202205,4,21598,BlockBusters,False,13,5,8,0,19,43,10,58,-24
+202205,5,21557,Blue Devils,True,13,3,8,2,39,55,8,16,-16
+202205,6,21716,CCHC,False,13,1,10,2,22,50,4,20,-28

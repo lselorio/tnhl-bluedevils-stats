@@ -1,0 +1,1330 @@
+[
+  {
+    "game_id": 13997,
+    "season_id": "202509",
+    "game_type": "playoff",
+    "bracket_or_stage": "A Division - Round 1",
+    "game_slot": "G2",
+    "is_ot": false,
+    "date_iso": "2026-03-11",
+    "date_raw": "Wednesday, March 11, 2026",
+    "time_raw": "8:30 PM",
+    "rink": "Blue Rink",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2025/26 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "41",
+    "ref2": "32",
+    "home_team_id": 669,
+    "home_team": "Blue Devils",
+    "home_score": 8,
+    "away_team_id": 712,
+    "away_team": "Slippery Pucks",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 712,
+    "opponent_name": "Slippery Pucks",
+    "bd_score": 8,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Austin Rawn",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Joe Terranova",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Austin Rawn",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Julian VanLandschoot",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jake Payne",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Neil Santos",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Matt Wilkie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Chris Spearen",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Glen Roberts",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "Zack Payne",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Richard Height",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Tyler Oliveira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Paul Oliveira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "James Tielo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "45",
+        "player_name": "Cameron Byce",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Paul Kieraszewicz",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:46",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "07:12",
+        "scorer_jersey": "8",
+        "assist1_jersey": "86",
+        "assist2_jersey": "00",
+        "scorer_name": "Corey Fung",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:05",
+        "scorer_jersey": "15",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:56",
+        "scorer_jersey": "14",
+        "assist1_jersey": "86",
+        "assist2_jersey": "3",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": "Aleks Uzelac"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:35",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joe Terranova",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:55",
+        "scorer_jersey": "42",
+        "assist1_jersey": "86",
+        "assist2_jersey": "24",
+        "scorer_name": "Nick Polito",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": "Lowell Selorio"
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:52",
+        "scorer_jersey": "86",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": "Aleks Uzelac",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:43",
+        "scorer_jersey": "24",
+        "assist1_jersey": "42",
+        "assist2_jersey": "30",
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Nick Polito",
+        "assist2_name": "Brett Meiners"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:50",
+        "scorer_jersey": "12",
+        "assist1_jersey": "77",
+        "assist2_jersey": "16",
+        "scorer_name": "Glen Roberts",
+        "assist1_name": "Paul Kieraszewicz",
+        "assist2_name": "Richard Height"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:37",
+        "scorer_jersey": "45",
+        "assist1_jersey": "8",
+        "assist2_jersey": "16",
+        "scorer_name": "Cameron Byce",
+        "assist1_name": "Neil Santos",
+        "assist2_name": "Richard Height"
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:29",
+        "scorer_jersey": "10",
+        "assist1_jersey": "31",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Spearen",
+        "assist1_name": "James Tielo",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "08:54",
+        "player_jersey": "-",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Too Many Men"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:13",
+        "player_jersey": "18",
+        "player_name": "Simon Yang",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:36",
+        "player_jersey": "7",
+        "player_name": "Joe Terranova",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "06:14",
+        "player_jersey": "12",
+        "player_name": "Glen Roberts",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 14007,
+    "season_id": "202509",
+    "game_type": "playoff",
+    "bracket_or_stage": "A Division - Round 2",
+    "game_slot": "G3",
+    "is_ot": false,
+    "date_iso": "2026-03-18",
+    "date_raw": "Wednesday, March 18, 2026",
+    "time_raw": "9:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2025/26 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "32",
+    "ref2": "84",
+    "home_team_id": 819,
+    "home_team": "Dark Knights",
+    "home_score": 4,
+    "away_team_id": 669,
+    "away_team": "Blue Devils",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 819,
+    "opponent_name": "Dark Knights",
+    "bd_score": 5,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Aaron Becker",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "6",
+        "player_name": "Shane Foulds",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Ralph Fiorante",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4
+      },
+      {
+        "jersey": "10",
+        "player_name": "Vince Calvaruso",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Valentino De Francesco",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Neil Arora",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Robert Cachia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "17",
+        "player_name": "Mike Fiorentino",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 15
+      },
+      {
+        "jersey": "23",
+        "player_name": "Anish Arora",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Aryan Arora",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Aaron Becker",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Ryan Doyle",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6
+      },
+      {
+        "jersey": "71",
+        "player_name": "Kevin Davison",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Keith Majchrowski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Jeff Saldanha",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Joe Terranova",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "05:57",
+        "scorer_jersey": "12",
+        "assist1_jersey": "17",
+        "assist2_jersey": "71",
+        "scorer_name": "Neil Arora",
+        "assist1_name": "Mike Fiorentino",
+        "assist2_name": "Kevin Davison"
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:53",
+        "scorer_jersey": "26",
+        "assist1_jersey": "9",
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Doyle",
+        "assist1_name": "Ralph Fiorante",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:10",
+        "scorer_jersey": "23",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anish Arora",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:08",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ralph Fiorante",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "04:01",
+        "scorer_jersey": "86",
+        "assist1_jersey": "39",
+        "assist2_jersey": null,
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": "Kyle Bowie",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:29",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:29",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:12",
+        "scorer_jersey": "14",
+        "assist1_jersey": "86",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:41",
+        "scorer_jersey": "30",
+        "assist1_jersey": "4",
+        "assist2_jersey": "15",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Scott Misirlis",
+        "assist2_name": "William Rees"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "04:26",
+        "player_jersey": "26",
+        "player_name": "Ryan Doyle",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:43",
+        "player_jersey": "16",
+        "player_name": "Robert Cachia",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:39",
+        "player_jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "pim": 2,
+        "infraction": "Holding"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:39",
+        "player_jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:39",
+        "player_jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:39",
+        "player_jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:32",
+        "player_jersey": "9",
+        "player_name": "Ralph Fiorante",
+        "pim": 4,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:10",
+        "player_jersey": "17",
+        "player_name": "Mike Fiorentino",
+        "pim": 5,
+        "infraction": "Match"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:10",
+        "player_jersey": "17",
+        "player_name": "Mike Fiorentino",
+        "pim": 10,
+        "infraction": "Game Misconduct"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "09:27",
+        "player_jersey": "15",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:14",
+        "player_jersey": "14",
+        "player_name": "Chris Krolick",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:39",
+        "player_jersey": "81",
+        "player_name": "Arian Hunt",
+        "pim": 4,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:32",
+        "player_jersey": "7",
+        "player_name": "Joe Terranova",
+        "pim": 4,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:32",
+        "player_jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:32",
+        "player_jersey": "15",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 14017,
+    "season_id": "202509",
+    "game_type": "playoff",
+    "bracket_or_stage": "A Division - Final",
+    "game_slot": "G6",
+    "is_ot": false,
+    "date_iso": "2026-04-01",
+    "date_raw": "Wednesday, April 01, 2026",
+    "time_raw": "9:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2025/26 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "96",
+    "ref2": "-",
+    "home_team_id": 669,
+    "home_team": "Blue Devils",
+    "home_score": 6,
+    "away_team_id": 819,
+    "away_team": "Dark Knights",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 819,
+    "opponent_name": "Dark Knights",
+    "bd_score": 6,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Aaron Becker",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Joe Terranova",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 2
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "5",
+        "player_name": "Steven Smith",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Shane Foulds",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Ralph Fiorante",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Vince Calvaruso",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Valentino De Francesco",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Neil Arora",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Robert Cachia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Anish Arora",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Aaron Becker",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Ryan Doyle",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "29",
+        "player_name": "Mathew Mansfield",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "37",
+        "player_name": "Guido D'alesio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Kevin Davison",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Keith Majchrowski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Jeff Saldanha",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:41",
+        "scorer_jersey": "86",
+        "assist1_jersey": "81",
+        "assist2_jersey": null,
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": "Arian Hunt",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:26",
+        "scorer_jersey": "86",
+        "assist1_jersey": "7",
+        "assist2_jersey": "10",
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": "Joe Terranova",
+        "assist2_name": "Jason Fisico"
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:00",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:24",
+        "scorer_jersey": "86",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": "Corey Fung",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:00",
+        "scorer_jersey": "30",
+        "assist1_jersey": "14",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:47",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "05:07",
+        "scorer_jersey": "9",
+        "assist1_jersey": "10",
+        "assist2_jersey": null,
+        "scorer_name": "Ralph Fiorante",
+        "assist1_name": "Vince Calvaruso",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:01",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Vince Calvaruso",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:23",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Doyle",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:24",
+        "scorer_jersey": "23",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anish Arora",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "01:56",
+        "player_jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:20",
+        "player_jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "01:56",
+        "player_jersey": "26",
+        "player_name": "Ryan Doyle",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:02",
+        "player_jersey": "26",
+        "player_name": "Ryan Doyle",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:15",
+        "player_jersey": "9",
+        "player_name": "Ralph Fiorante",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  }
+]

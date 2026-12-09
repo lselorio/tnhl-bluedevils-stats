@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201405,round_robin,Group A Round Robin,1A,Aug 06 07:00,Tire World - Gold,16683,Playaz,1,16778,Masked Minions,5,False,(3rd Place - 5th Place),False,
+201405,round_robin,Group A Round Robin,1B,Aug 13 08:00,Tire World - Gold,16573,Blue Devils,3,16778,Masked Minions,1,False,(1st Place - 5th Place),True,W
+201405,round_robin,Group A Round Robin,1C,Aug 20 09:00,Tire World - Gold,16573,Blue Devils,4,16683,Playaz,2,False,(1st Place - 3rd Place),True,W
+201405,round_robin,Semi-Final,Semi 1,Aug 27 10:00,Tire World - Gold,16573,Blue Devils,3,16800,Brampton X-Men,5,False,(1st Group A - 2nd Group B),True,L
+201405,round_robin,Final,Final,Sep 03 09:15,Red Rink,16800,Brampton X-Men,1,16778,Masked Minions,3,False,,False,
+201405,round_robin,Group B Round Robin,2A,Aug 06 07:00,Blue Rink,16621,Barstars,3,16632,Trailer Park Rangers,1,False,(4th Place - 6th Place),False,
+201405,round_robin,Group B Round Robin,2B,Aug 13 08:00,Blue Rink,16800,Brampton X-Men,4,16632,Trailer Park Rangers,3,False,(2nd Place - 6th Place),False,
+201405,round_robin,Group B Round Robin,2C,Aug 20 09:00,Blue Rink,16800,Brampton X-Men,2,16621,Barstars,3,True,(2nd Place - 4th Place),False,
+201405,round_robin,Semi-Final,Semi 2,Aug 27 10:00,Blue Rink,16621,Barstars,3,16778,Masked Minions,4,False,(1st Group B - 2nd Group A),False,

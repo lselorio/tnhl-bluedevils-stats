@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201805,round_robin,Group A Round Robin,1A,Aug 01 09:00,Tire World - Gold,19452,Brampton X-Men,4,19460,Storm Troopers,0,False,(3rd Place - 5th Place),False,
+201805,round_robin,Group A Round Robin,1B,Aug 08 10:00,Tire World - Gold,19680,TN Norsemen,5,19460,Storm Troopers,1,False,(1st Place - 5th Place),False,
+201805,round_robin,Group A Round Robin,1C,Aug 15 08:15,Red Rink,19680,TN Norsemen,5,19452,Brampton X-Men,0,False,(1st Place - 3rd Place),False,
+201805,round_robin,Semi-Final,Semi 1,Aug 22 07:00,Tire World - Gold,19680,TN Norsemen,4,19574,Sitting Pucks,1,False,(1st Group A - 2nd Group B),False,
+201805,round_robin,Final,Final,Aug 29 08:00,Tire World - Gold,19680,TN Norsemen,5,19633,Stingers,2,False,,False,
+201805,round_robin,Group B Round Robin,2A,Aug 01 09:00,Blue Rink,19633,Stingers,6,19458,Blue Devils,1,False,(4th Place - 6th Place),True,L
+201805,round_robin,Group B Round Robin,2B,Aug 08 10:00,Blue Rink,19574,Sitting Pucks,6,19458,Blue Devils,1,False,(2nd Place - 6th Place),True,L
+201805,round_robin,Group B Round Robin,2C,Aug 15 09:15,Red Rink,19574,Sitting Pucks,3,19633,Stingers,6,False,(2nd Place - 4th Place),False,
+201805,round_robin,Semi-Final,Semi 2,Aug 22 07:00,Blue Rink,19633,Stingers,3,19452,Brampton X-Men,2,False,(1st Group B - 2nd Group A),False,

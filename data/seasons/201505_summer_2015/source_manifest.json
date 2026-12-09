@@ -1,0 +1,19 @@
+{
+  "season_id": "201505",
+  "dir_name": "201505_summer_2015",
+  "label": "Summer 2015",
+  "year": 2015,
+  "term": "summer",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201505&stats_id=2",
+  "playoff_type": "round_robin",
+  "site_season_label": "Summer 2015",
+  "team_name": "Blue Devils",
+  "team_id": 17288,
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "division_id": 2488,
+  "division_name": "Clancy",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=17288",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2488",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2488"
+}

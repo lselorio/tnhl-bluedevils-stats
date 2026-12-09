@@ -1,0 +1,47 @@
+{
+  "season_id": "201609",
+  "dir_name": "201609_winter_2016-17",
+  "label": "Winter 2016-17",
+  "site_season_label": "Winter 2016/17",
+  "year": 2016,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2719,
+  "division_name": "Ellis",
+  "team_id": 18362,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 2,
+    "division_teams": 6,
+    "gp": 22,
+    "w": 9,
+    "l": 9,
+    "t": 4,
+    "gf": 71,
+    "ga": 84,
+    "pts": 22,
+    "pim": 40,
+    "diff": -13
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 3,
+    "w": 1,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 10,
+    "ga": 10
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201609&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=18362",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2719",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2719"
+  }
+}

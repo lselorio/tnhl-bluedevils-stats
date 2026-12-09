@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202509,1,819,Dark Knights,False,21,13,6,2,66,36,28,74,30
+202509,2,669,Blue Devils,True,21,12,7,2,103,87,26,42,16
+202509,3,712,Slippery Pucks,False,21,10,6,5,75,64,25,36,11
+202509,4,680,Red Wings,False,21,10,10,1,54,46,21,54,8
+202509,5,853,True North Stars,False,21,7,7,7,47,51,21,68,-4
+202509,6,913,Unhandled Exceptions,False,21,6,10,5,45,60,17,46,-15
+202509,7,839,B&H Hockey Club,False,21,3,18,0,39,99,6,46,-60
+202509,8,785,NoDekes,False,21,1,18,2,32,94,4,34,-62

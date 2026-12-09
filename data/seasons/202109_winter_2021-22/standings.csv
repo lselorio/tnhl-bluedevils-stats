@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202109,1,21312,Stingers,False,22,15,4,3,83,50,33,50,33
+202109,2,21287,Patriots,False,22,12,9,1,58,45,25,46,13
+202109,3,21295,Blue Devils,True,22,11,10,1,60,65,23,30,-5
+202109,4,21298,Red Wings,False,22,7,9,6,46,54,20,52,-8
+202109,5,21538,TN Demons,False,22,7,13,2,41,67,16,88,-26
+202109,6,21512,TN Bulls,False,22,3,15,4,46,74,10,66,-28

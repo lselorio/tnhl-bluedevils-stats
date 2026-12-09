@@ -1,0 +1,24 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+199162,202109,2021-09-29,"Wednesday Sep 29, 2021",10:30PM,Blue Rink,Final,21298,Red Wings,1,21295,Blue Devils,4,False,21298,Red Wings,4,1,W,Chad Pettitt,Michael Connors,Chad Pettitt,39,81,True
+199270,202109,2021-10-06,"Wednesday Oct 6, 2021",7:45PM,Red Rink,Final,21295,Blue Devils,4,21512,TN Bulls,3,True,21512,TN Bulls,4,3,W,Chad Pettitt,Chad Pettitt,John Isted,17,32,True
+199361,202109,2021-10-13,"Wednesday Oct 13, 2021",8:45PM,Tire World - Gold,Final,21312,Stingers,3,21295,Blue Devils,4,False,21312,Stingers,4,3,W,Chad Pettitt,Domenic Strati,Chad Pettitt,80,39,True
+199477,202109,2021-10-20,"Wednesday Oct 20, 2021",8:30PM,Spectator,Final,21295,Blue Devils,4,21287,Patriots,3,True,21287,Patriots,4,3,W,Chad Pettitt,Chad Pettitt,Eugene Medina,18,43,True
+199599,202109,2021-10-27,"Wednesday Oct 27, 2021",9:45PM,Red Rink,Final,21538,TN Demons,2,21295,Blue Devils,1,False,21538,TN Demons,1,2,L,Chad Pettitt,Steve Larocque,Chad Pettitt,17,18,True
+,202109,2021-11-03,Nov 03,02:00 AM,Bye Week,Bye Week,21295,Blue Devils,,21298,Red Wings,,True,21298,Red Wings,,,BYE,,,,,,False
+199829,202109,2021-11-10,"Wednesday Nov 10, 2021",7:30PM,Spectator,Final,21295,Blue Devils,2,21512,TN Bulls,1,True,21512,TN Bulls,2,1,W,Chad Pettitt,Chad Pettitt,John Isted,17,97,True
+199966,202109,2021-11-17,"Wednesday Nov 17, 2021",10:45PM,Tire World - Gold,Final,21312,Stingers,1,21295,Blue Devils,2,False,21312,Stingers,2,1,W,Chad Pettitt,Domenic Strati,Chad Pettitt,17,39,True
+200089,202109,2021-11-24,"Wednesday Nov 24, 2021",8:45PM,Tire World - Gold,Final,21295,Blue Devils,1,21287,Patriots,5,True,21287,Patriots,1,5,L,Chad Pettitt,Chad Pettitt,Adam Laing,22,,True
+200216,202109,2021-12-01,"Wednesday Dec 1, 2021",9:45PM,Red Rink,Final,21538,TN Demons,4,21295,Blue Devils,5,False,21538,TN Demons,5,4,W,Chad Pettitt,Steve Larocque,Chad Pettitt,51,57,True
+200353,202109,2021-12-08,"Wednesday Dec 8, 2021",10:30PM,Spectator,Final,21295,Blue Devils,2,21298,Red Wings,4,True,21298,Red Wings,2,4,L,Chad Pettitt,Chad Pettitt,Default Goal,17,81,True
+200469,202109,2021-12-15,"Wednesday Dec 15, 2021",7:45PM,Red Rink,Final,21512,TN Bulls,2,21295,Blue Devils,6,False,21512,TN Bulls,6,2,W,Chad Pettitt,John Isted,Chad Pettitt,39,72,True
+200599,202109,2021-12-22,"Wednesday Dec 22, 2021",8:45PM,Tire World - Gold,Final,21312,Stingers,6,21295,Blue Devils,1,False,21312,Stingers,1,6,L,Chad Pettitt,Domenic Strati,Chad Pettitt,30,,True
+200813,202109,2022-02-02,"Wednesday Feb 2, 2022",8:30PM,Spectator,Final,21295,Blue Devils,3,21287,Patriots,4,True,21287,Patriots,3,4,L,Chad Pettitt,Chad Pettitt,Adam Laing,30,51,True
+200951,202109,2022-02-09,"Wednesday Feb 9, 2022",9:45PM,Red Rink,Final,21538,TN Demons,1,21295,Blue Devils,4,False,21538,TN Demons,4,1,W,Chad Pettitt,Steve Larocque,Chad Pettitt,18,99,True
+201074,202109,2022-02-16,"Wednesday Feb 16, 2022",8:45PM,Tire World - Gold,Final,21295,Blue Devils,3,21298,Red Wings,3,True,21298,Red Wings,3,3,T,Chad Pettitt,Chad Pettitt,Default Goal,81,80,True
+201208,202109,2022-02-23,"Wednesday Feb 23, 2022",7:30PM,Spectator,Final,21512,TN Bulls,4,21295,Blue Devils,3,False,21512,TN Bulls,3,4,L,Chad Pettitt,John Isted,Chad Pettitt,18,,True
+201347,202109,2022-03-02,"Wednesday Mar 2, 2022",9:45PM,Tire World - Gold,Final,21295,Blue Devils,0,21312,Stingers,2,True,21312,Stingers,0,2,L,Chad Pettitt,Chad Pettitt,Domenic Strati,36,,True
+201473,202109,2022-03-09,"Wednesday Mar 9, 2022",8:30PM,Spectator,Final,21295,Blue Devils,1,21287,Patriots,4,True,21287,Patriots,1,4,L,Chad Pettitt,Chad Pettitt,Adam Laing,30,51,True
+201598,202109,2022-03-16,"Wednesday Mar 16, 2022",8:45PM,Red Rink,Final,21538,TN Demons,4,21295,Blue Devils,2,False,21538,TN Demons,2,4,L,Chad Pettitt,Default Goal,Chad Pettitt,32,51,True
+201739,202109,2022-03-23,"Wednesday Mar 23, 2022",10:30PM,Spectator,Final,21295,Blue Devils,2,21298,Red Wings,0,True,21298,Red Wings,2,0,W,Chad Pettitt,Chad Pettitt,Michael Connors,18,,True
+201805,202109,2022-03-29,"Tuesday Mar 29, 2022",8:30PM,Spectator,Final,21295,Blue Devils,3,21312,Stingers,6,True,21312,Stingers,3,6,L,Chad Pettitt,Chad Pettitt,Domenic Strati,80,83,True
+201807,202109,2022-03-30,"Wednesday Mar 30, 2022",7:45PM,Red Rink,Final,21512,TN Bulls,2,21295,Blue Devils,3,False,21512,TN Bulls,3,2,W,Chad Pettitt,John Isted,Chad Pettitt,81,98,True

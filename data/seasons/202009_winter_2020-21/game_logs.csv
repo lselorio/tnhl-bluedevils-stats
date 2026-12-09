@@ -1,0 +1,4 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+,202009,2020-10-14,Oct 14,10:45 PM,Blue Rink,Unplayed/Cancelled,21103,Blue Devils,,21222,Red Wings,,True,21222,Red Wings,,,UNPLAYED,,,,,,False
+,202009,2020-10-21,Oct 21,07:45 PM,Blue Rink,Unplayed/Cancelled,21223,Stingers,,21103,Blue Devils,,False,21223,Stingers,,,UNPLAYED,,,,,,False
+,202009,2020-10-28,Oct 28,08:30 PM,Red Rink,Unplayed/Cancelled,21206,Patriots,,21103,Blue Devils,,False,21206,Patriots,,,UNPLAYED,,,,,,False

@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201905,round_robin,Group A Round Robin,1A,Jul 31 08:00,Tire World - Gold,20287,Chicken Wings,2,20158,Patriots,4,False,(3rd Place - 5th Place),False,
+201905,round_robin,Group A Round Robin,1B,Aug 07 09:00,Tire World - Gold,20372,Star Cheks Ice-aholics,5,20158,Patriots,0,False,(1st Place - 5th Place),False,
+201905,round_robin,Group A Round Robin,1C,Aug 14 10:00,Tire World - Gold,20372,Star Cheks Ice-aholics,6,20287,Chicken Wings,2,False,(1st Place - 3rd Place),False,
+201905,round_robin,Semi-Final,Semi 1,Aug 21 07:00,Tire World - Gold,20372,Star Cheks Ice-aholics,4,20365,Storm Troopers,2,False,(1st Group A - 2nd Group B),False,
+201905,round_robin,Final,Final,Aug 28 08:00,Tire World - Gold,20372,Star Cheks Ice-aholics,4,20158,Patriots,3,False,,False,
+201905,round_robin,Group B Round Robin,2A,Jul 31 08:00,Blue Rink,20247,Stingers,4,20365,Storm Troopers,3,True,(4th Place - 6th Place),False,
+201905,round_robin,Group B Round Robin,2B,Aug 07 09:00,Blue Rink,20147,Blue Devils,2,20365,Storm Troopers,4,False,(2nd Place - 6th Place),True,L
+201905,round_robin,Group B Round Robin,2C,Aug 14 10:00,Blue Rink,20147,Blue Devils,2,20247,Stingers,3,False,(2nd Place - 4th Place),True,L
+201905,round_robin,Semi-Final,Semi 2,Aug 21 07:00,Blue Rink,20247,Stingers,2,20158,Patriots,5,False,(1st Group B - 2nd Group A),False,

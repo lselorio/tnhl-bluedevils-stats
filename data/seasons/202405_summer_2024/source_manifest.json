@@ -1,0 +1,19 @@
+{
+  "season_id": "202405",
+  "dir_name": "202405_summer_2024",
+  "label": "Summer 2024",
+  "year": 2024,
+  "term": "summer",
+  "source_site": "current_tnhl",
+  "in_progress": false,
+  "divGroupId": 6,
+  "divinstanceID": 31,
+  "divteamID": 9,
+  "has_playoff": true,
+  "reg_games_played": 13,
+  "playoff_bd_games": 3,
+  "team_url": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=9",
+  "division_url": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=31",
+  "div_group_url": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=6",
+  "playoff_url": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=31"
+}

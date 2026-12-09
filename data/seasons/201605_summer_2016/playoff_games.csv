@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201605,round_robin,Group A Round Robin,1A,Aug 03 08:30,Blue Rink,18016,Scorgasms,3,18223,Strikers,1,False,(3rd Place - 5th Place),False,
+201605,round_robin,Group A Round Robin,1B,Aug 10 10:30,Tire World - Gold,18034,Blue Devils,1,18223,Strikers,5,False,(1st Place - 5th Place),True,L
+201605,round_robin,Group A Round Robin,1C,Aug 17 07:30,Blue Rink,18034,Blue Devils,1,18016,Scorgasms,6,False,(1st Place - 3rd Place),True,L
+201605,round_robin,Semi-Final,Semi 1,Aug 24 09:30,Blue Rink,18016,Scorgasms,2,18196,Rangers,1,False,(1st Group A - 2nd Group B),False,
+201605,round_robin,Final,Final,Aug 31 08:30,Tire World - Gold,18016,Scorgasms,1,18223,Strikers,2,False,,False,
+201605,round_robin,Group B Round Robin,2A,Aug 03 09:30,Blue Rink,18196,Rangers,3,18113,Stingers,2,True,(4th Place - 6th Place),False,
+201605,round_robin,Group B Round Robin,2B,Aug 10 10:30,Blue Rink,18055,Barley Boys,7,18113,Stingers,2,False,(2nd Place - 6th Place),False,
+201605,round_robin,Group B Round Robin,2C,Aug 17 08:30,Blue Rink,18055,Barley Boys,5,18196,Rangers,4,False,(2nd Place - 4th Place),False,
+201605,round_robin,Semi-Final,Semi 2,Aug 24 10:30,Blue Rink,18055,Barley Boys,3,18223,Strikers,5,False,(1st Group B - 2nd Group A),False,

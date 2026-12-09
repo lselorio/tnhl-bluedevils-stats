@@ -1,0 +1,170 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+174131,201605,2016-05-04,Patriots,W,1,Chad Pettitt,0,0,0,0
+174131,201605,2016-05-04,Patriots,W,4,Jason Fisico,0,2,2,0
+174131,201605,2016-05-04,Patriots,W,7,anthony Persaud,1,1,2,0
+174131,201605,2016-05-04,Patriots,W,8,Corey Fung,0,0,0,0
+174131,201605,2016-05-04,Patriots,W,9,Lowell Selorio,0,1,1,0
+174131,201605,2016-05-04,Patriots,W,10,Jeff Stephenson,2,4,6,0
+174131,201605,2016-05-04,Patriots,W,14,Soto Tsomokos,0,0,0,0
+174131,201605,2016-05-04,Patriots,W,18,William Rees,0,0,0,0
+174131,201605,2016-05-04,Patriots,W,20,Serge Roy,1,1,2,0
+174131,201605,2016-05-04,Patriots,W,24,Owen Earle,1,1,2,0
+174131,201605,2016-05-04,Patriots,W,39,Matt Roberts,0,2,2,0
+174131,201605,2016-05-04,Patriots,W,40,Darren Chapman,0,0,0,2
+174131,201605,2016-05-04,Patriots,W,42,Matthew Holton,0,0,0,2
+174131,201605,2016-05-04,Patriots,W,73,Milan Maharaj,2,1,3,0
+174131,201605,2016-05-04,Patriots,W,88,Lemann Fung,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,1,Chad Pettitt,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,4,Jason Fisico,0,1,1,0
+174225,201605,2016-05-11,Barstars,W,7,anthony Persaud,0,1,1,0
+174225,201605,2016-05-11,Barstars,W,9,Lowell Selorio,2,0,2,0
+174225,201605,2016-05-11,Barstars,W,10,Jeff Stephenson,3,0,3,0
+174225,201605,2016-05-11,Barstars,W,14,Soto Tsomokos,2,0,2,0
+174225,201605,2016-05-11,Barstars,W,15,Peter Hui,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,20,Serge Roy,0,0,0,2
+174225,201605,2016-05-11,Barstars,W,24,Owen Earle,0,1,1,0
+174225,201605,2016-05-11,Barstars,W,39,Matt Roberts,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,40,Darren Chapman,1,0,1,2
+174225,201605,2016-05-11,Barstars,W,42,Matthew Holton,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,73,Milan Maharaj,0,4,4,0
+174225,201605,2016-05-11,Barstars,W,88,Lemann Fung,0,0,0,0
+174225,201605,2016-05-11,Barstars,W,997,Default Penalties,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,1,Chad Pettitt,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,7,anthony Persaud,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,10,Jeff Stephenson,2,0,2,0
+174371,201605,2016-05-18,Brampton X-Men,W,15,Peter Hui,0,2,2,0
+174371,201605,2016-05-18,Brampton X-Men,W,18,William Rees,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,20,Serge Roy,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,24,Owen Earle,0,2,2,0
+174371,201605,2016-05-18,Brampton X-Men,W,39,Matt Roberts,3,0,3,0
+174371,201605,2016-05-18,Brampton X-Men,W,40,Darren Chapman,0,2,2,2
+174371,201605,2016-05-18,Brampton X-Men,W,42,Matthew Holton,0,0,0,0
+174371,201605,2016-05-18,Brampton X-Men,W,73,Milan Maharaj,0,1,1,0
+174371,201605,2016-05-18,Brampton X-Men,W,88,Lemann Fung,0,3,3,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,1,Chad Pettitt,0,0,0,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,7,anthony Persaud,0,0,0,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,8,Corey Fung,0,0,0,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,10,Jeff Stephenson,1,1,2,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,15,Peter Hui,0,0,0,2
+174468,201605,2016-05-25,Trailer Park Rangers,W,18,William Rees,1,0,1,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,20,Serge Roy,1,0,1,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,39,Matt Roberts,1,0,1,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,40,Darren Chapman,0,1,1,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,42,Matthew Holton,0,0,0,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,73,Milan Maharaj,0,1,1,0
+174468,201605,2016-05-25,Trailer Park Rangers,W,88,Lemann Fung,1,0,1,0
+174624,201605,2016-06-01,Angry Pirates,W,1,Chad Pettitt,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,4,Jason Fisico,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,7,anthony Persaud,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,8,Corey Fung,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,9,Lowell Selorio,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,10,Jeff Stephenson,2,2,4,0
+174624,201605,2016-06-01,Angry Pirates,W,18,William Rees,1,1,2,0
+174624,201605,2016-06-01,Angry Pirates,W,20,Serge Roy,1,1,2,0
+174624,201605,2016-06-01,Angry Pirates,W,24,Owen Earle,0,2,2,0
+174624,201605,2016-06-01,Angry Pirates,W,39,Matt Roberts,2,1,3,0
+174624,201605,2016-06-01,Angry Pirates,W,40,Darren Chapman,1,1,2,0
+174624,201605,2016-06-01,Angry Pirates,W,73,Milan Maharaj,0,3,3,2
+174624,201605,2016-06-01,Angry Pirates,W,88,Lemann Fung,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,997,Default Penalties,0,0,0,0
+174624,201605,2016-06-01,Angry Pirates,W,998,Default Goal,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,1,Chad Pettitt,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,4,Jason Fisico,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,7,anthony Persaud,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,8,Corey Fung,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,10,Jeff Stephenson,3,1,4,0
+174755,201605,2016-06-08,Stingers,W,14,Soto Tsomokos,0,0,0,0
+174755,201605,2016-06-08,Stingers,W,15,Peter Hui,1,0,1,0
+174755,201605,2016-06-08,Stingers,W,18,William Rees,0,1,1,2
+174755,201605,2016-06-08,Stingers,W,20,Serge Roy,0,2,2,0
+174755,201605,2016-06-08,Stingers,W,24,Owen Earle,1,1,2,0
+174755,201605,2016-06-08,Stingers,W,39,Matt Roberts,3,3,6,0
+174755,201605,2016-06-08,Stingers,W,42,Matthew Holton,0,2,2,0
+174755,201605,2016-06-08,Stingers,W,73,Milan Maharaj,0,1,1,0
+174899,201605,2016-06-15,Rangers,W,1,Chad Pettitt,0,0,0,0
+174899,201605,2016-06-15,Rangers,W,4,Jason Fisico,0,0,0,0
+174899,201605,2016-06-15,Rangers,W,7,anthony Persaud,0,0,0,0
+174899,201605,2016-06-15,Rangers,W,8,Corey Fung,0,1,1,0
+174899,201605,2016-06-15,Rangers,W,9,Lowell Selorio,0,0,0,2
+174899,201605,2016-06-15,Rangers,W,10,Jeff Stephenson,3,0,3,0
+174899,201605,2016-06-15,Rangers,W,18,William Rees,1,1,2,0
+174899,201605,2016-06-15,Rangers,W,24,Owen Earle,0,1,1,0
+174899,201605,2016-06-15,Rangers,W,39,Matt Roberts,1,4,5,0
+174899,201605,2016-06-15,Rangers,W,40,Darren Chapman,0,0,0,0
+174899,201605,2016-06-15,Rangers,W,42,Matthew Holton,0,1,1,2
+174899,201605,2016-06-15,Rangers,W,73,Milan Maharaj,0,1,1,0
+174899,201605,2016-06-15,Rangers,W,997,Default Penalties,0,0,0,0
+174899,201605,2016-06-15,Rangers,W,998,Default Goal,0,0,0,0
+175022,201605,2016-06-22,Barley Boys,W,1,Chad Pettitt,0,0,0,0
+175022,201605,2016-06-22,Barley Boys,W,4,Jason Fisico,0,0,0,0
+175022,201605,2016-06-22,Barley Boys,W,7,anthony Persaud,0,1,1,0
+175022,201605,2016-06-22,Barley Boys,W,9,Lowell Selorio,0,1,1,0
+175022,201605,2016-06-22,Barley Boys,W,10,Jeff Stephenson,2,1,3,2
+175022,201605,2016-06-22,Barley Boys,W,20,Serge Roy,0,0,0,0
+175022,201605,2016-06-22,Barley Boys,W,24,Owen Earle,1,1,2,0
+175022,201605,2016-06-22,Barley Boys,W,39,Matt Roberts,3,1,4,0
+175022,201605,2016-06-22,Barley Boys,W,42,Matthew Holton,0,0,0,0
+175022,201605,2016-06-22,Barley Boys,W,73,Milan Maharaj,1,1,2,0
+175022,201605,2016-06-22,Barley Boys,W,88,Lemann Fung,0,1,1,0
+175022,201605,2016-06-22,Barley Boys,W,997,Default Penalties,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,1,Chad Pettitt,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,4,Jason Fisico,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,7,anthony Persaud,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,8,Corey Fung,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,9,Lowell Selorio,0,1,1,0
+175165,201605,2016-06-29,Scorgasms,L,10,Jeff Stephenson,3,1,4,0
+175165,201605,2016-06-29,Scorgasms,L,15,Peter Hui,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,18,William Rees,0,1,1,0
+175165,201605,2016-06-29,Scorgasms,L,20,Serge Roy,0,0,0,0
+175165,201605,2016-06-29,Scorgasms,L,24,Owen Earle,1,2,3,0
+175165,201605,2016-06-29,Scorgasms,L,39,Matt Roberts,0,3,3,0
+175165,201605,2016-06-29,Scorgasms,L,40,Darren Chapman,0,0,0,6
+175165,201605,2016-06-29,Scorgasms,L,42,Matthew Holton,0,1,1,0
+175165,201605,2016-06-29,Scorgasms,L,73,Milan Maharaj,1,1,2,0
+175293,201605,2016-07-06,Strikers,L,1,Chad Pettitt,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,4,Jason Fisico,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,7,anthony Persaud,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,8,Corey Fung,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,10,Jeff Stephenson,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,14,Soto Tsomokos,0,1,1,0
+175293,201605,2016-07-06,Strikers,L,18,William Rees,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,24,Owen Earle,0,1,1,0
+175293,201605,2016-07-06,Strikers,L,39,Matt Roberts,1,0,1,0
+175293,201605,2016-07-06,Strikers,L,40,Darren Chapman,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,42,Matthew Holton,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,73,Milan Maharaj,0,0,0,0
+175293,201605,2016-07-06,Strikers,L,88,Lemann Fung,0,0,0,0
+175435,201605,2016-07-13,Stingers,W,1,Chad Pettitt,0,0,0,0
+175435,201605,2016-07-13,Stingers,W,7,anthony Persaud,1,1,2,0
+175435,201605,2016-07-13,Stingers,W,9,Lowell Selorio,1,0,1,0
+175435,201605,2016-07-13,Stingers,W,10,Jeff Stephenson,2,2,4,0
+175435,201605,2016-07-13,Stingers,W,14,Soto Tsomokos,0,0,0,0
+175435,201605,2016-07-13,Stingers,W,15,Peter Hui,1,1,2,0
+175435,201605,2016-07-13,Stingers,W,20,Serge Roy,2,3,5,0
+175435,201605,2016-07-13,Stingers,W,39,Matt Roberts,0,3,3,0
+175435,201605,2016-07-13,Stingers,W,73,Milan Maharaj,0,2,2,0
+175435,201605,2016-07-13,Stingers,W,88,Lemann Fung,0,2,2,0
+175435,201605,2016-07-13,Stingers,W,997,Default Penalties,0,0,0,0
+175435,201605,2016-07-13,Stingers,W,998,Default Goal,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,1,Chad Pettitt,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,4,Jason Fisico,0,1,1,0
+175578,201605,2016-07-20,Rangers,L,7,anthony Persaud,1,1,2,0
+175578,201605,2016-07-20,Rangers,L,8,Corey Fung,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,9,Lowell Selorio,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,18,William Rees,2,0,2,0
+175578,201605,2016-07-20,Rangers,L,24,Owen Earle,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,39,Matt Roberts,0,0,0,0
+175578,201605,2016-07-20,Rangers,L,42,Matthew Holton,0,1,1,0
+175578,201605,2016-07-20,Rangers,L,88,Lemann Fung,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,1,Chad Pettitt,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,4,Jason Fisico,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,7,anthony Persaud,1,0,1,0
+175682,201605,2016-07-27,Barley Boys,L,9,Lowell Selorio,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,14,Soto Tsomokos,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,18,William Rees,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,20,Serge Roy,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,24,Owen Earle,1,1,2,0
+175682,201605,2016-07-27,Barley Boys,L,39,Matt Roberts,2,1,3,4
+175682,201605,2016-07-27,Barley Boys,L,42,Matthew Holton,0,1,1,4
+175682,201605,2016-07-27,Barley Boys,L,73,Milan Maharaj,0,0,0,0
+175682,201605,2016-07-27,Barley Boys,L,88,Lemann Fung,0,0,0,0

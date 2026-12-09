@@ -1,0 +1,233 @@
+[
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "18",
+    "player_name": "William Rees",
+    "gp": 20,
+    "g": 15,
+    "a": 12,
+    "pts": 27,
+    "pim": 6
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "29",
+    "player_name": "Enzo Lombardi",
+    "gp": 18,
+    "g": 6,
+    "a": 8,
+    "pts": 14,
+    "pim": 6
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "3",
+    "player_name": "Ryan Maciel",
+    "gp": 21,
+    "g": 4,
+    "a": 8,
+    "pts": 12,
+    "pim": 6
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "14",
+    "player_name": "Soto Tsomokos - SUB",
+    "gp": 8,
+    "g": 9,
+    "a": 2,
+    "pts": 11,
+    "pim": 4
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "11",
+    "player_name": "Anthony Di Battista",
+    "gp": 19,
+    "g": 7,
+    "a": 4,
+    "pts": 11,
+    "pim": 4
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "9",
+    "player_name": "Lowell Selorio",
+    "gp": 20,
+    "g": 2,
+    "a": 8,
+    "pts": 10,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "40",
+    "player_name": "Mario Delgadinho",
+    "gp": 22,
+    "g": 0,
+    "a": 10,
+    "pts": 10,
+    "pim": 8
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "21",
+    "player_name": "Gene Ng - SUB",
+    "gp": 8,
+    "g": 4,
+    "a": 2,
+    "pts": 6,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "13",
+    "player_name": "John Costa",
+    "gp": 18,
+    "g": 2,
+    "a": 4,
+    "pts": 6,
+    "pim": 6
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "7",
+    "player_name": "Anthony Persaud",
+    "gp": 22,
+    "g": 2,
+    "a": 4,
+    "pts": 6,
+    "pim": 10
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "12",
+    "player_name": "Andrew Chung",
+    "gp": 20,
+    "g": 0,
+    "a": 6,
+    "pts": 6,
+    "pim": 10
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "16",
+    "player_name": "Trevor Thatcher",
+    "gp": 18,
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 2
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "39",
+    "player_name": "Allan MacDonald",
+    "gp": 22,
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 12
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "44",
+    "player_name": "Brian Ritchie",
+    "gp": 8,
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "7b",
+    "player_name": "Scott Carmichael - SUB",
+    "gp": 3,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "6",
+    "player_name": "Terry Anstey",
+    "gp": 19,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 4
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "28",
+    "player_name": "Simon Chung - SUB",
+    "gp": 3,
+    "g": 2,
+    "a": 0,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "5",
+    "player_name": "Allison Hogan",
+    "gp": 17,
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 22,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "2",
+    "player_name": "Paula Lombardi - SUB",
+    "gp": 2,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  },
+  {
+    "season_id": "201009",
+    "team_id": 14344,
+    "jersey": "69",
+    "player_name": "Robert Rabey",
+    "gp": 18,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

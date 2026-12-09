@@ -1,0 +1,66 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 123,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 5,
+  "items": [
+    {
+      "id": 62104,
+      "name": "Chris Ruth ",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 13,
+      "goalsAgainst": 17,
+      "gaa": 1.31,
+      "so": 5
+    },
+    {
+      "id": 62301,
+      "name": "Domenic Strati",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "goalsAgainst": 33,
+      "gaa": 2.75,
+      "so": 0
+    },
+    {
+      "id": 59923,
+      "name": "Ben Bernatchez",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 8,
+      "goalsAgainst": 22,
+      "gaa": 2.75,
+      "so": 1
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 12,
+      "goalsAgainst": 48,
+      "gaa": 4,
+      "so": 0
+    },
+    {
+      "id": 67009,
+      "name": "Josh Matier",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 5,
+      "goalsAgainst": 25,
+      "gaa": 5,
+      "so": 0
+    }
+  ]
+}

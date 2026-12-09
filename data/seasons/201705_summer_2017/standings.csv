@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201705,1,18761,Raiders,False,13,8,3,2,40,26,18,49,14
+201705,2,18759,Stingers,False,13,8,4,1,49,36,17,36,13
+201705,3,18782,Patriots,False,13,6,3,4,41,37,16,43,4
+201705,4,18753,Blue Devils,True,13,5,7,1,33,37,11,30,-4
+201705,5,18853,Brampton X-Men,False,13,5,7,1,28,32,11,36,-4
+201705,6,18846,Sitting Pucks,False,13,4,7,2,25,44,10,40,-19
+201705,7,18772,Barstars,False,13,3,7,3,29,40,9,20,-11
+201705,8,18949,Storm Troopers,False,13,0,12,1,16,59,1,26,-43

@@ -1,0 +1,298 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+194548,201909,2019-09-18,Stingers,W,1,Chad Pettitt,0,0,0,0
+194548,201909,2019-09-18,Stingers,W,7,Davis Chung,0,1,1,2
+194548,201909,2019-09-18,Stingers,W,9,Hugh Richards,0,0,0,2
+194548,201909,2019-09-18,Stingers,W,10,Drew Richards,0,0,0,0
+194548,201909,2019-09-18,Stingers,W,15,William Rees,2,0,2,0
+194548,201909,2019-09-18,Stingers,W,20,Michael Zathureczky,0,0,0,2
+194548,201909,2019-09-18,Stingers,W,40,Owen Earle,2,0,2,0
+194548,201909,2019-09-18,Stingers,W,42,Nick Polito,0,0,0,0
+194548,201909,2019-09-18,Stingers,W,73,Milan Maharaj,2,0,2,0
+194548,201909,2019-09-18,Stingers,W,88,Lemann Fung,0,0,0,2
+194919,201909,2019-10-02,Patriots,L,00,Peter Suchostawski,0,0,0,0
+194919,201909,2019-10-02,Patriots,L,1,Chad Pettitt,0,0,0,0
+194919,201909,2019-10-02,Patriots,L,4,Jason Fisico,0,0,0,0
+194919,201909,2019-10-02,Patriots,L,7,Davis Chung,1,0,1,0
+194919,201909,2019-10-02,Patriots,L,8,Corey Fung,0,1,1,0
+194919,201909,2019-10-02,Patriots,L,10,Drew Richards,1,1,2,0
+194919,201909,2019-10-02,Patriots,L,18,James Carberry,0,1,1,0
+194919,201909,2019-10-02,Patriots,L,20,Michael Zathureczky,0,1,1,0
+194919,201909,2019-10-02,Patriots,L,30,Peter Hui,1,0,1,0
+194919,201909,2019-10-02,Patriots,L,40,Owen Earle,0,0,0,0
+194919,201909,2019-10-02,Patriots,L,42,Nick Polito,1,0,1,0
+194919,201909,2019-10-02,Patriots,L,88,Lemann Fung,0,1,1,0
+194919,201909,2019-10-02,Patriots,L,997,Default Penalties,0,0,0,0
+194919,201909,2019-10-02,Patriots,L,998,Default Goal,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,00,Peter Suchostawski,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,4,Jason Fisico,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,7,Davis Chung,1,1,2,0
+195112,201909,2019-10-09,Old Stormtroopers,W,8,Corey Fung,2,0,2,2
+195112,201909,2019-10-09,Old Stormtroopers,W,9,Hugh Richards,1,0,1,0
+195112,201909,2019-10-09,Old Stormtroopers,W,10,Drew Richards,0,1,1,0
+195112,201909,2019-10-09,Old Stormtroopers,W,18,James Carberry,0,0,0,2
+195112,201909,2019-10-09,Old Stormtroopers,W,40,Owen Earle,0,1,1,0
+195112,201909,2019-10-09,Old Stormtroopers,W,42,Nick Polito,0,1,1,0
+195112,201909,2019-10-09,Old Stormtroopers,W,73,Milan Maharaj,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,88,Lemann Fung,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,997,Default Penalties,0,0,0,0
+195112,201909,2019-10-09,Old Stormtroopers,W,998,Default Goal,0,0,0,0
+195243,201909,2019-10-16,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+195243,201909,2019-10-16,Red Wings,L,1,Chad Pettitt,0,0,0,0
+195243,201909,2019-10-16,Red Wings,L,4,Jason Fisico,1,0,1,0
+195243,201909,2019-10-16,Red Wings,L,8,Corey Fung,1,0,1,0
+195243,201909,2019-10-16,Red Wings,L,9,Hugh Richards,0,2,2,0
+195243,201909,2019-10-16,Red Wings,L,10,Drew Richards,1,1,2,0
+195243,201909,2019-10-16,Red Wings,L,15,William Rees,0,1,1,0
+195243,201909,2019-10-16,Red Wings,L,20,Michael Zathureczky,0,0,0,2
+195243,201909,2019-10-16,Red Wings,L,30,Peter Hui,1,0,1,0
+195243,201909,2019-10-16,Red Wings,L,42,Nick Polito,0,1,1,0
+195243,201909,2019-10-16,Red Wings,L,88,Lemann Fung,0,0,0,0
+195243,201909,2019-10-16,Red Wings,L,997,Default Penalties,0,0,0,0
+195243,201909,2019-10-16,Red Wings,L,998,Default Goal,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,00,Peter Suchostawski,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,4,Jason Fisico,0,2,2,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,8,Corey Fung,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,9,Hugh Richards,1,0,1,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,10,Drew Richards,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,15,William Rees,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,18,James Carberry,0,0,0,4
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,20,Michael Zathureczky,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,30,Peter Hui,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,40,Owen Earle,0,1,1,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,42,Nick Polito,1,0,1,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,73,Milan Maharaj,1,0,1,2
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,88,Lemann Fung,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,997,Default Penalties,0,0,0,0
+195421,201909,2019-10-23,Star Cheks Oldtimers,L,998,Default Goal,0,0,0,0
+195619,201909,2019-10-30,Stingers,W,00,Peter Suchostawski,0,1,1,0
+195619,201909,2019-10-30,Stingers,W,SUB 1,Simon Yang,0,2,2,0
+195619,201909,2019-10-30,Stingers,W,1,Chad Pettitt,0,0,0,0
+195619,201909,2019-10-30,Stingers,W,3,Kyle Bowie,2,0,2,0
+195619,201909,2019-10-30,Stingers,W,4,Jason Fisico,0,1,1,0
+195619,201909,2019-10-30,Stingers,W,8,Corey Fung,0,1,1,0
+195619,201909,2019-10-30,Stingers,W,10,Drew Richards,0,0,0,0
+195619,201909,2019-10-30,Stingers,W,15,William Rees,2,0,2,0
+195619,201909,2019-10-30,Stingers,W,20,Michael Zathureczky,0,1,1,0
+195619,201909,2019-10-30,Stingers,W,40,Owen Earle,1,0,1,2
+195619,201909,2019-10-30,Stingers,W,88,Lemann Fung,0,0,0,2
+195619,201909,2019-10-30,Stingers,W,997,Default Penalties,0,0,0,0
+195619,201909,2019-10-30,Stingers,W,998,Default Goal,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,00,Peter Suchostawski,0,1,1,0
+195970,201909,2019-11-13,Patriots,L,1,Chad Pettitt,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,3,Kyle Bowie,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,7,Davis Chung,1,0,1,0
+195970,201909,2019-11-13,Patriots,L,10,Drew Richards,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,15,William Rees,1,0,1,0
+195970,201909,2019-11-13,Patriots,L,18,James Carberry,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,20,Michael Zathureczky,0,2,2,0
+195970,201909,2019-11-13,Patriots,L,24-2,John Cutajar,1,0,1,0
+195970,201909,2019-11-13,Patriots,L,30,Peter Hui,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,40,Owen Earle,1,0,1,0
+195970,201909,2019-11-13,Patriots,L,73,Milan Maharaj,0,1,1,0
+195970,201909,2019-11-13,Patriots,L,997,Default Penalties,0,0,0,0
+195970,201909,2019-11-13,Patriots,L,998,Default Goal,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,SUB 1,Simon Yang,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,00,Peter Suchostawski,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,SUB 2,Peter LaFramboise,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,1,Chad Pettitt,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,3,Kyle Bowie,0,0,0,2
+196175,201909,2019-11-20,Old Stormtroopers,L,7,Davis Chung,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,10,Drew Richards,0,1,1,0
+196175,201909,2019-11-20,Old Stormtroopers,L,15,William Rees,0,0,0,2
+196175,201909,2019-11-20,Old Stormtroopers,L,18,James Carberry,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,20,Michael Zathureczky,0,1,1,0
+196175,201909,2019-11-20,Old Stormtroopers,L,24-2,John Cutajar,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,30,Peter Hui,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,40,Owen Earle,1,0,1,0
+196175,201909,2019-11-20,Old Stormtroopers,L,42,Nick Polito,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,73,Milan Maharaj,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,997,Default Penalties,0,0,0,0
+196175,201909,2019-11-20,Old Stormtroopers,L,998,Default Goal,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,SUB 1,Simon Yang,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,1,Chad Pettitt,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,4,Jason Fisico,0,0,0,2
+196375,201909,2019-11-27,Red Wings,L,8,Corey Fung,0,1,1,0
+196375,201909,2019-11-27,Red Wings,L,9,Hugh Richards,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,10,Drew Richards,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,18,James Carberry,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,20,Michael Zathureczky,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,40,Owen Earle,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,42,Nick Polito,1,0,1,0
+196375,201909,2019-11-27,Red Wings,L,997,Default Penalties,0,0,0,0
+196375,201909,2019-11-27,Red Wings,L,998,Default Goal,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,00,Peter Suchostawski,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,1,Chad Pettitt,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,3,Kyle Bowie,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,4,Jason Fisico,0,0,0,2
+196567,201909,2019-12-04,Stingers,L,9,Hugh Richards,1,0,1,0
+196567,201909,2019-12-04,Stingers,L,10,Drew Richards,0,0,0,2
+196567,201909,2019-12-04,Stingers,L,15,William Rees,0,1,1,6
+196567,201909,2019-12-04,Stingers,L,18,James Carberry,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,20,Michael Zathureczky,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,30,Peter Hui,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,40,Owen Earle,0,0,0,2
+196567,201909,2019-12-04,Stingers,L,42,Nick Polito,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,73,Milan Maharaj,0,0,0,0
+196567,201909,2019-12-04,Stingers,L,88,Lemann Fung,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,SUB 1,Simon Yang,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,00,Peter Suchostawski,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,SUB 2,Peter LaFramboise,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,1,Chad Pettitt,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,3,Kyle Bowie,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,10,Drew Richards,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,15,William Rees,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,20,Michael Zathureczky,1,0,1,0
+196763,201909,2019-12-11,Patriots,L,40,Owen Earle,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,42,Nick Polito,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,88,Lemann Fung,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,997,Default Penalties,0,0,0,0
+196763,201909,2019-12-11,Patriots,L,998,Default Goal,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,SUB 1,Simon Yang,1,0,1,0
+196963,201909,2019-12-18,Old Stormtroopers,L,00,Peter Suchostawski,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,1,Chad Pettitt,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,8,Corey Fung,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,10,Drew Richards,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,15,William Rees,2,0,2,0
+196963,201909,2019-12-18,Old Stormtroopers,L,18,James Carberry,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,20,Michael Zathureczky,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,24-2,John Cutajar,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,30,Peter Hui,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,40,Owen Earle,0,0,0,2
+196963,201909,2019-12-18,Old Stormtroopers,L,42,Nick Polito,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,88,Lemann Fung,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,997,Default Penalties,0,0,0,0
+196963,201909,2019-12-18,Old Stormtroopers,L,998,Default Goal,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,SUB 2,Peter LaFramboise,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,00,Peter Suchostawski,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,4,Jason Fisico,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,9,Hugh Richards,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,10,Drew Richards,0,2,2,2
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,18,James Carberry,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,20,Michael Zathureczky,1,1,2,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,24-2,John Cutajar,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,30,Peter Hui,1,0,1,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,40,Owen Earle,0,1,1,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,997,Default Penalties,0,0,0,0
+197284,201909,2020-01-08,Star Cheks Oldtimers,L,998,Default Goal,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,SUB 2,Peter LaFramboise,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,1,Chad Pettitt,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,3,Kyle Bowie,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,4,Jason Fisico,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,7,Davis Chung,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,9,Hugh Richards,1,0,1,0
+197459,201909,2020-01-15,Red Wings,L,10,Drew Richards,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,15,William Rees,0,1,1,0
+197459,201909,2020-01-15,Red Wings,L,18,James Carberry,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,20,Michael Zathureczky,1,0,1,0
+197459,201909,2020-01-15,Red Wings,L,24-2,John Cutajar,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,30,Peter Hui,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,40,Owen Earle,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,42,Nick Polito,0,1,1,0
+197459,201909,2020-01-15,Red Wings,L,88,Lemann Fung,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,997,Default Penalties,0,0,0,0
+197459,201909,2020-01-15,Red Wings,L,998,Default Goal,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,00,Peter Suchostawski,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,1,Chad Pettitt,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,4,Jason Fisico,0,1,1,0
+197656,201909,2020-01-22,Stingers,L,7,Davis Chung,1,0,1,0
+197656,201909,2020-01-22,Stingers,L,8,Corey Fung,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,9,Hugh Richards,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,10,Drew Richards,0,1,1,0
+197656,201909,2020-01-22,Stingers,L,15,William Rees,0,1,1,0
+197656,201909,2020-01-22,Stingers,L,18,James Carberry,0,1,1,0
+197656,201909,2020-01-22,Stingers,L,24-2,John Cutajar,0,0,0,0
+197656,201909,2020-01-22,Stingers,L,30,Peter Hui,0,0,0,2
+197656,201909,2020-01-22,Stingers,L,40,Owen Earle,1,0,1,0
+197656,201909,2020-01-22,Stingers,L,42,Nick Polito,1,0,1,0
+197656,201909,2020-01-22,Stingers,L,73,Milan Maharaj,0,1,1,0
+197656,201909,2020-01-22,Stingers,L,88,Lemann Fung,0,0,0,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,SUB 1,Simon Yang,0,1,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,3,Kyle Bowie,0,1,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,4,Jason Fisico,0,0,0,2
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,8,Corey Fung,1,0,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,10,Drew Richards,0,1,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,15,William Rees,0,0,0,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,30,Peter Hui,0,1,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,42,Nick Polito,1,0,1,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,88,Lemann Fung,0,0,0,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,997,Default Penalties,0,0,0,0
+197861,201909,2020-01-29,Star Cheks Oldtimers,L,998,Default Goal,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,SUB 1,Simon Yang,0,1,1,0
+198046,201909,2020-02-05,Patriots,W,00,Peter Suchostawski,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,1,Chad Pettitt,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,4,Jason Fisico,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,8,Corey Fung,1,2,3,0
+198046,201909,2020-02-05,Patriots,W,9,Hugh Richards,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,10,Drew Richards,1,1,2,0
+198046,201909,2020-02-05,Patriots,W,15,William Rees,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,18,James Carberry,0,1,1,0
+198046,201909,2020-02-05,Patriots,W,20,Michael Zathureczky,0,1,1,0
+198046,201909,2020-02-05,Patriots,W,30,Peter Hui,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,40,Owen Earle,0,0,0,0
+198046,201909,2020-02-05,Patriots,W,42,Nick Polito,2,1,3,0
+198046,201909,2020-02-05,Patriots,W,88,Lemann Fung,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,00,Peter Suchostawski,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,1,Chad Pettitt,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,4,Jason Fisico,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,7,Davis Chung,0,1,1,0
+198245,201909,2020-02-12,Old Stormtroopers,L,8,Corey Fung,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,9,Hugh Richards,0,0,0,2
+198245,201909,2020-02-12,Old Stormtroopers,L,10,Drew Richards,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,15,William Rees,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,18,James Carberry,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,20,Michael Zathureczky,1,0,1,0
+198245,201909,2020-02-12,Old Stormtroopers,L,24-2,John Cutajar,0,0,0,2
+198245,201909,2020-02-12,Old Stormtroopers,L,40,Owen Earle,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,42,Nick Polito,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,88,Lemann Fung,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,997,Default Penalties,0,0,0,0
+198245,201909,2020-02-12,Old Stormtroopers,L,998,Default Goal,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,00,Peter Suchostawski,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,1,Chad Pettitt,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,4,Jason Fisico,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,7,Davis Chung,0,1,1,0
+198374,201909,2020-02-19,Red Wings,L,8,Corey Fung,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,9,Hugh Richards,0,1,1,0
+198374,201909,2020-02-19,Red Wings,L,10,Drew Richards,0,1,1,0
+198374,201909,2020-02-19,Red Wings,L,15,William Rees,1,0,1,0
+198374,201909,2020-02-19,Red Wings,L,18,James Carberry,1,0,1,0
+198374,201909,2020-02-19,Red Wings,L,20,Michael Zathureczky,1,0,1,0
+198374,201909,2020-02-19,Red Wings,L,40,Owen Earle,0,1,1,0
+198374,201909,2020-02-19,Red Wings,L,42,Nick Polito,1,0,1,2
+198374,201909,2020-02-19,Red Wings,L,73,Milan Maharaj,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,88,Lemann Fung,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,997,Default Penalties,0,0,0,0
+198374,201909,2020-02-19,Red Wings,L,998,Default Goal,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,00,Peter Suchostawski,0,2,2,0
+198551,201909,2020-02-26,Stingers,W,SUB 2,Peter LaFramboise,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,1,Chad Pettitt,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,4,Jason Fisico,0,1,1,0
+198551,201909,2020-02-26,Stingers,W,7,Davis Chung,1,0,1,0
+198551,201909,2020-02-26,Stingers,W,8,Corey Fung,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,9,Hugh Richards,1,0,1,0
+198551,201909,2020-02-26,Stingers,W,10,Drew Richards,0,2,2,0
+198551,201909,2020-02-26,Stingers,W,15,William Rees,2,0,2,0
+198551,201909,2020-02-26,Stingers,W,18,James Carberry,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,20,Michael Zathureczky,0,1,1,0
+198551,201909,2020-02-26,Stingers,W,40,Owen Earle,1,0,1,0
+198551,201909,2020-02-26,Stingers,W,42,Nick Polito,0,2,2,0
+198551,201909,2020-02-26,Stingers,W,997,Default Penalties,0,0,0,0
+198551,201909,2020-02-26,Stingers,W,998,Default Goal,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,00,Peter Suchostawski,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,SUB 2,Peter LaFramboise,1,0,1,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,1,Chad Pettitt,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,3,Kyle Bowie,0,1,1,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,4,Jason Fisico,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,8,Corey Fung,1,0,1,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,9,Hugh Richards,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,20,Michael Zathureczky,0,0,0,2
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,30,Peter Hui,0,1,1,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,40,Owen Earle,1,0,1,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,42,Nick Polito,2,0,2,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,88,Lemann Fung,0,0,0,0
+198775,201909,2020-03-11,Star Cheks Oldtimers,W,997,Default Penalties,0,0,0,2

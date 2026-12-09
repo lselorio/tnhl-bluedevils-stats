@@ -1,0 +1,70 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionStatsGrid",
+  "params": {
+    "divinstanceID": 123,
+    "pageSize": 200
+  },
+  "count": 4,
+  "items": [
+    {
+      "id": 588,
+      "teamID": 0,
+      "position": 3,
+      "teamName": "Stingers",
+      "gamesPlayed": 13,
+      "wins": 5,
+      "losses": 5,
+      "ties": 3,
+      "goalsFor": 39,
+      "goalsAgainst": 36,
+      "points": 13,
+      "pim": 58,
+      "diff": 3
+    },
+    {
+      "id": 584,
+      "teamID": 0,
+      "position": 4,
+      "teamName": "Sitting Pucks",
+      "gamesPlayed": 13,
+      "wins": 3,
+      "losses": 8,
+      "ties": 2,
+      "goalsFor": 22,
+      "goalsAgainst": 47,
+      "points": 8,
+      "pim": 26,
+      "diff": -25
+    },
+    {
+      "id": 568,
+      "teamID": 0,
+      "position": 1,
+      "teamName": "True North Stars",
+      "gamesPlayed": 13,
+      "wins": 8,
+      "losses": 2,
+      "ties": 3,
+      "goalsFor": 45,
+      "goalsAgainst": 17,
+      "points": 19,
+      "pim": 48,
+      "diff": 28
+    },
+    {
+      "id": 477,
+      "teamID": 0,
+      "position": 2,
+      "teamName": "Blue Devils",
+      "gamesPlayed": 13,
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "goalsFor": 57,
+      "goalsAgainst": 48,
+      "points": 14,
+      "pim": 28,
+      "diff": 9
+    }
+  ]
+}

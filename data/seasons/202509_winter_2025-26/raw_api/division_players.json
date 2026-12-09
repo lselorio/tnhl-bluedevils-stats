@@ -1,0 +1,262 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPlayerStatsGrid",
+  "params": {
+    "divinstanceID": 165,
+    "pageSize": 200,
+    "sortNames": [
+      "points",
+      "pim",
+      "goals",
+      "assists"
+    ],
+    "sortDirections": [
+      "desc",
+      "asc",
+      "desc",
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 64827,
+      "number": "30",
+      "name": "Brett Meiners",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 23,
+      "goals": 45,
+      "assists": 19,
+      "points": 64,
+      "pim": 2
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 21,
+      "goals": 15,
+      "assists": 13,
+      "points": 28,
+      "pim": 6
+    },
+    {
+      "id": 64477,
+      "number": "10",
+      "name": "Chris Spearen",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 16,
+      "goals": 16,
+      "assists": 9,
+      "points": 25,
+      "pim": 0
+    },
+    {
+      "id": 61848,
+      "number": "86",
+      "name": "Wayne Andrejek",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 15,
+      "goals": 14,
+      "assists": 9,
+      "points": 23,
+      "pim": 4
+    },
+    {
+      "id": 63993,
+      "number": "4",
+      "name": "Jake Payne",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 24,
+      "goals": 9,
+      "assists": 13,
+      "points": 22,
+      "pim": 0
+    },
+    {
+      "id": 62260,
+      "number": "81",
+      "name": "Arian Hunt ",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 22,
+      "goals": 8,
+      "assists": 14,
+      "points": 22,
+      "pim": 0
+    },
+    {
+      "id": 61620,
+      "number": "16",
+      "name": "Jenna Toguri",
+      "divteamID": 853,
+      "team": "True North Stars",
+      "gamesPlayed": 21,
+      "goals": 7,
+      "assists": 15,
+      "points": 22,
+      "pim": 8
+    },
+    {
+      "id": 61977,
+      "number": "13",
+      "name": "Colby Ford",
+      "divteamID": 680,
+      "team": "Red Wings",
+      "gamesPlayed": 22,
+      "goals": 15,
+      "assists": 6,
+      "points": 21,
+      "pim": 4
+    },
+    {
+      "id": 61013,
+      "number": "12",
+      "name": "Neil Arora",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 24,
+      "goals": 5,
+      "assists": 16,
+      "points": 21,
+      "pim": 12
+    },
+    {
+      "id": 61680,
+      "number": "28",
+      "name": "Dana Feltmate",
+      "divteamID": 853,
+      "team": "True North Stars",
+      "gamesPlayed": 23,
+      "goals": 14,
+      "assists": 4,
+      "points": 18,
+      "pim": 2
+    },
+    {
+      "id": 64905,
+      "number": "23",
+      "name": "Anish Arora",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 23,
+      "goals": 10,
+      "assists": 8,
+      "points": 18,
+      "pim": 2
+    },
+    {
+      "id": 61520,
+      "number": "15",
+      "name": "William Rees",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 17,
+      "goals": 4,
+      "assists": 14,
+      "points": 18,
+      "pim": 4
+    },
+    {
+      "id": 63451,
+      "number": "22",
+      "name": "Paul  Oliveira",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 24,
+      "goals": 6,
+      "assists": 11,
+      "points": 17,
+      "pim": 0
+    },
+    {
+      "id": 64397,
+      "number": "10",
+      "name": "Vince Calvaruso",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 24,
+      "goals": 8,
+      "assists": 9,
+      "points": 17,
+      "pim": 2
+    },
+    {
+      "id": 65578,
+      "number": "17",
+      "name": "Mike Fiorentino",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 19,
+      "goals": 9,
+      "assists": 7,
+      "points": 16,
+      "pim": 0
+    },
+    {
+      "id": 62283,
+      "number": "4",
+      "name": "Josh Grant",
+      "divteamID": 913,
+      "team": "Unhandled Exceptions",
+      "gamesPlayed": 23,
+      "goals": 7,
+      "assists": 8,
+      "points": 15,
+      "pim": 4
+    },
+    {
+      "id": 59877,
+      "number": "00",
+      "name": "Peter Suchostawski",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 24,
+      "goals": 0,
+      "assists": 14,
+      "points": 14,
+      "pim": 0
+    },
+    {
+      "id": 66990,
+      "number": "22",
+      "name": "Anit Arora",
+      "divteamID": 913,
+      "team": "Unhandled Exceptions",
+      "gamesPlayed": 21,
+      "goals": 9,
+      "assists": 5,
+      "points": 14,
+      "pim": 2
+    },
+    {
+      "id": 62049,
+      "number": "21",
+      "name": "Steven Medeiros ",
+      "divteamID": 913,
+      "team": "Unhandled Exceptions",
+      "gamesPlayed": 21,
+      "goals": 9,
+      "assists": 5,
+      "points": 14,
+      "pim": 8
+    },
+    {
+      "id": 69114,
+      "number": "9",
+      "name": "Matt Wilkie",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 13,
+      "goals": 7,
+      "assists": 6,
+      "points": 13,
+      "pim": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202305,round_robin,Group A Round Robin,1A,Aug 09 08:15,Red Rink,22090,BlockBusters,1,22087,Trailer Park Rangers,3,False,(3rd Place - 5th Place),False,
+202305,round_robin,Group A Round Robin,1B,Aug 16 07:00,Tire World - Gold,22030,Minotaurs,4,22087,Trailer Park Rangers,1,False,(1st Place - 5th Place),False,
+202305,round_robin,Group A Round Robin,1C,Aug 23 09:00,Tire World - Gold,22030,Minotaurs,2,22090,BlockBusters,1,True,(1st Place - 3rd Place),False,
+202305,round_robin,Semi-Final,Semi 1,Aug 30 07:00,Tire World - Gold,22030,Minotaurs,1,22028,CCHC,2,False,(1st Group A - 2nd Group B),False,
+202305,round_robin,Final,Final,Sep 06 08:30,Spectator,22028,CCHC,3,22087,Trailer Park Rangers,0,False,,False,
+202305,round_robin,Group B Round Robin,2A,Aug 09 09:15,Red Rink,22042,Blue Devils,4,22140,Unhandled Exceptions,6,False,(4th Place - 6th Place),True,L
+202305,round_robin,Group B Round Robin,2B,Aug 16 07:15,Red Rink,22028,CCHC,0,22140,Unhandled Exceptions,1,False,(2nd Place - 6th Place),False,
+202305,round_robin,Group B Round Robin,2C,Aug 23 09:15,Red Rink,22028,CCHC,5,22042,Blue Devils,0,False,(2nd Place - 4th Place),True,L
+202305,round_robin,Semi-Final,Semi 2,Aug 30 07:15,Red Rink,22140,Unhandled Exceptions,0,22087,Trailer Park Rangers,5,False,(1st Group B - 2nd Group A),False,

@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201109,1,14847,Sex Panthers,False,22,14,3,5,92,51,33,72,41
+201109,2,14815,Red Wings,False,22,13,6,3,68,47,29,84,21
+201109,3,15041,Sitting Pucks,False,22,13,6,3,84,58,29,104,26
+201109,4,14829,Masked Minions,False,22,11,10,1,67,57,23,58,10
+201109,5,14853,Colts,False,22,9,12,1,56,69,19,94,-13
+201109,6,14801,Blue Devils,True,22,4,15,3,63,112,11,114,-49

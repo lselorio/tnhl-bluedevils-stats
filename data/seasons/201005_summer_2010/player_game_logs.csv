@@ -1,0 +1,195 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+137599,201005,2010-05-19,Colts,L,G,Chad Pettitt,0,0,0,0
+137599,201005,2010-05-19,Colts,L,3,Ryan Maciel,0,0,0,0
+137599,201005,2010-05-19,Colts,L,4,Craig Rhodes,0,0,0,2
+137599,201005,2010-05-19,Colts,L,5,Aleks Uzelac,0,0,0,0
+137599,201005,2010-05-19,Colts,L,6,Terry Anstey,0,0,0,0
+137599,201005,2010-05-19,Colts,L,7,Charles Edwards,0,0,0,2
+137599,201005,2010-05-19,Colts,L,8,Mike Terlecky,0,0,0,0
+137599,201005,2010-05-19,Colts,L,9,Lowell Selorio,0,0,0,0
+137599,201005,2010-05-19,Colts,L,10,Sukhi Khaira,0,0,0,0
+137599,201005,2010-05-19,Colts,L,11,Anthony DiBattista,0,0,0,0
+137599,201005,2010-05-19,Colts,L,12,Andrew Chung,0,0,0,0
+137599,201005,2010-05-19,Colts,L,13,John Costa,0,0,0,0
+137599,201005,2010-05-19,Colts,L,14,Soto Tsomokos,0,0,0,0
+137599,201005,2010-05-19,Colts,L,15,David Stewart,0,0,0,0
+137599,201005,2010-05-19,Colts,L,16,Trevor Thatcher,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,G,Chad Pettitt,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,2,Mike Rego,1,0,1,0
+137676,201005,2010-05-26,Playaz,L,3,Ryan Maciel,1,0,1,0
+137676,201005,2010-05-26,Playaz,L,4,Craig Rhodes,0,1,1,0
+137676,201005,2010-05-26,Playaz,L,5,Aleks Uzelac,0,1,1,0
+137676,201005,2010-05-26,Playaz,L,6,Terry Anstey,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,9,Lowell Selorio,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,10,Sukhi Khaira,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,11,Anthony DiBattista,0,1,1,0
+137676,201005,2010-05-26,Playaz,L,12,Andrew Chung,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,13,John Costa,0,0,0,0
+137676,201005,2010-05-26,Playaz,L,14,Soto Tsomokos,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,G,Chad Pettitt,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,2,Mike Rego,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,3,Ryan Maciel,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,4,Craig Rhodes,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,5,Aleks Uzelac,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,6,Terry Anstey,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,7,Charles Edwards,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,8,Mike Terlecky,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,9,Lowell Selorio,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,10,Sukhi Khaira,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,11,Anthony DiBattista,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,12,Andrew Chung,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,13,John Costa,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,14,Soto Tsomokos,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,15,David Stewart,0,0,0,0
+137793,201005,2010-06-02,Your Mom Says Hi,L,16,Trevor Thatcher,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,G,Chad Pettitt,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,2,Mike Rego,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,3,Ryan Maciel,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,4,Craig Rhodes,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,5,Aleks Uzelac,0,0,0,2
+137915,201005,2010-06-09,Sitting Pucks,L,6,Terry Anstey,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,7,Charles Edwards,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,8,Mike Terlecky,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,10,Sukhi Khaira,0,0,0,2
+137915,201005,2010-06-09,Sitting Pucks,L,11,Anthony DiBattista,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,12,Andrew Chung,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,13,John Costa,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,14,Soto Tsomokos,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,15,David Stewart,0,0,0,0
+137915,201005,2010-06-09,Sitting Pucks,L,16,Trevor Thatcher,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,G,Chad Pettitt,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,2,Mike Rego,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,3,Ryan Maciel,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,4,Craig Rhodes,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,5,Aleks Uzelac,1,0,1,0
+138050,201005,2010-06-16,TN Thundercats,L,6,Terry Anstey,0,1,1,0
+138050,201005,2010-06-16,TN Thundercats,L,7,Charles Edwards,0,1,1,0
+138050,201005,2010-06-16,TN Thundercats,L,8,Mike Terlecky,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,9,Lowell Selorio,0,1,1,0
+138050,201005,2010-06-16,TN Thundercats,L,10,Sukhi Khaira,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,11,Anthony DiBattista,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,12,Andrew Chung,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,13,John Costa,1,0,1,0
+138050,201005,2010-06-16,TN Thundercats,L,14,Soto Tsomokos,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,15,David Stewart,0,0,0,0
+138050,201005,2010-06-16,TN Thundercats,L,16,Trevor Thatcher,0,1,1,0
+138166,201005,2010-06-23,Angry Pirates,L,G,Chad Pettitt,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,3,Ryan Maciel,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,4,Craig Rhodes,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,5,Aleks Uzelac,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,6,Terry Anstey,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,7,Charles Edwards,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,8,Mike Terlecky,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,9,Lowell Selorio,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,10,Sukhi Khaira,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,12,Andrew Chung,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,13,John Costa,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,14,Soto Tsomokos,0,0,0,0
+138166,201005,2010-06-23,Angry Pirates,L,15,David Stewart,0,0,0,2
+138166,201005,2010-06-23,Angry Pirates,L,16,Trevor Thatcher,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,G,Chad Pettitt,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,2,Mike Rego,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,4,Craig Rhodes,0,1,1,0
+138311,201005,2010-06-30,Short Circuits,L,5,Aleks Uzelac,1,0,1,0
+138311,201005,2010-06-30,Short Circuits,L,6,Terry Anstey,0,1,1,0
+138311,201005,2010-06-30,Short Circuits,L,7,Charles Edwards,1,1,2,0
+138311,201005,2010-06-30,Short Circuits,L,8,Mike Terlecky,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,9,Lowell Selorio,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,10,Sukhi Khaira,2,0,2,0
+138311,201005,2010-06-30,Short Circuits,L,11,Anthony DiBattista,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,12,Andrew Chung,0,1,1,0
+138311,201005,2010-06-30,Short Circuits,L,13,John Costa,0,0,0,0
+138311,201005,2010-06-30,Short Circuits,L,14,Soto Tsomokos,1,0,1,0
+138311,201005,2010-06-30,Short Circuits,L,15,David Stewart,0,0,0,2
+138311,201005,2010-06-30,Short Circuits,L,16,Trevor Thatcher,0,0,0,0
+138365,201005,2010-07-07,Colts,L,G,Chad Pettitt,0,0,0,0
+138365,201005,2010-07-07,Colts,L,2,Mike Rego,0,0,0,0
+138365,201005,2010-07-07,Colts,L,3,Ryan Maciel,0,0,0,0
+138365,201005,2010-07-07,Colts,L,4,Craig Rhodes,0,1,1,0
+138365,201005,2010-07-07,Colts,L,5,Aleks Uzelac,4,0,4,0
+138365,201005,2010-07-07,Colts,L,6,Terry Anstey,0,0,0,0
+138365,201005,2010-07-07,Colts,L,7,Charles Edwards,0,0,0,0
+138365,201005,2010-07-07,Colts,L,8,Mike Terlecky,0,0,0,0
+138365,201005,2010-07-07,Colts,L,9,Lowell Selorio,0,0,0,0
+138365,201005,2010-07-07,Colts,L,10,Sukhi Khaira,0,0,0,0
+138365,201005,2010-07-07,Colts,L,11,Anthony DiBattista,0,0,0,2
+138365,201005,2010-07-07,Colts,L,12,Andrew Chung,0,1,1,0
+138365,201005,2010-07-07,Colts,L,13,John Costa,0,0,0,0
+138365,201005,2010-07-07,Colts,L,14,Soto Tsomokos,0,0,0,0
+138365,201005,2010-07-07,Colts,L,15,David Stewart,0,1,1,0
+138365,201005,2010-07-07,Colts,L,16,Trevor Thatcher,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,G,Chad Pettitt,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,2,Mike Rego,0,1,1,0
+138489,201005,2010-07-14,Playaz,L,3,Ryan Maciel,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,4,Craig Rhodes,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,5,Aleks Uzelac,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,6,Terry Anstey,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,7,Charles Edwards,1,2,3,0
+138489,201005,2010-07-14,Playaz,L,8,Mike Terlecky,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,9,Lowell Selorio,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,10,Sukhi Khaira,1,1,2,0
+138489,201005,2010-07-14,Playaz,L,11,Anthony DiBattista,0,1,1,0
+138489,201005,2010-07-14,Playaz,L,12,Andrew Chung,0,1,1,2
+138489,201005,2010-07-14,Playaz,L,13,John Costa,0,0,0,0
+138489,201005,2010-07-14,Playaz,L,14,Soto Tsomokos,2,1,3,0
+138489,201005,2010-07-14,Playaz,L,15,David Stewart,0,1,1,0
+138489,201005,2010-07-14,Playaz,L,16,Trevor Thatcher,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,G,Chad Pettitt,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,2,Mike Rego,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,3,Ryan Maciel,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,4,Craig Rhodes,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,5,Aleks Uzelac,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,6,Terry Anstey,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,7,Charles Edwards,1,0,1,0
+138635,201005,2010-07-21,Red Wings,L,9,Lowell Selorio,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,10,Sukhi Khaira,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,11,Anthony DiBattista,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,12,Andrew Chung,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,13,John Costa,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,14,Soto Tsomokos,0,1,1,0
+138635,201005,2010-07-21,Red Wings,L,15,David Stewart,0,0,0,0
+138635,201005,2010-07-21,Red Wings,L,16,Trevor Thatcher,0,0,0,0
+138746,201005,2010-07-28,Colts,L,G,Chad Pettitt,0,0,0,0
+138746,201005,2010-07-28,Colts,L,3,Ryan Maciel,1,0,1,0
+138746,201005,2010-07-28,Colts,L,4,Craig Rhodes,0,0,0,0
+138746,201005,2010-07-28,Colts,L,5,Aleks Uzelac,1,0,1,0
+138746,201005,2010-07-28,Colts,L,6,Terry Anstey,0,0,0,0
+138746,201005,2010-07-28,Colts,L,7,Charles Edwards,0,0,0,0
+138746,201005,2010-07-28,Colts,L,8,Mike Terlecky,0,0,0,0
+138746,201005,2010-07-28,Colts,L,9,Lowell Selorio,0,1,1,0
+138746,201005,2010-07-28,Colts,L,10,Sukhi Khaira,0,1,1,0
+138746,201005,2010-07-28,Colts,L,12,Andrew Chung,0,0,0,2
+138746,201005,2010-07-28,Colts,L,13,John Costa,0,0,0,0
+138746,201005,2010-07-28,Colts,L,14,Soto Tsomokos,0,1,1,0
+138746,201005,2010-07-28,Colts,L,15,David Stewart,1,0,1,0
+138746,201005,2010-07-28,Colts,L,16,Trevor Thatcher,0,1,1,0
+138861,201005,2010-08-04,Playaz,W,G,Chad Pettitt,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,2,Mike Rego,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,3,Ryan Maciel,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,4,Craig Rhodes,1,1,2,0
+138861,201005,2010-08-04,Playaz,W,5,Aleks Uzelac,2,1,3,2
+138861,201005,2010-08-04,Playaz,W,6,Terry Anstey,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,7,Charles Edwards,0,2,2,0
+138861,201005,2010-08-04,Playaz,W,8,Mike Terlecky,1,4,5,0
+138861,201005,2010-08-04,Playaz,W,9,Lowell Selorio,1,1,2,0
+138861,201005,2010-08-04,Playaz,W,10,Sukhi Khaira,1,2,3,0
+138861,201005,2010-08-04,Playaz,W,11,Anthony DiBattista,1,0,1,2
+138861,201005,2010-08-04,Playaz,W,13,John Costa,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,14,Soto Tsomokos,1,0,1,2
+138861,201005,2010-08-04,Playaz,W,15,David Stewart,0,0,0,0
+138861,201005,2010-08-04,Playaz,W,16,Trevor Thatcher,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,G,Chad Pettitt,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,3,Ryan Maciel,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,4,Craig Rhodes,0,1,1,0
+138924,201005,2010-08-11,Angry Pirates,L,5,Aleks Uzelac,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,6,Terry Anstey,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,8,Mike Terlecky,1,0,1,0
+138924,201005,2010-08-11,Angry Pirates,L,9,Lowell Selorio,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,10,Sukhi Khaira,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,11,Anthony DiBattista,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,12,Andrew Chung,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,13,John Costa,0,0,0,0
+138924,201005,2010-08-11,Angry Pirates,L,14,Soto Tsomokos,1,1,2,4
+138924,201005,2010-08-11,Angry Pirates,L,15,David Stewart,0,0,0,4
+138924,201005,2010-08-11,Angry Pirates,L,16,Trevor Thatcher,0,0,0,0

@@ -1,0 +1,100 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionStatsGrid",
+  "params": {
+    "divinstanceID": 76,
+    "pageSize": 200
+  },
+  "count": 6,
+  "items": [
+    {
+      "id": 466,
+      "teamID": 0,
+      "position": 6,
+      "teamName": "Unhandled Exceptions",
+      "gamesPlayed": 22,
+      "wins": 5,
+      "losses": 16,
+      "ties": 1,
+      "goalsFor": 42,
+      "goalsAgainst": 82,
+      "points": 11,
+      "pim": 62,
+      "diff": -40
+    },
+    {
+      "id": 428,
+      "teamID": 0,
+      "position": 1,
+      "teamName": "True North Stars",
+      "gamesPlayed": 22,
+      "wins": 13,
+      "losses": 6,
+      "ties": 3,
+      "goalsFor": 60,
+      "goalsAgainst": 44,
+      "points": 29,
+      "pim": 79,
+      "diff": 16
+    },
+    {
+      "id": 396,
+      "teamID": 0,
+      "position": 4,
+      "teamName": "Red Wings",
+      "gamesPlayed": 22,
+      "wins": 4,
+      "losses": 13,
+      "ties": 5,
+      "goalsFor": 32,
+      "goalsAgainst": 59,
+      "points": 13,
+      "pim": 69,
+      "diff": -27
+    },
+    {
+      "id": 330,
+      "teamID": 0,
+      "position": 3,
+      "teamName": "BlockBusters",
+      "gamesPlayed": 22,
+      "wins": 7,
+      "losses": 11,
+      "ties": 4,
+      "goalsFor": 39,
+      "goalsAgainst": 57,
+      "points": 18,
+      "pim": 72,
+      "diff": -18
+    },
+    {
+      "id": 300,
+      "teamID": 0,
+      "position": 5,
+      "teamName": "Slippery Pucks",
+      "gamesPlayed": 22,
+      "wins": 5,
+      "losses": 15,
+      "ties": 2,
+      "goalsFor": 59,
+      "goalsAgainst": 78,
+      "points": 12,
+      "pim": 40,
+      "diff": -19
+    },
+    {
+      "id": 220,
+      "teamID": 0,
+      "position": 2,
+      "teamName": "Blue Devils",
+      "gamesPlayed": 22,
+      "wins": 8,
+      "losses": 11,
+      "ties": 3,
+      "goalsFor": 83,
+      "goalsAgainst": 85,
+      "points": 19,
+      "pim": 58,
+      "diff": -2
+    }
+  ]
+}

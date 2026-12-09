@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201309,1,16223,Colts,False,22,19,0,3,87,43,41,50,44
+201309,2,16346,Raiders,False,22,9,12,1,69,69,19,62,0
+201309,3,16313,Star Cheks Oldtimers,False,22,8,11,3,60,61,19,74,-1
+201309,4,16198,Patriots,False,22,7,12,3,52,78,17,60,-26
+201309,5,16161,Blue Devils,True,22,6,12,4,64,95,16,68,-31
+201309,6,16455,Barstars,False,22,7,13,2,62,71,16,112,-9

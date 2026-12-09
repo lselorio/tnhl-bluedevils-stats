@@ -1,0 +1,42 @@
+game_id,season_id,bracket_or_stage,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,00,Peter Suchostawski,0,1,1,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,1,Chad Pettitt,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,3,Aleks Uzelac,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,8,Corey Fung,0,1,1,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,14,Chris Krolick,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,15,William Rees,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,18,Simon Yang,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,20,Michael Zathureczky,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,24,Lowell Selorio,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,29,Matthew Holton,0,0,0,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,30,Brett Meiners,4,0,4,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,39,Kyle Bowie,0,1,1,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,42,Nick Polito,0,1,1,0
+6647,202409,Group B Round Robin,2025-03-19,Unhandled Exceptions,W,88,Lemann Fung,0,0,0,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,00,Peter Suchostawski,0,1,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,1,Chad Pettitt,0,0,0,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,3,Aleks Uzelac,1,2,3,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,4,Scott Misirlis,0,0,0,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,8,Corey Fung,2,1,3,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,10,Jason Fisico,0,1,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,14,Chris Krolick,1,1,2,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,15,William Rees,0,0,0,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,18,Simon Yang,0,1,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,20,Michael Zathureczky,0,0,0,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,24,Lowell Selorio,1,0,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,30,Brett Meiners,2,1,3,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,39,Kyle Bowie,0,1,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,42,Nick Polito,1,0,1,0
+6651,202409,Group B Round Robin,2025-03-26,Red Wings,W,88,Lemann Fung,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,00,Peter Suchostawski,1,0,1,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,1,Chad Pettitt,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,3,Aleks Uzelac,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,4,Scott Misirlis,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,8,Corey Fung,0,1,1,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,14,Chris Krolick,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,15,William Rees,1,0,1,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,18,Simon Yang,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,20,Michael Zathureczky,1,0,1,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,30,Brett Meiners,0,3,3,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,39,Kyle Bowie,0,0,0,0
+6655,202409,Semi-Final,2025-04-02,BlockBusters,L,88,Lemann Fung,0,0,0,0

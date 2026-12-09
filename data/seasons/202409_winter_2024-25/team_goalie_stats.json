@@ -1,0 +1,22 @@
+[
+  {
+    "season_id": "202409",
+    "team_id": 220,
+    "jersey": "G",
+    "player_name": "Peter Suchostawski",
+    "gp": 1,
+    "ga": 0,
+    "gaa": 0.0,
+    "sho": 1
+  },
+  {
+    "season_id": "202409",
+    "team_id": 220,
+    "jersey": "G",
+    "player_name": "Chad Pettitt",
+    "gp": 21,
+    "ga": 85,
+    "gaa": 4.05,
+    "sho": 0
+  }
+]

@@ -1,0 +1,305 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+157198,201309,2013-09-18,Blue Shirts,L,00,Alex Paquette,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,1,Chad Pettitt,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,2,Thomas Anczurowski,1,0,1,0
+157198,201309,2013-09-18,Blue Shirts,L,3,Matthew Thompson,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,4,Jason Fisico,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,7,anthony persaud,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,9,Lowell Selorio,0,1,1,0
+157198,201309,2013-09-18,Blue Shirts,L,18,William Rees,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,20,Serge Roy,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,30,Ryan Homem,0,1,1,0
+157198,201309,2013-09-18,Blue Shirts,L,39,Allan MacDonald,0,0,0,2
+157198,201309,2013-09-18,Blue Shirts,L,42,Matthew Holton,1,0,1,0
+157198,201309,2013-09-18,Blue Shirts,L,81,Michael Cignelli,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,88b,Corey Fung,0,0,0,0
+157198,201309,2013-09-18,Blue Shirts,L,88,Lemann Fung,0,0,0,0
+157405,201309,2013-09-25,Patriots,W,1,Chad Pettitt,0,0,0,0
+157405,201309,2013-09-25,Patriots,W,2,Thomas Anczurowski,1,3,4,0
+157405,201309,2013-09-25,Patriots,W,3,Matthew Thompson,0,1,1,0
+157405,201309,2013-09-25,Patriots,W,4,Jason Fisico,0,0,0,0
+157405,201309,2013-09-25,Patriots,W,9,Lowell Selorio,0,1,1,0
+157405,201309,2013-09-25,Patriots,W,10,Simon Yang,1,0,1,4
+157405,201309,2013-09-25,Patriots,W,18,William Rees,2,1,3,0
+157405,201309,2013-09-25,Patriots,W,30,Ryan Homem,0,2,2,0
+157405,201309,2013-09-25,Patriots,W,39,Allan MacDonald,0,0,0,2
+157405,201309,2013-09-25,Patriots,W,42,Matthew Holton,1,0,1,0
+157405,201309,2013-09-25,Patriots,W,81,Michael Cignelli,1,2,3,0
+157405,201309,2013-09-25,Patriots,W,88,Lemann Fung,0,1,1,0
+157595,201309,2013-10-02,Raiders,W,1,Chad Pettitt,0,0,0,0
+157595,201309,2013-10-02,Raiders,W,3,Matthew Thompson,0,1,1,0
+157595,201309,2013-10-02,Raiders,W,4,Jason Fisico,0,0,0,0
+157595,201309,2013-10-02,Raiders,W,7,anthony persaud,0,0,0,0
+157595,201309,2013-10-02,Raiders,W,9,Lowell Selorio,0,1,1,0
+157595,201309,2013-10-02,Raiders,W,10,Simon Yang,1,0,1,0
+157595,201309,2013-10-02,Raiders,W,18,William Rees,0,0,0,0
+157595,201309,2013-10-02,Raiders,W,20,Serge Roy,0,2,2,0
+157595,201309,2013-10-02,Raiders,W,30,Ryan Homem,2,1,3,0
+157595,201309,2013-10-02,Raiders,W,39,Allan MacDonald,0,1,1,0
+157595,201309,2013-10-02,Raiders,W,42,Matthew Holton,1,2,3,0
+157595,201309,2013-10-02,Raiders,W,81,Michael Cignelli,1,0,1,0
+157595,201309,2013-10-02,Raiders,W,88b,Corey Fung,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,00,Alex Paquette,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,1,Chad Pettitt,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,4,Jason Fisico,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,7,anthony persaud,1,0,1,0
+157796,201309,2013-10-09,Barstars,L,9,Lowell Selorio,0,1,1,0
+157796,201309,2013-10-09,Barstars,L,10,Simon Yang,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,18,William Rees,1,0,1,0
+157796,201309,2013-10-09,Barstars,L,20,Serge Roy,0,1,1,0
+157796,201309,2013-10-09,Barstars,L,30,Ryan Homem,0,1,1,0
+157796,201309,2013-10-09,Barstars,L,39,Allan MacDonald,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,40,ian cochrane,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,42,Matthew Holton,1,0,1,0
+157796,201309,2013-10-09,Barstars,L,81,Michael Cignelli,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,88b,Corey Fung,0,0,0,0
+157796,201309,2013-10-09,Barstars,L,997,Default Penalties,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,00,Alex Paquette,0,0,0,2
+157886,201309,2013-10-16,Goon Squad,T,1,Chad Pettitt,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,2,Thomas Anczurowski,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,3,Matthew Thompson,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,4,Jason Fisico,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,7,anthony persaud,0,0,0,2
+157886,201309,2013-10-16,Goon Squad,T,9,Lowell Selorio,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,10,Simon Yang,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,18,William Rees,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,20,Serge Roy,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,30,Ryan Homem,0,1,1,0
+157886,201309,2013-10-16,Goon Squad,T,39,Allan MacDonald,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,40,ian cochrane,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,42,Matthew Holton,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,81,Michael Cignelli,1,0,1,0
+157886,201309,2013-10-16,Goon Squad,T,88,Lemann Fung,0,0,0,0
+157886,201309,2013-10-16,Goon Squad,T,997,Default Penalties,0,0,0,10
+158094,201309,2013-10-23,Masked Minions,T,00,Alex Paquette,1,0,1,0
+158094,201309,2013-10-23,Masked Minions,T,1,Chad Pettitt,0,1,1,0
+158094,201309,2013-10-23,Masked Minions,T,2,Thomas Anczurowski,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,3,Matthew Thompson,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,4,Jason Fisico,0,1,1,0
+158094,201309,2013-10-23,Masked Minions,T,7,anthony persaud,1,0,1,0
+158094,201309,2013-10-23,Masked Minions,T,9,Lowell Selorio,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,10,Simon Yang,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,20,Serge Roy,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,24,Kyle Bowie,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,30,Ryan Homem,0,1,1,0
+158094,201309,2013-10-23,Masked Minions,T,39,Allan MacDonald,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,40,ian cochrane,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,42,Matthew Holton,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,81,Michael Cignelli,0,0,0,0
+158094,201309,2013-10-23,Masked Minions,T,88,Lemann Fung,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,00,Alex Paquette,0,1,1,0
+158287,201309,2013-10-30,Patriots,W,1,Chad Pettitt,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,3,Matthew Thompson,0,1,1,0
+158287,201309,2013-10-30,Patriots,W,7,anthony persaud,1,1,2,0
+158287,201309,2013-10-30,Patriots,W,9,Lowell Selorio,1,0,1,0
+158287,201309,2013-10-30,Patriots,W,10,Simon Yang,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,20,Serge Roy,1,0,1,2
+158287,201309,2013-10-30,Patriots,W,24,Kyle Bowie,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,30,Ryan Homem,1,1,2,0
+158287,201309,2013-10-30,Patriots,W,39,Allan MacDonald,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,40,ian cochrane,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,42,Matthew Holton,0,1,1,0
+158287,201309,2013-10-30,Patriots,W,81,Michael Cignelli,0,0,0,0
+158287,201309,2013-10-30,Patriots,W,88b,Corey Fung,0,1,1,0
+158287,201309,2013-10-30,Patriots,W,997,Default Penalties,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,1,Chad Pettitt,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,2,Thomas Anczurowski,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,4,Jason Fisico,0,1,1,0
+158485,201309,2013-11-06,Raiders,W,7,anthony persaud,0,1,1,0
+158485,201309,2013-11-06,Raiders,W,9,Lowell Selorio,1,0,1,0
+158485,201309,2013-11-06,Raiders,W,10,Simon Yang,0,3,3,0
+158485,201309,2013-11-06,Raiders,W,18,William Rees,1,0,1,0
+158485,201309,2013-11-06,Raiders,W,20,Serge Roy,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,24,Kyle Bowie,1,0,1,0
+158485,201309,2013-11-06,Raiders,W,30,Ryan Homem,1,0,1,0
+158485,201309,2013-11-06,Raiders,W,39,Allan MacDonald,0,1,1,0
+158485,201309,2013-11-06,Raiders,W,40,ian cochrane,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,42,Matthew Holton,0,0,0,0
+158485,201309,2013-11-06,Raiders,W,81,Michael Cignelli,1,0,1,0
+158485,201309,2013-11-06,Raiders,W,88b,Corey Fung,1,0,1,0
+158678,201309,2013-11-13,Barstars,L,00,Alex Paquette,2,0,2,0
+158678,201309,2013-11-13,Barstars,L,1,Chad Pettitt,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,3,Matthew Thompson,0,1,1,2
+158678,201309,2013-11-13,Barstars,L,4,Jason Fisico,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,7,anthony persaud,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,9,Lowell Selorio,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,10,Simon Yang,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,18,William Rees,0,1,1,0
+158678,201309,2013-11-13,Barstars,L,20,Serge Roy,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,24,Kyle Bowie,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,30,Ryan Homem,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,39,Allan MacDonald,0,1,1,0
+158678,201309,2013-11-13,Barstars,L,42,Matthew Holton,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,81,Michael Cignelli,0,0,0,0
+158678,201309,2013-11-13,Barstars,L,88b,Corey Fung,0,1,1,0
+158852,201309,2013-11-20,Goon Squad,T,1,Chad Pettitt,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,2,Thomas Anczurowski,1,0,1,0
+158852,201309,2013-11-20,Goon Squad,T,3,Matthew Thompson,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,4,Jason Fisico,1,0,1,0
+158852,201309,2013-11-20,Goon Squad,T,9,Lowell Selorio,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,18,William Rees,1,0,1,0
+158852,201309,2013-11-20,Goon Squad,T,20,Serge Roy,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,24,Kyle Bowie,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,30,Ryan Homem,0,1,1,0
+158852,201309,2013-11-20,Goon Squad,T,39,Allan MacDonald,0,0,0,4
+158852,201309,2013-11-20,Goon Squad,T,42,Matthew Holton,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,81,Michael Cignelli,0,0,0,0
+158852,201309,2013-11-20,Goon Squad,T,88,Lemann Fung,0,1,1,2
+159050,201309,2013-11-27,Colts,L,00,Alex Paquette,0,0,0,0
+159050,201309,2013-11-27,Colts,L,1,Chad Pettitt,0,0,0,0
+159050,201309,2013-11-27,Colts,L,2,Thomas Anczurowski,0,0,0,0
+159050,201309,2013-11-27,Colts,L,3,Matthew Thompson,0,1,1,2
+159050,201309,2013-11-27,Colts,L,4,Jason Fisico,0,0,0,0
+159050,201309,2013-11-27,Colts,L,7,anthony persaud,0,0,0,0
+159050,201309,2013-11-27,Colts,L,9,Lowell Selorio,0,1,1,0
+159050,201309,2013-11-27,Colts,L,10,Simon Yang,1,0,1,0
+159050,201309,2013-11-27,Colts,L,18,William Rees,1,0,1,0
+159050,201309,2013-11-27,Colts,L,20,Serge Roy,0,0,0,0
+159050,201309,2013-11-27,Colts,L,24,Kyle Bowie,0,0,0,0
+159050,201309,2013-11-27,Colts,L,30,Ryan Homem,1,1,2,0
+159050,201309,2013-11-27,Colts,L,39,Allan MacDonald,0,0,0,0
+159050,201309,2013-11-27,Colts,L,42,Matthew Holton,0,1,1,0
+159050,201309,2013-11-27,Colts,L,81,Michael Cignelli,0,0,0,0
+159050,201309,2013-11-27,Colts,L,88,Lemann Fung,0,0,0,0
+159258,201309,2013-12-04,Patriots,L,1,Chad Pettitt,0,0,0,0
+159258,201309,2013-12-04,Patriots,L,2,Thomas Anczurowski,1,0,1,0
+159258,201309,2013-12-04,Patriots,L,4,Jason Fisico,0,0,0,0
+159258,201309,2013-12-04,Patriots,L,7,anthony persaud,0,0,0,2
+159258,201309,2013-12-04,Patriots,L,9,Lowell Selorio,0,0,0,0
+159258,201309,2013-12-04,Patriots,L,10,Simon Yang,0,2,2,0
+159258,201309,2013-12-04,Patriots,L,20,Serge Roy,1,0,1,0
+159258,201309,2013-12-04,Patriots,L,40,ian cochrane,0,0,0,2
+159258,201309,2013-12-04,Patriots,L,42,Matthew Holton,1,1,2,0
+159258,201309,2013-12-04,Patriots,L,88,Lemann Fung,0,1,1,2
+159458,201309,2013-12-11,Raiders,L,1,Chad Pettitt,0,0,0,0
+159458,201309,2013-12-11,Raiders,L,3,Matthew Thompson,0,1,1,0
+159458,201309,2013-12-11,Raiders,L,4,Jason Fisico,0,0,0,0
+159458,201309,2013-12-11,Raiders,L,7,anthony persaud,0,1,1,0
+159458,201309,2013-12-11,Raiders,L,9,Lowell Selorio,0,0,0,0
+159458,201309,2013-12-11,Raiders,L,10,Simon Yang,1,0,1,0
+159458,201309,2013-12-11,Raiders,L,18,William Rees,2,1,3,0
+159458,201309,2013-12-11,Raiders,L,20,Serge Roy,1,0,1,0
+159458,201309,2013-12-11,Raiders,L,24,Kyle Bowie,0,2,2,0
+159458,201309,2013-12-11,Raiders,L,39,Allan MacDonald,0,0,0,2
+159458,201309,2013-12-11,Raiders,L,42,Matthew Holton,0,1,1,2
+159458,201309,2013-12-11,Raiders,L,88b,Corey Fung,0,0,0,0
+159663,201309,2013-12-18,Barstars,W,00,Alex Paquette,0,0,0,0
+159663,201309,2013-12-18,Barstars,W,1,Chad Pettitt,0,0,0,0
+159663,201309,2013-12-18,Barstars,W,3,Matthew Thompson,1,0,1,0
+159663,201309,2013-12-18,Barstars,W,4,Jason Fisico,0,0,0,0
+159663,201309,2013-12-18,Barstars,W,9,Lowell Selorio,0,1,1,0
+159663,201309,2013-12-18,Barstars,W,10,Simon Yang,0,1,1,0
+159663,201309,2013-12-18,Barstars,W,18,William Rees,0,2,2,0
+159663,201309,2013-12-18,Barstars,W,40,ian cochrane,0,0,0,0
+159663,201309,2013-12-18,Barstars,W,42,Matthew Holton,0,1,1,0
+159663,201309,2013-12-18,Barstars,W,88b,Corey Fung,2,0,2,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,00,Alex Paquette,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,2,Thomas Anczurowski,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,4,Jason Fisico,0,1,1,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,7,anthony persaud,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,9,Lowell Selorio,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,10,Simon Yang,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,20,Serge Roy,1,0,1,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,24,Kyle Bowie,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,30,Ryan Homem,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,39,Allan MacDonald,0,0,0,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,40,ian cochrane,0,1,1,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,42,Matthew Holton,1,0,1,0
+159925,201309,2014-01-08,Star Cheks Oldtimers,L,88b,Corey Fung,0,0,0,0
+160122,201309,2014-01-15,Colts,L,00,Alex Paquette,0,0,0,0
+160122,201309,2014-01-15,Colts,L,1,Chad Pettitt,0,0,0,0
+160122,201309,2014-01-15,Colts,L,2,Thomas Anczurowski,1,0,1,0
+160122,201309,2014-01-15,Colts,L,3,Matthew Thompson,0,0,0,0
+160122,201309,2014-01-15,Colts,L,4,Jason Fisico,0,0,0,0
+160122,201309,2014-01-15,Colts,L,7,anthony persaud,0,0,0,0
+160122,201309,2014-01-15,Colts,L,9,Lowell Selorio,0,1,1,0
+160122,201309,2014-01-15,Colts,L,10,Simon Yang,0,0,0,0
+160122,201309,2014-01-15,Colts,L,18,William Rees,1,1,2,2
+160122,201309,2014-01-15,Colts,L,20,Serge Roy,0,0,0,0
+160122,201309,2014-01-15,Colts,L,30,Ryan Homem,0,0,0,0
+160122,201309,2014-01-15,Colts,L,39,Allan MacDonald,0,0,0,0
+160122,201309,2014-01-15,Colts,L,42,Matthew Holton,0,0,0,2
+160122,201309,2014-01-15,Colts,L,81,Michael Cignelli,0,0,0,0
+160122,201309,2014-01-15,Colts,L,88,Lemann Fung,0,0,0,0
+160122,201309,2014-01-15,Colts,L,997,Default Penalties,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,00,Alex Paquette,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,1,Chad Pettitt,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,2,Thomas Anczurowski,1,0,1,0
+160318,201309,2014-01-22,Patriots,T,3,Matthew Thompson,0,0,0,2
+160318,201309,2014-01-22,Patriots,T,4,Jason Fisico,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,7,anthony persaud,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,9,Lowell Selorio,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,10,Simon Yang,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,18,William Rees,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,20,Serge Roy,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,24,Kyle Bowie,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,39,Allan MacDonald,0,0,0,2
+160318,201309,2014-01-22,Patriots,T,42,Matthew Holton,0,0,0,0
+160318,201309,2014-01-22,Patriots,T,88,Lemann Fung,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,00,Alex Paquette,0,0,0,4
+160505,201309,2014-01-29,Raiders,L,1,Chad Pettitt,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,3,Matthew Thompson,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,4,Jason Fisico,1,0,1,0
+160505,201309,2014-01-29,Raiders,L,7,anthony persaud,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,9,Lowell Selorio,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,10,Simon Yang,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,18,William Rees,0,1,1,0
+160505,201309,2014-01-29,Raiders,L,20,Serge Roy,0,1,1,0
+160505,201309,2014-01-29,Raiders,L,24,Kyle Bowie,1,0,1,2
+160505,201309,2014-01-29,Raiders,L,30,Ryan Homem,0,1,1,0
+160505,201309,2014-01-29,Raiders,L,39,Allan MacDonald,0,0,0,0
+160505,201309,2014-01-29,Raiders,L,40,ian cochrane,0,1,1,2
+160505,201309,2014-01-29,Raiders,L,42,Matthew Holton,1,0,1,0
+160505,201309,2014-01-29,Raiders,L,88,Lemann Fung,0,1,1,0
+160717,201309,2014-02-05,Barstars,L,00,Alex Paquette,0,0,0,0
+160717,201309,2014-02-05,Barstars,L,1,Chad Pettitt,0,0,0,0
+160717,201309,2014-02-05,Barstars,L,9,Lowell Selorio,0,1,1,0
+160717,201309,2014-02-05,Barstars,L,10,Simon Yang,0,0,0,0
+160717,201309,2014-02-05,Barstars,L,18,William Rees,1,0,1,0
+160717,201309,2014-02-05,Barstars,L,20,Serge Roy,0,0,0,0
+160717,201309,2014-02-05,Barstars,L,39,Allan MacDonald,0,1,1,0
+160717,201309,2014-02-05,Barstars,L,40,ian cochrane,0,1,1,0
+160717,201309,2014-02-05,Barstars,L,42,Matthew Holton,1,0,1,0
+160717,201309,2014-02-05,Barstars,L,88b,Corey Fung,0,1,1,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,00,Alex Paquette,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,2,Thomas Anczurowski,0,0,0,2
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,3,Matthew Thompson,0,0,0,2
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,4,Jason Fisico,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,7,anthony persaud,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,9,Lowell Selorio,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,10,Simon Yang,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,18,William Rees,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,20,Serge Roy,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,24,Kyle Bowie,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,39,Allan MacDonald,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,42,Matthew Holton,0,0,0,0
+160885,201309,2014-02-12,Star Cheks Oldtimers,L,88b,Corey Fung,0,0,0,0
+161037,201309,2014-02-19,Colts,L,00,Alex Paquette,0,0,0,0
+161037,201309,2014-02-19,Colts,L,1,Chad Pettitt,0,0,0,0
+161037,201309,2014-02-19,Colts,L,4,Jason Fisico,0,0,0,0
+161037,201309,2014-02-19,Colts,L,7,anthony persaud,0,0,0,0
+161037,201309,2014-02-19,Colts,L,18,William Rees,0,0,0,0
+161037,201309,2014-02-19,Colts,L,20,Serge Roy,0,0,0,0
+161037,201309,2014-02-19,Colts,L,24,Kyle Bowie,0,0,0,0
+161037,201309,2014-02-19,Colts,L,30,Ryan Homem,1,0,1,0
+161037,201309,2014-02-19,Colts,L,39,Allan MacDonald,0,1,1,0
+161037,201309,2014-02-19,Colts,L,40,ian cochrane,0,0,0,0
+161037,201309,2014-02-19,Colts,L,42,Matthew Holton,0,1,1,0
+161037,201309,2014-02-19,Colts,L,88,Lemann Fung,0,0,0,0
+161238,201309,2014-02-26,Patriots,W,2,Thomas Anczurowski,0,1,1,0
+161238,201309,2014-02-26,Patriots,W,3,Matthew Thompson,0,0,0,0
+161238,201309,2014-02-26,Patriots,W,4,Jason Fisico,0,1,1,0
+161238,201309,2014-02-26,Patriots,W,9,Lowell Selorio,0,1,1,0
+161238,201309,2014-02-26,Patriots,W,10,Simon Yang,0,1,1,0
+161238,201309,2014-02-26,Patriots,W,18,William Rees,1,1,2,2
+161238,201309,2014-02-26,Patriots,W,20,Serge Roy,1,1,2,0
+161238,201309,2014-02-26,Patriots,W,24,Kyle Bowie,1,0,1,2
+161238,201309,2014-02-26,Patriots,W,30,Ryan Homem,1,1,2,0
+161238,201309,2014-02-26,Patriots,W,39,Allan MacDonald,0,1,1,0
+161238,201309,2014-02-26,Patriots,W,40,ian cochrane,1,0,1,0
+161238,201309,2014-02-26,Patriots,W,42,Matthew Holton,1,0,1,0
+161238,201309,2014-02-26,Patriots,W,81,Michael Cignelli,0,2,2,0
+161238,201309,2014-02-26,Patriots,W,88b,Corey Fung,0,0,0,0
+161238,201309,2014-02-26,Patriots,W,998,Default Goal,0,0,0,0

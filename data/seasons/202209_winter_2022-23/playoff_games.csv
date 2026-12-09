@@ -1,0 +1,13 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202209,lose2,A Division - Round 1,Game 1,Mar 15 09:30,Spectator,21773,Blue Devils,3,21761,Slippery Pucks,1,False,(1st Place ) vs (4th Place ),True,W
+202209,lose2,A Division - Round 1,Game 2,Mar 15 09:30,Blue Rink,21872,Patriots,3,21790,CCHC,4,False,(2nd Place ) vs (3rd Place ),False,
+202209,lose2,A Division - Round 2,Game 3,Mar 22 09:45,Tire World - Gold,21773,Blue Devils,3,21790,CCHC,2,False,(Winner 1) vs (Winner 2),True,W
+202209,lose2,A Division - Round 2,Game 4,Mar 22 10:45,Tire World - Gold,21761,Slippery Pucks,1,21872,Patriots,4,False,(Loser 1) vs (Loser 2),False,
+202209,lose2,A Division - Round 3,Game 5,Mar 29 07:45,Red Rink,21790,CCHC,1,21872,Patriots,3,False,(Loser 3) vs (Winner 4),False,
+202209,lose2,A Division - Round 4,Game 6,Apr 05 08:30,Ford PC 3,21773,Blue Devils,2,21872,Patriots,7,False,(Winner 3) vs (Winner 5),True,L
+202209,lose2,B Division - Round 1,Game 1,Mar 15 09:45,Tire World - Gold,21775,BlockBusters,5,21881,Trailer Park Rangers,0,False,(5th Place ) vs (8th Place ),False,
+202209,lose2,B Division - Round 1,Game 2,Mar 15 09:45,Red Rink,21929,Red Wings,1,22004,TN Ice Buckets,0,False,(6th Place ) vs (7th Place ),False,
+202209,lose2,B Division - Round 2,Game 3,Mar 22 07:30,Spectator,21775,BlockBusters,2,21929,Red Wings,1,False,(Winner 1) vs (Winner 2),False,
+202209,lose2,B Division - Round 2,Game 4,Mar 22 08:45,Red Rink,21881,Trailer Park Rangers,4,22004,TN Ice Buckets,3,False,(Loser 1) vs (Loser 2),False,
+202209,lose2,B Division - Round 3,Game 5,Mar 29 07:30,Spectator,21929,Red Wings,1,21881,Trailer Park Rangers,2,False,(Loser 3) vs (Winner 4),False,
+202209,lose2,B Division - Round 4,Game 6,Apr 05 09:30,Ford PC 3,21775,BlockBusters,1,21881,Trailer Park Rangers,0,False,(Winner 3) vs (Winner 5),False,

@@ -1,0 +1,10 @@
+season_id,game_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202409,6641,round_robin,Group A Round Robin,G1,Mar 12 09:30,Spectator,330,BlockBusters,3,300,Slippery Pucks,2,False,(3rd Place) vs (5th Place),False,
+202409,6643,round_robin,Group B Round Robin,G2,Mar 12 09:45,Red Rink,396,Red Wings,1,466,Unhandled Exceptions,0,False,(4th Place) vs (6th Place),False,
+202409,6645,round_robin,Group A Round Robin,G3,Mar 19 07:30,Spectator,428,True North Stars,4,300,Slippery Pucks,2,False,(1st Place) vs (5th Place),False,
+202409,6647,round_robin,Group B Round Robin,G4,Mar 19 07:45,Red Rink,220,Blue Devils,4,466,Unhandled Exceptions,1,False,(2nd Place) vs (6th Place),True,W
+202409,6649,round_robin,Group A Round Robin,G5,Mar 26 08:30,Spectator,428,True North Stars,3,330,BlockBusters,1,False,(1st Place) vs (3rd Place),False,
+202409,6651,round_robin,Group B Round Robin,G6,Mar 26 08:45,Red Rink,220,Blue Devils,8,396,Red Wings,3,False,(2nd Place) vs (4th Place),True,W
+202409,6653,round_robin,Semi-Final,G7,Apr 02 07:30,Spectator,428,True North Stars,0,396,Red Wings,3,False,(1st Pool A) vs (2nd Pool B),False,
+202409,6655,round_robin,Semi-Final,G8,Apr 02 08:30,Spectator,220,Blue Devils,3,330,BlockBusters,4,False,(1st Pool B) vs (2nd Pool A),True,L
+202409,6657,round_robin,Final,G9,Apr 09 07:30,Spectator,396,Red Wings,0,330,BlockBusters,3,False,(Winner 7) vs (Winner 8),False,

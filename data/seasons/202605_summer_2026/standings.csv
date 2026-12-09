@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202605,1,954,Patriots,False,12,6,4,2,56,52,14,18,4
+202605,2,994,Coopers Pub,False,12,6,5,1,28,23,13,50,5
+202605,3,949,CCHC,False,12,5,5,2,31,35,12,26,-4
+202605,4,971,Bardown,False,12,6,6,0,59,58,12,40,1
+202605,5,1104,Stingers,False,12,6,6,0,45,47,12,49,-2
+202605,6,1036,Minotaurs,False,12,4,6,2,42,42,10,32,0
+202605,7,988,Trailer Park Rangers,False,12,4,6,2,32,32,10,62,0
+202605,8,948,Blue Devils,True,12,3,9,0,54,69,6,28,-15

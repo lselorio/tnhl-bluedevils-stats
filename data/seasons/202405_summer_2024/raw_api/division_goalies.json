@@ -1,0 +1,96 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 31,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 8,
+  "items": [
+    {
+      "id": 62848,
+      "name": "Mac Machado",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 7,
+      "goalsAgainst": 15,
+      "gaa": 2.14,
+      "so": 1
+    },
+    {
+      "id": 62814,
+      "name": "Scott Wilson",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 1,
+      "goalsAgainst": 3,
+      "gaa": 3,
+      "so": 0
+    },
+    {
+      "id": 60062,
+      "name": "Walter Pecnik",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 8,
+      "goalsAgainst": 26,
+      "gaa": 3.25,
+      "so": 2
+    },
+    {
+      "id": 62627,
+      "name": "Elliot Pilkey Kenna",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 2,
+      "goalsAgainst": 7,
+      "gaa": 3.5,
+      "so": 0
+    },
+    {
+      "id": 62480,
+      "name": "Scott Duguay",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 2,
+      "goalsAgainst": 7,
+      "gaa": 3.5,
+      "so": 0
+    },
+    {
+      "id": 60523,
+      "name": "John Isted",
+      "divteamID": 111,
+      "team": "BlockBusters",
+      "gamesPlayed": 12,
+      "goalsAgainst": 46,
+      "gaa": 3.83,
+      "so": 1
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 12,
+      "goalsAgainst": 52,
+      "gaa": 4.33,
+      "so": 1
+    },
+    {
+      "id": 60037,
+      "name": "Matthew Chu",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 3,
+      "goalsAgainst": 19,
+      "gaa": 6.33,
+      "so": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+175955,201609,2016-09-21,"Wednesday Sep 21, 2016",10:45PM,Tire World - Gold,Final,18339,Colts,4,18362,Blue Devils,4,False,18339,Colts,4,4,T,Chad Pettitt,Italo Lombardi,Chad Pettitt,43,80,True
+176134,201609,2016-09-28,"Wednesday Sep 28, 2016",7:45PM,Red Rink,Final,18362,Blue Devils,4,18460,Barstars,5,True,18460,Barstars,4,5,L,Chad Pettitt,Chad Pettitt,Dan Won,32,,True
+176329,201609,2016-10-05,"Wednesday Oct 5, 2016",8:45PM,Tire World - Gold,Final,18362,Blue Devils,7,18476,Brampton X-Men,2,True,18476,Brampton X-Men,7,2,W,Chad Pettitt,Chad Pettitt,Jordan Mattie,32,,True
+176468,201609,2016-10-12,"Wednesday Oct 12, 2016",11:00PM,Blue Rink,Final,18589,Stingers,7,18362,Blue Devils,2,False,18589,Stingers,2,7,L,Chad Pettitt,Jerry Guidarelli,Chad Pettitt,32,,True
+176642,201609,2016-10-19,"Wednesday Oct 19, 2016",9:30PM,Spectator,Final,18363,Raiders,3,18362,Blue Devils,3,False,18363,Raiders,3,3,T,Chad Pettitt,Default Goal,Chad Pettitt,19,,True
+176837,201609,2016-10-26,"Wednesday Oct 26, 2016",10:45PM,Tire World - Gold,Final,18522,Star Cheks Oldtimers,2,18362,Blue Devils,3,False,18522,Star Cheks Oldtimers,3,2,W,Chad Pettitt,Brian McMartin,Chad Pettitt,,,True
+177005,201609,2016-11-02,"Wednesday Nov 2, 2016",6:45PM,Red Rink,Final,18362,Blue Devils,3,18460,Barstars,3,True,18460,Barstars,3,3,T,Chad Pettitt,Chad Pettitt,Default Goal,,,True
+177206,201609,2016-11-09,"Wednesday Nov 9, 2016",8:45PM,Tire World - Gold,Final,18362,Blue Devils,4,18476,Brampton X-Men,3,True,18476,Brampton X-Men,4,3,W,Chad Pettitt,Chad Pettitt,Jordan Mattie,,37,True
+177397,201609,2016-11-16,"Wednesday Nov 16, 2016",9:00PM,Blue Rink,Final,18589,Stingers,7,18362,Blue Devils,5,False,18589,Stingers,5,7,L,Chad Pettitt,Jerry Guidarelli,Chad Pettitt,,,True
+177593,201609,2016-11-23,"Wednesday Nov 23, 2016",9:30PM,Spectator,Final,18363,Raiders,4,18362,Blue Devils,5,False,18363,Raiders,5,4,W,Chad Pettitt,Randy Huynh,Chad Pettitt,37,82,True
+177798,201609,2016-11-30,"Wednesday Nov 30, 2016",10:45PM,Tire World - Gold,Final,18522,Star Cheks Oldtimers,5,18362,Blue Devils,0,False,18522,Star Cheks Oldtimers,0,5,L,Chad Pettitt,Brian McMartin,Chad Pettitt,83,,True
+177969,201609,2016-12-07,"Wednesday Dec 7, 2016",7:30PM,Spectator,Final,18362,Blue Devils,2,18460,Barstars,2,True,18460,Barstars,2,2,T,Chad Pettitt,Chad Pettitt,Dan Won,,82,True
+178169,201609,2016-12-14,"Wednesday Dec 14, 2016",8:45PM,Tire World - Gold,Final,18362,Blue Devils,3,18476,Brampton X-Men,2,True,18476,Brampton X-Men,3,2,W,Chad Pettitt,Chad Pettitt,Jordan Mattie,59,,True
+178372,201609,2016-12-21,"Wednesday Dec 21, 2016",10:00PM,Blue Rink,Final,18589,Stingers,6,18362,Blue Devils,2,False,18589,Stingers,2,6,L,Chad Pettitt,Jerry Guidarelli,Chad Pettitt,43,,True
+178550,201609,2017-01-04,"Wednesday Jan 4, 2017",9:30PM,Spectator,Final,18363,Raiders,5,18362,Blue Devils,3,False,18363,Raiders,3,5,L,Chad Pettitt,Randy Huynh,Chad Pettitt,37,43,True
+178747,201609,2017-01-11,"Wednesday Jan 11, 2017",10:45PM,Tire World - Gold,Final,18522,Star Cheks Oldtimers,5,18362,Blue Devils,2,False,18522,Star Cheks Oldtimers,2,5,L,Chad Pettitt,Brian McMartin,Chad Pettitt,24,81,True
+178917,201609,2017-01-18,"Wednesday Jan 18, 2017",7:30PM,Spectator,Final,18362,Blue Devils,2,18460,Barstars,6,True,18460,Barstars,2,6,L,Chad Pettitt,Chad Pettitt,Dan Won,97,,True
+179110,201609,2017-01-25,"Wednesday Jan 25, 2017",8:45PM,Tire World - Gold,Final,18362,Blue Devils,4,18476,Brampton X-Men,1,True,18476,Brampton X-Men,4,1,W,Chad Pettitt,Chad Pettitt,Jordan Mattie,,60,True
+179319,201609,2017-02-01,"Wednesday Feb 1, 2017",11:00PM,Blue Rink,Final,18589,Stingers,5,18362,Blue Devils,1,False,18589,Stingers,1,5,L,Chad Pettitt,Jerry Guidarelli,Chad Pettitt,,80,True
+179492,201609,2017-02-08,"Wednesday Feb 8, 2017",9:30PM,Spectator,Final,18363,Raiders,1,18362,Blue Devils,3,False,18363,Raiders,3,1,W,Chad Pettitt,Randy Huynh,Chad Pettitt,,80,True
+179691,201609,2017-02-15,"Wednesday Feb 15, 2017",10:45PM,Tire World - Gold,Final,18522,Star Cheks Oldtimers,3,18362,Blue Devils,4,False,18522,Star Cheks Oldtimers,4,3,W,Chad Pettitt,Brian McMartin,Chad Pettitt,30,81,True
+179808,201609,2017-02-22,"Wednesday Feb 22, 2017",6:45PM,Red Rink,Final,18362,Blue Devils,5,18460,Barstars,3,True,18460,Barstars,5,3,W,Chad Pettitt,Chad Pettitt,Dan Won,30,,True

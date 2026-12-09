@@ -1,0 +1,233 @@
+[
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "15",
+    "player_name": "William Rees",
+    "gp": 22,
+    "g": 18,
+    "a": 19,
+    "pts": 37,
+    "pim": 2
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "73",
+    "player_name": "Matt Smith",
+    "gp": 17,
+    "g": 22,
+    "a": 6,
+    "pts": 28,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "7",
+    "player_name": "Chris Krokick",
+    "gp": 20,
+    "g": 16,
+    "a": 9,
+    "pts": 25,
+    "pim": 2
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "30",
+    "player_name": "Matt Roberts",
+    "gp": 22,
+    "g": 7,
+    "a": 11,
+    "pts": 18,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "18",
+    "player_name": "Simon Yang",
+    "gp": 18,
+    "g": 5,
+    "a": 10,
+    "pts": 15,
+    "pim": 8
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "00",
+    "player_name": "Peter Suchostawski",
+    "gp": 19,
+    "g": 3,
+    "a": 10,
+    "pts": 13,
+    "pim": 4
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "42",
+    "player_name": "Nick Polito",
+    "gp": 14,
+    "g": 7,
+    "a": 4,
+    "pts": 11,
+    "pim": 2
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "8",
+    "player_name": "Corey Fung",
+    "gp": 12,
+    "g": 5,
+    "a": 6,
+    "pts": 11,
+    "pim": 2
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "3",
+    "player_name": "Kyle Bowie",
+    "gp": 16,
+    "g": 0,
+    "a": 9,
+    "pts": 9,
+    "pim": 20
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "4",
+    "player_name": "Scott Misirlis",
+    "gp": 18,
+    "g": 1,
+    "a": 5,
+    "pts": 6,
+    "pim": 4
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "24",
+    "player_name": "Lowell Selorio",
+    "gp": 15,
+    "g": 0,
+    "a": 5,
+    "pts": 5,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "20",
+    "player_name": "MICHAEL ZATHURECZKY",
+    "gp": 18,
+    "g": 0,
+    "a": 5,
+    "pts": 5,
+    "pim": 4
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 15,
+    "g": 1,
+    "a": 3,
+    "pts": 4,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "9",
+    "player_name": "Marco Daniele",
+    "gp": 15,
+    "g": 1,
+    "a": 3,
+    "pts": 4,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "SUB 2",
+    "player_name": "Noah Gruneir",
+    "gp": 7,
+    "g": 3,
+    "a": 0,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 20,
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "10",
+    "player_name": "Jason Fisico",
+    "gp": 15,
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "29",
+    "player_name": "Matthew Holton",
+    "gp": 11,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "SUB GOAL",
+    "player_name": "Eric Meiners",
+    "gp": 1,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "SUB 3",
+    "player_name": "Josh Pembleton",
+    "gp": 5,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  },
+  {
+    "season_id": "202209",
+    "team_id": 21773,
+    "jersey": "SUB 1",
+    "player_name": "Peter Hui",
+    "gp": 4,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

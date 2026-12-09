@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+149348,201205,2012-05-09,"Wednesday May 9, 2012",11:00PM,Blue Rink,Final,15186,Blue Devils,5,15322,Blue Shirts,3,True,15322,Blue Shirts,5,3,W,Chad Pettitt,Chad Pettitt,Dan Won,,83,True
+149510,201205,2012-05-16,"Wednesday May 16, 2012",7:00PM,Blue Rink,Final,15188,Playaz,1,15186,Blue Devils,4,False,15188,Playaz,4,1,W,Chad Pettitt,Don Barnetson,Chad Pettitt,22,,True
+149573,201205,2012-05-23,"Wednesday May 23, 2012",8:00PM,Blue Rink,Final,15186,Blue Devils,9,15324,Stingers,4,True,15324,Stingers,9,4,W,Chad Pettitt,Chad Pettitt,Jerry Guidarelli,49,,True
+149720,201205,2012-05-30,"Wednesday May 30, 2012",9:15PM,Red Rink,Final,15186,Blue Devils,4,15203,Patriots,2,True,15203,Patriots,4,2,W,Chad Pettitt,Chad Pettitt,Mike Ewing,,37,True
+149832,201205,2012-06-06,"Wednesday Jun 6, 2012",7:00PM,Blue Rink,Final,15285,Mighty Rangers,0,15186,Blue Devils,5,False,15285,Mighty Rangers,5,0,W,Chad Pettitt,Mike Desjardins,Chad Pettitt,,,True
+149991,201205,2012-06-13,"Wednesday Jun 13, 2012",11:00PM,Tire World - Gold,Final,15186,Blue Devils,5,15339,Goon Squad,5,True,15339,Goon Squad,5,5,T,Chad Pettitt,Chad Pettitt,Gary Galvao,82,37,True
+150102,201205,2012-06-20,"Wednesday Jun 20, 2012",6:00PM,Tire World - Gold,Final,15186,Blue Devils,2,15239,Brampton Reds,5,True,15239,Brampton Reds,2,5,L,Chad Pettitt,Chad Pettitt,Glen Plumridge,,29,True
+150248,201205,2012-06-27,"Wednesday Jun 27, 2012",8:00PM,Tire World - Gold,Final,15323,Sitting Pucks,4,15186,Blue Devils,4,False,15323,Sitting Pucks,4,4,T,Chad Pettitt,Ben Bernatchez,Chad Pettitt,19,29,True
+150345,201205,2012-07-04,"Wednesday Jul 4, 2012",7:00PM,Blue Rink,Final,15186,Blue Devils,6,15211,Colts,3,True,15211,Colts,6,3,W,Chad Pettitt,Chad Pettitt,Italo Lombardi,10,29,True
+150504,201205,2012-07-11,"Wednesday Jul 11, 2012",10:00PM,Blue Rink,Final,15314,Masked Minions,2,15186,Blue Devils,1,False,15314,Masked Minions,1,2,L,Chad Pettitt,Felix Lai,Chad Pettitt,29,82,True
+150608,201205,2012-07-18,"Wednesday Jul 18, 2012",11:15PM,Red Rink,Final,15247,Hellcats,6,15186,Blue Devils,1,False,15247,Hellcats,1,6,L,Chad Pettitt,Anthony Cacciacarro,Chad Pettitt,,,True
+150755,201205,2012-07-25,"Wednesday Jul 25, 2012",7:00PM,Tire World - Gold,Final,15186,Blue Devils,3,15281,Battalion,1,True,15281,Battalion,3,1,W,Chad Pettitt,Chad Pettitt,david sykes,21,32,True
+150880,201205,2012-08-01,"Wednesday Aug 1, 2012",8:00PM,Blue Rink,Final,15339,Goon Squad,3,15186,Blue Devils,2,False,15339,Goon Squad,2,3,L,Chad Pettitt,Gary Galvao,Chad Pettitt,10,17,True

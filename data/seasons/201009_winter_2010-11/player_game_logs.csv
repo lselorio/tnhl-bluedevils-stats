@@ -1,0 +1,356 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+139103,201009,2010-09-22,Goon Squad,W,1,Chad Pettitt,0,0,0,0
+139103,201009,2010-09-22,Goon Squad,W,6,Terry Anstey,0,0,0,0
+139103,201009,2010-09-22,Goon Squad,W,7,Anthony Persaud,1,0,1,0
+139103,201009,2010-09-22,Goon Squad,W,9,Lowell Selorio,0,0,0,0
+139103,201009,2010-09-22,Goon Squad,W,11,Anthony Di Battista,0,1,1,0
+139103,201009,2010-09-22,Goon Squad,W,12,Andrew Chung,0,0,0,2
+139103,201009,2010-09-22,Goon Squad,W,13,John Costa,0,0,0,2
+139103,201009,2010-09-22,Goon Squad,W,16,Trevor Thatcher,0,0,0,2
+139103,201009,2010-09-22,Goon Squad,W,18,William Rees,1,1,2,0
+139103,201009,2010-09-22,Goon Squad,W,29,Enzo Lombardi,1,2,3,0
+139103,201009,2010-09-22,Goon Squad,W,39,Allan MacDonald,0,0,0,0
+139103,201009,2010-09-22,Goon Squad,W,40,Mario Delgadinho,0,0,0,0
+139103,201009,2010-09-22,Goon Squad,W,997,Default Penalties,0,0,0,2
+139299,201009,2010-09-29,TN Thundercats,L,1,Chad Pettitt,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,3,Ryan Maciel,1,0,1,0
+139299,201009,2010-09-29,TN Thundercats,L,5,Allison Hogan,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,6,Terry Anstey,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,7,Anthony Persaud,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,9,Lowell Selorio,0,1,1,0
+139299,201009,2010-09-29,TN Thundercats,L,11,Anthony Di Battista,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,12,Andrew Chung,0,0,0,2
+139299,201009,2010-09-29,TN Thundercats,L,13,John Costa,0,1,1,2
+139299,201009,2010-09-29,TN Thundercats,L,18,William Rees,2,0,2,0
+139299,201009,2010-09-29,TN Thundercats,L,29,Enzo Lombardi,0,1,1,0
+139299,201009,2010-09-29,TN Thundercats,L,39,Allan MacDonald,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,40,Mario Delgadinho,0,0,0,0
+139299,201009,2010-09-29,TN Thundercats,L,69,Robert Rabey,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,1,Chad Pettitt,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,3,Ryan Maciel,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,5,Allison Hogan,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,6,Terry Anstey,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,7,Anthony Persaud,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,9,Lowell Selorio,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,12,Andrew Chung,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,13,John Costa,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,14,Soto Tsomokos - SUB,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,16,Trevor Thatcher,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,18,William Rees,1,0,1,0
+139480,201009,2010-10-06,Ice Rangers,L,28,Simon Chung - SUB,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,29,Enzo Lombardi,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,39,Allan MacDonald,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,40,Mario Delgadinho,0,0,0,0
+139480,201009,2010-10-06,Ice Rangers,L,69,Robert Rabey,0,0,0,0
+139592,201009,2010-10-13,Colts,W,1,Chad Pettitt,0,0,0,0
+139592,201009,2010-10-13,Colts,W,3,Ryan Maciel,0,1,1,0
+139592,201009,2010-10-13,Colts,W,5,Allison Hogan,0,0,0,0
+139592,201009,2010-10-13,Colts,W,6,Terry Anstey,0,0,0,0
+139592,201009,2010-10-13,Colts,W,7,Anthony Persaud,0,0,0,0
+139592,201009,2010-10-13,Colts,W,9,Lowell Selorio,0,0,0,0
+139592,201009,2010-10-13,Colts,W,11,Anthony Di Battista,0,0,0,0
+139592,201009,2010-10-13,Colts,W,12,Andrew Chung,0,0,0,2
+139592,201009,2010-10-13,Colts,W,13,John Costa,0,1,1,0
+139592,201009,2010-10-13,Colts,W,14,Soto Tsomokos - SUB,3,0,3,0
+139592,201009,2010-10-13,Colts,W,16,Trevor Thatcher,0,0,0,0
+139592,201009,2010-10-13,Colts,W,18,William Rees,1,1,2,0
+139592,201009,2010-10-13,Colts,W,21,Gene Ng - SUB,1,0,1,0
+139592,201009,2010-10-13,Colts,W,39,Allan MacDonald,0,0,0,2
+139592,201009,2010-10-13,Colts,W,40,Mario Delgadinho,0,2,2,0
+139592,201009,2010-10-13,Colts,W,69,Robert Rabey,0,0,0,0
+139592,201009,2010-10-13,Colts,W,997,Default Penalties,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,1,Chad Pettitt,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,3,Ryan Maciel,0,1,1,0
+139789,201009,2010-10-20,Playaz,L,5,Allison Hogan,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,6,Terry Anstey,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,7,Anthony Persaud,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,9,Lowell Selorio,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,11,Anthony Di Battista,1,0,1,0
+139789,201009,2010-10-20,Playaz,L,12,Andrew Chung,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,14,Soto Tsomokos - SUB,1,0,1,2
+139789,201009,2010-10-20,Playaz,L,16,Trevor Thatcher,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,18,William Rees,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,39,Allan MacDonald,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,40,Mario Delgadinho,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,69,Robert Rabey,0,0,0,0
+139789,201009,2010-10-20,Playaz,L,997,Default Penalties,0,0,0,2
+139992,201009,2010-10-27,Goon Squad,L,1,Chad Pettitt,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,3,Ryan Maciel,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,6,Terry Anstey,0,1,1,4
+139992,201009,2010-10-27,Goon Squad,L,7,Anthony Persaud,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,11,Anthony Di Battista,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,12,Andrew Chung,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,13,John Costa,0,0,0,2
+139992,201009,2010-10-27,Goon Squad,L,16,Trevor Thatcher,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,18,William Rees,1,1,2,0
+139992,201009,2010-10-27,Goon Squad,L,21,Gene Ng - SUB,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,28,Simon Chung - SUB,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,29,Enzo Lombardi,1,1,2,0
+139992,201009,2010-10-27,Goon Squad,L,39,Allan MacDonald,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,40,Mario Delgadinho,0,1,1,0
+139992,201009,2010-10-27,Goon Squad,L,69,Robert Rabey,0,0,0,0
+139992,201009,2010-10-27,Goon Squad,L,997,Default Penalties,0,0,0,2
+139992,201009,2010-10-27,Goon Squad,L,998,Default Goal,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,1,Chad Pettitt,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,2,Paula Lombardi - SUB,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,3,Ryan Maciel,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,6,Terry Anstey,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,7,Anthony Persaud,1,1,2,2
+140170,201009,2010-11-03,TN Thundercats,T,7b,Scott Carmichael - SUB,0,3,3,0
+140170,201009,2010-11-03,TN Thundercats,T,9,Lowell Selorio,0,2,2,0
+140170,201009,2010-11-03,TN Thundercats,T,11,Anthony Di Battista,2,0,2,0
+140170,201009,2010-11-03,TN Thundercats,T,12,Andrew Chung,0,1,1,0
+140170,201009,2010-11-03,TN Thundercats,T,16,Trevor Thatcher,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,18,William Rees,2,1,3,0
+140170,201009,2010-11-03,TN Thundercats,T,21,Gene Ng - SUB,0,1,1,0
+140170,201009,2010-11-03,TN Thundercats,T,29,Enzo Lombardi,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,39,Allan MacDonald,0,0,0,2
+140170,201009,2010-11-03,TN Thundercats,T,40,Mario Delgadinho,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,69,Robert Rabey,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,997,Default Penalties,0,0,0,0
+140170,201009,2010-11-03,TN Thundercats,T,998,Default Goal,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,1,Chad Pettitt,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,3,Ryan Maciel,1,1,2,0
+140382,201009,2010-11-10,Ice Rangers,T,6,Terry Anstey,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,7,Anthony Persaud,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,9,Lowell Selorio,1,2,3,0
+140382,201009,2010-11-10,Ice Rangers,T,11,Anthony Di Battista,3,2,5,0
+140382,201009,2010-11-10,Ice Rangers,T,12,Andrew Chung,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,13,John Costa,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,14,Soto Tsomokos - SUB,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,16,Trevor Thatcher,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,18,William Rees,0,1,1,0
+140382,201009,2010-11-10,Ice Rangers,T,39,Allan MacDonald,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,40,Mario Delgadinho,0,0,0,0
+140382,201009,2010-11-10,Ice Rangers,T,69,Robert Rabey,0,0,0,0
+140554,201009,2010-11-17,Colts,W,1,Chad Pettitt,0,0,0,0
+140554,201009,2010-11-17,Colts,W,3,Ryan Maciel,0,2,2,0
+140554,201009,2010-11-17,Colts,W,5,Allison Hogan,0,0,0,0
+140554,201009,2010-11-17,Colts,W,7,Anthony Persaud,0,0,0,0
+140554,201009,2010-11-17,Colts,W,7b,Scott Carmichael - SUB,0,0,0,0
+140554,201009,2010-11-17,Colts,W,9,Lowell Selorio,1,0,1,0
+140554,201009,2010-11-17,Colts,W,11,Anthony Di Battista,1,0,1,0
+140554,201009,2010-11-17,Colts,W,12,Andrew Chung,0,2,2,0
+140554,201009,2010-11-17,Colts,W,13,John Costa,0,1,1,0
+140554,201009,2010-11-17,Colts,W,14,Soto Tsomokos - SUB,2,1,3,0
+140554,201009,2010-11-17,Colts,W,16,Trevor Thatcher,0,0,0,0
+140554,201009,2010-11-17,Colts,W,18,William Rees,2,2,4,4
+140554,201009,2010-11-17,Colts,W,21,Gene Ng - SUB,0,0,0,0
+140554,201009,2010-11-17,Colts,W,29,Enzo Lombardi,0,0,0,0
+140554,201009,2010-11-17,Colts,W,39,Allan MacDonald,0,0,0,0
+140554,201009,2010-11-17,Colts,W,40,Mario Delgadinho,0,0,0,0
+140554,201009,2010-11-17,Colts,W,997,Default Penalties,0,0,0,0
+140554,201009,2010-11-17,Colts,W,998,Default Goal,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,1,Chad Pettitt,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,3,Ryan Maciel,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,5,Allison Hogan,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,6,Terry Anstey,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,7,Anthony Persaud,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,9,Lowell Selorio,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,11,Anthony Di Battista,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,12,Andrew Chung,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,13,John Costa,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,16,Trevor Thatcher,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,18,William Rees,1,0,1,0
+140741,201009,2010-11-24,Playaz,L,21,Gene Ng - SUB,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,39,Allan MacDonald,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,40,Mario Delgadinho,0,1,1,2
+140741,201009,2010-11-24,Playaz,L,69,Robert Rabey,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,997,Default Penalties,0,0,0,0
+140741,201009,2010-11-24,Playaz,L,998,Default Goal,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,1,Chad Pettitt,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,3,Ryan Maciel,0,1,1,0
+140942,201009,2010-12-01,Goon Squad,L,5,Allison Hogan,1,0,1,0
+140942,201009,2010-12-01,Goon Squad,L,6,Terry Anstey,0,1,1,0
+140942,201009,2010-12-01,Goon Squad,L,7,Anthony Persaud,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,9,Lowell Selorio,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,12,Andrew Chung,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,13,John Costa,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,16,Trevor Thatcher,1,0,1,0
+140942,201009,2010-12-01,Goon Squad,L,18,William Rees,0,1,1,0
+140942,201009,2010-12-01,Goon Squad,L,29,Enzo Lombardi,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,39,Allan MacDonald,0,0,0,0
+140942,201009,2010-12-01,Goon Squad,L,40,Mario Delgadinho,0,1,1,0
+140942,201009,2010-12-01,Goon Squad,L,69,Robert Rabey,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,1,Chad Pettitt,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,3,Ryan Maciel,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,5,Allison Hogan,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,6,Terry Anstey,0,1,1,0
+141122,201009,2010-12-08,TN Thundercats,L,7,Anthony Persaud,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,9,Lowell Selorio,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,12,Andrew Chung,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,13,John Costa,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,14,Soto Tsomokos - SUB,0,1,1,0
+141122,201009,2010-12-08,TN Thundercats,L,16,Trevor Thatcher,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,18,William Rees,1,0,1,0
+141122,201009,2010-12-08,TN Thundercats,L,29,Enzo Lombardi,1,0,1,0
+141122,201009,2010-12-08,TN Thundercats,L,39,Allan MacDonald,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,40,Mario Delgadinho,0,1,1,0
+141122,201009,2010-12-08,TN Thundercats,L,69,Robert Rabey,0,0,0,0
+141122,201009,2010-12-08,TN Thundercats,L,997,Default Penalties,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,1,Chad Pettitt,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,3,Ryan Maciel,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,6,Terry Anstey,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,7,Anthony Persaud,0,2,2,0
+141325,201009,2010-12-15,Ice Rangers,L,9,Lowell Selorio,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,11,Anthony Di Battista,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,12,Andrew Chung,0,1,1,0
+141325,201009,2010-12-15,Ice Rangers,L,13,John Costa,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,14,Soto Tsomokos - SUB,1,0,1,2
+141325,201009,2010-12-15,Ice Rangers,L,18,William Rees,1,1,2,0
+141325,201009,2010-12-15,Ice Rangers,L,28,Simon Chung - SUB,2,0,2,0
+141325,201009,2010-12-15,Ice Rangers,L,29,Enzo Lombardi,0,0,0,2
+141325,201009,2010-12-15,Ice Rangers,L,39,Allan MacDonald,0,1,1,0
+141325,201009,2010-12-15,Ice Rangers,L,40,Mario Delgadinho,0,2,2,0
+141325,201009,2010-12-15,Ice Rangers,L,69,Robert Rabey,0,0,0,0
+141325,201009,2010-12-15,Ice Rangers,L,997,Default Penalties,0,0,0,0
+141505,201009,2010-12-22,Colts,L,1,Chad Pettitt,0,0,0,0
+141505,201009,2010-12-22,Colts,L,2,Paula Lombardi - SUB,0,0,0,0
+141505,201009,2010-12-22,Colts,L,3,Ryan Maciel,0,0,0,2
+141505,201009,2010-12-22,Colts,L,5,Allison Hogan,0,0,0,0
+141505,201009,2010-12-22,Colts,L,6,Terry Anstey,0,0,0,0
+141505,201009,2010-12-22,Colts,L,7,Anthony Persaud,0,0,0,2
+141505,201009,2010-12-22,Colts,L,7b,Scott Carmichael - SUB,0,0,0,0
+141505,201009,2010-12-22,Colts,L,9,Lowell Selorio,0,1,1,0
+141505,201009,2010-12-22,Colts,L,11,Anthony Di Battista,0,0,0,4
+141505,201009,2010-12-22,Colts,L,12,Andrew Chung,0,0,0,4
+141505,201009,2010-12-22,Colts,L,16,Trevor Thatcher,0,0,0,0
+141505,201009,2010-12-22,Colts,L,21,Gene Ng - SUB,1,0,1,0
+141505,201009,2010-12-22,Colts,L,29,Enzo Lombardi,0,0,0,0
+141505,201009,2010-12-22,Colts,L,39,Allan MacDonald,0,0,0,4
+141505,201009,2010-12-22,Colts,L,40,Mario Delgadinho,0,0,0,0
+141505,201009,2010-12-22,Colts,L,997,Default Penalties,0,0,0,2
+141505,201009,2010-12-22,Colts,L,998,Default Goal,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,1,Chad Pettitt,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,3,Ryan Maciel,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,5,Allison Hogan,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,7,Anthony Persaud,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,9,Lowell Selorio,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,11,Anthony Di Battista,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,12,Andrew Chung,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,13,John Costa,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,16,Trevor Thatcher,1,0,1,0
+141787,201009,2011-01-05,Battalion,L,18,William Rees,0,1,1,0
+141787,201009,2011-01-05,Battalion,L,29,Enzo Lombardi,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,39,Allan MacDonald,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,40,Mario Delgadinho,0,1,1,2
+141787,201009,2011-01-05,Battalion,L,44,Brian Ritchie,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,69,Robert Rabey,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,997,Default Penalties,0,0,0,0
+141787,201009,2011-01-05,Battalion,L,998,Default Goal,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,1,Chad Pettitt,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,3,Ryan Maciel,1,1,2,0
+141983,201009,2011-01-12,Goon Squad,W,5,Allison Hogan,0,1,1,0
+141983,201009,2011-01-12,Goon Squad,W,6,Terry Anstey,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,7,Anthony Persaud,0,0,0,2
+141983,201009,2011-01-12,Goon Squad,W,11,Anthony Di Battista,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,12,Andrew Chung,0,2,2,0
+141983,201009,2011-01-12,Goon Squad,W,13,John Costa,2,0,2,0
+141983,201009,2011-01-12,Goon Squad,W,18,William Rees,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,29,Enzo Lombardi,2,1,3,2
+141983,201009,2011-01-12,Goon Squad,W,39,Allan MacDonald,1,0,1,2
+141983,201009,2011-01-12,Goon Squad,W,40,Mario Delgadinho,0,1,1,0
+141983,201009,2011-01-12,Goon Squad,W,44,Brian Ritchie,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,69,Robert Rabey,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,997,Default Penalties,0,0,0,0
+141983,201009,2011-01-12,Goon Squad,W,998,Default Goal,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,1,Chad Pettitt,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,3,Ryan Maciel,1,1,2,0
+142154,201009,2011-01-19,TN Thundercats,T,5,Allison Hogan,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,6,Terry Anstey,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,7,Anthony Persaud,0,1,1,0
+142154,201009,2011-01-19,TN Thundercats,T,9,Lowell Selorio,0,2,2,0
+142154,201009,2011-01-19,TN Thundercats,T,11,Anthony Di Battista,0,1,1,0
+142154,201009,2011-01-19,TN Thundercats,T,12,Andrew Chung,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,13,John Costa,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,18,William Rees,2,0,2,2
+142154,201009,2011-01-19,TN Thundercats,T,29,Enzo Lombardi,0,1,1,0
+142154,201009,2011-01-19,TN Thundercats,T,39,Allan MacDonald,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,40,Mario Delgadinho,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,44,Brian Ritchie,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,997,Default Penalties,0,0,0,0
+142154,201009,2011-01-19,TN Thundercats,T,998,Default Goal,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,1,Chad Pettitt,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,3,Ryan Maciel,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,5,Allison Hogan,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,6,Terry Anstey,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,7,Anthony Persaud,0,0,0,2
+142356,201009,2011-01-26,Ice Rangers,L,9,Lowell Selorio,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,11,Anthony Di Battista,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,12,Andrew Chung,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,16,Trevor Thatcher,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,18,William Rees,0,1,1,0
+142356,201009,2011-01-26,Ice Rangers,L,29,Enzo Lombardi,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,39,Allan MacDonald,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,40,Mario Delgadinho,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,44,Brian Ritchie,1,0,1,0
+142356,201009,2011-01-26,Ice Rangers,L,69,Robert Rabey,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,997,Default Penalties,0,0,0,0
+142356,201009,2011-01-26,Ice Rangers,L,998,Default Goal,0,0,0,0
+142512,201009,2011-02-02,Colts,L,1,Chad Pettitt,0,0,0,0
+142512,201009,2011-02-02,Colts,L,3,Ryan Maciel,0,0,0,0
+142512,201009,2011-02-02,Colts,L,5,Allison Hogan,0,0,0,0
+142512,201009,2011-02-02,Colts,L,6,Terry Anstey,0,0,0,0
+142512,201009,2011-02-02,Colts,L,7,Anthony Persaud,0,0,0,0
+142512,201009,2011-02-02,Colts,L,9,Lowell Selorio,0,0,0,0
+142512,201009,2011-02-02,Colts,L,11,Anthony Di Battista,0,0,0,0
+142512,201009,2011-02-02,Colts,L,12,Andrew Chung,0,0,0,0
+142512,201009,2011-02-02,Colts,L,13,John Costa,0,0,0,0
+142512,201009,2011-02-02,Colts,L,16,Trevor Thatcher,0,1,1,0
+142512,201009,2011-02-02,Colts,L,21,Gene Ng - SUB,1,0,1,0
+142512,201009,2011-02-02,Colts,L,29,Enzo Lombardi,0,0,0,0
+142512,201009,2011-02-02,Colts,L,39,Allan MacDonald,0,0,0,0
+142512,201009,2011-02-02,Colts,L,40,Mario Delgadinho,0,0,0,0
+142512,201009,2011-02-02,Colts,L,44,Brian Ritchie,0,1,1,0
+142512,201009,2011-02-02,Colts,L,69,Robert Rabey,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,1,Chad Pettitt,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,3,Ryan Maciel,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,5,Allison Hogan,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,6,Terry Anstey,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,7,Anthony Persaud,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,9,Lowell Selorio,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,11,Anthony Di Battista,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,13,John Costa,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,16,Trevor Thatcher,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,18,William Rees,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,21,Gene Ng - SUB,1,1,2,0
+142746,201009,2011-02-09,Battalion,L,29,Enzo Lombardi,1,1,2,0
+142746,201009,2011-02-09,Battalion,L,39,Allan MacDonald,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,40,Mario Delgadinho,0,0,0,2
+142746,201009,2011-02-09,Battalion,L,44,Brian Ritchie,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,69,Robert Rabey,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,997,Default Penalties,0,0,0,0
+142746,201009,2011-02-09,Battalion,L,998,Default Goal,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,1,Chad Pettitt,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,3,Ryan Maciel,0,0,0,4
+142943,201009,2011-02-16,Goon Squad,L,5,Allison Hogan,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,6,Terry Anstey,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,7,Anthony Persaud,0,0,0,2
+142943,201009,2011-02-16,Goon Squad,L,9,Lowell Selorio,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,11,Anthony Di Battista,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,13,John Costa,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,16,Trevor Thatcher,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,18,William Rees,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,29,Enzo Lombardi,0,1,1,0
+142943,201009,2011-02-16,Goon Squad,L,39,Allan MacDonald,1,0,1,0
+142943,201009,2011-02-16,Goon Squad,L,40,Mario Delgadinho,0,0,0,2
+142943,201009,2011-02-16,Goon Squad,L,44,Brian Ritchie,0,0,0,0
+142943,201009,2011-02-16,Goon Squad,L,69,Robert Rabey,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,1,Chad Pettitt,0,1,1,0
+143124,201009,2011-02-23,TN Thundercats,L,3,Ryan Maciel,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,5,Allison Hogan,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,7,Anthony Persaud,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,9,Lowell Selorio,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,11,Anthony Di Battista,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,12,Andrew Chung,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,13,John Costa,0,1,1,0
+143124,201009,2011-02-23,TN Thundercats,L,14,Soto Tsomokos - SUB,2,0,2,0
+143124,201009,2011-02-23,TN Thundercats,L,16,Trevor Thatcher,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,18,William Rees,0,1,1,0
+143124,201009,2011-02-23,TN Thundercats,L,29,Enzo Lombardi,0,0,0,2
+143124,201009,2011-02-23,TN Thundercats,L,39,Allan MacDonald,0,0,0,2
+143124,201009,2011-02-23,TN Thundercats,L,40,Mario Delgadinho,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,44,Brian Ritchie,0,1,1,0
+143124,201009,2011-02-23,TN Thundercats,L,69,Robert Rabey,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,997,Default Penalties,0,0,0,0
+143124,201009,2011-02-23,TN Thundercats,L,998,Default Goal,0,0,0,0

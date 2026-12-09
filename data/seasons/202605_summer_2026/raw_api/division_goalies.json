@@ -1,0 +1,126 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 213,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 11,
+  "items": [
+    {
+      "id": 66972,
+      "name": "Del Cherry",
+      "divteamID": 994,
+      "team": "Coopers Pub",
+      "gamesPlayed": 12,
+      "goalsAgainst": 23,
+      "gaa": 1.92,
+      "so": 1
+    },
+    {
+      "id": 62446,
+      "name": "Rohit  Mohan",
+      "divteamID": 949,
+      "team": "CCHC",
+      "gamesPlayed": 10,
+      "goalsAgainst": 25,
+      "gaa": 2.5,
+      "so": 2
+    },
+    {
+      "id": 69614,
+      "name": "Stewart Jozsa",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 12,
+      "goalsAgainst": 32,
+      "gaa": 2.67,
+      "so": 1
+    },
+    {
+      "id": 67641,
+      "name": "Kirill Bazhenov",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 12,
+      "goalsAgainst": 42,
+      "gaa": 3.5,
+      "so": 0
+    },
+    {
+      "id": 67774,
+      "name": "Ram Murthy",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 4,
+      "goalsAgainst": 14,
+      "gaa": 3.5,
+      "so": 0
+    },
+    {
+      "id": 62301,
+      "name": "Domenic Strati",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "goalsAgainst": 47,
+      "gaa": 3.92,
+      "so": 0
+    },
+    {
+      "id": 69889,
+      "name": "Amandeep Toor",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 1,
+      "goalsAgainst": 4,
+      "gaa": 4,
+      "so": 0
+    },
+    {
+      "id": 59845,
+      "name": "Adam Seravalle",
+      "divteamID": 954,
+      "team": "Patriots",
+      "gamesPlayed": 12,
+      "goalsAgainst": 52,
+      "gaa": 4.33,
+      "so": 0
+    },
+    {
+      "id": 62143,
+      "name": "Jessy Ruprai",
+      "divteamID": 949,
+      "team": "CCHC",
+      "gamesPlayed": 2,
+      "goalsAgainst": 10,
+      "gaa": 5,
+      "so": 0
+    },
+    {
+      "id": 70001,
+      "name": "Gursharan Saini",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 7,
+      "goalsAgainst": 40,
+      "gaa": 5.71,
+      "so": 0
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 948,
+      "team": "Blue Devils",
+      "gamesPlayed": 12,
+      "goalsAgainst": 69,
+      "gaa": 5.75,
+      "so": 0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202409,1,428,True North Stars,False,22,13,6,3,60,44,29,79,16
+202409,2,220,Blue Devils,True,22,8,11,3,83,85,19,58,-2
+202409,3,330,BlockBusters,False,22,7,11,4,39,57,18,72,-18
+202409,4,396,Red Wings,False,22,4,13,5,32,59,13,69,-27
+202409,5,300,Slippery Pucks,False,22,5,15,2,59,78,12,40,-19
+202409,6,466,Unhandled Exceptions,False,22,5,16,1,42,82,11,62,-40

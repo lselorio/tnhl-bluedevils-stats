@@ -1,0 +1,47 @@
+{
+  "season_id": "202209",
+  "dir_name": "202209_winter_2022-23",
+  "label": "Winter 2022-23",
+  "site_season_label": "Winter 2022/23",
+  "year": 2022,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3327,
+  "division_name": "Recreational Group 4",
+  "team_id": 21773,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/1TNHC.png",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 1,
+    "division_teams": 8,
+    "gp": 22,
+    "w": 11,
+    "l": 5,
+    "t": 6,
+    "gf": 89,
+    "ga": 81,
+    "pts": 28,
+    "pim": 52,
+    "diff": 8
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 3,
+    "w": 2,
+    "l": 1,
+    "otl": 0,
+    "t": 0,
+    "gf": 8,
+    "ga": 10
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=202209&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=21773",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3327",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=3327"
+  }
+}

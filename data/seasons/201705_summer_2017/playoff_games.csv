@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201705,lose2,A Division - Round 1,Game 1,Aug 02 07:00,Blue Rink,18761,Raiders,4,18753,Blue Devils,5,False,(1st Place ) vs (4th Place ),True,W
+201705,lose2,A Division - Round 1,Game 2,Aug 02 08:00,Blue Rink,18759,Stingers,5,18782,Patriots,0,False,(2nd Place ) vs (3rd Place ),False,
+201705,lose2,A Division - Round 2,Game 3,Aug 09 10:00,Blue Rink,18753,Blue Devils,1,18759,Stingers,5,False,(Winner 1) vs (Winner 2),True,L
+201705,lose2,A Division - Round 2,Game 4,Aug 09 11:00,Blue Rink,18761,Raiders,1,18782,Patriots,2,False,(Loser 1) vs (Loser 2),False,
+201705,lose2,A Division - Round 3,Game 5,Aug 16 07:00,Blue Rink,18753,Blue Devils,0,18782,Patriots,3,False,(Loser 3) vs (Winner 4),True,L
+201705,lose2,A Division - Round 4,Game 6,Aug 23 09:00,Tire World - Gold,18759,Stingers,0,18782,Patriots,1,False,(Winner 3) vs (Winner 5),False,
+201705,lose2,A Division - Round 5 (if needed),Game 7,Aug 30 09:15,Red Rink,18759,Stingers,3,18782,Patriots,4,False,(Loser 6 if 1st loss) vs Winner,False,
+201705,lose2,B Division - Round 1,Game 1,Aug 02 09:00,Blue Rink,18853,Brampton X-Men,1,18949,Storm Troopers,0,False,(5th Place ) vs (8th Place ),False,
+201705,lose2,B Division - Round 1,Game 2,Aug 02 10:00,Blue Rink,18846,Sitting Pucks,6,18772,Barstars,1,False,(6th Place ) vs (7th Place ),False,
+201705,lose2,B Division - Round 2,Game 3,Aug 09 08:00,Blue Rink,18853,Brampton X-Men,1,18846,Sitting Pucks,5,False,(Winner 1) vs (Winner 2),False,
+201705,lose2,B Division - Round 2,Game 4,Aug 09 09:00,Blue Rink,18949,Storm Troopers,0,18772,Barstars,1,False,(Loser 1) vs (Loser 2),False,
+201705,lose2,B Division - Round 3,Game 5,Aug 16 08:00,Blue Rink,18853,Brampton X-Men,1,18772,Barstars,3,False,(Loser 3) vs (Winner 4),False,
+201705,lose2,B Division - Round 4,Game 6,Aug 23 09:15,Red Rink,18846,Sitting Pucks,3,18772,Barstars,1,False,(Winner 3) vs (Winner 5),False,
+201705,lose2,B Division - Round 5 (if needed),Game 7,Aug 30 10:15,Red Rink,,,,18846,Sitting Pucks,,False,(Loser 6 if 1st loss) vs Winner,False,

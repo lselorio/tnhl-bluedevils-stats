@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+163457,201409,2014-09-17,"Wednesday Sep 17, 2014",10:30PM,Spectator,Final,16875,Blue Devils,3,17017,Raiders,2,True,17017,Raiders,3,2,W,Chad Pettitt,Chad Pettitt,Bryan Huo,43,,True
+163629,201409,2014-09-24,"Wednesday Sep 24, 2014",7:45PM,Red Rink,Final,16985,Grandpa's Rangers,3,16875,Blue Devils,6,False,16985,Grandpa's Rangers,6,3,W,Chad Pettitt,Scott Wilson,Chad Pettitt,24,43,True
+163831,201409,2014-10-01,"Wednesday Oct 1, 2014",8:30PM,Spectator,Final,16875,Blue Devils,4,17283,Brampton Grizzlies,7,True,17283,Brampton Grizzlies,4,7,L,Chad Pettitt,Chad Pettitt,Julian Irani,,97,True
+164040,201409,2014-10-08,"Wednesday Oct 8, 2014",10:00PM,Blue Rink,Final,17164,Brampton X-Men,1,16875,Blue Devils,6,False,17164,Brampton X-Men,6,1,W,Chad Pettitt,Christopher Nagy,Chad Pettitt,,,True
+164154,201409,2014-10-15,"Wednesday Oct 15, 2014",9:45PM,Tire World - Gold,Final,16875,Blue Devils,8,17044,Barstars,4,True,17044,Barstars,8,4,W,Chad Pettitt,Chad Pettitt,sean spriggs,,,True
+164351,201409,2014-10-22,"Wednesday Oct 22, 2014",10:30PM,Spectator,Final,16875,Blue Devils,3,17017,Raiders,0,True,17017,Raiders,3,0,W,Chad Pettitt,Chad Pettitt,Carey Davidson,,97,True
+164525,201409,2014-10-29,"Wednesday Oct 29, 2014",7:30PM,Spectator,Final,16985,Grandpa's Rangers,3,16875,Blue Devils,4,False,16985,Grandpa's Rangers,4,3,W,Chad Pettitt,Scott Wilson,Chad Pettitt,,,True
+164727,201409,2014-11-05,"Wednesday Nov 5, 2014",8:30PM,Spectator,Final,16875,Blue Devils,3,17086,Star Cheks Oldtimers,3,True,17086,Star Cheks Oldtimers,3,3,T,Chad Pettitt,Chad Pettitt,Brian McMartin,,29,True
+164920,201409,2014-11-12,"Wednesday Nov 12, 2014",9:00PM,Blue Rink,Final,17164,Brampton X-Men,4,16875,Blue Devils,6,False,17164,Brampton X-Men,6,4,W,Chad Pettitt,Christopher Nagy,Chad Pettitt,67,49,True
+165113,201409,2014-11-19,"Wednesday Nov 19, 2014",9:45PM,Tire World - Gold,Final,16875,Blue Devils,4,17044,Barstars,3,True,17044,Barstars,4,3,W,Chad Pettitt,Chad Pettitt,sean spriggs,37,80,True
+165317,201409,2014-11-26,"Wednesday Nov 26, 2014",9:45PM,Tire World - Gold,Final,17086,Star Cheks Oldtimers,2,16875,Blue Devils,4,False,17086,Star Cheks Oldtimers,4,2,W,Chad Pettitt,Brian McMartin,Chad Pettitt,82,83,True
+165511,201409,2014-12-03,"Wednesday Dec 3, 2014",10:30PM,Spectator,Final,16875,Blue Devils,4,17283,Brampton Grizzlies,8,True,17283,Brampton Grizzlies,4,8,L,Chad Pettitt,Chad Pettitt,Julian Irani,,,True
+165689,201409,2014-12-10,"Wednesday Dec 10, 2014",6:45PM,Red Rink,Final,17063,Plow Kings,3,16875,Blue Devils,3,False,17063,Plow Kings,3,3,T,Chad Pettitt,Default Goal,Chad Pettitt,22,82,True
+165898,201409,2014-12-17,"Wednesday Dec 17, 2014",8:45PM,Red Rink,Final,16875,Blue Devils,5,16990,Patriots,2,True,16990,Patriots,5,2,W,Chad Pettitt,Chad Pettitt,Mike Ewing,19,,True
+166269,201409,2015-01-07,"Wednesday Jan 7, 2015",11:00PM,Blue Rink,Final,16875,Blue Devils,1,17256,Sitting Pucks,5,True,17256,Sitting Pucks,1,5,L,Chad Pettitt,Chad Pettitt,Ben Bernatchez,82,,True
+166447,201409,2015-01-14,"Wednesday Jan 14, 2015",9:45PM,Tire World - Gold,Final,16875,Blue Devils,1,16904,Barley Boys,6,True,16904,Barley Boys,1,6,L,Chad Pettitt,Chad Pettitt,Robb Knock,,83,True
+166645,201409,2015-01-21,"Wednesday Jan 21, 2015",10:30PM,Spectator,Final,17283,Brampton Grizzlies,4,16875,Blue Devils,2,False,17283,Brampton Grizzlies,2,4,L,Chad Pettitt,Julian Irani,Chad Pettitt,19,,True
+166819,201409,2015-01-28,"Wednesday Jan 28, 2015",7:45PM,Red Rink,Final,16875,Blue Devils,7,17063,Plow Kings,2,True,17063,Plow Kings,7,2,W,Chad Pettitt,Chad Pettitt,Matthew Chu,,83,True
+167019,201409,2015-02-04,"Wednesday Feb 4, 2015",8:45PM,Red Rink,Final,17086,Star Cheks Oldtimers,8,16875,Blue Devils,7,False,17086,Star Cheks Oldtimers,7,8,L,Chad Pettitt,Brian McMartin,Chad Pettitt,50,,True
+167223,201409,2015-02-11,"Wednesday Feb 11, 2015",10:00PM,Blue Rink,Final,17256,Sitting Pucks,2,16875,Blue Devils,2,False,17256,Sitting Pucks,2,2,T,Chad Pettitt,Ben Bernatchez,Chad Pettitt,81,82,True
+167361,201409,2015-02-18,"Wednesday Feb 18, 2015",9:45PM,Tire World - Gold,Final,16904,Barley Boys,3,16875,Blue Devils,7,False,16904,Barley Boys,7,3,W,Chad Pettitt,Robb Knock,Chad Pettitt,43,,True
+167559,201409,2015-02-25,"Wednesday Feb 25, 2015",10:30PM,Spectator,Final,16875,Blue Devils,3,17283,Brampton Grizzlies,2,True,17283,Brampton Grizzlies,3,2,W,Chad Pettitt,Chad Pettitt,Julian Irani,49,67,True

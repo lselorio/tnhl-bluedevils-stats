@@ -1,0 +1,136 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 165,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 12,
+  "items": [
+    {
+      "id": 66570,
+      "name": "Justin Calcada",
+      "divteamID": 680,
+      "team": "Red Wings",
+      "gamesPlayed": 1,
+      "goalsAgainst": 1,
+      "gaa": 1,
+      "so": 0
+    },
+    {
+      "id": 68009,
+      "name": "Richard Veldhoen",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 2,
+      "goalsAgainst": 3,
+      "gaa": 1.5,
+      "so": 0
+    },
+    {
+      "id": 65082,
+      "name": "Aaron Becker",
+      "divteamID": 819,
+      "team": "Dark Knights",
+      "gamesPlayed": 19,
+      "goalsAgainst": 33,
+      "gaa": 1.74,
+      "so": 5
+    },
+    {
+      "id": 64545,
+      "name": "Thao Dam",
+      "divteamID": 680,
+      "team": "Red Wings",
+      "gamesPlayed": 20,
+      "goalsAgainst": 45,
+      "gaa": 2.25,
+      "so": 3
+    },
+    {
+      "id": 62104,
+      "name": "Chris Ruth ",
+      "divteamID": 853,
+      "team": "True North Stars",
+      "gamesPlayed": 21,
+      "goalsAgainst": 51,
+      "gaa": 2.43,
+      "so": 3
+    },
+    {
+      "id": 62071,
+      "name": "Andrew Morris",
+      "divteamID": 913,
+      "team": "Unhandled Exceptions",
+      "gamesPlayed": 21,
+      "goalsAgainst": 60,
+      "gaa": 2.86,
+      "so": 2
+    },
+    {
+      "id": 65548,
+      "name": "Austin Rawn",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 15,
+      "goalsAgainst": 48,
+      "gaa": 3.2,
+      "so": 1
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 669,
+      "team": "Blue Devils",
+      "gamesPlayed": 21,
+      "goalsAgainst": 87,
+      "gaa": 4.14,
+      "so": 0
+    },
+    {
+      "id": 66467,
+      "name": "Amrinder Binepal",
+      "divteamID": 785,
+      "team": "NoDekes",
+      "gamesPlayed": 19,
+      "goalsAgainst": 84,
+      "gaa": 4.42,
+      "so": 1
+    },
+    {
+      "id": 66800,
+      "name": "Thomas Trimbee",
+      "divteamID": 839,
+      "team": "B&H Hockey Club",
+      "gamesPlayed": 21,
+      "goalsAgainst": 97,
+      "gaa": 4.62,
+      "so": 1
+    },
+    {
+      "id": 69111,
+      "name": "James Tielo",
+      "divteamID": 712,
+      "team": "Slippery Pucks",
+      "gamesPlayed": 1,
+      "goalsAgainst": 5,
+      "gaa": 5,
+      "so": 0
+    },
+    {
+      "id": 60020,
+      "name": "Rubal Singh",
+      "divteamID": 785,
+      "team": "NoDekes",
+      "gamesPlayed": 2,
+      "goalsAgainst": 12,
+      "gaa": 6,
+      "so": 0
+    }
+  ]
+}

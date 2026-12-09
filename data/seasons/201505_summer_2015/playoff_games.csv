@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201505,round_robin,Group A Round Robin,1A,Aug 12 08:00,Tire World - Gold,17329,Stingers,5,17570,Strikers,4,True,(3rd Place - 5th Place),False,
+201505,round_robin,Group A Round Robin,1B,Aug 19 09:00,Tire World - Gold,17288,Blue Devils,4,17570,Strikers,1,False,(1st Place - 5th Place),True,W
+201505,round_robin,Group A Round Robin,1C,Aug 26 10:00,Tire World - Gold,17288,Blue Devils,6,17329,Stingers,1,False,(1st Place - 3rd Place),True,W
+201505,round_robin,Semi-Final,Semi 1,Sep 02 07:00,Tire World - Gold,17288,Blue Devils,2,17485,Sitting Pucks,1,False,(1st Group A - 2nd Group B),True,W
+201505,round_robin,Final,Final,Sep 09 09:00,Tire World - Gold,17288,Blue Devils,4,17399,Scorgasms,6,False,,True,L
+201505,round_robin,Group B Round Robin,2A,Aug 12 08:00,Blue Rink,17485,Sitting Pucks,2,17382,Angry Pirates,1,False,(4th Place - 6th Place),False,
+201505,round_robin,Group B Round Robin,2B,Aug 19 09:00,Blue Rink,17399,Scorgasms,5,17382,Angry Pirates,2,False,(2nd Place - 6th Place),False,
+201505,round_robin,Group B Round Robin,2C,Aug 26 10:00,Blue Rink,17399,Scorgasms,3,17485,Sitting Pucks,0,False,(2nd Place - 4th Place),False,
+201505,round_robin,Semi-Final,Semi 2,Sep 02 07:00,Blue Rink,17399,Scorgasms,8,17329,Stingers,3,False,(1st Group B - 2nd Group A),False,

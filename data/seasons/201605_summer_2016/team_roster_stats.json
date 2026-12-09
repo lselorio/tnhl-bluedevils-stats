@@ -1,0 +1,178 @@
+[
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "10",
+    "player_name": "Jeff Stephenson",
+    "gp": 11,
+    "g": 23,
+    "a": 12,
+    "pts": 35,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "39",
+    "player_name": "Matt Roberts",
+    "gp": 13,
+    "g": 16,
+    "a": 18,
+    "pts": 34,
+    "pim": 4
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "73",
+    "player_name": "Milan Maharaj",
+    "gp": 12,
+    "g": 4,
+    "a": 16,
+    "pts": 20,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "24",
+    "player_name": "Owen Earle",
+    "gp": 11,
+    "g": 5,
+    "a": 13,
+    "pts": 18,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "20",
+    "player_name": "Serge Roy",
+    "gp": 10,
+    "g": 5,
+    "a": 7,
+    "pts": 12,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "18",
+    "player_name": "William Rees",
+    "gp": 10,
+    "g": 5,
+    "a": 4,
+    "pts": 9,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "7",
+    "player_name": "anthony Persaud",
+    "gp": 13,
+    "g": 4,
+    "a": 5,
+    "pts": 9,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 10,
+    "g": 1,
+    "a": 6,
+    "pts": 7,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "9",
+    "player_name": "Lowell Selorio",
+    "gp": 9,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "40",
+    "player_name": "Darren Chapman",
+    "gp": 8,
+    "g": 2,
+    "a": 4,
+    "pts": 6,
+    "pim": 12
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "42",
+    "player_name": "Matthew Holton",
+    "gp": 11,
+    "g": 0,
+    "a": 6,
+    "pts": 6,
+    "pim": 8
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "15",
+    "player_name": "Peter Hui",
+    "gp": 6,
+    "g": 2,
+    "a": 3,
+    "pts": 5,
+    "pim": 2
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "4",
+    "player_name": "Jason Fisico",
+    "gp": 10,
+    "g": 0,
+    "a": 4,
+    "pts": 4,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "14",
+    "player_name": "Soto Tsomokos",
+    "gp": 6,
+    "g": 2,
+    "a": 1,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "8",
+    "player_name": "Corey Fung",
+    "gp": 8,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 0
+  },
+  {
+    "season_id": "201605",
+    "team_id": 18034,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 13,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

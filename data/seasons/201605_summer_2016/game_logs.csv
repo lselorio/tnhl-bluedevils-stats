@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+174131,201605,2016-05-04,"Wednesday May 4, 2016",10:15PM,Red Rink,Final,18090,Patriots,2,18034,Blue Devils,7,False,18090,Patriots,7,2,W,Chad Pettitt,Michael Goorovich,Chad Pettitt,,97,True
+174225,201605,2016-05-11,"Wednesday May 11, 2016",7:30PM,Tire World - Gold,Final,18034,Blue Devils,8,18063,Barstars,3,True,18063,Barstars,8,3,W,Chad Pettitt,Chad Pettitt,Dan Won,81,97,True
+174371,201605,2016-05-18,"Wednesday May 18, 2016",8:30PM,Tire World - Gold,Final,18249,Brampton X-Men,1,18034,Blue Devils,5,False,18249,Brampton X-Men,5,1,W,Chad Pettitt,Jordan Mattie,Chad Pettitt,60,,True
+174468,201605,2016-05-25,"Wednesday May 25, 2016",6:30PM,Blue Rink,Final,18017,Trailer Park Rangers,2,18034,Blue Devils,5,False,18017,Trailer Park Rangers,5,2,W,Chad Pettitt,Scott Wilson,Chad Pettitt,,50,True
+174624,201605,2016-06-01,"Wednesday Jun 1, 2016",10:15PM,Red Rink,Final,18171,Angry Pirates,3,18034,Blue Devils,7,False,18171,Angry Pirates,7,3,W,Chad Pettitt,Jeff Baines,Chad Pettitt,97,82,True
+174755,201605,2016-06-08,"Wednesday Jun 8, 2016",9:30PM,Blue Rink,Final,18034,Blue Devils,8,18113,Stingers,3,True,18113,Stingers,8,3,W,Chad Pettitt,Chad Pettitt,Jerry Guidarelli,97,,True
+174899,201605,2016-06-15,"Wednesday Jun 15, 2016",10:15PM,Red Rink,Final,18196,Rangers,1,18034,Blue Devils,5,False,18196,Rangers,5,1,W,Chad Pettitt,Serge Laroche,Chad Pettitt,,,True
+175022,201605,2016-06-22,"Wednesday Jun 22, 2016",7:30PM,Tire World - Gold,Final,18034,Blue Devils,7,18055,Barley Boys,6,True,18055,Barley Boys,7,6,W,Chad Pettitt,Chad Pettitt,Riichard Hunt,,97,True
+175165,201605,2016-06-29,"Wednesday Jun 29, 2016",8:30PM,Tire World - Gold,Final,18016,Scorgasms,7,18034,Blue Devils,5,False,18016,Scorgasms,5,7,L,Chad Pettitt,Adam Laing,Chad Pettitt,,97,True
+175293,201605,2016-07-06,"Wednesday Jul 6, 2016",9:30PM,Blue Rink,Final,18223,Strikers,6,18034,Blue Devils,1,False,18223,Strikers,1,6,L,Chad Pettitt,Arron Gill,Chad Pettitt,17,37,True
+175435,201605,2016-07-13,"Wednesday Jul 13, 2016",10:30PM,Blue Rink,Final,18113,Stingers,3,18034,Blue Devils,7,False,18113,Stingers,7,3,W,Chad Pettitt,Jerry Guidarelli,Chad Pettitt,,82,True
+175578,201605,2016-07-20,"Wednesday Jul 20, 2016",11:15PM,Red Rink,Final,18034,Blue Devils,3,18196,Rangers,5,True,18196,Rangers,3,5,L,Chad Pettitt,Chad Pettitt,Serge Laroche,,80,True
+175682,201605,2016-07-27,"Wednesday Jul 27, 2016",8:30PM,Tire World - Gold,Final,18055,Barley Boys,5,18034,Blue Devils,4,False,18055,Barley Boys,4,5,L,Chad Pettitt,Riichard Hunt,Chad Pettitt,60,81,True

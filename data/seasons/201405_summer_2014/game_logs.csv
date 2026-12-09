@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+161565,201405,2014-05-07,"Wednesday May 7, 2014",9:00PM,Blue Rink,Final,16573,Blue Devils,6,16778,Masked Minions,1,True,16778,Masked Minions,6,1,W,Chad Pettitt,Chad Pettitt,Mario laurelli,,,True
+161710,201405,2014-05-14,"Wednesday May 14, 2014",10:00PM,Tire World - Gold,Final,16800,Brampton X-Men,4,16573,Blue Devils,3,False,16800,Brampton X-Men,3,4,L,Chad Pettitt,Christopher Nagy,Chad Pettitt,49,82,True
+161837,201405,2014-05-21,"Wednesday May 21, 2014",11:00PM,Tire World - Gold,Final,16573,Blue Devils,3,16632,Trailer Park Rangers,2,True,16632,Trailer Park Rangers,3,2,W,Chad Pettitt,Chad Pettitt,Scott Wilson,38,,True
+161956,201405,2014-05-28,"Wednesday May 28, 2014",6:00PM,Blue Rink,Final,16621,Barstars,3,16573,Blue Devils,1,False,16621,Barstars,1,3,L,Chad Pettitt,Mike Rosada,Chad Pettitt,80,,True
+162108,201405,2014-06-04,"Wednesday Jun 4, 2014",8:00PM,Blue Rink,Final,16683,Playaz,4,16573,Blue Devils,6,False,16683,Playaz,6,4,W,Chad Pettitt,Josh Lamers,Chad Pettitt,,32,True
+162261,201405,2014-06-11,"Wednesday Jun 11, 2014",9:00PM,Blue Rink,Final,16778,Masked Minions,1,16573,Blue Devils,4,False,16778,Masked Minions,4,1,W,Chad Pettitt,Mario laurelli,Chad Pettitt,82,,True
+162410,201405,2014-06-18,"Wednesday Jun 18, 2014",10:00PM,Tire World - Gold,Final,16573,Blue Devils,5,16800,Brampton X-Men,2,True,16800,Brampton X-Men,5,2,W,Chad Pettitt,Chad Pettitt,Christopher Nagy,67,83,True
+162557,201405,2014-06-25,"Wednesday Jun 25, 2014",11:00PM,Tire World - Gold,Final,16632,Trailer Park Rangers,0,16573,Blue Devils,2,False,16632,Trailer Park Rangers,2,0,W,Chad Pettitt,Scott Wilson,Chad Pettitt,,86,True
+162604,201405,2014-07-02,"Wednesday Jul 2, 2014",7:00PM,Blue Rink,Final,16573,Blue Devils,5,16621,Barstars,2,True,16621,Barstars,5,2,W,Default Goal,Default Goal,Sean Spriggs,24,,True
+162750,201405,2014-07-09,"Wednesday Jul 9, 2014",8:00PM,Blue Rink,Final,16573,Blue Devils,5,16683,Playaz,2,True,16683,Playaz,5,2,W,Chad Pettitt,Chad Pettitt,Josh Lamers,,83,True
+162898,201405,2014-07-16,"Wednesday Jul 16, 2014",9:00PM,Blue Rink,Final,16573,Blue Devils,3,16778,Masked Minions,1,True,16778,Masked Minions,3,1,W,Chad Pettitt,Chad Pettitt,Mario laurelli,,,True
+163050,201405,2014-07-23,"Wednesday Jul 23, 2014",10:00PM,Tire World - Gold,Final,16800,Brampton X-Men,7,16573,Blue Devils,2,False,16800,Brampton X-Men,2,7,L,Chad Pettitt,Christopher Nagy,Chad Pettitt,19,,True
+163160,201405,2014-07-30,"Wednesday Jul 30, 2014",7:00PM,Tire World - Gold,Final,16573,Blue Devils,5,16632,Trailer Park Rangers,6,True,16632,Trailer Park Rangers,5,6,L,Chad Pettitt,Chad Pettitt,Scott Wilson,,,True

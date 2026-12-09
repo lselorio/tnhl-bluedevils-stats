@@ -1,0 +1,19 @@
+{
+  "season_id": "202505",
+  "dir_name": "202505_summer_2025",
+  "label": "Summer 2025",
+  "year": 2025,
+  "term": "summer",
+  "source_site": "current_tnhl",
+  "in_progress": false,
+  "divGroupId": 24,
+  "divinstanceID": 123,
+  "divteamID": 477,
+  "has_playoff": true,
+  "reg_games_played": 13,
+  "playoff_bd_games": 3,
+  "team_url": "https://truenorthhockey.com/Stats/StatsTeamStats?divteamID=477",
+  "division_url": "https://truenorthhockey.com/Stats/StatsDivisionStats?divinstanceID=123",
+  "div_group_url": "https://truenorthhockey.com/Stats/StatsDivisionGroupStats?divGroupId=24",
+  "playoff_url": "https://truenorthhockey.com/Schedule/PlayoffSchedule?divisionInstanceId=123"
+}

@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201105,1,14526,Blue Devils,True,13,9,2,2,51,31,20,44,20
+201105,2,14721,Brampton Storm,False,13,7,4,2,45,35,16,42,10
+201105,3,14516,Colts,False,13,7,5,1,31,30,15,46,1
+201105,4,14584,Thunderbirds,False,13,6,5,2,49,45,14,40,4
+201105,5,14585,Masked Minions,False,13,5,5,3,31,30,13,26,1
+201105,6,14568,Goon Squad,False,13,4,6,3,34,34,11,44,0
+201105,7,14653,Playaz,False,13,3,6,4,23,35,10,20,-12
+201105,8,14647,Patriots,False,13,2,10,1,14,38,5,52,-24

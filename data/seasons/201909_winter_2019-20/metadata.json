@@ -1,0 +1,47 @@
+{
+  "season_id": "201909",
+  "dir_name": "201909_winter_2019-20",
+  "label": "Winter 2019-20",
+  "site_season_label": "Winter 2019/20",
+  "year": 2019,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3087,
+  "division_name": "R-3",
+  "team_id": 20495,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 6,
+    "division_teams": 6,
+    "gp": 21,
+    "w": 6,
+    "l": 15,
+    "t": 0,
+    "gf": 65,
+    "ga": 91,
+    "pts": 12,
+    "pim": 60,
+    "diff": -26
+  },
+  "gamesheets_count": 21,
+  "playoff_record": {
+    "gp": 0,
+    "w": 0,
+    "l": 0,
+    "otl": 0,
+    "t": 0,
+    "gf": 0,
+    "ga": 0
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201909&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=20495",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3087",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3087"
+  }
+}

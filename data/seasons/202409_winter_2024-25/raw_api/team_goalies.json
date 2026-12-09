@@ -1,0 +1,26 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetGoalieStatsGrid",
+  "params": {
+    "divteamID": 220,
+    "pageSize": 200
+  },
+  "count": 2,
+  "items": [
+    {
+      "id": 59877,
+      "name": "Peter Suchostawski",
+      "gamesPlayed": 1,
+      "goalsAgainst": 0,
+      "gaa": 0,
+      "so": 1
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "gamesPlayed": 21,
+      "goalsAgainst": 85,
+      "gaa": 4.05,
+      "so": 0
+    }
+  ]
+}

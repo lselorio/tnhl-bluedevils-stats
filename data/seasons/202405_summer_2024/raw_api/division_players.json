@@ -1,0 +1,262 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPlayerStatsGrid",
+  "params": {
+    "divinstanceID": 31,
+    "pageSize": 200,
+    "sortNames": [
+      "points",
+      "pim",
+      "goals",
+      "assists"
+    ],
+    "sortDirections": [
+      "desc",
+      "asc",
+      "desc",
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 61848,
+      "number": "86",
+      "name": "Wayne Andrejek",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 9,
+      "goals": 10,
+      "assists": 5,
+      "points": 15,
+      "pim": 0
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 13,
+      "goals": 8,
+      "assists": 5,
+      "points": 13,
+      "pim": 2
+    },
+    {
+      "id": 63006,
+      "number": "51",
+      "name": "Daniel Oliveira",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 8,
+      "goals": 8,
+      "assists": 3,
+      "points": 11,
+      "pim": 2
+    },
+    {
+      "id": 62997,
+      "number": "61",
+      "name": "Chris Abad",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 8,
+      "goals": 6,
+      "assists": 4,
+      "points": 10,
+      "pim": 0
+    },
+    {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 16,
+      "goals": 8,
+      "assists": 2,
+      "points": 10,
+      "pim": 8
+    },
+    {
+      "id": 60010,
+      "number": "84",
+      "name": "Andrew Wong",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 14,
+      "goals": 6,
+      "assists": 3,
+      "points": 9,
+      "pim": 0
+    },
+    {
+      "id": 59461,
+      "number": "88",
+      "name": "Jim Gan",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 15,
+      "goals": 3,
+      "assists": 4,
+      "points": 7,
+      "pim": 2
+    },
+    {
+      "id": 60158,
+      "number": "7",
+      "name": "Kevin Sodhi",
+      "divteamID": 111,
+      "team": "BlockBusters",
+      "gamesPlayed": 15,
+      "goals": 2,
+      "assists": 4,
+      "points": 6,
+      "pim": 10
+    },
+    {
+      "id": 60037,
+      "number": "29",
+      "name": "Matthew Chu",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 13,
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "pim": 0
+    },
+    {
+      "id": 59536,
+      "number": "10",
+      "name": "Jason Fisico",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 15,
+      "goals": 0,
+      "assists": 5,
+      "points": 5,
+      "pim": 0
+    },
+    {
+      "id": 60050,
+      "number": "15",
+      "name": "Jack  Durette ",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 10,
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "pim": 4
+    },
+    {
+      "id": 59695,
+      "number": "19",
+      "name": "Sean Perrin",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 16,
+      "goals": 1,
+      "assists": 4,
+      "points": 5,
+      "pim": 8
+    },
+    {
+      "id": 59690,
+      "number": "42",
+      "name": "Michael Gordon",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 15,
+      "goals": 3,
+      "assists": 1,
+      "points": 4,
+      "pim": 0
+    },
+    {
+      "id": 59883,
+      "number": "41",
+      "name": "Nick  Menary",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 15,
+      "goals": 3,
+      "assists": 1,
+      "points": 4,
+      "pim": 0
+    },
+    {
+      "id": 59671,
+      "number": "20",
+      "name": "Dean Newell",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 13,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "pim": 0
+    },
+    {
+      "id": 59979,
+      "number": "12",
+      "name": "Melvin Quan",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 15,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "pim": 0
+    },
+    {
+      "id": 59654,
+      "number": "4",
+      "name": "Darin Ahing",
+      "divteamID": 36,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 14,
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "pim": 0
+    },
+    {
+      "id": 60004,
+      "number": "92",
+      "name": "Jason Nguyen",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 15,
+      "goals": 1,
+      "assists": 3,
+      "points": 4,
+      "pim": 2
+    },
+    {
+      "id": 61520,
+      "number": "15",
+      "name": "William Rees",
+      "divteamID": 9,
+      "team": "Blue Devils",
+      "gamesPlayed": 12,
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "pim": 2
+    },
+    {
+      "id": 60064,
+      "number": "22",
+      "name": "Chris Gee",
+      "divteamID": 90,
+      "team": "Stan Lee Cups",
+      "gamesPlayed": 16,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "pim": 14
+    }
+  ]
+}

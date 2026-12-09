@@ -1,0 +1,8 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201005,lose2,Main Bracket - Round 1,Game 1,Aug 18 08:15,Red Rink,13898,Angry Pirates,6,14064,Blue Devils,1,False,(1st Place ) vs (4th Place ),True,L
+201005,lose2,Main Bracket - Round 1,Game 2,Aug 18 09:15,Red Rink,13907,Colts,4,13915,Playaz,1,False,(2nd Place ) vs (3rd Place ),False,
+201005,lose2,Main Bracket - Round 2,Game 3,Aug 25 10:15,Red Rink,13898,Angry Pirates,5,13907,Colts,0,False,(Winner 1) vs (Winner 2),False,
+201005,lose2,Main Bracket - Round 2,Game 4,Aug 25 11:15,Red Rink,14064,Blue Devils,4,13915,Playaz,3,False,(Loser 1) vs (Loser 2),True,W
+201005,lose2,Main Bracket - Round 3,Game 5,Sep 01 09:00,Blue Rink,13907,Colts,8,14064,Blue Devils,7,False,(Loser 3) vs (Winner 4),True,L
+201005,lose2,Main Bracket - Round 4,Game 6,Sep 08 10:00,Blue Rink,13898,Angry Pirates,2,13907,Colts,1,False,(Winner 3) vs (Winner 5),False,
+201005,lose2,Main Bracket - Round 5 (if needed),Game 7,Sep 15 09:00,Blue Rink,,,,13898,Angry Pirates,,False,(Loser 6 if 1st loss) vs Winner,False,

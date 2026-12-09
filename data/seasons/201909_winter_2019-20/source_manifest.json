@@ -1,0 +1,19 @@
+{
+  "season_id": "201909",
+  "dir_name": "201909_winter_2019-20",
+  "label": "Winter 2019-20",
+  "year": 2019,
+  "term": "winter",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201909&stats_id=2",
+  "playoff_type": "round_robin",
+  "site_season_label": "Winter 2019/20",
+  "team_name": "Blue Devils",
+  "team_id": 20495,
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "division_id": 3087,
+  "division_name": "R-3",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=20495",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3087",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3087"
+}

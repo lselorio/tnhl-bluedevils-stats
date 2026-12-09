@@ -1,0 +1,5 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201005,1,13898,Angry Pirates,False,13,6,7,0,38,29,12,40,9
+201005,2,13907,Colts,False,13,5,8,0,34,49,10,28,-15
+201005,3,13915,Playaz,False,13,2,11,0,25,60,4,34,-35
+201005,4,14064,Blue Devils,True,13,1,12,0,31,79,2,34,-48

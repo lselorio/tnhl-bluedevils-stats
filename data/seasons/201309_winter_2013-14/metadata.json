@@ -1,0 +1,47 @@
+{
+  "season_id": "201309",
+  "dir_name": "201309_winter_2013-14",
+  "label": "Winter 2013-14",
+  "site_season_label": "Winter 2013/14",
+  "year": 2013,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2274,
+  "division_name": "Day",
+  "team_id": 16161,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 5,
+    "division_teams": 6,
+    "gp": 22,
+    "w": 6,
+    "l": 12,
+    "t": 4,
+    "gf": 64,
+    "ga": 95,
+    "pts": 16,
+    "pim": 68,
+    "diff": -31
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 1,
+    "otl": 1,
+    "t": 0,
+    "gf": 3,
+    "ga": 5
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201309&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=16161",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2274",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2274"
+  }
+}

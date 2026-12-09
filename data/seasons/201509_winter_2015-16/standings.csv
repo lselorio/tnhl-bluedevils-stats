@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201509,1,17854,Total Mayhem,False,22,19,2,1,89,42,39,97,47
+201509,2,17910,Keith's Cubs,False,22,17,2,3,82,38,37,112,44
+201509,3,17738,Angry Pirates,False,22,10,10,2,58,55,22,96,3
+201509,4,17977,Plow Kings,False,22,10,11,1,72,58,21,116,14
+201509,5,17701,Barstars,False,22,7,13,2,47,71,16,108,-24
+201509,6,17618,Blue Devils,True,22,3,16,3,63,119,9,90,-56

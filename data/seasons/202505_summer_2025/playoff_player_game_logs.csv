@@ -1,0 +1,39 @@
+game_id,season_id,bracket_or_stage,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,00,Peter Suchostawski,0,0,0,2
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,1,Chad Pettitt,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,3,Aleks Uzelac,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,4,Scott Misirlis,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,8,Corey Fung,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,10,Jason Fisico,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,14,Chris Krolick,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,15,William Rees,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,18,Simon Yang,0,0,0,4
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,24,Lowell Selorio,0,0,0,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,30,Brett Meiners,2,0,2,0
+9211,202505,Main Bracket - Round 1,2025-08-06,Stingers,L,42,Nick Polito,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,00,Peter Suchostawski,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,1,Chad Pettitt,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,4,Scott Misirlis,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,8,Corey Fung,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,10,Jason Fisico,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,14,Chris Krolick,1,0,1,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,15,William Rees,0,2,2,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,18,Simon Yang,0,1,1,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,24,Lowell Selorio,0,2,2,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,30,Brett Meiners,3,0,3,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,42,Nick Polito,0,0,0,0
+9215,202505,Main Bracket - Round 2,2025-08-13,Sitting Pucks,W,88,Lemann Fung,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,00,Peter Suchostawski,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,1,Chad Pettitt,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,3,Aleks Uzelac,0,1,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,8,Corey Fung,1,0,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,10,Jason Fisico,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,14,Chris Krolick,0,1,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,15,William Rees,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,18,Simon Yang,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,20,Michael Zathureczky,0,0,0,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,24,Lowell Selorio,0,1,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,30,Brett Meiners,2,0,2,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,39,Kyle Bowie,0,1,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,42,Nick Polito,0,1,1,0
+9217,202505,Main Bracket - Semi-Final,2025-08-20,Stingers,L,88,Lemann Fung,0,0,0,0

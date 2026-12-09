@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+267,202405,2024-05-08,"Wednesday, May 08, 2024",9:15 PM,Red Rink,Finished - Final,16,Raiders,8,9,Blue Devils,3,False,16,Raiders,3,8,L,Default Goalie,Default Goalie,Default Goalie,24,24,True
+271,202405,2024-05-15,"Wednesday, May 15, 2024",7:00 PM,Tire World - Gold,Finished - Final,9,Blue Devils,0,126,Minotaurs,5,True,126,Minotaurs,0,5,L,Chad Pettitt,Chad Pettitt,Slava Bazhenov,92,-,True
+286,202405,2024-05-22,"Wednesday, May 22, 2024",8:15 PM,Red Rink,Finished - Final,111,BlockBusters,3,9,Blue Devils,0,False,111,BlockBusters,0,3,L,Chad Pettitt,John Isted,Chad Pettitt,-,-,True
+301,202405,2024-05-29,"Wednesday, May 29, 2024",10:00 PM,Tire World - Gold,Finished - Final,9,Blue Devils,2,59,CCHC,6,True,59,CCHC,2,6,L,Chad Pettitt,Chad Pettitt,Rohit Mohan,92,24,True
+305,202405,2024-06-05,"Wednesday, June 05, 2024",7:15 PM,Red Rink,Finished - Final,9,Blue Devils,0,149,Stingers,5,True,149,Stingers,0,5,L,Chad Pettitt,Chad Pettitt,Domenic Strati,24,24,True
+876,202405,2024-06-12,"Wednesday, June 12, 2024",10:00 PM,Tire World - Gold,Finished - Final,141,Unhandled Exceptions,7,9,Blue Devils,6,False,141,Unhandled Exceptions,6,7,L,Chad Pettitt,Andrew Morris,Chad Pettitt,24,24,True
+879,202405,2024-06-19,"Wednesday, June 19, 2024",9:15 PM,Red Rink,Finished - Final,9,Blue Devils,7,36,Trailer Park Rangers,2,True,36,Trailer Park Rangers,7,2,W,Chad Pettitt,Chad Pettitt,Mac Machado,24,-,True
+1261,202405,2024-06-26,"Wednesday, June 26, 2024",9:00 PM,Tire World - Gold,Finished - Final,16,Raiders,6,9,Blue Devils,1,False,16,Raiders,1,6,L,Chad Pettitt,Emerson Calcada,Chad Pettitt,96,99,True
+1268,202405,2024-07-03,"Wednesday, July 03, 2024",7:15 PM,Red Rink,Finished - Final,9,Blue Devils,5,126,Minotaurs,8,True,126,Minotaurs,5,8,L,Chad Pettitt,Chad Pettitt,Slava Bazhenov,24,24,True
+1281,202405,2024-07-10,"Wednesday, July 10, 2024",8:00 PM,Tire World - Gold,Finished - Final,111,BlockBusters,2,9,Blue Devils,4,False,111,BlockBusters,4,2,W,Chad Pettitt,John Isted,Chad Pettitt,49,73,True
+1524,202405,2024-07-17,"Wednesday, July 17, 2024",10:15 PM,Red Rink,Finished - Final,9,Blue Devils,0,90,Stan Lee Cups,5,True,90,Stan Lee Cups,0,5,L,Chad Pettitt,Chad Pettitt,Walter Pecnik,24,24,True
+1525,202405,2024-07-24,"Wednesday, July 24, 2024",7:00 PM,Tire World - Gold,Finished - Final,36,Trailer Park Rangers,3,9,Blue Devils,0,False,36,Trailer Park Rangers,0,3,L,Chad Pettitt,Mac Machado,Chad Pettitt,96,24,True
+1535,202405,2024-07-31,"Wednesday, July 31, 2024",8:00 PM,Tire World - Gold,Finished - Final,9,Blue Devils,4,111,BlockBusters,0,True,111,BlockBusters,4,0,W,Chad Pettitt,Chad Pettitt,John Isted,24,77,True

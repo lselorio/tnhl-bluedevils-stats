@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+139103,201009,2010-09-22,"Wednesday Sep 22, 2010",10:15PM,Tire World - Gold,Final,14344,Blue Devils,3,14351,Goon Squad,2,True,14351,Goon Squad,3,2,W,Chad Pettitt,Chad Pettitt,Kirill Bazhenov ( Goalie ),,,True
+139299,201009,2010-09-29,"Wednesday Sep 29, 2010",7:00PM,Spectator,Final,14363,TN Thundercats,6,14344,Blue Devils,3,False,14363,TN Thundercats,3,6,L,Chad Pettitt,Julie Labelle,Chad Pettitt,,,True
+139480,201009,2010-10-06,"Wednesday Oct 6, 2010",11:15PM,Tire World - Gold,Final,14344,Blue Devils,1,14352,Ice Rangers,6,True,14352,Ice Rangers,1,6,L,Chad Pettitt,Chad Pettitt,David Hirano - Goalie,,29,True
+139592,201009,2010-10-13,"Wednesday Oct 13, 2010",9:00PM,Spectator,Final,14347,Colts,3,14344,Blue Devils,5,False,14347,Colts,5,3,W,Chad Pettitt,Tim Ip,Chad Pettitt,,,True
+139789,201009,2010-10-20,"Wednesday Oct 20, 2010",9:15PM,Tire World - Gold,Final,14355,Playaz,4,14344,Blue Devils,2,False,14355,Playaz,2,4,L,Chad Pettitt,Nick Sousa - Goalie,Chad Pettitt,82,,True
+139992,201009,2010-10-27,"Wednesday Oct 27, 2010",10:00PM,Blue Rink,Final,14344,Blue Devils,2,14351,Goon Squad,3,True,14351,Goon Squad,2,3,L,Chad Pettitt,Chad Pettitt,Kirill Bazhenov ( Goalie ),,,True
+140170,201009,2010-11-03,"Wednesday Nov 3, 2010",7:15PM,Red Rink,Final,14363,TN Thundercats,5,14344,Blue Devils,5,False,14363,TN Thundercats,5,5,T,Chad Pettitt,Julie Labelle,Chad Pettitt,,,True
+140382,201009,2010-11-10,"Wednesday Nov 10, 2010",11:15PM,Tire World - Gold,Final,14344,Blue Devils,5,14352,Ice Rangers,5,True,14352,Ice Rangers,5,5,T,Chad Pettitt,Chad Pettitt,David Hirano - Goalie,,85,True
+140554,201009,2010-11-17,"Wednesday Nov 17, 2010",10:00PM,Spectator,Final,14347,Colts,4,14344,Blue Devils,6,False,14347,Colts,6,4,W,Chad Pettitt,Default Goal,Chad Pettitt,49,82,True
+140741,201009,2010-11-24,"Wednesday Nov 24, 2010",9:00PM,Blue Rink,Final,14355,Playaz,6,14344,Blue Devils,1,False,14355,Playaz,1,6,L,Chad Pettitt,Nick Sousa - Goalie,Chad Pettitt,,82,True
+140942,201009,2010-12-01,"Wednesday Dec 1, 2010",10:15PM,Tire World - Gold,Final,14351,Goon Squad,3,14344,Blue Devils,2,False,14351,Goon Squad,2,3,L,Chad Pettitt,Kirill Bazhenov ( Goalie ),Chad Pettitt,,,True
+141122,201009,2010-12-08,"Wednesday Dec 8, 2010",8:00PM,Spectator,Final,14344,Blue Devils,2,14363,TN Thundercats,7,True,14363,TN Thundercats,2,7,L,Chad Pettitt,Chad Pettitt,Julie Labelle,,64,True
+141325,201009,2010-12-15,"Wednesday Dec 15, 2010",11:00PM,Spectator,Final,14352,Ice Rangers,5,14344,Blue Devils,4,False,14352,Ice Rangers,4,5,L,Chad Pettitt,David Hirano - Goalie,Chad Pettitt,64,85,True
+141505,201009,2010-12-22,"Wednesday Dec 22, 2010",8:15PM,Red Rink,Final,14344,Blue Devils,1,14347,Colts,5,True,14347,Colts,1,5,L,Chad Pettitt,Chad Pettitt,Tim Ip,24,29,True
+141787,201009,2011-01-05,"Wednesday Jan 5, 2011",9:15PM,Tire World - Gold,Final,14344,Blue Devils,1,14367,Battalion,6,True,14367,Battalion,1,6,L,Chad Pettitt,Chad Pettitt,Default Goal,10,,True
+141983,201009,2011-01-12,"Wednesday Jan 12, 2011",10:15PM,Red Rink,Final,14344,Blue Devils,6,14351,Goon Squad,1,True,14351,Goon Squad,6,1,W,Chad Pettitt,Chad Pettitt,Kirill Bazhenov ( Goalie ),29,82,True
+142154,201009,2011-01-19,"Wednesday Jan 19, 2011",7:00PM,Spectator,Final,14363,TN Thundercats,3,14344,Blue Devils,3,False,14363,TN Thundercats,3,3,T,Chad Pettitt,Default Goal,Chad Pettitt,,,True
+142356,201009,2011-01-26,"Wednesday Jan 26, 2011",11:00PM,Blue Rink,Final,14344,Blue Devils,1,14352,Ice Rangers,6,True,14352,Ice Rangers,1,6,L,Chad Pettitt,Chad Pettitt,David Hirano - Goalie,22,,True
+142512,201009,2011-02-02,"Wednesday Feb 2, 2011",8:15PM,Tire World - Gold,Final,14347,Colts,4,14344,Blue Devils,1,False,14347,Colts,1,4,L,Chad Pettitt,Tim Ip,Chad Pettitt,,83,True
+142746,201009,2011-02-09,"Wednesday Feb 9, 2011",9:15PM,Red Rink,Final,14367,Battalion,6,14344,Blue Devils,2,False,14367,Battalion,2,6,L,Chad Pettitt,Michael Wykowski,Chad Pettitt,29,,True
+142943,201009,2011-02-16,"Wednesday Feb 16, 2011",10:15PM,Tire World - Gold,Final,14351,Goon Squad,4,14344,Blue Devils,1,False,14351,Goon Squad,1,4,L,Chad Pettitt,Kirill Bazhenov ( Goalie ),Chad Pettitt,83,,True
+143124,201009,2011-02-23,"Wednesday Feb 23, 2011",7:15PM,Red Rink,Final,14344,Blue Devils,2,14363,TN Thundercats,7,True,14363,TN Thundercats,2,7,L,Chad Pettitt,Chad Pettitt,Julie Labelle,,97,True

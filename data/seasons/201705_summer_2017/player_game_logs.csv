@@ -1,0 +1,195 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+180332,201705,2017-05-03,Brampton X-Men,L,1,Chad Pettitt,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,3,Tobin Lifchis,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,4,Jason Fisico,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,7,anthony Persaud,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,8,Corey Fung,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,9,Lowell Selorio,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,10,Peter LaFramboise,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,18,Peter Hui,0,1,1,0
+180332,201705,2017-05-03,Brampton X-Men,L,20,Mike Aberdein,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,24,Owen Earle,0,0,0,0
+180332,201705,2017-05-03,Brampton X-Men,L,39,Joshua Johnson,0,1,1,0
+180332,201705,2017-05-03,Brampton X-Men,L,42,Matthew Holton,1,0,1,0
+180332,201705,2017-05-03,Brampton X-Men,L,88,Lemann Fung,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,00,Peter Suchostawski,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,1,Chad Pettitt,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,4,Jason Fisico,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,7,anthony Persaud,1,0,1,0
+180443,201705,2017-05-10,Barstars,W,9,Lowell Selorio,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,10,Peter LaFramboise,0,1,1,0
+180443,201705,2017-05-10,Barstars,W,15,William Rees,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,18,Peter Hui,0,2,2,0
+180443,201705,2017-05-10,Barstars,W,20,Mike Aberdein,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,24,Owen Earle,1,0,1,0
+180443,201705,2017-05-10,Barstars,W,30,susan Persaud,0,1,1,0
+180443,201705,2017-05-10,Barstars,W,39,Joshua Johnson,1,0,1,0
+180443,201705,2017-05-10,Barstars,W,40,NEIL SANTOS,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,42,Matthew Holton,1,0,1,0
+180443,201705,2017-05-10,Barstars,W,73,Milan Maharaj,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,88,Lemann Fung,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,997,Default Penalties,0,0,0,0
+180443,201705,2017-05-10,Barstars,W,998,Default Goal,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,1,Chad Pettitt,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,3,Tobin Lifchis,1,0,1,0
+180584,201705,2017-05-17,Raiders,L,4,Jason Fisico,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,7,anthony Persaud,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,8,Corey Fung,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,10,Peter LaFramboise,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,20,Mike Aberdein,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,24,Owen Earle,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,30,susan Persaud,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,39,Joshua Johnson,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,42,Matthew Holton,0,0,0,0
+180584,201705,2017-05-17,Raiders,L,73,Milan Maharaj,0,0,0,2
+180584,201705,2017-05-17,Raiders,L,88,Lemann Fung,0,1,1,0
+180691,201705,2017-05-24,Stingers,W,1,Chad Pettitt,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,3,Tobin Lifchis,1,1,2,0
+180691,201705,2017-05-24,Stingers,W,4,Jason Fisico,0,1,1,0
+180691,201705,2017-05-24,Stingers,W,7,anthony Persaud,1,0,1,0
+180691,201705,2017-05-24,Stingers,W,8,Corey Fung,0,2,2,0
+180691,201705,2017-05-24,Stingers,W,10,Peter LaFramboise,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,15,William Rees,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,18,Peter Hui,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,20,Mike Aberdein,0,1,1,0
+180691,201705,2017-05-24,Stingers,W,24,Owen Earle,1,1,2,0
+180691,201705,2017-05-24,Stingers,W,30,susan Persaud,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,39,Joshua Johnson,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,42,Matthew Holton,1,1,2,2
+180691,201705,2017-05-24,Stingers,W,73,Milan Maharaj,1,1,2,0
+180691,201705,2017-05-24,Stingers,W,88,Lemann Fung,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,997,Default Penalties,0,0,0,0
+180691,201705,2017-05-24,Stingers,W,998,Default Goal,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,00,Peter Suchostawski,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,1,Chad Pettitt,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,3,Tobin Lifchis,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,4,Jason Fisico,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,8,Corey Fung,0,1,1,0
+180831,201705,2017-05-31,Patriots,T,9,Lowell Selorio,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,10,Peter LaFramboise,0,1,1,0
+180831,201705,2017-05-31,Patriots,T,15,William Rees,1,1,2,4
+180831,201705,2017-05-31,Patriots,T,20,Mike Aberdein,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,24,Owen Earle,1,0,1,2
+180831,201705,2017-05-31,Patriots,T,39,Joshua Johnson,0,1,1,0
+180831,201705,2017-05-31,Patriots,T,40,NEIL SANTOS,0,0,0,0
+180831,201705,2017-05-31,Patriots,T,42,Matthew Holton,1,0,1,0
+180831,201705,2017-05-31,Patriots,T,73,Milan Maharaj,0,1,1,0
+180831,201705,2017-05-31,Patriots,T,88,Lemann Fung,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,00,Peter Suchostawski,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,1,Chad Pettitt,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,3,Tobin Lifchis,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,7,anthony Persaud,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,9,Lowell Selorio,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,10,Peter LaFramboise,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,18,Peter Hui,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,20,Mike Aberdein,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,30,susan Persaud,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,39,Joshua Johnson,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,40,NEIL SANTOS,0,0,0,0
+180949,201705,2017-06-07,Stingers,L,42,Matthew Holton,0,1,1,10
+180949,201705,2017-06-07,Stingers,L,73,Milan Maharaj,1,0,1,0
+180949,201705,2017-06-07,Stingers,L,88,Lemann Fung,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,00,Peter Suchostawski,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,1,Chad Pettitt,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,3,Tobin Lifchis,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,4,Jason Fisico,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,7,anthony Persaud,0,0,0,2
+181089,201705,2017-06-14,Patriots,L,9,Lowell Selorio,0,1,1,0
+181089,201705,2017-06-14,Patriots,L,10,Peter LaFramboise,0,1,1,0
+181089,201705,2017-06-14,Patriots,L,15,William Rees,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,18,Peter Hui,0,1,1,0
+181089,201705,2017-06-14,Patriots,L,20,Mike Aberdein,0,1,1,0
+181089,201705,2017-06-14,Patriots,L,24,Owen Earle,1,0,1,0
+181089,201705,2017-06-14,Patriots,L,30,susan Persaud,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,73,Milan Maharaj,1,0,1,0
+181089,201705,2017-06-14,Patriots,L,88,Lemann Fung,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,997,Default Penalties,0,0,0,0
+181089,201705,2017-06-14,Patriots,L,998,Default Goal,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,1,Chad Pettitt,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,3,Tobin Lifchis,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,4,Jason Fisico,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,7,anthony Persaud,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,8,Corey Fung,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,10,Peter LaFramboise,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,18,Peter Hui,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,20,Mike Aberdein,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,24,Owen Earle,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,30,susan Persaud,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,39,Joshua Johnson,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,40,NEIL SANTOS,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,73,Milan Maharaj,0,0,0,0
+181223,201705,2017-06-21,Raiders,L,88,Lemann Fung,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,00,Peter Suchostawski,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,1,Chad Pettitt,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,3,Tobin Lifchis,0,0,0,2
+181366,201705,2017-06-28,Brampton X-Men,L,7,anthony Persaud,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,8,Corey Fung,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,9,Lowell Selorio,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,10,Peter LaFramboise,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,15,William Rees,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,20,Mike Aberdein,0,0,0,2
+181366,201705,2017-06-28,Brampton X-Men,L,30,susan Persaud,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,39,Joshua Johnson,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,40,NEIL SANTOS,0,0,0,0
+181366,201705,2017-06-28,Brampton X-Men,L,73,Milan Maharaj,1,0,1,0
+181485,201705,2017-07-05,Storm Troopers,W,00,Peter Suchostawski,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,1,Chad Pettitt,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,3,Tobin Lifchis,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,4,Jason Fisico,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,7,anthony Persaud,0,3,3,0
+181485,201705,2017-07-05,Storm Troopers,W,9,Lowell Selorio,0,2,2,0
+181485,201705,2017-07-05,Storm Troopers,W,10,Peter LaFramboise,1,0,1,0
+181485,201705,2017-07-05,Storm Troopers,W,15,William Rees,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,18,Peter Hui,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,20,Mike Aberdein,0,0,0,2
+181485,201705,2017-07-05,Storm Troopers,W,24,Owen Earle,1,0,1,0
+181485,201705,2017-07-05,Storm Troopers,W,30,susan Persaud,0,4,4,0
+181485,201705,2017-07-05,Storm Troopers,W,39,Joshua Johnson,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,42,Matthew Holton,4,0,4,0
+181485,201705,2017-07-05,Storm Troopers,W,88,Lemann Fung,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,997,Default Penalties,0,0,0,0
+181485,201705,2017-07-05,Storm Troopers,W,998,Default Goal,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,00,Peter Suchostawski,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,1,Chad Pettitt,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,3,Tobin Lifchis,0,1,1,0
+181607,201705,2017-07-12,Barstars,W,4,Jason Fisico,1,1,2,0
+181607,201705,2017-07-12,Barstars,W,7,anthony Persaud,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,9,Lowell Selorio,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,10,Peter LaFramboise,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,18,Peter Hui,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,20,Mike Aberdein,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,24,Owen Earle,1,0,1,0
+181607,201705,2017-07-12,Barstars,W,30,susan Persaud,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,42,Matthew Holton,0,0,0,0
+181607,201705,2017-07-12,Barstars,W,73,Milan Maharaj,2,1,3,0
+181607,201705,2017-07-12,Barstars,W,88,Lemann Fung,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,00,Peter Suchostawski,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,1,Chad Pettitt,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,3,Tobin Lifchis,0,0,0,2
+181764,201705,2017-07-19,Sitting Pucks,L,4,Jason Fisico,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,7,anthony Persaud,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,8,Corey Fung,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,15,William Rees,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,18,Peter Hui,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,20,Mike Aberdein,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,24,Owen Earle,1,0,1,0
+181764,201705,2017-07-19,Sitting Pucks,L,30,susan Persaud,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,39,Joshua Johnson,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,40,NEIL SANTOS,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,42,Matthew Holton,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,997,Default Penalties,0,0,0,0
+181764,201705,2017-07-19,Sitting Pucks,L,998,Default Goal,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,1,Chad Pettitt,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,3,Tobin Lifchis,0,1,1,0
+181892,201705,2017-07-26,Stingers,W,4,Jason Fisico,0,2,2,0
+181892,201705,2017-07-26,Stingers,W,7,anthony Persaud,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,8,Corey Fung,1,0,1,0
+181892,201705,2017-07-26,Stingers,W,10,Peter LaFramboise,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,18,Peter Hui,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,20,Mike Aberdein,0,1,1,0
+181892,201705,2017-07-26,Stingers,W,24,Owen Earle,1,0,1,0
+181892,201705,2017-07-26,Stingers,W,30,susan Persaud,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,39,Joshua Johnson,0,0,0,0
+181892,201705,2017-07-26,Stingers,W,42,Matthew Holton,2,0,2,0
+181892,201705,2017-07-26,Stingers,W,73,Milan Maharaj,0,1,1,0

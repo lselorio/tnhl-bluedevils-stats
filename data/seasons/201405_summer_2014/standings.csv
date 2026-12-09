@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201405,1,16573,Blue Devils,True,13,9,4,0,50,35,18,50,15
+201405,2,16800,Brampton X-Men,False,13,8,4,1,45,32,17,46,13
+201405,3,16683,Playaz,False,13,7,5,1,38,36,15,44,2
+201405,4,16621,Barstars,False,13,5,7,1,36,37,11,56,-1
+201405,5,16778,Masked Minions,False,13,3,7,3,25,42,9,34,-17
+201405,6,16632,Trailer Park Rangers,False,13,4,9,0,24,36,8,26,-12

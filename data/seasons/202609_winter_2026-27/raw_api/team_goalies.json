@@ -1,0 +1,26 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetGoalieStatsGrid",
+  "params": {
+    "divteamID": 1151,
+    "pageSize": 200
+  },
+  "count": 2,
+  "items": [
+    {
+      "id": 71790,
+      "name": "Eric Meiners",
+      "gamesPlayed": 1,
+      "goalsAgainst": 2,
+      "gaa": 2,
+      "so": 0
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "gamesPlayed": 10,
+      "goalsAgainst": 35,
+      "gaa": 3.5,
+      "so": 2
+    }
+  ]
+}

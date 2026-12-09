@@ -1,0 +1,321 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+151158,201209,2012-09-19,Colts,W,00,Alex Paquette,0,0,0,0
+151158,201209,2012-09-19,Colts,W,1,Chad Pettitt,0,0,0,0
+151158,201209,2012-09-19,Colts,W,2,Thomas Anczurowski,0,0,0,0
+151158,201209,2012-09-19,Colts,W,3,Matthew Thompson,0,0,0,0
+151158,201209,2012-09-19,Colts,W,4,Jason Fisico,0,1,1,0
+151158,201209,2012-09-19,Colts,W,9,Lowell Selorio,0,0,0,0
+151158,201209,2012-09-19,Colts,W,10,Simon Yang,0,0,0,0
+151158,201209,2012-09-19,Colts,W,18,william rees,1,0,1,0
+151158,201209,2012-09-19,Colts,W,20,Serge Roy,0,0,0,0
+151158,201209,2012-09-19,Colts,W,21,Jamie Taylor,0,1,1,0
+151158,201209,2012-09-19,Colts,W,30,Adam Dunseath,4,0,4,0
+151158,201209,2012-09-19,Colts,W,39,Allan MacDonald,0,2,2,0
+151158,201209,2012-09-19,Colts,W,42,Matthew Holton,0,0,0,0
+151158,201209,2012-09-19,Colts,W,73,Milan Maharaj,0,0,0,0
+151158,201209,2012-09-19,Colts,W,88b,Corey Fung,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,00,Alex Paquette,0,1,1,0
+151342,201209,2012-09-26,Raiders,W,1,Chad Pettitt,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,2,Thomas Anczurowski,2,0,2,0
+151342,201209,2012-09-26,Raiders,W,3,Matthew Thompson,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,4,Jason Fisico,0,1,1,0
+151342,201209,2012-09-26,Raiders,W,7,Anthony Persaud,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,9,Lowell Selorio,0,1,1,0
+151342,201209,2012-09-26,Raiders,W,10,Simon Yang,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,18,william rees,0,1,1,0
+151342,201209,2012-09-26,Raiders,W,20,Serge Roy,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,21,Jamie Taylor,0,1,1,0
+151342,201209,2012-09-26,Raiders,W,30,Adam Dunseath,1,0,1,0
+151342,201209,2012-09-26,Raiders,W,39,Allan MacDonald,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,42,Matthew Holton,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,73,Milan Maharaj,0,0,0,0
+151342,201209,2012-09-26,Raiders,W,88,Lemann Fung,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,00,Alex Paquette,2,0,2,0
+151531,201209,2012-10-03,Sitting Pucks,W,1,Chad Pettitt,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,2,Thomas Anczurowski,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,3,Matthew Thompson,0,0,0,2
+151531,201209,2012-10-03,Sitting Pucks,W,4,Jason Fisico,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,7,Anthony Persaud,0,1,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,9,Lowell Selorio,0,1,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,10,Simon Yang,0,1,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,18,william rees,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,20,Serge Roy,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,21,Jamie Taylor,0,1,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,30,Adam Dunseath,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,39,Allan MacDonald,0,1,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,42,Matthew Holton,1,0,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,73,Milan Maharaj,1,0,1,0
+151531,201209,2012-10-03,Sitting Pucks,W,88b,Corey Fung,0,0,0,0
+151531,201209,2012-10-03,Sitting Pucks,W,997,Default Penalties,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,1,Chad Pettitt,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,2,Thomas Anczurowski,0,0,0,2
+151630,201209,2012-10-10,Star Cheks,L,3,Matthew Thompson,0,0,0,2
+151630,201209,2012-10-10,Star Cheks,L,4,Jason Fisico,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,7,Anthony Persaud,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,9,Lowell Selorio,0,1,1,0
+151630,201209,2012-10-10,Star Cheks,L,10,Simon Yang,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,18,william rees,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,20,Serge Roy,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,30,Adam Dunseath,1,0,1,0
+151630,201209,2012-10-10,Star Cheks,L,39,Allan MacDonald,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,42,Matthew Holton,0,1,1,0
+151630,201209,2012-10-10,Star Cheks,L,73,Milan Maharaj,0,0,0,0
+151630,201209,2012-10-10,Star Cheks,L,88b,Corey Fung,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,00,Alex Paquette,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,1,Chad Pettitt,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,3,Matthew Thompson,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,7,Anthony Persaud,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,9,Lowell Selorio,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,10,Simon Yang,0,0,0,2
+151833,201209,2012-10-17,Masked Minions,L,18,william rees,1,0,1,2
+151833,201209,2012-10-17,Masked Minions,L,20,Serge Roy,0,0,0,2
+151833,201209,2012-10-17,Masked Minions,L,21,Jamie Taylor,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,39,Allan MacDonald,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,73,Milan Maharaj,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,88b,Corey Fung,0,0,0,0
+151833,201209,2012-10-17,Masked Minions,L,997,Default Penalties,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,00,Alex Paquette,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,1,Chad Pettitt,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,3,Matthew Thompson,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,4,Jason Fisico,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,7,Anthony Persaud,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,9,Lowell Selorio,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,10,Simon Yang,1,0,1,2
+152051,201209,2012-10-24,Rangers,L,18,william rees,0,3,3,2
+152051,201209,2012-10-24,Rangers,L,20,Serge Roy,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,30,Adam Dunseath,2,0,2,2
+152051,201209,2012-10-24,Rangers,L,39,Allan MacDonald,0,0,0,0
+152051,201209,2012-10-24,Rangers,L,42,Matthew Holton,0,0,0,2
+152051,201209,2012-10-24,Rangers,L,73,Milan Maharaj,0,1,1,0
+152051,201209,2012-10-24,Rangers,L,88,Lemann Fung,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,00,Alex Paquette,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,1,Chad Pettitt,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,2,Thomas Anczurowski,0,2,2,0
+152243,201209,2012-10-31,Red Wings,L,3,Matthew Thompson,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,4,Jason Fisico,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,7,Anthony Persaud,1,1,2,0
+152243,201209,2012-10-31,Red Wings,L,9,Lowell Selorio,0,3,3,0
+152243,201209,2012-10-31,Red Wings,L,10,Simon Yang,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,18,william rees,1,0,1,0
+152243,201209,2012-10-31,Red Wings,L,20,Serge Roy,0,1,1,0
+152243,201209,2012-10-31,Red Wings,L,30,Adam Dunseath,2,1,3,0
+152243,201209,2012-10-31,Red Wings,L,39,Allan MacDonald,0,0,0,0
+152243,201209,2012-10-31,Red Wings,L,42,Matthew Holton,0,0,0,4
+152243,201209,2012-10-31,Red Wings,L,88,Lemann Fung,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,00,Alex Paquette,0,1,1,0
+152428,201209,2012-11-07,True North Stars,T,1,Chad Pettitt,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,2,Thomas Anczurowski,0,2,2,0
+152428,201209,2012-11-07,True North Stars,T,3,Matthew Thompson,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,4,Jason Fisico,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,9,Lowell Selorio,0,2,2,0
+152428,201209,2012-11-07,True North Stars,T,10,Simon Yang,1,0,1,0
+152428,201209,2012-11-07,True North Stars,T,18,william rees,0,1,1,2
+152428,201209,2012-11-07,True North Stars,T,20,Serge Roy,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,30,Adam Dunseath,3,0,3,0
+152428,201209,2012-11-07,True North Stars,T,39,Allan MacDonald,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,42,Matthew Holton,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,73,Milan Maharaj,0,1,1,0
+152428,201209,2012-11-07,True North Stars,T,88,Lemann Fung,0,0,0,0
+152428,201209,2012-11-07,True North Stars,T,997,Default Penalties,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,??,Clayton Chow,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,00,Alex Paquette,1,0,1,0
+152603,201209,2012-11-14,Raiders,T,1,Chad Pettitt,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,2,Thomas Anczurowski,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,3,Matthew Thompson,0,1,1,2
+152603,201209,2012-11-14,Raiders,T,4,Jason Fisico,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,7,Anthony Persaud,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,9,Lowell Selorio,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,10,Simon Yang,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,18,william rees,1,0,1,0
+152603,201209,2012-11-14,Raiders,T,39,Allan MacDonald,0,0,0,0
+152603,201209,2012-11-14,Raiders,T,42,Matthew Holton,0,0,0,2
+152603,201209,2012-11-14,Raiders,T,73,Milan Maharaj,0,1,1,2
+152603,201209,2012-11-14,Raiders,T,997,Default Penalties,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,00,Alex Paquette,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,1,Chad Pettitt,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,2,Thomas Anczurowski,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,3,Matthew Thompson,1,0,1,0
+152804,201209,2012-11-21,Sitting Pucks,L,4,Jason Fisico,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,7,Anthony Persaud,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,10,Simon Yang,1,2,3,0
+152804,201209,2012-11-21,Sitting Pucks,L,18,william rees,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,20,Serge Roy,1,0,1,0
+152804,201209,2012-11-21,Sitting Pucks,L,30,Adam Dunseath,1,2,3,0
+152804,201209,2012-11-21,Sitting Pucks,L,39,Allan MacDonald,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,42,Matthew Holton,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,73,Milan Maharaj,0,0,0,0
+152804,201209,2012-11-21,Sitting Pucks,L,998,Default Goal,0,0,0,0
+153015,201209,2012-11-28,Strikers,W,??,Clayton Chow,0,0,0,0
+153015,201209,2012-11-28,Strikers,W,00,Alex Paquette,0,0,0,0
+153015,201209,2012-11-28,Strikers,W,1,Chad Pettitt,0,2,2,0
+153015,201209,2012-11-28,Strikers,W,3,Matthew Thompson,1,1,2,0
+153015,201209,2012-11-28,Strikers,W,4,Jason Fisico,0,1,1,0
+153015,201209,2012-11-28,Strikers,W,7,Anthony Persaud,0,1,1,0
+153015,201209,2012-11-28,Strikers,W,9,Lowell Selorio,0,2,2,0
+153015,201209,2012-11-28,Strikers,W,10,Simon Yang,0,2,2,0
+153015,201209,2012-11-28,Strikers,W,18,william rees,2,1,3,0
+153015,201209,2012-11-28,Strikers,W,20,Serge Roy,2,1,3,2
+153015,201209,2012-11-28,Strikers,W,21,Jamie Taylor,0,0,0,2
+153015,201209,2012-11-28,Strikers,W,30,Adam Dunseath,2,1,3,0
+153015,201209,2012-11-28,Strikers,W,39,Allan MacDonald,1,0,1,0
+153015,201209,2012-11-28,Strikers,W,42,Matthew Holton,0,0,0,4
+153015,201209,2012-11-28,Strikers,W,73,Milan Maharaj,0,0,0,2
+153015,201209,2012-11-28,Strikers,W,997,Default Penalties,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,00,Alex Paquette,0,0,0,2
+153203,201209,2012-12-05,Masked Minions,W,1,Chad Pettitt,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,2,Thomas Anczurowski,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,4,Jason Fisico,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,7,Anthony Persaud,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,18,william rees,1,0,1,0
+153203,201209,2012-12-05,Masked Minions,W,20,Serge Roy,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,21,Jamie Taylor,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,30,Adam Dunseath,1,1,2,0
+153203,201209,2012-12-05,Masked Minions,W,39,Allan MacDonald,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,42,Matthew Holton,0,0,0,0
+153203,201209,2012-12-05,Masked Minions,W,73,Milan Maharaj,0,1,1,0
+153203,201209,2012-12-05,Masked Minions,W,88,Lemann Fung,0,2,2,0
+153203,201209,2012-12-05,Masked Minions,W,997,Default Penalties,0,0,0,2
+153389,201209,2012-12-12,Rangers,L,1,Chad Pettitt,0,1,1,0
+153389,201209,2012-12-12,Rangers,L,2,Thomas Anczurowski,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,4,Jason Fisico,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,7,Anthony Persaud,0,0,0,2
+153389,201209,2012-12-12,Rangers,L,9,Lowell Selorio,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,10,Simon Yang,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,18,william rees,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,20,Serge Roy,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,30,Adam Dunseath,1,0,1,0
+153389,201209,2012-12-12,Rangers,L,39,Allan MacDonald,0,0,0,0
+153389,201209,2012-12-12,Rangers,L,42,Matthew Holton,0,0,0,2
+153389,201209,2012-12-12,Rangers,L,88b,Corey Fung,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,00,Alex Paquette,0,0,0,2
+153595,201209,2012-12-19,Brampton Roadrunners,L,1,Chad Pettitt,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,2,Thomas Anczurowski,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,3,Matthew Thompson,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,4,Jason Fisico,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,7,Anthony Persaud,0,0,0,2
+153595,201209,2012-12-19,Brampton Roadrunners,L,9,Lowell Selorio,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,10,Simon Yang,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,20,Serge Roy,1,0,1,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,21,Jamie Taylor,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,30,Adam Dunseath,0,1,1,2
+153595,201209,2012-12-19,Brampton Roadrunners,L,42,Matthew Holton,0,0,0,6
+153595,201209,2012-12-19,Brampton Roadrunners,L,73,Milan Maharaj,0,0,0,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,88b,Corey Fung,1,0,1,0
+153595,201209,2012-12-19,Brampton Roadrunners,L,997,Default Penalties,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,00,Alex Paquette,1,0,1,0
+153741,201209,2013-01-02,True North Stars,L,1,Chad Pettitt,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,2,Thomas Anczurowski,1,1,2,0
+153741,201209,2013-01-02,True North Stars,L,3,Matthew Thompson,0,1,1,0
+153741,201209,2013-01-02,True North Stars,L,4,Jason Fisico,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,7,Anthony Persaud,0,1,1,0
+153741,201209,2013-01-02,True North Stars,L,9,Lowell Selorio,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,10,Simon Yang,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,18,william rees,1,0,1,0
+153741,201209,2013-01-02,True North Stars,L,20,Serge Roy,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,21,Jamie Taylor,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,30,Adam Dunseath,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,39,Allan MacDonald,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,42,Matthew Holton,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,73,Milan Maharaj,0,1,1,2
+153741,201209,2013-01-02,True North Stars,L,88,Lemann Fung,0,0,0,0
+153741,201209,2013-01-02,True North Stars,L,997,Default Penalties,0,0,0,2
+153930,201209,2013-01-09,Raiders,L,00,Alex Paquette,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,1,Chad Pettitt,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,2,Thomas Anczurowski,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,3,Matthew Thompson,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,7,Anthony Persaud,1,0,1,0
+153930,201209,2013-01-09,Raiders,L,10,Simon Yang,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,18,william rees,1,2,3,0
+153930,201209,2013-01-09,Raiders,L,20,Serge Roy,1,2,3,0
+153930,201209,2013-01-09,Raiders,L,21,Jamie Taylor,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,39,Allan MacDonald,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,42,Matthew Holton,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,73,Milan Maharaj,0,0,0,0
+153930,201209,2013-01-09,Raiders,L,88b,Corey Fung,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,00,Alex Paquette,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,1,Chad Pettitt,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,3,Matthew Thompson,1,0,1,0
+154129,201209,2013-01-16,Sitting Pucks,L,4,Jason Fisico,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,7,Anthony Persaud,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,10,Simon Yang,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,18,william rees,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,20,Serge Roy,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,21,Jamie Taylor,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,30,Adam Dunseath,0,1,1,0
+154129,201209,2013-01-16,Sitting Pucks,L,39,Allan MacDonald,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,88b,Corey Fung,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,88,Lemann Fung,0,0,0,0
+154129,201209,2013-01-16,Sitting Pucks,L,997,Default Penalties,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,1,Chad Pettitt,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,3,Matthew Thompson,1,1,2,0
+154291,201209,2013-01-23,Strikers,L,4,Jason Fisico,1,0,1,0
+154291,201209,2013-01-23,Strikers,L,7,Anthony Persaud,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,10,Simon Yang,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,18,william rees,1,0,1,0
+154291,201209,2013-01-23,Strikers,L,20,Serge Roy,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,30,Adam Dunseath,2,0,2,0
+154291,201209,2013-01-23,Strikers,L,39,Allan MacDonald,0,2,2,0
+154291,201209,2013-01-23,Strikers,L,42,Matthew Holton,0,1,1,0
+154291,201209,2013-01-23,Strikers,L,73,Milan Maharaj,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,88b,Corey Fung,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,88,Lemann Fung,0,0,0,0
+154291,201209,2013-01-23,Strikers,L,998,Default Goal,0,0,0,0
+154491,201209,2013-01-30,Masked Minions,W,1,Chad Pettitt,0,0,0,0
+154491,201209,2013-01-30,Masked Minions,W,2,Thomas Anczurowski,2,0,2,0
+154491,201209,2013-01-30,Masked Minions,W,4,Jason Fisico,0,1,1,0
+154491,201209,2013-01-30,Masked Minions,W,7,Anthony Persaud,0,2,2,0
+154491,201209,2013-01-30,Masked Minions,W,9,Lowell Selorio,0,1,1,0
+154491,201209,2013-01-30,Masked Minions,W,18,william rees,1,0,1,0
+154491,201209,2013-01-30,Masked Minions,W,20,Serge Roy,0,1,1,0
+154491,201209,2013-01-30,Masked Minions,W,21,Jamie Taylor,0,0,0,0
+154491,201209,2013-01-30,Masked Minions,W,30,Adam Dunseath,1,2,3,0
+154491,201209,2013-01-30,Masked Minions,W,39,Allan MacDonald,0,0,0,0
+154491,201209,2013-01-30,Masked Minions,W,42,Matthew Holton,1,0,1,0
+154491,201209,2013-01-30,Masked Minions,W,73,Milan Maharaj,0,1,1,0
+154491,201209,2013-01-30,Masked Minions,W,88b,Corey Fung,0,1,1,0
+154491,201209,2013-01-30,Masked Minions,W,997,Default Penalties,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,00,Alex Paquette,0,0,0,2
+154668,201209,2013-02-06,Rangers,L,1,Chad Pettitt,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,2,Thomas Anczurowski,4,0,4,0
+154668,201209,2013-02-06,Rangers,L,3,Matthew Thompson,0,1,1,0
+154668,201209,2013-02-06,Rangers,L,4,Jason Fisico,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,7,Anthony Persaud,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,9,Lowell Selorio,0,2,2,0
+154668,201209,2013-02-06,Rangers,L,10,Simon Yang,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,18,william rees,1,0,1,0
+154668,201209,2013-02-06,Rangers,L,20,Serge Roy,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,21,Jamie Taylor,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,39,Allan MacDonald,0,0,0,2
+154668,201209,2013-02-06,Rangers,L,42,Matthew Holton,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,73,Milan Maharaj,0,0,0,2
+154668,201209,2013-02-06,Rangers,L,88,Lemann Fung,0,0,0,0
+154668,201209,2013-02-06,Rangers,L,997,Default Penalties,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,00,Alex Paquette,0,0,0,2
+154861,201209,2013-02-13,Brampton Roadrunners,L,1,Chad Pettitt,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,2,Thomas Anczurowski,1,0,1,2
+154861,201209,2013-02-13,Brampton Roadrunners,L,3,Matthew Thompson,0,0,0,4
+154861,201209,2013-02-13,Brampton Roadrunners,L,4,Jason Fisico,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,7,Anthony Persaud,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,9,Lowell Selorio,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,10,Simon Yang,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,18,william rees,0,1,1,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,20,Serge Roy,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,30,Adam Dunseath,0,0,0,4
+154861,201209,2013-02-13,Brampton Roadrunners,L,39,Allan MacDonald,0,0,0,2
+154861,201209,2013-02-13,Brampton Roadrunners,L,42,Matthew Holton,0,1,1,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,73,Milan Maharaj,0,0,0,0
+154861,201209,2013-02-13,Brampton Roadrunners,L,88,Lemann Fung,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,1,Chad Pettitt,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,3,Matthew Thompson,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,4,Jason Fisico,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,7,Anthony Persaud,0,1,1,0
+155068,201209,2013-02-20,True North Stars,L,9,Lowell Selorio,0,1,1,0
+155068,201209,2013-02-20,True North Stars,L,10,Simon Yang,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,18,william rees,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,20,Serge Roy,0,1,1,0
+155068,201209,2013-02-20,True North Stars,L,30,Adam Dunseath,3,0,3,0
+155068,201209,2013-02-20,True North Stars,L,39,Allan MacDonald,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,42,Matthew Holton,0,0,0,0
+155068,201209,2013-02-20,True North Stars,L,88b,Corey Fung,0,0,0,0

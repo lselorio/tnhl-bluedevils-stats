@@ -1,0 +1,47 @@
+{
+  "season_id": "201109",
+  "dir_name": "201109_winter_2011-12",
+  "label": "Winter 2011-12",
+  "site_season_label": "Winter 2011/12",
+  "year": 2011,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 1991,
+  "division_name": "Day",
+  "team_id": 14801,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.gif\n",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 6,
+    "division_teams": 6,
+    "gp": 22,
+    "w": 4,
+    "l": 15,
+    "t": 3,
+    "gf": 63,
+    "ga": 112,
+    "pts": 11,
+    "pim": 114,
+    "diff": -49
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 4,
+    "ga": 14
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201109&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=14801",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=1991",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=1991"
+  }
+}

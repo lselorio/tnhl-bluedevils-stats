@@ -1,0 +1,7727 @@
+[
+  {
+    "game_id": 2648,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-09-18",
+    "date_raw": "Wednesday, September 18, 2024",
+    "time_raw": "9:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "96",
+    "ref2": "22",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 396,
+    "away_team": "Red Wings",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 396,
+    "opponent_name": "Red Wings",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Thao Dam",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "5",
+        "player_name": "Hugh Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jonathan Chan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Marco Giampietro",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "David Inches",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Colby Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Branko Stupalo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Chet Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Rob Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Drew Richards",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "ROB RUFFOLO",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "G",
+        "player_name": "Thao Dam",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "Sub00",
+        "player_name": "Stephen Ford",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "Sub97",
+        "player_name": "Beata Eisfeld",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "07:33",
+        "scorer_jersey": "14",
+        "assist1_jersey": "30",
+        "assist2_jersey": "39",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "Kyle Bowie"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:38",
+        "scorer_jersey": "42",
+        "assist1_jersey": "15",
+        "assist2_jersey": "18",
+        "scorer_name": "Nick Polito",
+        "assist1_name": "William Rees",
+        "assist2_name": "Simon Yang"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:32",
+        "scorer_jersey": "14",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "01:35",
+        "scorer_jersey": "9",
+        "assist1_jersey": "89",
+        "assist2_jersey": null,
+        "scorer_name": "Marco Giampietro",
+        "assist1_name": "ROB RUFFOLO",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:30",
+        "scorer_jersey": "89",
+        "assist1_jersey": "14",
+        "assist2_jersey": "8",
+        "scorer_name": "ROB RUFFOLO",
+        "assist1_name": "Branko Stupalo",
+        "assist2_name": "Jonathan Chan"
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:21",
+        "scorer_jersey": "88",
+        "assist1_jersey": "Sub00",
+        "assist2_jersey": null,
+        "scorer_name": "Drew Richards",
+        "assist1_name": "Stephen Ford",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "07:03",
+        "player_jersey": "Sub00",
+        "player_name": "Stephen Ford",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 2661,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-09-25",
+    "date_raw": "Wednesday, September 25, 2024",
+    "time_raw": "9:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "23",
+    "ref2": "24",
+    "home_team_id": 466,
+    "home_team": "Unhandled Exceptions",
+    "home_score": 3,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 8,
+    "is_blue_devils_home": false,
+    "opponent_id": 466,
+    "opponent_name": "Unhandled Exceptions",
+    "bd_score": 8,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Andrew Morris",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Josh Grant",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Nick Kuriya",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scotty Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Matthew Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "matt tufford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Demi Bateman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Steven Medeiros",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Zdolec",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Andrew Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Stephen Morris",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "David Pacheco",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "49",
+        "player_name": "Jeff Dunmall",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Paul Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "64",
+        "player_name": "David Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Nirav Shah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 5,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 5,
+        "a": 2,
+        "pts": 7,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 1,
+        "a": 4,
+        "pts": 5,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "08:49",
+        "scorer_jersey": "35",
+        "assist1_jersey": "21",
+        "assist2_jersey": null,
+        "scorer_name": "Stephen Morris",
+        "assist1_name": "Steven Medeiros",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:31",
+        "scorer_jersey": "40",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Pacheco",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:14",
+        "scorer_jersey": "21",
+        "assist1_jersey": "4",
+        "assist2_jersey": null,
+        "scorer_name": "Steven Medeiros",
+        "assist1_name": "Josh Grant",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:58",
+        "scorer_jersey": "14",
+        "assist1_jersey": "18",
+        "assist2_jersey": "00",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Simon Yang",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "1",
+        "time_remaining": "08:12",
+        "scorer_jersey": "14",
+        "assist1_jersey": "81",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Arian Hunt",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:11",
+        "scorer_jersey": "14",
+        "assist1_jersey": "81",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Arian Hunt",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "05:39",
+        "scorer_jersey": "14",
+        "assist1_jersey": "8",
+        "assist2_jersey": "81",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Corey Fung",
+        "assist2_name": "Arian Hunt"
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:16",
+        "scorer_jersey": "14",
+        "assist1_jersey": "81",
+        "assist2_jersey": "8",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Arian Hunt",
+        "assist2_name": "Corey Fung"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:02",
+        "scorer_jersey": "81",
+        "assist1_jersey": "14",
+        "assist2_jersey": "8",
+        "scorer_name": "Arian Hunt",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": "Corey Fung"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:02",
+        "scorer_jersey": "10",
+        "assist1_jersey": "14",
+        "assist2_jersey": "8",
+        "scorer_name": "Jason Fisico",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": "Corey Fung"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:49",
+        "scorer_jersey": "24",
+        "assist1_jersey": "8",
+        "assist2_jersey": "15",
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Corey Fung",
+        "assist2_name": "William Rees"
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 2670,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-10-02",
+    "date_raw": "Wednesday, October 02, 2024",
+    "time_raw": "8:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "96",
+    "ref2": "90",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 428,
+    "away_team": "True North Stars",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 428,
+    "opponent_name": "True North Stars",
+    "bd_score": 3,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Chris Ruth",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chris Ruth",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Starrett",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Alan Latham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kurt Mighton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Scott Wilson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jenna Toguri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Matthieu Michet",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Dick Dawson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Ted Lumer",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Dana Feltmate",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "32",
+        "player_name": "Jamie Toguri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Domenic Falcone",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Mighton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Joel Toguri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Kevin Furukawa",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:54",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:00",
+        "scorer_jersey": "15",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:25",
+        "scorer_jersey": "24",
+        "assist1_jersey": "18",
+        "assist2_jersey": "14",
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Simon Yang",
+        "assist2_name": "Chris Krolick"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "04:43",
+        "scorer_jersey": "34",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:17",
+        "scorer_jersey": "16",
+        "assist1_jersey": "34",
+        "assist2_jersey": null,
+        "scorer_name": "Jenna Toguri",
+        "assist1_name": "Domenic Falcone",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:51",
+        "scorer_jersey": "96",
+        "assist1_jersey": "44",
+        "assist2_jersey": "18",
+        "scorer_name": "Kevin Furukawa",
+        "assist1_name": "Brian Mighton",
+        "assist2_name": "Dick Dawson"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:38",
+        "scorer_jersey": "66",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joel Toguri",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "02:55",
+        "player_jersey": "3",
+        "player_name": "Dave Starrett",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 2691,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-10-09",
+    "date_raw": "Wednesday, October 09, 2024",
+    "time_raw": "10:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "75",
+    "ref2": "96",
+    "home_team_id": 330,
+    "home_team": "BlockBusters",
+    "home_score": 2,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 330,
+    "opponent_name": "BlockBusters",
+    "bd_score": 2,
+    "opp_score": 2,
+    "result": "T",
+    "home_goalie": "TYLER GROTH",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Harrison Griffiths",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kevin Sodhi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Callaway Smith",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "John Cullen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Kacper Halama",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Mandeep Mahi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "TYLER GROTH",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "jason groocock",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "84",
+        "player_name": "Ranjit Gill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Pardip Sodhi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-69",
+        "player_name": "Kurt Latanville",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "00:31",
+        "scorer_jersey": "26",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Mandeep Mahi",
+        "assist1_name": "Kacper Halama",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:50",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Callaway Smith",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "05:34",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:46",
+        "scorer_jersey": "14",
+        "assist1_jersey": "15",
+        "assist2_jersey": "30",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "William Rees",
+        "assist2_name": "Brett Meiners"
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "11:30",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 2693,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-10-16",
+    "date_raw": "Wednesday, October 16, 2024",
+    "time_raw": "7:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 3",
+    "ref1": "75",
+    "ref2": "24",
+    "home_team_id": 440,
+    "home_team": "Grim Reapers",
+    "home_score": 5,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 440,
+    "opponent_name": "Grim Reapers",
+    "bd_score": 2,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Gordon de Gannes",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Andrew Paton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Oliver Wilkinson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Lucas Casey",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ricky Grewal",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Rick Gill",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Tyler Camilleri",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Kevin Martini",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Gordon de Gannes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Austin Lovell",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Vernon Arboleda",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Ryan",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Aaron Bonnici",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "05:40",
+        "scorer_jersey": "6",
+        "assist1_jersey": "71",
+        "assist2_jersey": "8",
+        "scorer_name": "Lucas Casey",
+        "assist1_name": "Vernon Arboleda",
+        "assist2_name": "Ricky Grewal"
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:41",
+        "scorer_jersey": "6",
+        "assist1_jersey": "89",
+        "assist2_jersey": null,
+        "scorer_name": "Lucas Casey",
+        "assist1_name": "Aaron Bonnici",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:33",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Alex Ryan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:20",
+        "scorer_jersey": "8",
+        "assist1_jersey": "18",
+        "assist2_jersey": "71",
+        "scorer_name": "Ricky Grewal",
+        "assist1_name": "Tyler Camilleri",
+        "assist2_name": "Vernon Arboleda"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:50",
+        "scorer_jersey": "88",
+        "assist1_jersey": "12",
+        "assist2_jersey": "66",
+        "scorer_name": "Alex Ryan",
+        "assist1_name": "Rick Gill",
+        "assist2_name": "Austin Lovell"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "00:12",
+        "scorer_jersey": "15",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:18",
+        "scorer_jersey": "10",
+        "assist1_jersey": "14",
+        "assist2_jersey": null,
+        "scorer_name": "Jason Fisico",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "00:23",
+        "player_jersey": "6",
+        "player_name": "Lucas Casey",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "02:58",
+        "player_jersey": "88",
+        "player_name": "Lemann Fung",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:23",
+        "player_jersey": "14",
+        "player_name": "Chris Krolick",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 2706,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-10-23",
+    "date_raw": "Wednesday, October 23, 2024",
+    "time_raw": "7:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "92",
+    "ref2": "23",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 216,
+    "away_team": "Raiders",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 216,
+    "opponent_name": "Raiders",
+    "bd_score": 3,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Emerson Calcada",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Matt Woods",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jordan Barclay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Ted Wakabayashi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Joe Colella",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kevin Wagar",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Shadi Mahrous",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Mike McNamara",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Jason Tibbitts",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Siebrand Forsten",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Nicholas Cribb",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "56",
+        "player_name": "Sohaiel Ahmadi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Emerson Calcada",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "87",
+        "player_name": "BASS JUBRAN",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:17",
+        "scorer_jersey": "14",
+        "assist1_jersey": "42",
+        "assist2_jersey": "15",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Nick Polito",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:17",
+        "scorer_jersey": "42",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Nick Polito",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:19",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Zathureczky",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "09:01",
+        "scorer_jersey": "44",
+        "assist1_jersey": "33",
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Cribb",
+        "assist1_name": "Siebrand Forsten",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:47",
+        "scorer_jersey": "44",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Cribb",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:01",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike McNamara",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:28",
+        "scorer_jersey": "87",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "BASS JUBRAN",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 2721,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-10-30",
+    "date_raw": "Wednesday, October 30, 2024",
+    "time_raw": "8:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "80",
+    "ref2": "-",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 0,
+    "away_team_id": 270,
+    "away_team": "Trailer Park Rangers",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 270,
+    "opponent_name": "Trailer Park Rangers",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Scott Wilson",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Scott Wilson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Darin Ahing",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Bruce Piercey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Syl Cole",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Chris Dixon",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rob Barnes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Sean Perrin",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "36",
+        "player_name": "Nathan Parkhouse",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "41",
+        "player_name": "Nick Menary",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "63",
+        "player_name": "Scott MacDonald",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Jeannot Lamarre",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mac Machado",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "94",
+        "player_name": "Matt Czekajlo",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "96",
+        "player_name": "Elijaah Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "99",
+        "player_name": "John Silk",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:31",
+        "scorer_jersey": "11",
+        "assist1_jersey": "41",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Dixon",
+        "assist1_name": "Nick Menary",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:20",
+        "scorer_jersey": "91",
+        "assist1_jersey": "94",
+        "assist2_jersey": "11",
+        "scorer_name": "Mac Machado",
+        "assist1_name": "Matt Czekajlo",
+        "assist2_name": "Chris Dixon"
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:47",
+        "scorer_jersey": "94",
+        "assist1_jersey": "42",
+        "assist2_jersey": null,
+        "scorer_name": "Matt Czekajlo",
+        "assist1_name": "Michael Gordon",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:38",
+        "scorer_jersey": "91",
+        "assist1_jersey": "63",
+        "assist2_jersey": "19",
+        "scorer_name": "Mac Machado",
+        "assist1_name": "Scott MacDonald",
+        "assist2_name": "Sean Perrin"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:31",
+        "scorer_jersey": "91",
+        "assist1_jersey": "1",
+        "assist2_jersey": null,
+        "scorer_name": "Mac Machado",
+        "assist1_name": "Scott Wilson",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "02:06",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "05:00",
+        "player_jersey": "94",
+        "player_name": "Matt Czekajlo",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:30",
+        "player_jersey": "7",
+        "player_name": "Bruce Piercey",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:00",
+        "player_jersey": "91",
+        "player_name": "Mac Machado",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 3387,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-11-06",
+    "date_raw": "Wednesday, November 06, 2024",
+    "time_raw": "10:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "96",
+    "ref2": "90",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 396,
+    "away_team": "Red Wings",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 396,
+    "opponent_name": "Red Wings",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Rino Giudice",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bill Schnellhardt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Hugh Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jonathan Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Stewart",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "David Inches",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Colby Ford",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Branko Stupalo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mike Kinch",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Andrew Bosiljevac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Chet Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Tammy Stupalo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "74",
+        "player_name": "Sophia Stupalo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Rob Ford",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "76",
+        "player_name": "Rino Giudice",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Drew Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Chuck Mason",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:54",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:35",
+        "scorer_jersey": "30",
+        "assist1_jersey": "24",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:19",
+        "scorer_jersey": "18",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Simon Yang",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:10",
+        "scorer_jersey": "11",
+        "assist1_jersey": "12",
+        "assist2_jersey": "13",
+        "scorer_name": "David Stewart",
+        "assist1_name": "David Inches",
+        "assist2_name": "Colby Ford"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:45",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Kinch",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:33",
+        "scorer_jersey": "13",
+        "assist1_jersey": "75",
+        "assist2_jersey": null,
+        "scorer_name": "Colby Ford",
+        "assist1_name": "Rob Ford",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 3392,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-11-13",
+    "date_raw": "Wednesday, November 13, 2024",
+    "time_raw": "8:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "77",
+    "ref2": "24",
+    "home_team_id": 466,
+    "home_team": "Unhandled Exceptions",
+    "home_score": 4,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 466,
+    "opponent_name": "Unhandled Exceptions",
+    "bd_score": 2,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Andrew Morris",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "13",
+        "player_name": "Matthew Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Olivia Tiberio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "matt tufford",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Demi Bateman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Steven Medeiros",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Zdolec",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Tim Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Andrew Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "David Pacheco",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Paul Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Nirav Shah",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "04:50",
+        "scorer_jersey": "21",
+        "assist1_jersey": "16",
+        "assist2_jersey": null,
+        "scorer_name": "Steven Medeiros",
+        "assist1_name": "matt tufford",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:14",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "matt tufford",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:29",
+        "scorer_jersey": "22",
+        "assist1_jersey": "69",
+        "assist2_jersey": "40",
+        "scorer_name": "Tom Zdolec",
+        "assist1_name": "Nirav Shah",
+        "assist2_name": "David Pacheco"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:02",
+        "scorer_jersey": "16",
+        "assist1_jersey": "21",
+        "assist2_jersey": "14",
+        "scorer_name": "matt tufford",
+        "assist1_name": "Steven Medeiros",
+        "assist2_name": "Olivia Tiberio"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "06:53",
+        "scorer_jersey": "3",
+        "assist1_jersey": "18",
+        "assist2_jersey": "29",
+        "scorer_name": "Aleks Uzelac",
+        "assist1_name": "Simon Yang",
+        "assist2_name": "Matthew Holton"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:55",
+        "scorer_jersey": "15",
+        "assist1_jersey": "00",
+        "assist2_jersey": "18",
+        "scorer_name": "William Rees",
+        "assist1_name": "Peter Suchostawski",
+        "assist2_name": "Simon Yang"
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 3409,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-11-20",
+    "date_raw": "Wednesday, November 20, 2024",
+    "time_raw": "9:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "80",
+    "ref2": "23",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 2,
+    "away_team_id": 428,
+    "away_team": "True North Stars",
+    "away_score": 7,
+    "is_blue_devils_home": true,
+    "opponent_id": 428,
+    "opponent_name": "True North Stars",
+    "bd_score": 2,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Chris Ruth",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chris Ruth",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Alan Latham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "John Rovers",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Scott Wilson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Matthieu Michet",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Katie Lorenz",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Joshua Toguri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Ted Lumer",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Dana Feltmate",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "32",
+        "player_name": "Jamie Toguri",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Domenic Falcone",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Mighton",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Joel Toguri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Kevin Furukawa",
+        "g": 0,
+        "a": 5,
+        "pts": 5,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:07",
+        "scorer_jersey": "30",
+        "assist1_jersey": "15",
+        "assist2_jersey": "00",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "William Rees",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:15",
+        "scorer_jersey": "30",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Aleks Uzelac",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:29",
+        "scorer_jersey": "21",
+        "assist1_jersey": "27",
+        "assist2_jersey": "96",
+        "scorer_name": "Katie Lorenz",
+        "assist1_name": "Ted Lumer",
+        "assist2_name": "Kevin Furukawa"
+      },
+      {
+        "period": "1",
+        "time_remaining": "05:44",
+        "scorer_jersey": "21",
+        "assist1_jersey": "96",
+        "assist2_jersey": "34",
+        "scorer_name": "Katie Lorenz",
+        "assist1_name": "Kevin Furukawa",
+        "assist2_name": "Domenic Falcone"
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:00",
+        "scorer_jersey": "66",
+        "assist1_jersey": "21",
+        "assist2_jersey": null,
+        "scorer_name": "Joel Toguri",
+        "assist1_name": "Katie Lorenz",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:42",
+        "scorer_jersey": "34",
+        "assist1_jersey": "96",
+        "assist2_jersey": null,
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": "Kevin Furukawa",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:19",
+        "scorer_jersey": "44",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Brian Mighton",
+        "assist1_name": "Scott Wilson",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:36",
+        "scorer_jersey": "34",
+        "assist1_jersey": "27",
+        "assist2_jersey": "96",
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": "Ted Lumer",
+        "assist2_name": "Kevin Furukawa"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:53",
+        "scorer_jersey": "34",
+        "assist1_jersey": "27",
+        "assist2_jersey": "96",
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": "Ted Lumer",
+        "assist2_name": "Kevin Furukawa"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "12:00",
+        "player_jersey": "29",
+        "player_name": "Matthew Holton",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "04:46",
+        "player_jersey": "25",
+        "player_name": "Joshua Toguri",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 3426,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-11-27",
+    "date_raw": "Wednesday, November 27, 2024",
+    "time_raw": "10:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "27",
+    "ref2": "24",
+    "home_team_id": 330,
+    "home_team": "BlockBusters",
+    "home_score": 1,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 330,
+    "opponent_name": "BlockBusters",
+    "bd_score": 5,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "TYLER GROTH",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Harrison Griffiths",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Callaway Smith",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirendeep Sidhu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Ravdeep Kambo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Kacper Halama",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Mandeep Mahi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "TYLER GROTH",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "jason groocock",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "48",
+        "player_name": "Ricky Di Giovanni",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "84",
+        "player_name": "Ranjit Gill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-23",
+        "player_name": "Jesse DiGiovanni",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "06:17",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Callaway Smith",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:00",
+        "scorer_jersey": "30",
+        "assist1_jersey": "14",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:24",
+        "scorer_jersey": "42",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Polito",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:03",
+        "scorer_jersey": "30",
+        "assist1_jersey": "14",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:17",
+        "scorer_jersey": "14",
+        "assist1_jersey": "7",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Marco Daniele",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:28",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "05:51",
+        "player_jersey": "11",
+        "player_name": "Callaway Smith",
+        "pim": 2,
+        "infraction": "Holding"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:54",
+        "player_jersey": "19",
+        "player_name": "Kacper Halama",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:46",
+        "player_jersey": "15",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:46",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 4,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 3429,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-12-04",
+    "date_raw": "Wednesday, December 04, 2024",
+    "time_raw": "7:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 3",
+    "ref1": "96",
+    "ref2": "24",
+    "home_team_id": 440,
+    "home_team": "Grim Reapers",
+    "home_score": 5,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 440,
+    "opponent_name": "Grim Reapers",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Gordon de Gannes",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Andrew Paton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Oliver Wilkinson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Lucas Casey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ricky Grewal",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Rick Gill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Blake Scott",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Tyler Camilleri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Kevin Martini",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Gordon de Gannes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Austin Lovell",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Balraj Dhaliwal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Vernon Arboleda",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Alex Ryan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Aaron Bonnici",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:45",
+        "scorer_jersey": "21",
+        "assist1_jersey": "89",
+        "assist2_jersey": null,
+        "scorer_name": "Kevin Martini",
+        "assist1_name": "Aaron Bonnici",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "05:19",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Tyler Camilleri",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:15",
+        "scorer_jersey": "66",
+        "assist1_jersey": "21",
+        "assist2_jersey": null,
+        "scorer_name": "Austin Lovell",
+        "assist1_name": "Kevin Martini",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:12",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kevin Martini",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:11",
+        "scorer_jersey": "89",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Aaron Bonnici",
+        "assist1_name": "Ricky Grewal",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "04:05",
+        "player_jersey": "71",
+        "player_name": "Vernon Arboleda",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 3442,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-12-11",
+    "date_raw": "Dec 11",
+    "time_raw": "12:01",
+    "rink": "Bye Week",
+    "status": "Bye Week",
+    "league_banner": null,
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": null,
+    "away_team_id": 216,
+    "away_team": "Raiders",
+    "away_score": null,
+    "is_blue_devils_home": true,
+    "opponent_id": 216,
+    "opponent_name": "Raiders",
+    "bd_score": null,
+    "opp_score": null,
+    "result": "BYE",
+    "home_goalie": null,
+    "away_goalie": null,
+    "bd_goalie": null,
+    "has_gamesheet": false,
+    "home_roster": [],
+    "away_roster": [],
+    "home_scoring": [],
+    "away_scoring": [],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 3455,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2024-12-18",
+    "date_raw": "Wednesday, December 18, 2024",
+    "time_raw": "7:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "80",
+    "ref2": "23",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 3,
+    "away_team_id": 216,
+    "away_team": "Raiders",
+    "away_score": 2,
+    "is_blue_devils_home": true,
+    "opponent_id": 216,
+    "opponent_name": "Raiders",
+    "bd_score": 3,
+    "opp_score": 2,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Emerson Calcada",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Matt Woods",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6
+      },
+      {
+        "jersey": "7",
+        "player_name": "David Smele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jordan Barclay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Ted Wakabayashi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Joe Colella",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kevin Wagar",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "Andrew Attrell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Shadi Mahrous",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Tristan Siriunas",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Jason Tibbitts",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Nicholas Cribb",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "56",
+        "player_name": "Sohaiel Ahmadi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Emerson Calcada",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "87",
+        "player_name": "BASS JUBRAN",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "04:32",
+        "scorer_jersey": "42",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Nick Polito",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:06",
+        "scorer_jersey": "30",
+        "assist1_jersey": "42",
+        "assist2_jersey": "1",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Nick Polito",
+        "assist2_name": "Chad Pettitt"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:43",
+        "scorer_jersey": "15",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:05",
+        "scorer_jersey": "20",
+        "assist1_jersey": "17",
+        "assist2_jersey": null,
+        "scorer_name": "Tristan Siriunas",
+        "assist1_name": "Shadi Mahrous",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:43",
+        "scorer_jersey": "87",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "BASS JUBRAN",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "04:12",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Goaltender Interference"
+      },
+      {
+        "period": "2",
+        "time_remaining": "00:36",
+        "player_jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "08:54",
+        "player_jersey": "4",
+        "player_name": "Matt Woods",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:41",
+        "player_jersey": "4",
+        "player_name": "Matt Woods",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:41",
+        "player_jersey": "4",
+        "player_name": "Matt Woods",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:41",
+        "player_jersey": "4",
+        "player_name": "Matt Woods",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "2",
+        "time_remaining": "00:36",
+        "player_jersey": "13",
+        "player_name": "Kevin Wagar",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 3470,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-01-08",
+    "date_raw": "Wednesday, January 08, 2025",
+    "time_raw": "8:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "96",
+    "ref2": "24",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 2,
+    "away_team_id": 270,
+    "away_team": "Trailer Park Rangers",
+    "away_score": 7,
+    "is_blue_devils_home": true,
+    "opponent_id": 270,
+    "opponent_name": "Trailer Park Rangers",
+    "bd_score": 2,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Scott Wilson",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Scott Wilson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "brett feschuk",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Bruce Piercey",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Syl Cole",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Chris Dixon",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Chris Finnerty",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rob Barnes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Sean Perrin",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Dean Newell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "63",
+        "player_name": "Scott MacDonald",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Jeannot Lamarre",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "gerrad john",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "94",
+        "player_name": "Matt Czekajlo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "08:58",
+        "scorer_jersey": "30",
+        "assist1_jersey": "20",
+        "assist2_jersey": "00",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Michael Zathureczky",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:18",
+        "scorer_jersey": "30",
+        "assist1_jersey": "4",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Scott Misirlis",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:45",
+        "scorer_jersey": "11",
+        "assist1_jersey": "92",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Dixon",
+        "assist1_name": "gerrad john",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:45",
+        "scorer_jersey": "66",
+        "assist1_jersey": "94",
+        "assist2_jersey": null,
+        "scorer_name": "Jeannot Lamarre",
+        "assist1_name": "Matt Czekajlo",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:52",
+        "scorer_jersey": "92",
+        "assist1_jersey": "7",
+        "assist2_jersey": "63",
+        "scorer_name": "gerrad john",
+        "assist1_name": "Bruce Piercey",
+        "assist2_name": "Scott MacDonald"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:30",
+        "scorer_jersey": "10",
+        "assist1_jersey": "11",
+        "assist2_jersey": "12",
+        "scorer_name": "Syl Cole",
+        "assist1_name": "Chris Dixon",
+        "assist2_name": "Chris Finnerty"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:16",
+        "scorer_jersey": "19",
+        "assist1_jersey": "66",
+        "assist2_jersey": "1",
+        "scorer_name": "Sean Perrin",
+        "assist1_name": "Jeannot Lamarre",
+        "assist2_name": "Scott Wilson"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:13",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Dixon",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:31",
+        "scorer_jersey": "12",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Finnerty",
+        "assist1_name": "Sean Perrin",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "08:57",
+        "player_jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 5695,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-01-15",
+    "date_raw": "Wednesday, January 15, 2025",
+    "time_raw": "10:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "80",
+    "ref2": "81",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 1,
+    "away_team_id": 396,
+    "away_team": "Red Wings",
+    "away_score": 2,
+    "is_blue_devils_home": true,
+    "opponent_id": 396,
+    "opponent_name": "Red Wings",
+    "bd_score": 1,
+    "opp_score": 2,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Thao Dam",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bill Schnellhardt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Hugh Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jonathan Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "David Inches",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Colby Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Andrew Bosiljevac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Chet Ford",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Tammy Stupalo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Drew Richards",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "ROB RUFFOLO",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "G",
+        "player_name": "Thao Dam",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:50",
+        "scorer_jersey": "14",
+        "assist1_jersey": "10",
+        "assist2_jersey": "30",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Jason Fisico",
+        "assist2_name": "Brett Meiners"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "00:01",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Inches",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:12",
+        "scorer_jersey": "43",
+        "assist1_jersey": "88",
+        "assist2_jersey": null,
+        "scorer_name": "Chet Ford",
+        "assist1_name": "Drew Richards",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "10:00",
+        "player_jersey": "7",
+        "player_name": "Marco Daniele",
+        "pim": 4,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "2",
+        "time_remaining": "10:00",
+        "player_jersey": "7",
+        "player_name": "Marco Daniele",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 6231,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-01-22",
+    "date_raw": "Wednesday, January 22, 2025",
+    "time_raw": "8:45 PM",
+    "rink": "Tire World - Gold",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "81",
+    "ref2": "77",
+    "home_team_id": 330,
+    "home_team": "BlockBusters",
+    "home_score": 3,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 7,
+    "is_blue_devils_home": false,
+    "opponent_id": 330,
+    "opponent_name": "BlockBusters",
+    "bd_score": 7,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "John Isted",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Kevin Sodhi",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Dave Cotugno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Callaway Smith",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kirendeep Sidhu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "John Cullen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Kacper Halama",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "George Hotousiotis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Mandeep Mahi",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "jason groocock",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "84",
+        "player_name": "Ranjit Gill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-1",
+        "player_name": "John Isted",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-18",
+        "player_name": "Aldwin Oliveros",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 4,
+        "pts": 6,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "01:58",
+        "scorer_jersey": "SUB-18",
+        "assist1_jersey": "7",
+        "assist2_jersey": "26",
+        "scorer_name": "Aldwin Oliveros",
+        "assist1_name": "Kevin Sodhi",
+        "assist2_name": "Mandeep Mahi"
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:21",
+        "scorer_jersey": "11",
+        "assist1_jersey": "17",
+        "assist2_jersey": "46",
+        "scorer_name": "Callaway Smith",
+        "assist1_name": "Martin Carrera",
+        "assist2_name": "jason groocock"
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:51",
+        "scorer_jersey": "7",
+        "assist1_jersey": "26",
+        "assist2_jersey": "SUB-18",
+        "scorer_name": "Kevin Sodhi",
+        "assist1_name": "Mandeep Mahi",
+        "assist2_name": "Aldwin Oliveros"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:28",
+        "scorer_jersey": "30",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:24",
+        "scorer_jersey": "14",
+        "assist1_jersey": "30",
+        "assist2_jersey": "20",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "Michael Zathureczky"
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:25",
+        "scorer_jersey": "3",
+        "assist1_jersey": "15",
+        "assist2_jersey": "14",
+        "scorer_name": "Aleks Uzelac",
+        "assist1_name": "William Rees",
+        "assist2_name": "Chris Krolick"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:37",
+        "scorer_jersey": "20",
+        "assist1_jersey": "24",
+        "assist2_jersey": "30",
+        "scorer_name": "Michael Zathureczky",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "Brett Meiners"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:02",
+        "scorer_jersey": "14",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:54",
+        "scorer_jersey": "30",
+        "assist1_jersey": "10",
+        "assist2_jersey": "3",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Jason Fisico",
+        "assist2_name": "Aleks Uzelac"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:25",
+        "scorer_jersey": "14",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:13",
+        "player_jersey": "10",
+        "player_name": "Dave Cotugno",
+        "pim": 2,
+        "infraction": "Boarding"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:44",
+        "player_jersey": "15",
+        "player_name": "John Cullen",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "05:39",
+        "player_jersey": "42",
+        "player_name": "Nick Polito",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:39",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 6247,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-01-29",
+    "date_raw": "Wednesday, January 29, 2025",
+    "time_raw": "9:30 PM",
+    "rink": "Blue Rink",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "90",
+    "ref2": "30",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 8,
+    "away_team_id": 300,
+    "away_team": "Slippery Pucks",
+    "away_score": 9,
+    "is_blue_devils_home": true,
+    "opponent_id": 300,
+    "opponent_name": "Slippery Pucks",
+    "bd_score": 8,
+    "opp_score": 9,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Michael Galey",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 3,
+        "a": 2,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "3",
+        "player_name": "Julian VanLandschoot",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jake Payne",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Tobin Lifchis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Neil Santos",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Chris Spearen",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Zack Payne",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Richard Height",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "018",
+        "player_name": "Phoenix Walker",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "0018",
+        "player_name": "Tyler Oliveira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Paul Oliveira",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Mark Vanlandschoot",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "30",
+        "player_name": "Michael Galey",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "45",
+        "player_name": "Cameron Byce",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:59",
+        "scorer_jersey": "7",
+        "assist1_jersey": "30",
+        "assist2_jersey": "14",
+        "scorer_name": "Marco Daniele",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "Chris Krolick"
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:01",
+        "scorer_jersey": "24",
+        "assist1_jersey": "15",
+        "assist2_jersey": "18",
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "William Rees",
+        "assist2_name": "Simon Yang"
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:37",
+        "scorer_jersey": "14",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:00",
+        "scorer_jersey": "30",
+        "assist1_jersey": "81",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Arian Hunt",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:03",
+        "scorer_jersey": "39",
+        "assist1_jersey": "20",
+        "assist2_jersey": "18",
+        "scorer_name": "Kyle Bowie",
+        "assist1_name": "Michael Zathureczky",
+        "assist2_name": "Simon Yang"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:56",
+        "scorer_jersey": "18",
+        "assist1_jersey": "8",
+        "assist2_jersey": "15",
+        "scorer_name": "Simon Yang",
+        "assist1_name": "Corey Fung",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:51",
+        "scorer_jersey": "30",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:06",
+        "scorer_jersey": "30",
+        "assist1_jersey": "20",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Michael Zathureczky",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:06",
+        "scorer_jersey": "3",
+        "assist1_jersey": "22",
+        "assist2_jersey": "018",
+        "scorer_name": "Julian VanLandschoot",
+        "assist1_name": "Paul Oliveira",
+        "assist2_name": "Phoenix Walker"
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:43",
+        "scorer_jersey": "10",
+        "assist1_jersey": "45",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Spearen",
+        "assist1_name": "Cameron Byce",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:33",
+        "scorer_jersey": "10",
+        "assist1_jersey": "16",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Spearen",
+        "assist1_name": "Richard Height",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:34",
+        "scorer_jersey": "10",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Spearen",
+        "assist1_name": "Zack Payne",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:01",
+        "scorer_jersey": "3",
+        "assist1_jersey": "45",
+        "assist2_jersey": null,
+        "scorer_name": "Julian VanLandschoot",
+        "assist1_name": "Cameron Byce",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:06",
+        "scorer_jersey": "018",
+        "assist1_jersey": "3",
+        "assist2_jersey": "28",
+        "scorer_name": "Phoenix Walker",
+        "assist1_name": "Julian VanLandschoot",
+        "assist2_name": "Mark Vanlandschoot"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:15",
+        "scorer_jersey": "45",
+        "assist1_jersey": "28",
+        "assist2_jersey": null,
+        "scorer_name": "Cameron Byce",
+        "assist1_name": "Mark Vanlandschoot",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:23",
+        "scorer_jersey": "018",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Phoenix Walker",
+        "assist1_name": "Neil Santos",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:01",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jake Payne",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:40",
+        "player_jersey": "18",
+        "player_name": "Simon Yang",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:35",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:45",
+        "player_jersey": "14",
+        "player_name": "Chris Krolick",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:56",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "02:45",
+        "player_jersey": "28",
+        "player_name": "Mark Vanlandschoot",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:14",
+        "player_jersey": "018",
+        "player_name": "Phoenix Walker",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 6261,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-02-05",
+    "date_raw": "Wednesday, February 05, 2025",
+    "time_raw": "9:45 PM",
+    "rink": "Red Rink",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "77",
+    "ref2": "81",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 5,
+    "away_team_id": 466,
+    "away_team": "Unhandled Exceptions",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 466,
+    "opponent_name": "Unhandled Exceptions",
+    "bd_score": 5,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Andrew Morris",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Lemann Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Josh Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Nick Kuriya",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scotty Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Matthew Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "matt tufford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Demi Bateman",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Steven Medeiros",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Zdolec",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Tim Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Andrew Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Stephen Morris",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "David Pacheco",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "49",
+        "player_name": "Jeff Dunmall",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Paul Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "64",
+        "player_name": "David Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Nirav Shah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "05:03",
+        "scorer_jersey": "7",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Marco Daniele",
+        "assist1_name": "Corey Fung",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:24",
+        "scorer_jersey": "14",
+        "assist1_jersey": "24",
+        "assist2_jersey": "20",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "Michael Zathureczky"
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:26",
+        "scorer_jersey": "30",
+        "assist1_jersey": "42",
+        "assist2_jersey": "00",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Nick Polito",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:23",
+        "scorer_jersey": "30",
+        "assist1_jersey": "42",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Nick Polito",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:18",
+        "scorer_jersey": "7",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Marco Daniele",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "00:06",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Demi Bateman",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:57",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Steven Medeiros",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:30",
+        "scorer_jersey": "35",
+        "assist1_jersey": "49",
+        "assist2_jersey": null,
+        "scorer_name": "Stephen Morris",
+        "assist1_name": "Jeff Dunmall",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:17",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Steven Medeiros",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "01:25",
+        "player_jersey": "69",
+        "player_name": "Nirav Shah",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:44",
+        "player_jersey": "21",
+        "player_name": "Steven Medeiros",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 6276,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-02-12",
+    "date_raw": "Wednesday, February 12, 2025",
+    "time_raw": "10:30 PM",
+    "rink": "Spectator",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "23",
+    "ref2": "32",
+    "home_team_id": 428,
+    "home_team": "True North Stars",
+    "home_score": 9,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 7,
+    "is_blue_devils_home": false,
+    "opponent_id": 428,
+    "opponent_name": "True North Stars",
+    "bd_score": 7,
+    "opp_score": 9,
+    "result": "L",
+    "home_goalie": "Chris Ruth",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chris Ruth",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jack Falcone",
+        "g": 4,
+        "a": 0,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kurt Mighton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jenna Toguri",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Matthieu Michet",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Ted Lumer",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "28",
+        "player_name": "Dana Feltmate",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Domenic Falcone",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Brian Mighton",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Joel Toguri",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 6
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:39",
+        "scorer_jersey": "4",
+        "assist1_jersey": "16",
+        "assist2_jersey": null,
+        "scorer_name": "Jack Falcone",
+        "assist1_name": "Jenna Toguri",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:22",
+        "scorer_jersey": "34",
+        "assist1_jersey": "44",
+        "assist2_jersey": null,
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": "Brian Mighton",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:31",
+        "scorer_jersey": "4",
+        "assist1_jersey": "27",
+        "assist2_jersey": "16",
+        "scorer_name": "Jack Falcone",
+        "assist1_name": "Ted Lumer",
+        "assist2_name": "Jenna Toguri"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:42",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jenna Toguri",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:50",
+        "scorer_jersey": "4",
+        "assist1_jersey": "16",
+        "assist2_jersey": null,
+        "scorer_name": "Jack Falcone",
+        "assist1_name": "Jenna Toguri",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:34",
+        "scorer_jersey": "66",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joel Toguri",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:07",
+        "scorer_jersey": "28",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dana Feltmate",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:02",
+        "scorer_jersey": "34",
+        "assist1_jersey": "44",
+        "assist2_jersey": null,
+        "scorer_name": "Domenic Falcone",
+        "assist1_name": "Brian Mighton",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:55",
+        "scorer_jersey": "4",
+        "assist1_jersey": "27",
+        "assist2_jersey": null,
+        "scorer_name": "Jack Falcone",
+        "assist1_name": "Ted Lumer",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:34",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:19",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Matthew Holton",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:00",
+        "scorer_jersey": "29",
+        "assist1_jersey": "39",
+        "assist2_jersey": "18",
+        "scorer_name": "Matthew Holton",
+        "assist1_name": "Kyle Bowie",
+        "assist2_name": "Simon Yang"
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:46",
+        "scorer_jersey": "18",
+        "assist1_jersey": "7",
+        "assist2_jersey": "30",
+        "scorer_name": "Simon Yang",
+        "assist1_name": "Marco Daniele",
+        "assist2_name": "Brett Meiners"
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:25",
+        "scorer_jersey": "18",
+        "assist1_jersey": "30",
+        "assist2_jersey": null,
+        "scorer_name": "Simon Yang",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:19",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:31",
+        "scorer_jersey": "29",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Matthew Holton",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "00:59",
+        "player_jersey": "27",
+        "player_name": "Ted Lumer",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "03:10",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:23",
+        "player_jersey": "29",
+        "player_name": "Matthew Holton",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:40",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 4,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:40",
+        "player_jersey": "39",
+        "player_name": "Kyle Bowie",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:48",
+        "player_jersey": "14",
+        "player_name": "Chris Krolick",
+        "pim": 2,
+        "infraction": "Goaltender Interference"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:48",
+        "player_jersey": "81",
+        "player_name": "Arian Hunt",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      }
+    ]
+  },
+  {
+    "game_id": 6288,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-02-19",
+    "date_raw": "Wednesday, February 19, 2025",
+    "time_raw": "8:45 PM",
+    "rink": "Tire World - Gold",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "28",
+    "ref2": "27",
+    "home_team_id": 396,
+    "home_team": "Red Wings",
+    "home_score": 2,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 7,
+    "is_blue_devils_home": false,
+    "opponent_id": 396,
+    "opponent_name": "Red Wings",
+    "bd_score": 7,
+    "opp_score": 2,
+    "result": "W",
+    "home_goalie": "Thao Dam",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bill Schnellhardt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Jonathan Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Marco Giampietro",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "David Inches",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Andrew Bosiljevac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Chet Ford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Rob Ford",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Drew Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "ROB RUFFOLO",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "93",
+        "player_name": "Chuck Mason",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "G",
+        "player_name": "Thao Dam",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "Sub97",
+        "player_name": "Beata Eisfeld",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "TBD-1",
+        "player_name": "Gary Stefanov",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Matthew Holton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:32",
+        "scorer_jersey": "TBD-1",
+        "assist1_jersey": "75",
+        "assist2_jersey": null,
+        "scorer_name": "Gary Stefanov",
+        "assist1_name": "Rob Ford",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:41",
+        "scorer_jersey": "89",
+        "assist1_jersey": "TBD-1",
+        "assist2_jersey": "93",
+        "scorer_name": "ROB RUFFOLO",
+        "assist1_name": "Gary Stefanov",
+        "assist2_name": "Chuck Mason"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:39",
+        "scorer_jersey": "8",
+        "assist1_jersey": "30",
+        "assist2_jersey": "15",
+        "scorer_name": "Corey Fung",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:29",
+        "scorer_jersey": "30",
+        "assist1_jersey": "24",
+        "assist2_jersey": "15",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:04",
+        "scorer_jersey": "30",
+        "assist1_jersey": "42",
+        "assist2_jersey": "8",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Nick Polito",
+        "assist2_name": "Corey Fung"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:47",
+        "scorer_jersey": "14",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:15",
+        "scorer_jersey": "8",
+        "assist1_jersey": "18",
+        "assist2_jersey": "14",
+        "scorer_name": "Corey Fung",
+        "assist1_name": "Simon Yang",
+        "assist2_name": "Chris Krolick"
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:27",
+        "scorer_jersey": "42",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Nick Polito",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:38",
+        "scorer_jersey": "30",
+        "assist1_jersey": "10",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Jason Fisico",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "09:53",
+        "player_jersey": "89",
+        "player_name": "ROB RUFFOLO",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:04",
+        "player_jersey": "89",
+        "player_name": "ROB RUFFOLO",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 6294,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-02-26",
+    "date_raw": "Wednesday, February 26, 2025",
+    "time_raw": "8:30 PM",
+    "rink": "Blue Rink",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "90",
+    "ref2": "81",
+    "home_team_id": 220,
+    "home_team": "Blue Devils",
+    "home_score": 5,
+    "away_team_id": 330,
+    "away_team": "BlockBusters",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 330,
+    "opponent_name": "BlockBusters",
+    "bd_score": 5,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "TYLER GROTH",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 5,
+        "a": 0,
+        "pts": 5,
+        "pim": 2
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Kevin Sodhi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Dave Cotugno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Callaway Smith",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Ravdeep Kambo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "John Cullen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Martin Carrera",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Kacper Halama",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "George Hotousiotis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Mandeep Mahi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "TYLER GROTH",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "jason groocock",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "84",
+        "player_name": "Ranjit Gill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-18",
+        "player_name": "Aldwin Oliveros",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "SUB-69",
+        "player_name": "Kurt Latanville",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:04",
+        "scorer_jersey": "30",
+        "assist1_jersey": "00",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Peter Suchostawski",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:03",
+        "scorer_jersey": "30",
+        "assist1_jersey": "24",
+        "assist2_jersey": "15",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "2",
+        "time_remaining": "00:46",
+        "scorer_jersey": "30",
+        "assist1_jersey": "42",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Nick Polito",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:39",
+        "scorer_jersey": "30",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:44",
+        "scorer_jersey": "30",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "00:36",
+        "scorer_jersey": "SUB-18",
+        "assist1_jersey": "7",
+        "assist2_jersey": null,
+        "scorer_name": "Aldwin Oliveros",
+        "assist1_name": "Kevin Sodhi",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "09:51",
+        "player_jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:03",
+        "player_jersey": "30",
+        "player_name": "Brett Meiners",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 6317,
+    "season_id": "202409",
+    "game_type": "regular",
+    "date_iso": "2025-03-05",
+    "date_raw": "Wednesday, March 05, 2025",
+    "time_raw": "9:45 PM",
+    "rink": "Red Rink",
+    "status": "Finished - Final",
+    "league_banner": "Winter 2024/25 - 905 - Wednesday - Recreational Group 4",
+    "ref1": "77",
+    "ref2": "80",
+    "home_team_id": 466,
+    "home_team": "Unhandled Exceptions",
+    "home_score": 0,
+    "away_team_id": 220,
+    "away_team": "Blue Devils",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 466,
+    "opponent_name": "Unhandled Exceptions",
+    "bd_score": 5,
+    "opp_score": 0,
+    "result": "W",
+    "home_goalie": "Andrew Morris",
+    "away_goalie": "Peter Suchostawski",
+    "bd_goalie": "Peter Suchostawski",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Josh Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Nick Kuriya",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scotty Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Matthew Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Olivia Tiberio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "matt tufford",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Demi Bateman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Steven Medeiros",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Zdolec",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Tim Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Andrew Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Stephen Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "David Pacheco",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "49",
+        "player_name": "Jeff Dunmall",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Paul Gardiner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "64",
+        "player_name": "David Grant",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Nirav Shah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Marco Daniele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Kyle Bowie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Nick Polito",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Arian Hunt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "02:56",
+        "scorer_jersey": "30",
+        "assist1_jersey": "8",
+        "assist2_jersey": "00",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Corey Fung",
+        "assist2_name": "Peter Suchostawski"
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:41",
+        "scorer_jersey": "30",
+        "assist1_jersey": "14",
+        "assist2_jersey": "24",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": "Lowell Selorio"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:24",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:10",
+        "scorer_jersey": "8",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Corey Fung",
+        "assist1_name": "Simon Yang",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:33",
+        "scorer_jersey": "14",
+        "assist1_jersey": "24",
+        "assist2_jersey": "18",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "Simon Yang"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "01:26",
+        "player_jersey": "21",
+        "player_name": "Steven Medeiros",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "00:57",
+        "player_jersey": "7",
+        "player_name": "Marco Daniele",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:20",
+        "player_jersey": "-",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Too Many Men"
+      }
+    ]
+  }
+]

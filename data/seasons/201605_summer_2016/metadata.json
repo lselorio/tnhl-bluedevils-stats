@@ -1,0 +1,47 @@
+{
+  "season_id": "201605",
+  "dir_name": "201605_summer_2016",
+  "label": "Summer 2016",
+  "site_season_label": "Summer 2016",
+  "year": 2016,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2610,
+  "division_name": "Clancy",
+  "team_id": 18034,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 1,
+    "division_teams": 6,
+    "gp": 13,
+    "w": 9,
+    "l": 4,
+    "t": 0,
+    "gf": 72,
+    "ga": 47,
+    "pts": 18,
+    "pim": 36,
+    "diff": 25
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 2,
+    "ga": 11
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201605&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=18034",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2610",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2610"
+  }
+}

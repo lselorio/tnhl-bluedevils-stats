@@ -1,0 +1,24 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+9719,202509,2025-09-17,"Wednesday, September 17, 2025",9:45 PM,Tire World - Gold,Finished - Final,830,Sitting Pucks,6,669,Blue Devils,3,False,830,Sitting Pucks,3,6,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,96,51,True
+10309,202509,2025-09-24,"Wednesday, September 24, 2025",7:30 PM,Spectator,Finished - Final,669,Blue Devils,2,935,TN Bandits,7,True,935,TN Bandits,2,7,L,Chad Pettitt,Chad Pettitt,Del Cherry,90,96,True
+10330,202509,2025-10-01,"Wednesday, October 01, 2025",9:30 PM,Blue Rink,Finished - Final,819,Dark Knights,6,669,Blue Devils,2,False,819,Dark Knights,2,6,L,Chad Pettitt,Aaron Becker,Chad Pettitt,10,81,True
+10336,202509,2025-10-08,Oct 08,12:01,Bye Week,Bye Week,669,Blue Devils,,691,BlockBusters,,True,691,BlockBusters,,,BYE,,,,,,False
+10593,202509,2025-10-15,"Wednesday, October 15, 2025",9:45 PM,Red Rink,Finished - Final,669,Blue Devils,1,691,BlockBusters,2,True,691,BlockBusters,1,2,L,Chad Pettitt,Chad Pettitt,TYLER GROTH,51,37,True
+10606,202509,2025-10-22,"Wednesday, October 22, 2025",9:30 PM,Blue Rink,Finished - Final,785,NoDekes,4,669,Blue Devils,9,False,785,NoDekes,9,4,W,Chad Pettitt,Amrinder Binepal,Chad Pettitt,79,38,True
+10620,202509,2025-10-29,"Wednesday, October 29, 2025",9:30 PM,Blue Rink,Finished - Final,913,Unhandled Exceptions,2,669,Blue Devils,5,False,913,Unhandled Exceptions,5,2,W,Chad Pettitt,Andrew Morris,Chad Pettitt,28,41,True
+11081,202509,2025-11-05,"Wednesday, November 05, 2025",10:30 PM,Spectator,Finished - Final,712,Slippery Pucks,7,669,Blue Devils,8,False,712,Slippery Pucks,8,7,W,Chad Pettitt,Austin Rawn,Chad Pettitt,32,37,True
+11091,202509,2025-11-12,"Wednesday, November 12, 2025",9:30 PM,Spectator,Finished - Final,669,Blue Devils,5,853,True North Stars,5,True,853,True North Stars,5,5,T,Chad Pettitt,Chad Pettitt,Chris Ruth,67,41,True
+11102,202509,2025-11-19,"Wednesday, November 19, 2025",8:30 PM,Spectator,Finished - Final,669,Blue Devils,6,680,Red Wings,4,True,680,Red Wings,6,4,W,Chad Pettitt,Chad Pettitt,Thao Dam,79,41,True
+11918,202509,2025-11-26,"Wednesday, November 26, 2025",7:30 PM,Spectator,Finished - Final,712,Slippery Pucks,7,669,Blue Devils,4,False,712,Slippery Pucks,4,7,L,Chad Pettitt,Austin Rawn,Chad Pettitt,96,41,True
+11937,202509,2025-12-03,"Wednesday, December 03, 2025",8:45 PM,Tire World - Gold,Finished - Final,669,Blue Devils,6,913,Unhandled Exceptions,2,True,913,Unhandled Exceptions,6,2,W,Chad Pettitt,Chad Pettitt,Andrew Morris,32,96,True
+11949,202509,2025-12-10,"Wednesday, December 10, 2025",8:30 PM,Spectator,Finished - Final,853,True North Stars,1,669,Blue Devils,5,False,853,True North Stars,5,1,W,Chad Pettitt,Chris Ruth,Chad Pettitt,79,41,True
+11970,202509,2025-12-17,"Wednesday, December 17, 2025",10:30 PM,Spectator,Finished - Final,669,Blue Devils,2,839,B&H Hockey Club,3,True,839,B&H Hockey Club,2,3,L,Chad Pettitt,Chad Pettitt,Thomas Trimbee,41,37,True
+11981,202509,2026-01-07,"Wednesday, January 07, 2026",9:30 PM,Blue Rink,Finished - Final,680,Red Wings,3,669,Blue Devils,4,False,680,Red Wings,4,3,W,Chad Pettitt,Thao Dam,Chad Pettitt,79,28,True
+12433,202509,2026-01-14,"Wednesday, January 14, 2026",8:45 PM,Tire World - Gold,Finished - Final,712,Slippery Pucks,6,669,Blue Devils,6,False,712,Slippery Pucks,6,6,T,Chad Pettitt,Austin Rawn,Chad Pettitt,22,79,True
+12449,202509,2026-01-21,"Wednesday, January 21, 2026",9:30 PM,Blue Rink,Finished - Final,669,Blue Devils,6,913,Unhandled Exceptions,1,True,913,Unhandled Exceptions,6,1,W,Chad Pettitt,Chad Pettitt,Andrew Morris,28,80,True
+12463,202509,2026-01-28,"Wednesday, January 28, 2026",9:30 PM,Blue Rink,Finished - Final,853,True North Stars,5,669,Blue Devils,7,False,853,True North Stars,7,5,W,Chad Pettitt,Chris Ruth,Chad Pettitt,22,17,True
+12474,202509,2026-02-04,"Wednesday, February 04, 2026",8:30 PM,Blue Rink,Finished - Final,669,Blue Devils,7,785,NoDekes,3,True,785,NoDekes,7,3,W,Chad Pettitt,Chad Pettitt,Amrinder Binepal,96,17,True
+12487,202509,2026-02-11,"Wednesday, February 11, 2026",8:30 PM,Spectator,Finished - Final,669,Blue Devils,2,819,Dark Knights,5,True,819,Dark Knights,2,5,L,Chad Pettitt,Chad Pettitt,Aaron Becker,55,18,True
+12498,202509,2026-02-18,Feb 18,12:01,Bye Week,Bye Week,669,Blue Devils,,839,B&H Hockey Club,,True,839,B&H Hockey Club,,,BYE,,,,,,False
+12525,202509,2026-02-25,"Wednesday, February 25, 2026",10:45 PM,Tire World - Gold,Finished - Final,680,Red Wings,2,669,Blue Devils,5,False,680,Red Wings,5,2,W,Chad Pettitt,Thao Dam,Chad Pettitt,41,22,True
+12533,202509,2026-03-04,"Wednesday, March 04, 2026",9:30 PM,Blue Rink,Finished - Final,669,Blue Devils,8,839,B&H Hockey Club,6,True,839,B&H Hockey Club,8,6,W,Chad Pettitt,Chad Pettitt,Thomas Trimbee,17,24,True

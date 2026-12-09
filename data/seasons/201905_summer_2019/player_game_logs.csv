@@ -1,0 +1,177 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+192835,201905,2019-05-01,Chicken Wings,T,00,Peter Suchostawski,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,1,Chad Pettitt,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,3,Kyle Bowie,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,4,Jason Fisico,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,7,Michael Aberdein,0,1,1,0
+192835,201905,2019-05-01,Chicken Wings,T,8,Corey Fung,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,10,Peter LaFramboise,1,0,1,0
+192835,201905,2019-05-01,Chicken Wings,T,15,William Rees,1,0,1,0
+192835,201905,2019-05-01,Chicken Wings,T,18,TOBIN LIFCHIS,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,20,Michael Zathureczky,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,24,Jacob Collins,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,39,Alex Figueredo,1,1,2,0
+192835,201905,2019-05-01,Chicken Wings,T,40,Owen Earle,1,1,2,0
+192835,201905,2019-05-01,Chicken Wings,T,73,Milan Maharaj,0,0,0,0
+192835,201905,2019-05-01,Chicken Wings,T,88,Lemann Fung,0,0,0,2
+192951,201905,2019-05-08,Norsemen,T,00,Peter Suchostawski,1,0,1,0
+192951,201905,2019-05-08,Norsemen,T,1,Chad Pettitt,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,3,Kyle Bowie,0,0,0,2
+192951,201905,2019-05-08,Norsemen,T,7,Michael Aberdein,0,0,0,2
+192951,201905,2019-05-08,Norsemen,T,10,Peter LaFramboise,0,1,1,0
+192951,201905,2019-05-08,Norsemen,T,15,William Rees,0,1,1,0
+192951,201905,2019-05-08,Norsemen,T,18,TOBIN LIFCHIS,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,20,Michael Zathureczky,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,24,Jacob Collins,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,30,Peter Hui,0,1,1,0
+192951,201905,2019-05-08,Norsemen,T,39,Alex Figueredo,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,40,Owen Earle,1,0,1,0
+192951,201905,2019-05-08,Norsemen,T,73,Milan Maharaj,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,88,Lemann Fung,1,0,1,0
+192951,201905,2019-05-08,Norsemen,T,997,Default Penalties,0,0,0,0
+192951,201905,2019-05-08,Norsemen,T,998,Default Goal,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,00,Peter Suchostawski,0,1,1,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,1,Chad Pettitt,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,3,Kyle Bowie,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,4,Jason Fisico,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,7,Michael Aberdein,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,8,Corey Fung,3,1,4,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,10,Peter LaFramboise,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,15,William Rees,0,1,1,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,18,TOBIN LIFCHIS,0,1,1,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,20,Michael Zathureczky,1,1,2,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,24,Jacob Collins,0,1,1,2
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,30,Peter Hui,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,39,Alex Figueredo,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,40,Owen Earle,0,0,0,0
+193093,201905,2019-05-15,Star Cheks Ice-aholics,W,73,Milan Maharaj,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,00,Peter Suchostawski,1,0,1,0
+193212,201905,2019-05-22,Stingers,L,1,Chad Pettitt,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,3,Kyle Bowie,0,1,1,0
+193212,201905,2019-05-22,Stingers,L,4,Jason Fisico,0,1,1,0
+193212,201905,2019-05-22,Stingers,L,7,Michael Aberdein,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,8,Corey Fung,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,15,William Rees,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,18,TOBIN LIFCHIS,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,20,Michael Zathureczky,1,0,1,0
+193212,201905,2019-05-22,Stingers,L,24,Jacob Collins,0,0,0,0
+193212,201905,2019-05-22,Stingers,L,40,Owen Earle,0,1,1,0
+193212,201905,2019-05-22,Stingers,L,88,Lemann Fung,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,00,Peter Suchostawski,0,1,1,0
+193336,201905,2019-05-29,Storm Troopers,T,1,Chad Pettitt,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,3,Kyle Bowie,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,4,Jason Fisico,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,7,Michael Aberdein,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,8,Corey Fung,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,15,William Rees,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,18,TOBIN LIFCHIS,0,0,0,2
+193336,201905,2019-05-29,Storm Troopers,T,20,Michael Zathureczky,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,24,Jacob Collins,1,0,1,0
+193336,201905,2019-05-29,Storm Troopers,T,30,Peter Hui,1,0,1,0
+193336,201905,2019-05-29,Storm Troopers,T,40,Owen Earle,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,73,Milan Maharaj,0,1,1,0
+193336,201905,2019-05-29,Storm Troopers,T,997,Default Penalties,0,0,0,0
+193336,201905,2019-05-29,Storm Troopers,T,998,Default Goal,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,00,Peter Suchostawski,0,1,1,0
+193486,201905,2019-06-05,Chicken Wings,W,1,Chad Pettitt,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,3,Kyle Bowie,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,4,Jason Fisico,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,7,Michael Aberdein,0,1,1,0
+193486,201905,2019-06-05,Chicken Wings,W,15,William Rees,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,18,TOBIN LIFCHIS,2,0,2,0
+193486,201905,2019-06-05,Chicken Wings,W,24,Jacob Collins,1,0,1,2
+193486,201905,2019-06-05,Chicken Wings,W,30,Peter Hui,0,2,2,0
+193486,201905,2019-06-05,Chicken Wings,W,40,Owen Earle,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,88,Lemann Fung,0,1,1,0
+193486,201905,2019-06-05,Chicken Wings,W,997,Default Penalties,0,0,0,0
+193486,201905,2019-06-05,Chicken Wings,W,998,Default Goal,0,0,0,0
+193601,201905,2019-06-12,Patriots,W,00,Peter Suchostawski,0,0,0,0
+193601,201905,2019-06-12,Patriots,W,3,Kyle Bowie,0,1,1,2
+193601,201905,2019-06-12,Patriots,W,4,Jason Fisico,0,0,0,0
+193601,201905,2019-06-12,Patriots,W,7,Michael Aberdein,2,0,2,0
+193601,201905,2019-06-12,Patriots,W,10,Peter LaFramboise,0,1,1,0
+193601,201905,2019-06-12,Patriots,W,15,William Rees,0,1,1,0
+193601,201905,2019-06-12,Patriots,W,18,TOBIN LIFCHIS,0,1,1,0
+193601,201905,2019-06-12,Patriots,W,20,Michael Zathureczky,1,0,1,0
+193601,201905,2019-06-12,Patriots,W,24,Jacob Collins,1,1,2,0
+193601,201905,2019-06-12,Patriots,W,30,Peter Hui,1,0,1,0
+193601,201905,2019-06-12,Patriots,W,40,Owen Earle,0,3,3,0
+193601,201905,2019-06-12,Patriots,W,73,Milan Maharaj,1,0,1,0
+193601,201905,2019-06-12,Patriots,W,998,Default Goal,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,00,Peter Suchostawski,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,3,Kyle Bowie,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,7,Michael Aberdein,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,10,Peter LaFramboise,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,15,William Rees,0,0,0,2
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,20,Michael Zathureczky,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,24,Jacob Collins,0,0,0,2
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,39,Alex Figueredo,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,40,Owen Earle,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,73,Milan Maharaj,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,88,Lemann Fung,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,997,Default Penalties,0,0,0,0
+193739,201905,2019-06-19,Star Cheks Ice-aholics,L,998,Default Goal,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,00,Peter Suchostawski,1,0,1,0
+193891,201905,2019-06-26,Stingers,L,3,Kyle Bowie,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,4,Jason Fisico,0,1,1,0
+193891,201905,2019-06-26,Stingers,L,8,Corey Fung,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,15,William Rees,1,1,2,0
+193891,201905,2019-06-26,Stingers,L,18,TOBIN LIFCHIS,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,24,Jacob Collins,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,39,Alex Figueredo,0,0,0,0
+193891,201905,2019-06-26,Stingers,L,40,Owen Earle,0,1,1,0
+193891,201905,2019-06-26,Stingers,L,88,Lemann Fung,0,1,1,0
+193891,201905,2019-06-26,Stingers,L,997,Default Penalties,0,0,0,2
+193891,201905,2019-06-26,Stingers,L,998,Default Goal,0,0,0,0
+193979,201905,2019-07-03,Storm Troopers,W,00,Peter Suchostawski,0,0,0,0
+193979,201905,2019-07-03,Storm Troopers,W,3,Kyle Bowie,0,1,1,4
+193979,201905,2019-07-03,Storm Troopers,W,7,Michael Aberdein,0,0,0,4
+193979,201905,2019-07-03,Storm Troopers,W,8,Corey Fung,1,1,2,0
+193979,201905,2019-07-03,Storm Troopers,W,15,William Rees,0,2,2,0
+193979,201905,2019-07-03,Storm Troopers,W,20,Michael Zathureczky,0,1,1,0
+193979,201905,2019-07-03,Storm Troopers,W,30,Peter Hui,2,0,2,0
+193979,201905,2019-07-03,Storm Troopers,W,40,Owen Earle,0,3,3,0
+193979,201905,2019-07-03,Storm Troopers,W,73,Milan Maharaj,0,1,1,0
+193979,201905,2019-07-03,Storm Troopers,W,88,Lemann Fung,2,1,3,0
+193979,201905,2019-07-03,Storm Troopers,W,997,Default Penalties,0,0,0,0
+193979,201905,2019-07-03,Storm Troopers,W,998,Default Goal,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,00,Peter Suchostawski,1,0,1,0
+194117,201905,2019-07-10,Chicken Wings,T,1,Chad Pettitt,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,4,Jason Fisico,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,7,Michael Aberdein,0,1,1,0
+194117,201905,2019-07-10,Chicken Wings,T,8,Corey Fung,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,15,William Rees,2,1,3,0
+194117,201905,2019-07-10,Chicken Wings,T,18,TOBIN LIFCHIS,0,1,1,0
+194117,201905,2019-07-10,Chicken Wings,T,20,Michael Zathureczky,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,24,Jacob Collins,1,0,1,0
+194117,201905,2019-07-10,Chicken Wings,T,30,Peter Hui,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,40,Owen Earle,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,88,Lemann Fung,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,997,Default Penalties,0,0,0,0
+194117,201905,2019-07-10,Chicken Wings,T,998,Default Goal,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,3,Kyle Bowie,1,1,2,2
+194234,201905,2019-07-17,Patriots,W,4,Jason Fisico,0,1,1,0
+194234,201905,2019-07-17,Patriots,W,7,Michael Aberdein,1,0,1,0
+194234,201905,2019-07-17,Patriots,W,20,Michael Zathureczky,1,0,1,0
+194234,201905,2019-07-17,Patriots,W,24,Jacob Collins,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,30,Peter Hui,0,1,1,0
+194234,201905,2019-07-17,Patriots,W,39,Alex Figueredo,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,40,Owen Earle,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,73,Milan Maharaj,1,1,2,0
+194234,201905,2019-07-17,Patriots,W,88,Lemann Fung,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,997,Default Penalties,0,0,0,0
+194234,201905,2019-07-17,Patriots,W,998,Default Goal,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,00,Peter Suchostawski,1,0,1,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,1,Chad Pettitt,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,3,Kyle Bowie,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,4,Jason Fisico,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,7,Michael Aberdein,0,0,0,2
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,8,Corey Fung,0,1,1,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,15,William Rees,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,18,TOBIN LIFCHIS,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,24,Jacob Collins,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,30,Peter Hui,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,73,Milan Maharaj,0,0,0,2
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,88,Lemann Fung,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,997,Default Penalties,0,0,0,0
+194356,201905,2019-07-24,Star Cheks Ice-aholics,L,998,Default Goal,0,0,0,0

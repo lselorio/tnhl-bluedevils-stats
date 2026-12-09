@@ -1,0 +1,47 @@
+{
+  "season_id": "201509",
+  "dir_name": "201509_winter_2015-16",
+  "label": "Winter 2015-16",
+  "site_season_label": "Winter 2015/16",
+  "year": 2015,
+  "term": "winter",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2583,
+  "division_name": "Day",
+  "team_id": 17618,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 6,
+    "division_teams": 6,
+    "gp": 22,
+    "w": 3,
+    "l": 16,
+    "t": 3,
+    "gf": 63,
+    "ga": 119,
+    "pts": 9,
+    "pim": 90,
+    "diff": -56
+  },
+  "gamesheets_count": 22,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 7,
+    "ga": 13
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201509&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=17618",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2583",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=2583"
+  }
+}

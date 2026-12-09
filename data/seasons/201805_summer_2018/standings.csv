@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201805,1,19680,TN Norsemen,False,13,8,4,1,56,48,17,77,8
+201805,2,19574,Sitting Pucks,False,13,7,5,1,43,37,15,52,6
+201805,3,19452,Brampton X-Men,False,13,5,5,3,55,56,13,74,-1
+201805,4,19633,Stingers,False,13,4,6,3,41,46,11,63,-5
+201805,5,19460,Storm Troopers,False,13,3,9,1,31,53,7,22,-22
+201805,6,19458,Blue Devils,True,13,1,11,1,35,59,3,44,-24

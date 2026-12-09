@@ -1,0 +1,24 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+202995,202209,2022-09-28,"Wednesday Sep 28, 2022",7:30PM,Spectator,Final,21775,BlockBusters,4,21773,Blue Devils,2,False,21775,BlockBusters,2,4,L,Chad Pettitt,John Isted,Chad Pettitt,80,,True
+203142,202209,2022-10-05,"Wednesday Oct 5, 2022",9:45PM,Red Rink,Final,21790,CCHC,6,21773,Blue Devils,5,False,21790,CCHC,5,6,L,Chad Pettitt,Arjan Rai-Randhawa,Chad Pettitt,80,,True
+203235,202209,2022-10-12,"Wednesday Oct 12, 2022",8:30PM,Spectator,Final,21773,Blue Devils,3,21894,Stingers,8,True,21894,Stingers,3,8,L,Chad Pettitt,Chad Pettitt,Domenic Strati,50,97,True
+203367,202209,2022-10-19,"Wednesday Oct 19, 2022",9:30PM,Blue Rink,Final,21773,Blue Devils,4,21881,Trailer Park Rangers,1,True,21881,Trailer Park Rangers,4,1,W,Chad Pettitt,Chad Pettitt,Darin Ahing,,83,True
+203508,202209,2022-10-26,"Wednesday Oct 26, 2022",10:30PM,Blue Rink,Final,21773,Blue Devils,5,21929,Red Wings,4,True,21929,Red Wings,5,4,W,Chad Pettitt,Chad Pettitt,Justin Calcada,30,,True
+,202209,2022-11-02,Nov 02,02:00 AM,Bye Week,Bye Week,21773,Blue Devils,,21929,Red Wings,,True,21929,Red Wings,,,BYE,,,,,,False
+203752,202209,2022-11-09,"Wednesday Nov 9, 2022",8:30PM,Spectator,Final,22004,TN Ice Buckets,2,21773,Blue Devils,3,False,22004,TN Ice Buckets,3,2,W,Chad Pettitt,James Belford,Chad Pettitt,50,97,True
+203902,202209,2022-11-16,"Wednesday Nov 16, 2022",9:45PM,Tire World - Gold,Final,21773,Blue Devils,9,21872,Patriots,7,True,21872,Patriots,9,7,W,Chad Pettitt,Chad Pettitt,Adam Seravalle,84,98,True
+204033,202209,2022-11-23,"Wednesday Nov 23, 2022",10:30PM,Spectator,Final,21775,BlockBusters,3,21773,Blue Devils,4,False,21775,BlockBusters,4,3,W,Chad Pettitt,John Isted,Chad Pettitt,80,98,True
+204151,202209,2022-11-30,"Wednesday Nov 30, 2022",7:45PM,Red Rink,Final,21790,CCHC,3,21773,Blue Devils,3,False,21790,CCHC,3,3,T,Chad Pettitt,Arjan Rai-Randhawa,Chad Pettitt,22,83,True
+204285,202209,2022-12-07,"Wednesday Dec 7, 2022",7:30PM,Spectator,Final,21773,Blue Devils,1,21761,Slippery Pucks,1,True,21761,Slippery Pucks,1,1,T,Eric Meiners,Eric Meiners,Mario Laurelli,30,97,True
+204424,202209,2022-12-14,"Wednesday Dec 14, 2022",9:30PM,Spectator,Final,21773,Blue Devils,6,21881,Trailer Park Rangers,3,True,21881,Trailer Park Rangers,6,3,W,Chad Pettitt,Chad Pettitt,Nick Kuryluk,83,80,True
+204564,202209,2022-12-21,"Wednesday Dec 21, 2022",10:30PM,Blue Rink,Final,21773,Blue Devils,1,21929,Red Wings,2,True,21929,Red Wings,1,2,L,Chad Pettitt,Chad Pettitt,Justin Calcada,97,77,True
+204707,202209,2023-01-04,"Wednesday Jan 4, 2023",9:45PM,Red Rink,Final,22004,TN Ice Buckets,5,21773,Blue Devils,5,False,22004,TN Ice Buckets,5,5,T,Chad Pettitt,James Belford,Chad Pettitt,80,,True
+204840,202209,2023-01-11,"Wednesday Jan 11, 2023",8:45PM,Tire World - Gold,Final,21773,Blue Devils,3,21872,Patriots,6,True,21872,Patriots,3,6,L,Chad Pettitt,Chad Pettitt,Adam Seravalle,30,98,True
+204971,202209,2023-01-18,"Wednesday Jan 18, 2023",7:30PM,Spectator,Final,21775,BlockBusters,2,21773,Blue Devils,3,False,21775,BlockBusters,3,2,W,Default Goal,John Isted,Default Goal,81,97,True
+205121,202209,2023-01-25,"Wednesday Jan 25, 2023",10:45PM,Tire World - Gold,Final,21790,CCHC,7,21773,Blue Devils,10,False,21790,CCHC,10,7,W,Chad Pettitt,harman sekhon,Chad Pettitt,,83,True
+205234,202209,2023-02-01,"Wednesday Feb 1, 2023",7:45PM,Red Rink,Final,21773,Blue Devils,5,21761,Slippery Pucks,5,True,21761,Slippery Pucks,5,5,T,Chad Pettitt,Chad Pettitt,Mario Laurelli,,17,True
+205368,202209,2023-02-08,"Wednesday Feb 8, 2023",8:30PM,Blue Rink,Final,21773,Blue Devils,4,21881,Trailer Park Rangers,1,True,21881,Trailer Park Rangers,4,1,W,Chad Pettitt,Chad Pettitt,Nick Kuryluk,99,45,True
+205517,202209,2023-02-15,"Wednesday Feb 15, 2023",9:45PM,Tire World - Gold,Final,21929,Red Wings,3,21773,Blue Devils,3,False,21929,Red Wings,3,3,T,Chad Pettitt,Justin Calcada,Chad Pettitt,81,98,True
+205599,202209,2023-02-22,"Wednesday Feb 22, 2023",7:30PM,Spectator,Final,21773,Blue Devils,4,22004,TN Ice Buckets,3,True,22004,TN Ice Buckets,4,3,W,Chad Pettitt,Chad Pettitt,James Belford,10,80,True
+205746,202209,2023-03-01,"Wednesday Mar 1, 2023",8:45PM,Red Rink,Final,21773,Blue Devils,4,21872,Patriots,3,True,21872,Patriots,4,3,W,Chad Pettitt,Chad Pettitt,Adam Seravalle,30,45,True
+205886,202209,2023-03-08,"Wednesday Mar 8, 2023",7:30PM,Spectator,Final,21775,BlockBusters,2,21773,Blue Devils,2,False,21775,BlockBusters,2,2,T,Chad Pettitt,John Isted,Chad Pettitt,83,99,True

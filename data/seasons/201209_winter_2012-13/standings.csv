@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201209,1,15514,Rangers,False,22,12,4,6,83,55,30,91,28
+201209,2,15638,True North Stars,False,22,13,6,3,89,67,29,92,22
+201209,3,15599,Brampton Roadrunners,False,22,12,8,2,88,68,26,92,20
+201209,4,15603,Sitting Pucks,False,22,11,9,2,73,67,24,72,6
+201209,5,15636,Strikers,False,22,10,9,3,87,83,23,86,4
+201209,6,15547,Masked Minions,False,22,6,14,2,44,70,14,72,-26
+201209,7,15488,Blue Devils,True,22,6,14,2,70,101,14,86,-31
+201209,8,15602,Raiders,False,22,4,14,4,41,69,12,109,-28

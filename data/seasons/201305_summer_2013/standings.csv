@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201305,1,15931,Thunderbirds,False,13,10,2,1,53,15,21,54,38
+201305,2,16001,Masked Minions,False,13,8,4,1,36,36,17,44,0
+201305,3,15943,Raiders,False,13,8,4,1,44,29,17,56,15
+201305,4,15992,Sitting Pucks,False,13,7,4,2,46,34,16,38,12
+201305,5,16000,Goon Squad,False,13,5,5,3,26,26,13,38,0
+201305,6,15879,Patriots,False,13,5,5,3,41,42,13,52,-1
+201305,7,15978,Barstars,False,13,3,8,2,40,52,8,38,-12
+201305,8,15880,Blue Devils,True,13,2,8,3,36,60,7,60,-24

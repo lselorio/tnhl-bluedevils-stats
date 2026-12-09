@@ -1,0 +1,196 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPenaltyStatsGrid",
+  "params": {
+    "divinstanceID": 213,
+    "pageSize": 200,
+    "sortNames": [
+      "pim"
+    ],
+    "sortDirections": [
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 59695,
+      "number": "19",
+      "name": "Sean Perrin",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 13,
+      "pim": 16
+    },
+    {
+      "id": 62301,
+      "number": "G",
+      "name": "Domenic Strati",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "pim": 15
+    },
+    {
+      "id": 67248,
+      "number": "9",
+      "name": "Kevin Renaud",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 12,
+      "pim": 12
+    },
+    {
+      "id": 60138,
+      "number": "34",
+      "name": "Keith Sullivan",
+      "divteamID": 994,
+      "team": "Coopers Pub",
+      "gamesPlayed": 13,
+      "pim": 10
+    },
+    {
+      "id": 62269,
+      "number": "73",
+      "name": "Johnluca Chiaramonte",
+      "divteamID": 954,
+      "team": "Patriots",
+      "gamesPlayed": 9,
+      "pim": 8
+    },
+    {
+      "id": 69622,
+      "number": "55",
+      "name": "Alec Welsh",
+      "divteamID": 994,
+      "team": "Coopers Pub",
+      "gamesPlayed": 11,
+      "pim": 8
+    },
+    {
+      "id": 69783,
+      "number": "73",
+      "name": "Milan Maharaj",
+      "divteamID": 948,
+      "team": "Blue Devils",
+      "gamesPlayed": 13,
+      "pim": 8
+    },
+    {
+      "id": 69500,
+      "number": "TBD-16",
+      "name": "Slavko Salajko",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 4,
+      "pim": 6
+    },
+    {
+      "id": 66651,
+      "number": " 32",
+      "name": "Brandon  Manohar ",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 7,
+      "pim": 6
+    },
+    {
+      "id": 59661,
+      "number": "63",
+      "name": "Scott  MacDonald ",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 8,
+      "pim": 6
+    },
+    {
+      "id": 69531,
+      "number": "24",
+      "name": "Sher Gill",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 9,
+      "pim": 6
+    },
+    {
+      "id": 62394,
+      "number": "13",
+      "name": "Jashan Laddi",
+      "divteamID": 949,
+      "team": "CCHC",
+      "gamesPlayed": 10,
+      "pim": 6
+    },
+    {
+      "id": 59674,
+      "number": "95",
+      "name": "Jamie Even",
+      "divteamID": 954,
+      "team": "Patriots",
+      "gamesPlayed": 10,
+      "pim": 6
+    },
+    {
+      "id": 61948,
+      "number": "87",
+      "name": "Andrew Marangoni",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 10,
+      "pim": 6
+    },
+    {
+      "id": 59643,
+      "number": "7",
+      "name": "Bruce Piercey",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 11,
+      "pim": 6
+    },
+    {
+      "id": 59997,
+      "number": "10",
+      "name": "Slava Bazhenov",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 13,
+      "pim": 6
+    },
+    {
+      "id": 61940,
+      "number": "7",
+      "name": "Clarke White",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 13,
+      "pim": 6
+    },
+    {
+      "id": 67644,
+      "number": "10",
+      "name": "Jimmy Gill",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 14,
+      "pim": 6
+    },
+    {
+      "id": 69889,
+      "number": "77",
+      "name": "Amandeep Toor",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 14,
+      "pim": 6
+    },
+    {
+      "id": 59943,
+      "number": "88",
+      "name": "harold kirkness",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 15,
+      "pim": 6
+    }
+  ]
+}

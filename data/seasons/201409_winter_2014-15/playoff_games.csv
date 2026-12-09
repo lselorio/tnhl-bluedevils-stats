@@ -1,0 +1,14 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201409,lose2,Main Bracket - Round 1,Game 1,Mar 04 08:45,Tire World - Gold,17063,Plow Kings,6,16904,Barley Boys,2,False,(6th Place ) vs (7th Place ),False,
+201409,lose2,Main Bracket - Round 1,Game 2,Mar 04 09:45,Tire World - Gold,17283,Brampton Grizzlies,5,16990,Patriots,4,False,(3rd Place ) vs (4th Place ),False,
+201409,lose2,Main Bracket - Round 1,Game 3,Mar 04 10:45,Tire World - Gold,17086,Star Cheks Oldtimers,3,17256,Sitting Pucks,4,False,(2nd Place ) vs (5th Place ),False,
+201409,lose2,Main Bracket - Round 2,Game 4,Mar 11 08:45,Tire World - Gold,17063,Plow Kings,4,16875,Blue Devils,2,False,(Winner 1) vs (1st Place ),True,L
+201409,lose2,Main Bracket - Round 2,Game 5,Mar 11 09:45,Tire World - Gold,17283,Brampton Grizzlies,0,17256,Sitting Pucks,5,False,(Winner 2) vs (Winner 3),False,
+201409,lose2,Main Bracket - Round 2,Game 6,Mar 11 10:45,Tire World - Gold,16990,Patriots,0,17086,Star Cheks Oldtimers,5,False,(Loser 2) vs (Loser 3),False,
+201409,lose2,Main Bracket - Round 3,Game 7,Mar 18 08:45,Tire World - Gold,16875,Blue Devils,3,17086,Star Cheks Oldtimers,4,False,(Loser 4) vs (Winner 6),True,L
+201409,lose2,Main Bracket - Round 3,Game 8,Mar 18 09:45,Tire World - Gold,16904,Barley Boys,0,17283,Brampton Grizzlies,5,False,(Loser 1) vs (Loser 5),False,
+201409,lose2,Main Bracket - Round 4,Game 9,Mar 18 10:45,Tire World - Gold,17063,Plow Kings,2,17256,Sitting Pucks,0,False,(Winner 4) vs (Winner 5),False,
+201409,lose2,Main Bracket - Round 4,Game 10,Mar 23 10:45,Tire World - Gold,17086,Star Cheks Oldtimers,3,17283,Brampton Grizzlies,1,False,(Winner 7) vs (Winner 8),False,
+201409,lose2,Main Bracket - Round 5,Game 11,Mar 25 07:45,Red Rink,17256,Sitting Pucks,0,17086,Star Cheks Oldtimers,3,False,(Loser 9) vs (Winner 10),False,
+201409,lose2,Main Bracket - Round 6,Game 12,Apr 01 09:45,Tire World - Gold,17063,Plow Kings,3,17086,Star Cheks Oldtimers,5,False,(Winner 9) vs (Winner 11),False,
+201409,lose2,Main Bracket - Round 7 (if needed),Game 13,Apr 08 08:45,Tire World - Gold,17063,Plow Kings,1,17086,Star Cheks Oldtimers,7,False,(Loser 12 if 1st loss) vs (Winner 12),False,

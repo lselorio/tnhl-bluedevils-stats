@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201309,round_robin,Group A Round Robin,1A,Mar 12 10:00,Blue Rink,16313,Star Cheks Oldtimers,2,16161,Blue Devils,1,False,(3rd Place - 5th Place),True,L
+201309,round_robin,Group A Round Robin,1B,Mar 19 07:15,Red Rink,16223,Colts,3,16161,Blue Devils,2,True,(1st Place - 5th Place),True,OTL
+201309,round_robin,Group A Round Robin,1C,Mar 26 09:00,Spectator,16223,Colts,0,16313,Star Cheks Oldtimers,3,False,(1st Place - 3rd Place),False,
+201309,round_robin,Semi-Final,Semi 1,Apr 02 10:15,Tire World - Gold,16313,Star Cheks Oldtimers,2,16455,Barstars,1,False,(1st Group A - 2nd Group B),False,
+201309,round_robin,Final,Final,Apr 09 07:15,Red Rink,16313,Star Cheks Oldtimers,0,16223,Colts,3,False,,False,
+201309,round_robin,Group B Round Robin,2A,Mar 12 10:15,Tire World - Gold,16198,Patriots,6,16455,Barstars,3,False,(4th Place - 6th Place),False,
+201309,round_robin,Group B Round Robin,2B,Mar 19 08:15,Red Rink,16346,Raiders,1,16455,Barstars,3,False,(2nd Place - 6th Place),False,
+201309,round_robin,Group B Round Robin,2C,Mar 26 09:15,Red Rink,16346,Raiders,2,16198,Patriots,3,False,(2nd Place - 4th Place),False,
+201309,round_robin,Semi-Final,Semi 2,Apr 02 10:15,Red Rink,16198,Patriots,3,16223,Colts,4,False,(1st Group B - 2nd Group A),False,

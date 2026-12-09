@@ -1,0 +1,200 @@
+[
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "30",
+    "player_name": "Brett Meiners",
+    "gp": 11,
+    "g": 26,
+    "a": 15,
+    "pts": 41,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "14",
+    "player_name": "Chris Krolick",
+    "gp": 11,
+    "g": 9,
+    "a": 9,
+    "pts": 18,
+    "pim": 4
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "18",
+    "player_name": "Simon Yang",
+    "gp": 12,
+    "g": 3,
+    "a": 9,
+    "pts": 12,
+    "pim": 4
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "86",
+    "player_name": "Wayne Andrejek",
+    "gp": 7,
+    "g": 6,
+    "a": 1,
+    "pts": 7,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "15",
+    "player_name": "William Rees",
+    "gp": 9,
+    "g": 3,
+    "a": 4,
+    "pts": 7,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "24",
+    "player_name": "Lowell Selorio",
+    "gp": 10,
+    "g": 1,
+    "a": 5,
+    "pts": 6,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "00",
+    "player_name": "Peter Suchostawski",
+    "gp": 9,
+    "g": 0,
+    "a": 6,
+    "pts": 6,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "8",
+    "player_name": "Corey Fung",
+    "gp": 9,
+    "g": 2,
+    "a": 3,
+    "pts": 5,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "20",
+    "player_name": "Michael Zathureczky",
+    "gp": 10,
+    "g": 2,
+    "a": 3,
+    "pts": 5,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "3",
+    "player_name": "Aleks Uzelac",
+    "gp": 6,
+    "g": 0,
+    "a": 5,
+    "pts": 5,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "42",
+    "player_name": "Nick Polito",
+    "gp": 11,
+    "g": 1,
+    "a": 3,
+    "pts": 4,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "73",
+    "player_name": "Milan Maharaj",
+    "gp": 10,
+    "g": 0,
+    "a": 4,
+    "pts": 4,
+    "pim": 8
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "10",
+    "player_name": "Jason Fisico",
+    "gp": 11,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 6,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "4",
+    "player_name": "Scott Misirlis",
+    "gp": 8,
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "7",
+    "player_name": "Glen Copeland",
+    "gp": 9,
+    "g": 0,
+    "a": 1,
+    "pts": 1,
+    "pim": 2
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 12,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  },
+  {
+    "season_id": "202605",
+    "team_id": 948,
+    "jersey": "39",
+    "player_name": "Kyle Bowie",
+    "gp": 6,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

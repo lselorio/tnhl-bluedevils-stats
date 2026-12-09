@@ -1,0 +1,47 @@
+{
+  "season_id": "201105",
+  "dir_name": "201105_summer_2011",
+  "label": "Summer 2011",
+  "site_season_label": "Summer 2011",
+  "year": 2011,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 1946,
+  "division_name": "Ellis",
+  "team_id": 14526,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.gif\n",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 1,
+    "division_teams": 8,
+    "gp": 13,
+    "w": 9,
+    "l": 2,
+    "t": 2,
+    "gf": 51,
+    "ga": 31,
+    "pts": 20,
+    "pim": 44,
+    "diff": 20
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 5,
+    "w": 4,
+    "l": 1,
+    "otl": 0,
+    "t": 0,
+    "gf": 23,
+    "ga": 16
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201105&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=14526",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=1946",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=1946"
+  }
+}

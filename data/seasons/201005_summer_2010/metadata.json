@@ -1,0 +1,47 @@
+{
+  "season_id": "201005",
+  "dir_name": "201005_summer_2010",
+  "label": "Summer 2010",
+  "site_season_label": "Summer 2010",
+  "year": 2010,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 1836,
+  "division_name": "Ellis \"B\"",
+  "team_id": 14064,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/1TNHC.png",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 4,
+    "division_teams": 4,
+    "gp": 13,
+    "w": 1,
+    "l": 12,
+    "t": 0,
+    "gf": 31,
+    "ga": 79,
+    "pts": 2,
+    "pim": 34,
+    "diff": -48
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 3,
+    "w": 1,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 12,
+    "ga": 17
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201005&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=14064",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=1836",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=1836"
+  }
+}

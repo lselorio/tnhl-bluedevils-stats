@@ -1,0 +1,168 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+15307,202605,2026-05-06,CCHC,L,00,Peter Suchostawski,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,1,Chad Pettitt,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,4,Scott Misirlis,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,7,Glen Copeland,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,8,Corey Fung,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,10,Jason Fisico,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,14,Chris Krolick,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,15,William Rees,0,0,0,2
+15307,202605,2026-05-06,CCHC,L,18,Simon Yang,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,20,Michael Zathureczky,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,24,Lowell Selorio,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,30,Brett Meiners,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,42,Nick Polito,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,73,Milan Maharaj,0,0,0,0
+15307,202605,2026-05-06,CCHC,L,88,Lemann Fung,0,0,0,0
+15325,202605,2026-05-13,Bardown,W,1,Chad Pettitt,0,0,0,0
+15325,202605,2026-05-13,Bardown,W,4,Scott Misirlis,0,1,1,2
+15325,202605,2026-05-13,Bardown,W,7,Glen Copeland,0,0,0,0
+15325,202605,2026-05-13,Bardown,W,8,Corey Fung,1,0,1,0
+15325,202605,2026-05-13,Bardown,W,10,Jason Fisico,0,0,0,0
+15325,202605,2026-05-13,Bardown,W,14,Chris Krolick,2,2,4,2
+15325,202605,2026-05-13,Bardown,W,18,Simon Yang,0,2,2,0
+15325,202605,2026-05-13,Bardown,W,20,Michael Zathureczky,0,1,1,2
+15325,202605,2026-05-13,Bardown,W,30,Brett Meiners,6,2,8,0
+15325,202605,2026-05-13,Bardown,W,42,Nick Polito,0,0,0,0
+15325,202605,2026-05-13,Bardown,W,73,Milan Maharaj,0,1,1,4
+15328,202605,2026-05-20,Hockey Socks,L,00,Peter Suchostawski,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,1,Chad Pettitt,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,3,Aleks Uzelac,0,1,1,0
+15328,202605,2026-05-20,Hockey Socks,L,7,Glen Copeland,0,0,0,2
+15328,202605,2026-05-20,Hockey Socks,L,8,Corey Fung,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,10,Jason Fisico,0,1,1,0
+15328,202605,2026-05-20,Hockey Socks,L,14,Chris Krolick,0,2,2,0
+15328,202605,2026-05-20,Hockey Socks,L,15,William Rees,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,18,Simon Yang,1,0,1,0
+15328,202605,2026-05-20,Hockey Socks,L,20,Michael Zathureczky,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,30,Brett Meiners,4,1,5,2
+15328,202605,2026-05-20,Hockey Socks,L,42,Nick Polito,0,2,2,0
+15328,202605,2026-05-20,Hockey Socks,L,73,Milan Maharaj,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,86,Wayne Andrejek,0,0,0,0
+15328,202605,2026-05-20,Hockey Socks,L,88,Lemann Fung,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,00,Peter Suchostawski,0,1,1,0
+15361,202605,2026-06-03,Patriots,L,1,Chad Pettitt,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,3,Aleks Uzelac,0,1,1,0
+15361,202605,2026-06-03,Patriots,L,4,Scott Misirlis,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,10,Jason Fisico,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,14,Chris Krolick,2,1,3,0
+15361,202605,2026-06-03,Patriots,L,15,William Rees,0,1,1,0
+15361,202605,2026-06-03,Patriots,L,18,Simon Yang,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,20,Michael Zathureczky,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,24,Lowell Selorio,1,1,2,0
+15361,202605,2026-06-03,Patriots,L,30,Brett Meiners,2,2,4,0
+15361,202605,2026-06-03,Patriots,L,42,Nick Polito,0,0,0,0
+15361,202605,2026-06-03,Patriots,L,73,Milan Maharaj,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,00,Peter Suchostawski,0,1,1,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,3,Aleks Uzelac,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,7,Glen Copeland,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,14,Chris Krolick,1,0,1,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,15,William Rees,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,18,Simon Yang,0,1,1,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,39,Kyle Bowie,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,42,Nick Polito,0,0,0,0
+15373,202605,2026-06-10,Trailer Park Rangers,L,73,Milan Maharaj,0,0,0,0
+15380,202605,2026-06-17,Stingers,W,00,Peter Suchostawski,0,3,3,0
+15380,202605,2026-06-17,Stingers,W,1,Chad Pettitt,0,0,0,0
+15380,202605,2026-06-17,Stingers,W,7,Glen Copeland,0,0,0,0
+15380,202605,2026-06-17,Stingers,W,8,Corey Fung,0,1,1,0
+15380,202605,2026-06-17,Stingers,W,10,Jason Fisico,0,0,0,0
+15380,202605,2026-06-17,Stingers,W,14,Chris Krolick,2,1,3,2
+15380,202605,2026-06-17,Stingers,W,15,William Rees,2,2,4,0
+15380,202605,2026-06-17,Stingers,W,18,Simon Yang,0,2,2,0
+15380,202605,2026-06-17,Stingers,W,20,Michael Zathureczky,0,2,2,0
+15380,202605,2026-06-17,Stingers,W,24,Lowell Selorio,0,1,1,0
+15380,202605,2026-06-17,Stingers,W,30,Brett Meiners,2,2,4,0
+15380,202605,2026-06-17,Stingers,W,39,Kyle Bowie,0,0,0,0
+15380,202605,2026-06-17,Stingers,W,42,Nick Polito,1,0,1,0
+15380,202605,2026-06-17,Stingers,W,73,Milan Maharaj,0,1,1,2
+15380,202605,2026-06-17,Stingers,W,86,Wayne Andrejek,1,0,1,0
+15396,202605,2026-06-24,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,7,Glen Copeland,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,10,Jason Fisico,0,1,1,0
+15396,202605,2026-06-24,Minotaurs,L,14,Chris Krolick,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,15,William Rees,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,18,Simon Yang,0,2,2,0
+15396,202605,2026-06-24,Minotaurs,L,20,Michael Zathureczky,1,0,1,0
+15396,202605,2026-06-24,Minotaurs,L,24,Lowell Selorio,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,30,Brett Meiners,3,0,3,0
+15396,202605,2026-06-24,Minotaurs,L,39,Kyle Bowie,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,42,Nick Polito,0,0,0,0
+15396,202605,2026-06-24,Minotaurs,L,86,Wayne Andrejek,0,1,1,0
+15396,202605,2026-06-24,Minotaurs,L,88,Lemann Fung,0,2,2,0
+15414,202605,2026-07-08,CCHC,L,1,Chad Pettitt,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,4,Scott Misirlis,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,8,Corey Fung,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,10,Jason Fisico,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,14,Chris Krolick,1,1,2,0
+15414,202605,2026-07-08,CCHC,L,18,Simon Yang,0,1,1,0
+15414,202605,2026-07-08,CCHC,L,20,Michael Zathureczky,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,24,Lowell Selorio,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,30,Brett Meiners,2,1,3,0
+15414,202605,2026-07-08,CCHC,L,42,Nick Polito,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,73,Milan Maharaj,0,0,0,0
+15414,202605,2026-07-08,CCHC,L,86,Wayne Andrejek,0,0,0,0
+15426,202605,2026-07-15,Bardown,L,00,Peter Suchostawski,0,1,1,2
+15426,202605,2026-07-15,Bardown,L,1,Chad Pettitt,0,0,0,0
+15426,202605,2026-07-15,Bardown,L,3,Aleks Uzelac,0,2,2,0
+15426,202605,2026-07-15,Bardown,L,4,Scott Misirlis,1,0,1,0
+15426,202605,2026-07-15,Bardown,L,8,Corey Fung,0,0,0,0
+15426,202605,2026-07-15,Bardown,L,10,Jason Fisico,0,1,1,0
+15426,202605,2026-07-15,Bardown,L,18,Simon Yang,0,1,1,0
+15426,202605,2026-07-15,Bardown,L,20,Michael Zathureczky,1,0,1,0
+15426,202605,2026-07-15,Bardown,L,24,Lowell Selorio,0,3,3,0
+15426,202605,2026-07-15,Bardown,L,30,Brett Meiners,4,3,7,0
+15426,202605,2026-07-15,Bardown,L,39,Kyle Bowie,0,0,0,0
+15426,202605,2026-07-15,Bardown,L,42,Nick Polito,0,0,0,0
+15426,202605,2026-07-15,Bardown,L,73,Milan Maharaj,0,1,1,0
+15426,202605,2026-07-15,Bardown,L,86,Wayne Andrejek,2,0,2,0
+15426,202605,2026-07-15,Bardown,L,88,Lemann Fung,0,1,1,0
+15433,202605,2026-07-22,Coopers Pub,L,00,Peter Suchostawski,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,1,Chad Pettitt,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,4,Scott Misirlis,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,7,Glen Copeland,0,1,1,0
+15433,202605,2026-07-22,Coopers Pub,L,8,Corey Fung,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,10,Jason Fisico,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,14,Chris Krolick,0,1,1,0
+15433,202605,2026-07-22,Coopers Pub,L,15,William Rees,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,18,Simon Yang,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,24,Lowell Selorio,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,30,Brett Meiners,0,1,1,0
+15433,202605,2026-07-22,Coopers Pub,L,39,Kyle Bowie,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,42,Nick Polito,0,0,0,0
+15433,202605,2026-07-22,Coopers Pub,L,86,Wayne Andrejek,2,0,2,0
+15433,202605,2026-07-22,Coopers Pub,L,88,Lemann Fung,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,00,Peter Suchostawski,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,1,Chad Pettitt,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,3,Aleks Uzelac,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,7,Glen Copeland,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,10,Jason Fisico,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,14,Chris Krolick,0,1,1,0
+15448,202605,2026-07-29,Minotaurs,L,15,William Rees,0,1,1,0
+15448,202605,2026-07-29,Minotaurs,L,18,Simon Yang,0,0,0,4
+15448,202605,2026-07-29,Minotaurs,L,20,Michael Zathureczky,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,24,Lowell Selorio,0,0,0,0
+15448,202605,2026-07-29,Minotaurs,L,30,Brett Meiners,2,0,2,0
+15448,202605,2026-07-29,Minotaurs,L,42,Nick Polito,0,1,1,0
+15448,202605,2026-07-29,Minotaurs,L,73,Milan Maharaj,0,0,0,2
+15448,202605,2026-07-29,Minotaurs,L,88,Lemann Fung,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,00,Peter Suchostawski,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,1,Chad Pettitt,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,3,Aleks Uzelac,0,1,1,0
+15459,202605,2026-08-05,Patriots,W,4,Scott Misirlis,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,7,Glen Copeland,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,8,Corey Fung,1,2,3,0
+15459,202605,2026-08-05,Patriots,W,14,Chris Krolick,1,0,1,0
+15459,202605,2026-08-05,Patriots,W,15,William Rees,1,0,1,0
+15459,202605,2026-08-05,Patriots,W,18,Simon Yang,2,0,2,0
+15459,202605,2026-08-05,Patriots,W,24,Lowell Selorio,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,30,Brett Meiners,1,3,4,0
+15459,202605,2026-08-05,Patriots,W,39,Kyle Bowie,0,0,0,0
+15459,202605,2026-08-05,Patriots,W,73,Milan Maharaj,0,1,1,0
+15459,202605,2026-08-05,Patriots,W,86,Wayne Andrejek,1,0,1,0

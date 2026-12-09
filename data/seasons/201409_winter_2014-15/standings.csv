@@ -1,0 +1,8 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201409,1,16875,Blue Devils,True,22,13,6,3,93,77,29,117,16
+201409,2,17086,Star Cheks Oldtimers,False,22,12,7,3,78,59,27,70,19
+201409,3,17283,Brampton Grizzlies,False,22,12,10,0,84,65,24,127,19
+201409,4,16990,Patriots,False,22,10,9,3,70,72,23,79,-2
+201409,5,17256,Sitting Pucks,False,22,11,10,1,56,53,23,96,3
+201409,6,17063,Plow Kings,False,22,9,10,3,75,94,21,109,-19
+201409,7,16904,Barley Boys,False,22,8,13,1,71,82,17,86,-11

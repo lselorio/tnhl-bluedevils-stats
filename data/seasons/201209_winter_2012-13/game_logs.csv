@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+151158,201209,2012-09-19,"Wednesday Sep 19, 2012",8:00PM,Spectator,Final,15488,Blue Devils,5,15486,Colts,3,True,15486,Colts,5,3,W,Chad Pettitt,Chad Pettitt,Italo Lombardi,,21,True
+151342,201209,2012-09-26,"Wednesday Sep 26, 2012",11:00PM,Spectator,Final,15602,Raiders,2,15488,Blue Devils,3,False,15602,Raiders,3,2,W,Chad Pettitt,Bryan Huo,Chad Pettitt,82,29,True
+151531,201209,2012-10-03,"Wednesday Oct 3, 2012",9:00PM,Spectator,Final,15603,Sitting Pucks,3,15488,Blue Devils,4,False,15603,Sitting Pucks,4,3,W,Chad Pettitt,Ben Bernatchez,Chad Pettitt,29,82,True
+151630,201209,2012-10-10,"Wednesday Oct 10, 2012",7:00PM,Spectator,Final,15488,Blue Devils,1,15501,Star Cheks,2,True,15501,Star Cheks,1,2,L,Chad Pettitt,Chad Pettitt,Brian McMartin,19,82,True
+151833,201209,2012-10-17,"Wednesday Oct 17, 2012",8:00PM,Spectator,Final,15547,Masked Minions,6,15488,Blue Devils,1,False,15547,Masked Minions,1,6,L,Chad Pettitt,Felix Lai,Chad Pettitt,24,80,True
+152051,201209,2012-10-24,"Wednesday Oct 24, 2012",10:00PM,Blue Rink,Final,15488,Blue Devils,3,15514,Rangers,4,True,15514,Rangers,3,4,L,Chad Pettitt,Chad Pettitt,christopher britton,,29,True
+152243,201209,2012-10-31,"Wednesday Oct 31, 2012",11:00PM,Blue Rink,Final,15488,Blue Devils,4,15660,Red Wings,5,True,15660,Red Wings,4,5,L,Chad Pettitt,Chad Pettitt,Chris Kimble,,,True
+152428,201209,2012-11-07,"Wednesday Nov 7, 2012",9:00PM,Spectator,Final,15638,True North Stars,4,15488,Blue Devils,4,False,15638,True North Stars,4,4,T,Chad Pettitt,Santino Paglia,Chad Pettitt,,82,True
+152603,201209,2012-11-14,"Wednesday Nov 14, 2012",7:00PM,Spectator,Final,15488,Blue Devils,2,15602,Raiders,2,True,15602,Raiders,2,2,T,Chad Pettitt,Chad Pettitt,Bryan Huo,43,,True
+152804,201209,2012-11-21,"Wednesday Nov 21, 2012",9:15PM,Red Rink,Final,15488,Blue Devils,4,15603,Sitting Pucks,7,True,15603,Sitting Pucks,4,7,L,Default Goal,Default Goal,Ben Bernatchez,37,,True
+153015,201209,2012-11-28,"Wednesday Nov 28, 2012",10:15PM,Tire World - Gold,Final,15488,Blue Devils,8,15636,Strikers,6,True,15636,Strikers,8,6,W,Chad Pettitt,Chad Pettitt,arvind aggarwal,,,True
+153203,201209,2012-12-05,"Wednesday Dec 5, 2012",8:00PM,Spectator,Final,15547,Masked Minions,1,15488,Blue Devils,2,False,15547,Masked Minions,2,1,W,Chad Pettitt,Felix Lai,Chad Pettitt,,21,True
+153389,201209,2012-12-12,"Wednesday Dec 12, 2012",8:15PM,Red Rink,Final,15488,Blue Devils,1,15514,Rangers,6,True,15514,Rangers,1,6,L,Chad Pettitt,Chad Pettitt,christopher britton,37,,True
+153595,201209,2012-12-19,"Wednesday Dec 19, 2012",7:00PM,Spectator,Final,15488,Blue Devils,2,15599,Brampton Roadrunners,6,True,15599,Brampton Roadrunners,2,6,L,Chad Pettitt,Chad Pettitt,David Findlay,,10,True
+153741,201209,2013-01-02,"Wednesday Jan 2, 2013",9:15PM,Tire World - Gold,Final,15638,True North Stars,6,15488,Blue Devils,3,False,15638,True North Stars,3,6,L,Chad Pettitt,Jack Michaelov,Chad Pettitt,10,,True
+153930,201209,2013-01-09,"Wednesday Jan 9, 2013",10:00PM,Blue Rink,Final,15602,Raiders,4,15488,Blue Devils,3,False,15602,Raiders,3,4,L,Chad Pettitt,Bryan Huo,Chad Pettitt,,,True
+154129,201209,2013-01-16,"Wednesday Jan 16, 2013",11:15PM,Tire World - Gold,Final,15603,Sitting Pucks,4,15488,Blue Devils,1,False,15603,Sitting Pucks,1,4,L,Chad Pettitt,Ben Bernatchez,Chad Pettitt,,80,True
+154291,201209,2013-01-23,"Wednesday Jan 23, 2013",8:15PM,Red Rink,Final,15488,Blue Devils,5,15636,Strikers,6,True,15636,Strikers,5,6,L,Default Goal,Default Goal,arvind aggarwal,10,,True
+154491,201209,2013-01-30,"Wednesday Jan 30, 2013",10:00PM,Spectator,Final,15547,Masked Minions,2,15488,Blue Devils,5,False,15547,Masked Minions,5,2,W,Chad Pettitt,Default Goal,Chad Pettitt,82,,True
+154668,201209,2013-02-06,"Wednesday Feb 6, 2013",9:15PM,Tire World - Gold,Final,15488,Blue Devils,5,15514,Rangers,8,True,15514,Rangers,5,8,L,Chad Pettitt,Chad Pettitt,christopher britton,19,83,True
+154861,201209,2013-02-13,"Wednesday Feb 13, 2013",10:15PM,Red Rink,Final,15488,Blue Devils,1,15599,Brampton Roadrunners,6,True,15599,Brampton Roadrunners,1,6,L,Chad Pettitt,Chad Pettitt,David Findlay,,,True
+155068,201209,2013-02-20,"Wednesday Feb 20, 2013",11:00PM,Blue Rink,Final,15638,True North Stars,8,15488,Blue Devils,3,False,15638,True North Stars,3,8,L,Chad Pettitt,Santino Paglia,Chad Pettitt,,,True

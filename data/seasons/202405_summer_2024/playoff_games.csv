@@ -1,0 +1,7 @@
+season_id,game_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202405,1977,lose2,Main Bracket - Round 1,G1,Aug 07 09:00,Tire World - Gold,90,Stan Lee Cups,5,111,BlockBusters,2,False,(1st Place) vs (4th Place),False,
+202405,1979,lose2,Main Bracket - Round 1,G2,Aug 07 09:00,Blue Rink,36,Trailer Park Rangers,7,9,Blue Devils,4,False,(2nd Place) vs (3rd Place),True,L
+202405,1981,lose2,Main Bracket - Round 2,G3,Aug 14 10:00,Tire World - Gold,90,Stan Lee Cups,4,36,Trailer Park Rangers,2,False,(Winner 1) vs (Winner 2),False,
+202405,1983,lose2,Main Bracket - Round 2,G4,Aug 14 10:00,Blue Rink,111,BlockBusters,2,9,Blue Devils,3,False,(Loser 1) vs (Loser 2),True,W
+202405,1985,lose2,Main Bracket - Semi-Final,G5,Aug 21 07:15,Red Rink,36,Trailer Park Rangers,4,9,Blue Devils,1,False,(Loser 3) vs (Winner 4),True,L
+202405,1987,lose2,Main Bracket - Final,G6,Aug 28 08:15,Red Rink,90,Stan Lee Cups,4,36,Trailer Park Rangers,0,False,(Winner 3) vs (Winner 5),False,

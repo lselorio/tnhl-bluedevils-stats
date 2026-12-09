@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201505,1,17288,Blue Devils,True,13,7,4,2,58,55,16,63,3
+201505,2,17399,Scorgasms,False,13,6,5,2,60,46,14,36,14
+201505,3,17329,Stingers,False,13,6,5,2,64,61,14,50,3
+201505,4,17485,Sitting Pucks,False,13,5,5,3,37,37,13,60,0
+201505,5,17570,Strikers,False,13,5,7,1,44,46,11,56,-2
+201505,6,17382,Angry Pirates,False,13,4,7,2,30,48,10,46,-18

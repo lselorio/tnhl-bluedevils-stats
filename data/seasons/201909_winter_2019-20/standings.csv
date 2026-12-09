@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201909,1,20690,Old Stormtroopers,False,21,16,3,2,82,40,34,62,42
+201909,2,20545,Stingers,False,21,10,7,4,75,70,24,62,5
+201909,3,20680,Red Wings,False,21,9,10,2,59,62,20,78,-3
+201909,4,20574,Patriots,False,21,9,11,1,69,71,19,34,-2
+201909,5,20598,Star Cheks Oldtimers,False,21,8,12,1,47,63,17,79,-16
+201909,6,20495,Blue Devils,True,21,6,15,0,65,91,12,60,-26

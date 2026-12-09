@@ -1,0 +1,190 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetTeamPlayerStatsGrid",
+  "params": {
+    "divteamID": 9,
+    "pageSize": 200
+  },
+  "count": 18,
+  "items": [
+    {
+      "id": 62307,
+      "number": "3",
+      "name": "Aleks Uzelac",
+      "gamesPlayed": 7,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pim": 0
+    },
+    {
+      "id": 62260,
+      "number": "81",
+      "name": "Arian Hunt ",
+      "gamesPlayed": 8,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pim": 0
+    },
+    {
+      "id": 62255,
+      "number": "17",
+      "name": "Noah Gruneir",
+      "gamesPlayed": 4,
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "pim": 2
+    },
+    {
+      "id": 61848,
+      "number": "86",
+      "name": "Wayne Andrejek",
+      "gamesPlayed": 8,
+      "goals": 10,
+      "assists": 5,
+      "points": 15,
+      "pim": 0
+    },
+    {
+      "id": 61520,
+      "number": "15",
+      "name": "William Rees",
+      "gamesPlayed": 9,
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "pim": 2
+    },
+    {
+      "id": 61483,
+      "number": "24",
+      "name": "Lowell Selorio",
+      "gamesPlayed": 11,
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "pim": 0
+    },
+    {
+      "id": 61391,
+      "number": "8",
+      "name": "Corey Fung",
+      "gamesPlayed": 10,
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "pim": 0
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "gamesPlayed": 11,
+      "goals": 8,
+      "assists": 5,
+      "points": 13,
+      "pim": 2
+    },
+    {
+      "id": 60735,
+      "number": "9",
+      "name": "Marco Daniele",
+      "gamesPlayed": 8,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "pim": 2
+    },
+    {
+      "id": 60249,
+      "number": "29",
+      "name": "Matthew Holton",
+      "gamesPlayed": 7,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "pim": 0
+    },
+    {
+      "id": 60210,
+      "number": "20",
+      "name": "Michael Zathureczky",
+      "gamesPlayed": 12,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "pim": 2
+    },
+    {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "gamesPlayed": 13,
+      "goals": 8,
+      "assists": 2,
+      "points": 10,
+      "pim": 8
+    },
+    {
+      "id": 59877,
+      "number": "00",
+      "name": "Peter Suchostawski",
+      "gamesPlayed": 9,
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "pim": 0
+    },
+    {
+      "id": 59780,
+      "number": "88",
+      "name": "Lemann Fung",
+      "gamesPlayed": 11,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "pim": 0
+    },
+    {
+      "id": 59536,
+      "number": "10",
+      "name": "Jason Fisico",
+      "gamesPlayed": 12,
+      "goals": 0,
+      "assists": 5,
+      "points": 5,
+      "pim": 0
+    },
+    {
+      "id": 59517,
+      "number": "39",
+      "name": "Kyle Bowie",
+      "gamesPlayed": 11,
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "pim": 14
+    },
+    {
+      "id": 59513,
+      "number": "4",
+      "name": "Scott Misirlis",
+      "gamesPlayed": 7,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pim": 0
+    },
+    {
+      "id": 59489,
+      "number": "1",
+      "name": "Chad Pettitt",
+      "gamesPlayed": 13,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "pim": 4
+    }
+  ]
+}

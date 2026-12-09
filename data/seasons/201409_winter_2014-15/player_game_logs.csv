@@ -1,0 +1,303 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+163457,201409,2014-09-17,Raiders,W,00,Lucas Moniz,0,1,1,0
+163457,201409,2014-09-17,Raiders,W,1,Chad Pettitt,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,3,Matthew Thompson,0,1,1,0
+163457,201409,2014-09-17,Raiders,W,4,Jason Fisico,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,9,Lowell Selorio,0,2,2,0
+163457,201409,2014-09-17,Raiders,W,10,Jeff Stephenson,2,0,2,0
+163457,201409,2014-09-17,Raiders,W,20,Serge Roy,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,30,Ryan Homem,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,39,Allan MacDonald,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,40,Darren Chapman,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,42,Matthew Holton,1,0,1,2
+163457,201409,2014-09-17,Raiders,W,67,Jason Walsh,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,73,Milan Maharaj,0,0,0,0
+163457,201409,2014-09-17,Raiders,W,88,Lemann Fung,0,0,0,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,00,Lucas Moniz,0,1,1,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,1,Chad Pettitt,0,0,0,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,2,Thomas Anczurowski,0,0,0,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,4,Jason Fisico,0,0,0,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,7,anthony persaud,0,0,0,2
+163629,201409,2014-09-24,Grandpa's Rangers,W,9,Lowell Selorio,0,1,1,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,18,William Rees,0,0,0,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,20,Serge Roy,1,1,2,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,30,Ryan Homem,3,1,4,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,39,Allan MacDonald,0,0,0,2
+163629,201409,2014-09-24,Grandpa's Rangers,W,40,Darren Chapman,1,2,3,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,42,Matthew Holton,1,2,3,0
+163629,201409,2014-09-24,Grandpa's Rangers,W,88,Lemann Fung,0,1,1,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,00,Lucas Moniz,1,0,1,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,1,Chad Pettitt,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,3,Matthew Thompson,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,4,Jason Fisico,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,7,anthony persaud,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,9,Lowell Selorio,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,10,Jeff Stephenson,0,1,1,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,18,William Rees,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,20,Serge Roy,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,30,Ryan Homem,1,1,2,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,39,Allan MacDonald,0,1,1,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,40,Darren Chapman,0,2,2,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,42,Matthew Holton,1,0,1,2
+163831,201409,2014-10-01,Brampton Grizzlies,L,67,Jason Walsh,0,0,0,0
+163831,201409,2014-10-01,Brampton Grizzlies,L,73,Milan Maharaj,1,0,1,2
+163831,201409,2014-10-01,Brampton Grizzlies,L,88,Lemann Fung,0,2,2,0
+164040,201409,2014-10-08,Brampton X-Men,W,00,Lucas Moniz,1,1,2,2
+164040,201409,2014-10-08,Brampton X-Men,W,1,Chad Pettitt,0,0,0,0
+164040,201409,2014-10-08,Brampton X-Men,W,3,Matthew Thompson,1,1,2,0
+164040,201409,2014-10-08,Brampton X-Men,W,4,Jason Fisico,0,1,1,0
+164040,201409,2014-10-08,Brampton X-Men,W,7,anthony persaud,0,0,0,0
+164040,201409,2014-10-08,Brampton X-Men,W,9,Lowell Selorio,0,2,2,0
+164040,201409,2014-10-08,Brampton X-Men,W,10,Jeff Stephenson,2,0,2,0
+164040,201409,2014-10-08,Brampton X-Men,W,18,William Rees,0,0,0,0
+164040,201409,2014-10-08,Brampton X-Men,W,20,Serge Roy,0,2,2,0
+164040,201409,2014-10-08,Brampton X-Men,W,30,Ryan Homem,0,1,1,0
+164040,201409,2014-10-08,Brampton X-Men,W,39,Allan MacDonald,0,0,0,0
+164040,201409,2014-10-08,Brampton X-Men,W,40,Darren Chapman,1,0,1,0
+164040,201409,2014-10-08,Brampton X-Men,W,42,Matthew Holton,1,0,1,0
+164040,201409,2014-10-08,Brampton X-Men,W,88,Lemann Fung,0,1,1,0
+164154,201409,2014-10-15,Barstars,W,00,Lucas Moniz,0,0,0,2
+164154,201409,2014-10-15,Barstars,W,1,Chad Pettitt,0,0,0,0
+164154,201409,2014-10-15,Barstars,W,4,Jason Fisico,1,1,2,0
+164154,201409,2014-10-15,Barstars,W,7,anthony persaud,0,0,0,0
+164154,201409,2014-10-15,Barstars,W,9,Lowell Selorio,1,2,3,0
+164154,201409,2014-10-15,Barstars,W,10,Jeff Stephenson,1,2,3,0
+164154,201409,2014-10-15,Barstars,W,20,Serge Roy,1,1,2,0
+164154,201409,2014-10-15,Barstars,W,30,Ryan Homem,0,2,2,0
+164154,201409,2014-10-15,Barstars,W,39,Allan MacDonald,0,0,0,0
+164154,201409,2014-10-15,Barstars,W,40,Darren Chapman,1,0,1,0
+164154,201409,2014-10-15,Barstars,W,42,Matthew Holton,2,0,2,0
+164154,201409,2014-10-15,Barstars,W,67,Jason Walsh,1,1,2,0
+164154,201409,2014-10-15,Barstars,W,73,Milan Maharaj,0,0,0,0
+164154,201409,2014-10-15,Barstars,W,88b,Corey Fung,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,00,Lucas Moniz,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,1,Chad Pettitt,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,3,Matthew Thompson,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,4,Jason Fisico,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,9,Lowell Selorio,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,10,Jeff Stephenson,1,0,1,0
+164351,201409,2014-10-22,Raiders,W,18,William Rees,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,20,Serge Roy,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,30,Ryan Homem,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,39,Allan MacDonald,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,40,Darren Chapman,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,42,Matthew Holton,2,0,2,0
+164351,201409,2014-10-22,Raiders,W,67,Jason Walsh,0,0,0,0
+164351,201409,2014-10-22,Raiders,W,88b,Corey Fung,0,1,1,0
+164351,201409,2014-10-22,Raiders,W,997,Default Penalties,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,1,Chad Pettitt,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,3,Matthew Thompson,1,0,1,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,4,Jason Fisico,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,7,anthony persaud,1,0,1,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,9,Lowell Selorio,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,10,Jeff Stephenson,1,1,2,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,18,William Rees,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,20,Serge Roy,1,0,1,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,30,Ryan Homem,0,0,0,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,39,Allan MacDonald,0,1,1,2
+164525,201409,2014-10-29,Grandpa's Rangers,W,42,Matthew Holton,0,1,1,2
+164525,201409,2014-10-29,Grandpa's Rangers,W,67,Jason Walsh,0,1,1,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,73,Milan Maharaj,0,1,1,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,88,Lemann Fung,0,2,2,0
+164525,201409,2014-10-29,Grandpa's Rangers,W,997,Default Penalties,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,00,Lucas Moniz,1,0,1,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,1,Chad Pettitt,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,3,Matthew Thompson,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,4,Jason Fisico,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,7,anthony persaud,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,10,Jeff Stephenson,1,0,1,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,18,William Rees,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,20,Serge Roy,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,30,Ryan Homem,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,39,Allan MacDonald,0,1,1,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,40,Darren Chapman,0,1,1,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,42,Matthew Holton,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,67,Jason Walsh,0,0,0,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,73,Milan Maharaj,1,0,1,0
+164727,201409,2014-11-05,Star Cheks Oldtimers,T,88,Lemann Fung,0,1,1,0
+164920,201409,2014-11-12,Brampton X-Men,W,00,Lucas Moniz,0,1,1,0
+164920,201409,2014-11-12,Brampton X-Men,W,1,Chad Pettitt,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,2,Thomas Anczurowski,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,3,Matthew Thompson,1,2,3,0
+164920,201409,2014-11-12,Brampton X-Men,W,4,Jason Fisico,1,0,1,0
+164920,201409,2014-11-12,Brampton X-Men,W,7,anthony persaud,1,2,3,0
+164920,201409,2014-11-12,Brampton X-Men,W,9,Lowell Selorio,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,10,Jeff Stephenson,1,0,1,0
+164920,201409,2014-11-12,Brampton X-Men,W,18,William Rees,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,20,Serge Roy,0,0,0,2
+164920,201409,2014-11-12,Brampton X-Men,W,30,Ryan Homem,1,1,2,2
+164920,201409,2014-11-12,Brampton X-Men,W,40,Darren Chapman,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,42,Matthew Holton,1,0,1,4
+164920,201409,2014-11-12,Brampton X-Men,W,67,Jason Walsh,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,73,Milan Maharaj,0,0,0,0
+164920,201409,2014-11-12,Brampton X-Men,W,88,Lemann Fung,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,00,Lucas Moniz,0,1,1,0
+165113,201409,2014-11-19,Barstars,W,1,Chad Pettitt,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,2,Thomas Anczurowski,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,4,Jason Fisico,1,0,1,0
+165113,201409,2014-11-19,Barstars,W,10,Jeff Stephenson,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,30,Ryan Homem,1,0,1,0
+165113,201409,2014-11-19,Barstars,W,39,Allan MacDonald,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,42,Matthew Holton,1,2,3,15
+165113,201409,2014-11-19,Barstars,W,67,Jason Walsh,1,1,2,0
+165113,201409,2014-11-19,Barstars,W,73,Milan Maharaj,0,0,0,0
+165113,201409,2014-11-19,Barstars,W,88,Lemann Fung,0,3,3,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,00,Lucas Moniz,2,0,2,2
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,1,Chad Pettitt,0,0,0,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,2,Thomas Anczurowski,1,0,1,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,3,Matthew Thompson,0,0,0,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,7,anthony persaud,0,1,1,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,10,Jeff Stephenson,0,1,1,2
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,20,Serge Roy,0,0,0,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,30,Ryan Homem,0,2,2,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,39,Allan MacDonald,0,1,1,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,40,Darren Chapman,1,1,2,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,73,Milan Maharaj,0,0,0,0
+165317,201409,2014-11-26,Star Cheks Oldtimers,W,88b,Corey Fung,0,0,0,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,00,Lucas Moniz,0,0,0,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,1,Chad Pettitt,0,0,0,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,3,Matthew Thompson,0,0,0,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,4,Jason Fisico,0,1,1,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,10,Jeff Stephenson,0,1,1,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,18,William Rees,0,1,1,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,20,Serge Roy,1,0,1,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,30,Ryan Homem,2,1,3,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,39,Allan MacDonald,0,0,0,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,40,Darren Chapman,1,2,3,0
+165511,201409,2014-12-03,Brampton Grizzlies,L,42,Matthew Holton,0,0,0,4
+165511,201409,2014-12-03,Brampton Grizzlies,L,88,Lemann Fung,0,1,1,0
+165689,201409,2014-12-10,Plow Kings,T,00,Lucas Moniz,0,1,1,0
+165689,201409,2014-12-10,Plow Kings,T,1,Chad Pettitt,0,0,0,0
+165689,201409,2014-12-10,Plow Kings,T,2,Thomas Anczurowski,0,1,1,0
+165689,201409,2014-12-10,Plow Kings,T,4,Jason Fisico,0,0,0,0
+165689,201409,2014-12-10,Plow Kings,T,7,anthony persaud,0,0,0,0
+165689,201409,2014-12-10,Plow Kings,T,10,Jeff Stephenson,1,2,3,0
+165689,201409,2014-12-10,Plow Kings,T,20,Serge Roy,0,0,0,4
+165689,201409,2014-12-10,Plow Kings,T,30,Ryan Homem,0,0,0,0
+165689,201409,2014-12-10,Plow Kings,T,39,Allan MacDonald,0,0,0,4
+165689,201409,2014-12-10,Plow Kings,T,40,Darren Chapman,1,0,1,2
+165689,201409,2014-12-10,Plow Kings,T,42,Matthew Holton,1,1,2,0
+165689,201409,2014-12-10,Plow Kings,T,73,Milan Maharaj,0,0,0,4
+165689,201409,2014-12-10,Plow Kings,T,88b,Corey Fung,0,1,1,0
+165898,201409,2014-12-17,Patriots,W,00,Lucas Moniz,1,2,3,2
+165898,201409,2014-12-17,Patriots,W,1,Chad Pettitt,0,0,0,0
+165898,201409,2014-12-17,Patriots,W,2,Thomas Anczurowski,0,0,0,0
+165898,201409,2014-12-17,Patriots,W,4,Jason Fisico,1,0,1,0
+165898,201409,2014-12-17,Patriots,W,7,anthony persaud,0,0,0,0
+165898,201409,2014-12-17,Patriots,W,9,Lowell Selorio,0,1,1,0
+165898,201409,2014-12-17,Patriots,W,10,Jeff Stephenson,2,1,3,10
+165898,201409,2014-12-17,Patriots,W,20,Serge Roy,0,0,0,0
+165898,201409,2014-12-17,Patriots,W,30,Ryan Homem,0,1,1,0
+165898,201409,2014-12-17,Patriots,W,40,Darren Chapman,1,2,3,2
+165898,201409,2014-12-17,Patriots,W,42,Matthew Holton,0,1,1,0
+165898,201409,2014-12-17,Patriots,W,73,Milan Maharaj,0,0,0,0
+165898,201409,2014-12-17,Patriots,W,88,Lemann Fung,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,00,Lucas Moniz,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,1,Chad Pettitt,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,4,Jason Fisico,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,7,anthony persaud,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,20,Serge Roy,1,0,1,0
+166269,201409,2015-01-07,Sitting Pucks,L,30,Ryan Homem,0,1,1,4
+166269,201409,2015-01-07,Sitting Pucks,L,39,Allan MacDonald,0,0,0,2
+166269,201409,2015-01-07,Sitting Pucks,L,40,Darren Chapman,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,42,Matthew Holton,0,0,0,4
+166269,201409,2015-01-07,Sitting Pucks,L,67,Jason Walsh,0,0,0,0
+166269,201409,2015-01-07,Sitting Pucks,L,88b,Corey Fung,0,1,1,0
+166447,201409,2015-01-14,Barley Boys,L,00,Lucas Moniz,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,1,Chad Pettitt,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,4,Jason Fisico,1,0,1,0
+166447,201409,2015-01-14,Barley Boys,L,7,anthony persaud,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,9,Lowell Selorio,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,18,William Rees,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,20,Serge Roy,0,0,0,2
+166447,201409,2015-01-14,Barley Boys,L,30,Ryan Homem,0,1,1,0
+166447,201409,2015-01-14,Barley Boys,L,39,Allan MacDonald,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,40,Darren Chapman,0,0,0,2
+166447,201409,2015-01-14,Barley Boys,L,67,Jason Walsh,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,73,Milan Maharaj,0,0,0,0
+166447,201409,2015-01-14,Barley Boys,L,88b,Corey Fung,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,00,Lucas Moniz,1,0,1,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,1,Chad Pettitt,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,3,Matthew Thompson,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,4,Jason Fisico,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,9,Lowell Selorio,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,10,Jeff Stephenson,1,0,1,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,20,Serge Roy,0,1,1,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,30,Ryan Homem,0,1,1,2
+166645,201409,2015-01-21,Brampton Grizzlies,L,39,Allan MacDonald,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,40,Darren Chapman,0,1,1,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,67,Jason Walsh,0,1,1,2
+166645,201409,2015-01-21,Brampton Grizzlies,L,88,Lemann Fung,0,0,0,0
+166645,201409,2015-01-21,Brampton Grizzlies,L,997,Default Penalties,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,00,Lucas Moniz,1,0,1,2
+166819,201409,2015-01-28,Plow Kings,W,1,Chad Pettitt,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,2,Thomas Anczurowski,0,1,1,0
+166819,201409,2015-01-28,Plow Kings,W,3,Matthew Thompson,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,4,Jason Fisico,1,0,1,0
+166819,201409,2015-01-28,Plow Kings,W,7,anthony persaud,1,0,1,0
+166819,201409,2015-01-28,Plow Kings,W,9,Lowell Selorio,0,1,1,0
+166819,201409,2015-01-28,Plow Kings,W,10,Jeff Stephenson,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,20,Serge Roy,1,0,1,0
+166819,201409,2015-01-28,Plow Kings,W,30,Ryan Homem,1,1,2,0
+166819,201409,2015-01-28,Plow Kings,W,39,Allan MacDonald,0,1,1,2
+166819,201409,2015-01-28,Plow Kings,W,40,Darren Chapman,1,2,3,0
+166819,201409,2015-01-28,Plow Kings,W,42,Matthew Holton,1,1,2,0
+166819,201409,2015-01-28,Plow Kings,W,67,Jason Walsh,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,73,Milan Maharaj,0,0,0,0
+166819,201409,2015-01-28,Plow Kings,W,88,Lemann Fung,0,0,0,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,00,Lucas Moniz,1,0,1,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,1,Chad Pettitt,0,0,0,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,3,Matthew Thompson,1,1,2,2
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,7,anthony persaud,0,0,0,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,9,Lowell Selorio,0,1,1,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,10,Jeff Stephenson,1,1,2,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,20,Serge Roy,0,0,0,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,30,Ryan Homem,1,3,4,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,39,Allan MacDonald,0,1,1,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,40,Darren Chapman,0,2,2,2
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,42,Matthew Holton,1,1,2,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,67,Jason Walsh,1,2,3,0
+167019,201409,2015-02-04,Star Cheks Oldtimers,L,73,Milan Maharaj,1,1,2,0
+167223,201409,2015-02-11,Sitting Pucks,T,00,Lucas Moniz,1,0,1,0
+167223,201409,2015-02-11,Sitting Pucks,T,1,Chad Pettitt,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,2,Thomas Anczurowski,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,4,Jason Fisico,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,9,Lowell Selorio,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,10,Jeff Stephenson,0,1,1,0
+167223,201409,2015-02-11,Sitting Pucks,T,18,William Rees,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,20,Serge Roy,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,30,Ryan Homem,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,39,Allan MacDonald,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,40,Darren Chapman,1,0,1,0
+167223,201409,2015-02-11,Sitting Pucks,T,42,Matthew Holton,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,67,Jason Walsh,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,73,Milan Maharaj,0,0,0,0
+167223,201409,2015-02-11,Sitting Pucks,T,88,Lemann Fung,0,1,1,0
+167361,201409,2015-02-18,Barley Boys,W,00,Lucas Moniz,0,2,2,0
+167361,201409,2015-02-18,Barley Boys,W,1,Chad Pettitt,0,0,0,0
+167361,201409,2015-02-18,Barley Boys,W,3,Matthew Thompson,1,1,2,0
+167361,201409,2015-02-18,Barley Boys,W,4,Jason Fisico,0,0,0,0
+167361,201409,2015-02-18,Barley Boys,W,7,anthony persaud,1,1,2,0
+167361,201409,2015-02-18,Barley Boys,W,9,Lowell Selorio,0,0,0,0
+167361,201409,2015-02-18,Barley Boys,W,10,Jeff Stephenson,3,1,4,0
+167361,201409,2015-02-18,Barley Boys,W,30,Ryan Homem,0,1,1,0
+167361,201409,2015-02-18,Barley Boys,W,39,Allan MacDonald,0,0,0,0
+167361,201409,2015-02-18,Barley Boys,W,40,Darren Chapman,1,0,1,0
+167361,201409,2015-02-18,Barley Boys,W,42,Matthew Holton,0,1,1,0
+167361,201409,2015-02-18,Barley Boys,W,73,Milan Maharaj,0,1,1,0
+167361,201409,2015-02-18,Barley Boys,W,88b,Corey Fung,1,2,3,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,00,Lucas Moniz,0,1,1,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,1,Chad Pettitt,0,0,0,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,3,Matthew Thompson,0,0,0,2
+167559,201409,2015-02-25,Brampton Grizzlies,W,4,Jason Fisico,0,0,0,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,9,Lowell Selorio,1,1,2,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,10,Jeff Stephenson,2,0,2,4
+167559,201409,2015-02-25,Brampton Grizzlies,W,18,William Rees,0,0,0,4
+167559,201409,2015-02-25,Brampton Grizzlies,W,20,Serge Roy,0,1,1,2
+167559,201409,2015-02-25,Brampton Grizzlies,W,30,Ryan Homem,0,0,0,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,39,Allan MacDonald,0,0,0,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,40,Darren Chapman,0,1,1,2
+167559,201409,2015-02-25,Brampton Grizzlies,W,42,Matthew Holton,0,1,1,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,67,Jason Walsh,0,0,0,0
+167559,201409,2015-02-25,Brampton Grizzlies,W,88,Lemann Fung,0,0,0,0

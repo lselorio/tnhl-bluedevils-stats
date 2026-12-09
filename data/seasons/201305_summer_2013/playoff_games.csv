@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201305,lose2,A Division - Round 1,Game 1,Aug 07 06:00,Tire World - Gold,15931,Thunderbirds,7,15992,Sitting Pucks,4,False,(1st Place ) vs (4th Place ),False,
+201305,lose2,A Division - Round 1,Game 2,Aug 07 08:15,Red Rink,16001,Masked Minions,0,15943,Raiders,3,False,(2nd Place ) vs (3rd Place ),False,
+201305,lose2,A Division - Round 2,Game 3,Aug 14 09:15,Red Rink,15931,Thunderbirds,3,15943,Raiders,2,False,(Winner 1) vs (Winner 2),False,
+201305,lose2,A Division - Round 2,Game 4,Aug 14 10:15,Red Rink,15992,Sitting Pucks,3,16001,Masked Minions,6,False,(Loser 1) vs (Loser 2),False,
+201305,lose2,A Division - Round 3,Game 5,Aug 21 08:15,Red Rink,15943,Raiders,2,16001,Masked Minions,3,False,(Loser 3) vs (Winner 4),False,
+201305,lose2,A Division - Round 4,Game 6,Aug 28 09:15,Red Rink,15931,Thunderbirds,2,16001,Masked Minions,0,False,(Winner 3) vs (Winner 5),False,
+201305,lose2,A Division - Round 5 (if needed),Game 7,Sep 04 10:00,Tire World - Gold,,,,15931,Thunderbirds,,False,(Loser 6 if 1st loss) vs Winner,False,
+201305,lose2,B Division - Round 1,Game 1,Aug 07 09:15,Red Rink,16000,Goon Squad,5,15880,Blue Devils,0,False,(5th Place ) vs (8th Place ),True,L
+201305,lose2,B Division - Round 1,Game 2,Aug 07 10:15,Red Rink,15879,Patriots,6,15978,Barstars,2,False,(6th Place ) vs (7th Place ),False,
+201305,lose2,B Division - Round 2,Game 3,Aug 14 06:00,Tire World - Gold,16000,Goon Squad,4,15879,Patriots,2,False,(Winner 1) vs (Winner 2),False,
+201305,lose2,B Division - Round 2,Game 4,Aug 14 08:15,Red Rink,15880,Blue Devils,2,15978,Barstars,5,False,(Loser 1) vs (Loser 2),True,L
+201305,lose2,B Division - Round 3,Game 5,Aug 21 09:15,Red Rink,15879,Patriots,2,15978,Barstars,1,False,(Loser 3) vs (Winner 4),False,
+201305,lose2,B Division - Round 4,Game 6,Aug 28 08:15,Red Rink,16000,Goon Squad,5,15879,Patriots,1,False,(Winner 3) vs (Winner 5),False,
+201305,lose2,B Division - Round 5 (if needed),Game 7,Sep 04 10:00,Blue Rink,,,,16000,Goon Squad,,False,(Loser 6 if 1st loss) vs Winner,False,

@@ -1,0 +1,262 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPlayerStatsGrid",
+  "params": {
+    "divinstanceID": 123,
+    "pageSize": 200,
+    "sortNames": [
+      "points",
+      "pim",
+      "goals",
+      "assists"
+    ],
+    "sortDirections": [
+      "desc",
+      "asc",
+      "desc",
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 64827,
+      "number": "30",
+      "name": "Brett Meiners",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 13,
+      "goals": 17,
+      "assists": 9,
+      "points": 26,
+      "pim": 0
+    },
+    {
+      "id": 61620,
+      "number": "16",
+      "name": "Jenna Toguri",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 15,
+      "goals": 9,
+      "assists": 13,
+      "points": 22,
+      "pim": 6
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 13,
+      "goals": 9,
+      "assists": 9,
+      "points": 18,
+      "pim": 2
+    },
+    {
+      "id": 61248,
+      "number": "44",
+      "name": "Katie Lorenz",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 12,
+      "goals": 7,
+      "assists": 10,
+      "points": 17,
+      "pim": 6
+    },
+    {
+      "id": 60784,
+      "number": "23",
+      "name": "Jeff Lorenz",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 11,
+      "goals": 11,
+      "assists": 4,
+      "points": 15,
+      "pim": 18
+    },
+    {
+      "id": 61940,
+      "number": "7",
+      "name": "Clarke White",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 16,
+      "goals": 7,
+      "assists": 7,
+      "points": 14,
+      "pim": 16
+    },
+    {
+      "id": 61391,
+      "number": "8",
+      "name": "Corey Fung",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 14,
+      "goals": 5,
+      "assists": 8,
+      "points": 13,
+      "pim": 0
+    },
+    {
+      "id": 61936,
+      "number": "73",
+      "name": "Duncan McGregor",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "goals": 8,
+      "assists": 4,
+      "points": 12,
+      "pim": 0
+    },
+    {
+      "id": 62317,
+      "number": "19",
+      "name": "Chris Seaton",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 16,
+      "goals": 6,
+      "assists": 6,
+      "points": 12,
+      "pim": 10
+    },
+    {
+      "id": 61848,
+      "number": "86",
+      "name": "Wayne Andrejek",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 7,
+      "goals": 6,
+      "assists": 5,
+      "points": 11,
+      "pim": 0
+    },
+    {
+      "id": 64095,
+      "number": "27",
+      "name": "Addison Lompart",
+      "divteamID": 588,
+      "team": "Stingers",
+      "gamesPlayed": 9,
+      "goals": 7,
+      "assists": 4,
+      "points": 11,
+      "pim": 2
+    },
+    {
+      "id": 61483,
+      "number": "24",
+      "name": "Lowell Selorio",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 10,
+      "goals": 4,
+      "assists": 7,
+      "points": 11,
+      "pim": 2
+    },
+    {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 16,
+      "goals": 3,
+      "assists": 7,
+      "points": 10,
+      "pim": 6
+    },
+    {
+      "id": 61520,
+      "number": "15",
+      "name": "William Rees",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 10,
+      "goals": 3,
+      "assists": 5,
+      "points": 8,
+      "pim": 4
+    },
+    {
+      "id": 61680,
+      "number": "28",
+      "name": "Dana Feltmate",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 15,
+      "goals": 6,
+      "assists": 1,
+      "points": 7,
+      "pim": 0
+    },
+    {
+      "id": 65210,
+      "number": "42",
+      "name": "Nick Polito",
+      "divteamID": 477,
+      "team": "Blue Devils",
+      "gamesPlayed": 15,
+      "goals": 5,
+      "assists": 2,
+      "points": 7,
+      "pim": 2
+    },
+    {
+      "id": 60808,
+      "number": "15",
+      "name": "Scott Wilson",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 13,
+      "goals": 2,
+      "assists": 5,
+      "points": 7,
+      "pim": 2
+    },
+    {
+      "id": 61945,
+      "number": "66",
+      "name": "Joel Toguri",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 12,
+      "goals": 2,
+      "assists": 5,
+      "points": 7,
+      "pim": 2
+    },
+    {
+      "id": 60778,
+      "number": "3",
+      "name": "Dave Starrett",
+      "divteamID": 568,
+      "team": "True North Stars",
+      "gamesPlayed": 12,
+      "goals": 4,
+      "assists": 3,
+      "points": 7,
+      "pim": 4
+    },
+    {
+      "id": 61009,
+      "number": "10",
+      "name": "Anthony Vertolli",
+      "divteamID": 584,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 12,
+      "goals": 3,
+      "assists": 4,
+      "points": 7,
+      "pim": 6
+    }
+  ]
+}

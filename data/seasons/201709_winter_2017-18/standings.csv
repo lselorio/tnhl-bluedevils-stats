@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201709,1,19218,Star Cheks Oldtimers,False,22,14,6,2,74,48,30,32,26
+201709,2,19132,Patriots,False,22,13,6,3,73,41,29,50,32
+201709,3,19224,Barstars,False,22,8,13,1,55,75,17,83,-20
+201709,4,19057,Blue Devils,True,22,6,13,3,66,99,15,46,-33
+201709,5,19079,Raiders,False,22,5,14,3,63,82,13,62,-19
+201709,6,19252,Red Wings,False,22,6,16,0,76,117,12,46,-41

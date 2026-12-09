@@ -1,0 +1,70 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionStatsGrid",
+  "params": {
+    "divinstanceID": 31,
+    "pageSize": 200
+  },
+  "count": 4,
+  "items": [
+    {
+      "id": 111,
+      "teamID": 0,
+      "position": 4,
+      "teamName": "BlockBusters",
+      "gamesPlayed": 13,
+      "wins": 1,
+      "losses": 12,
+      "ties": 0,
+      "goalsFor": 16,
+      "goalsAgainst": 51,
+      "points": 2,
+      "pim": 50,
+      "diff": -35
+    },
+    {
+      "id": 90,
+      "teamID": 0,
+      "position": 1,
+      "teamName": "Stan Lee Cups",
+      "gamesPlayed": 13,
+      "wins": 6,
+      "losses": 7,
+      "ties": 0,
+      "goalsFor": 38,
+      "goalsAgainst": 53,
+      "points": 12,
+      "pim": 28,
+      "diff": -15
+    },
+    {
+      "id": 36,
+      "teamID": 0,
+      "position": 2,
+      "teamName": "Trailer Park Rangers",
+      "gamesPlayed": 13,
+      "wins": 5,
+      "losses": 7,
+      "ties": 1,
+      "goalsFor": 22,
+      "goalsAgainst": 33,
+      "points": 11,
+      "pim": 48,
+      "diff": -11
+    },
+    {
+      "id": 9,
+      "teamID": 0,
+      "position": 3,
+      "teamName": "Blue Devils",
+      "gamesPlayed": 13,
+      "wins": 3,
+      "losses": 10,
+      "ties": 0,
+      "goalsFor": 32,
+      "goalsAgainst": 60,
+      "points": 6,
+      "pim": 34,
+      "diff": -28
+    }
+  ]
+}

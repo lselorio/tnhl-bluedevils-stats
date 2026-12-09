@@ -1,0 +1,9 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+202309,1,22210,CCHC,False,22,19,1,2,93,37,40,67,56
+202309,2,22427,Unhandled Exceptions,False,22,13,8,1,74,58,27,59,16
+202309,3,22475,All Blacks,False,22,11,7,4,87,79,26,140,8
+202309,4,22341,BlockBusters,False,22,10,10,2,62,59,22,60,3
+202309,5,22329,Trailer Park Rangers,False,22,9,9,4,59,53,22,82,6
+202309,6,22249,Blue Devils,True,22,6,11,5,70,91,17,74,-21
+202309,7,22242,Slippery Pucks,False,22,6,12,4,57,73,16,34,-16
+202309,8,22471,Red Wings,False,22,1,17,4,31,83,6,97,-52

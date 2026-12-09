@@ -1,0 +1,262 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionPlayerStatsGrid",
+  "params": {
+    "divinstanceID": 213,
+    "pageSize": 200,
+    "sortNames": [
+      "points",
+      "pim",
+      "goals",
+      "assists"
+    ],
+    "sortDirections": [
+      "desc",
+      "asc",
+      "desc",
+      "desc"
+    ]
+  },
+  "count": 20,
+  "items": [
+    {
+      "id": 64827,
+      "number": "30",
+      "name": "Brett Meiners",
+      "divteamID": 948,
+      "team": "Blue Devils",
+      "gamesPlayed": 14,
+      "goals": 26,
+      "assists": 15,
+      "points": 41,
+      "pim": 2
+    },
+    {
+      "id": 67644,
+      "number": "10",
+      "name": "Jimmy Gill",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 14,
+      "goals": 25,
+      "assists": 5,
+      "points": 30,
+      "pim": 6
+    },
+    {
+      "id": 62269,
+      "number": "73",
+      "name": "Johnluca Chiaramonte",
+      "divteamID": 954,
+      "team": "Patriots",
+      "gamesPlayed": 9,
+      "goals": 23,
+      "assists": 6,
+      "points": 29,
+      "pim": 8
+    },
+    {
+      "id": 61461,
+      "number": "13",
+      "name": "Walter Kirkness",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 15,
+      "goals": 17,
+      "assists": 4,
+      "points": 21,
+      "pim": 2
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "divteamID": 948,
+      "team": "Blue Devils",
+      "gamesPlayed": 14,
+      "goals": 9,
+      "assists": 9,
+      "points": 18,
+      "pim": 4
+    },
+    {
+      "id": 60876,
+      "number": "44",
+      "name": "Mark Wieczorek",
+      "divteamID": 954,
+      "team": "Patriots",
+      "gamesPlayed": 13,
+      "goals": 0,
+      "assists": 17,
+      "points": 17,
+      "pim": 0
+    },
+    {
+      "id": 66122,
+      "number": "88",
+      "name": "Brady Ricci",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 11,
+      "goals": 12,
+      "assists": 5,
+      "points": 17,
+      "pim": 2
+    },
+    {
+      "id": 59943,
+      "number": "88",
+      "name": "harold kirkness",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 15,
+      "goals": 13,
+      "assists": 3,
+      "points": 16,
+      "pim": 6
+    },
+    {
+      "id": 61936,
+      "number": "81",
+      "name": "Duncan McGregor",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 13,
+      "goals": 12,
+      "assists": 3,
+      "points": 15,
+      "pim": 0
+    },
+    {
+      "id": 67679,
+      "number": "88",
+      "name": "Aman Gill",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 14,
+      "goals": 3,
+      "assists": 12,
+      "points": 15,
+      "pim": 2
+    },
+    {
+      "id": 67011,
+      "number": "19",
+      "name": "Ronny Bahniwal",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 10,
+      "goals": 9,
+      "assists": 5,
+      "points": 14,
+      "pim": 2
+    },
+    {
+      "id": 61782,
+      "number": "10",
+      "name": "Manraj Sekhon",
+      "divteamID": 949,
+      "team": "CCHC",
+      "gamesPlayed": 14,
+      "goals": 7,
+      "assists": 7,
+      "points": 14,
+      "pim": 4
+    },
+    {
+      "id": 67244,
+      "number": "40",
+      "name": "Justin Franczuz",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 12,
+      "goals": 7,
+      "assists": 6,
+      "points": 13,
+      "pim": 0
+    },
+    {
+      "id": 69750,
+      "number": "7",
+      "name": "Hannah Stamper ",
+      "divteamID": 1036,
+      "team": "Minotaurs",
+      "gamesPlayed": 13,
+      "goals": 4,
+      "assists": 9,
+      "points": 13,
+      "pim": 0
+    },
+    {
+      "id": 62734,
+      "number": "2",
+      "name": "Kevin Porter",
+      "divteamID": 1104,
+      "team": "Stingers",
+      "gamesPlayed": 13,
+      "goals": 4,
+      "assists": 8,
+      "points": 12,
+      "pim": 0
+    },
+    {
+      "id": 66943,
+      "number": "13",
+      "name": "Guri Grewal",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 13,
+      "goals": 3,
+      "assists": 9,
+      "points": 12,
+      "pim": 0
+    },
+    {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "divteamID": 948,
+      "team": "Blue Devils",
+      "gamesPlayed": 15,
+      "goals": 3,
+      "assists": 9,
+      "points": 12,
+      "pim": 4
+    },
+    {
+      "id": 59771,
+      "number": "7",
+      "name": "Matt Fernandes",
+      "divteamID": 949,
+      "team": "CCHC",
+      "gamesPlayed": 16,
+      "goals": 4,
+      "assists": 7,
+      "points": 11,
+      "pim": 0
+    },
+    {
+      "id": 66014,
+      "number": "89",
+      "name": "Kris Manohar",
+      "divteamID": 971,
+      "team": "Bardown",
+      "gamesPlayed": 13,
+      "goals": 3,
+      "assists": 8,
+      "points": 11,
+      "pim": 0
+    },
+    {
+      "id": 67248,
+      "number": "9",
+      "name": "Kevin Renaud",
+      "divteamID": 988,
+      "team": "Trailer Park Rangers",
+      "gamesPlayed": 12,
+      "goals": 5,
+      "assists": 6,
+      "points": 11,
+      "pim": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201205,lose2,A Division - Round 1,Game 1,Aug 08 09:00,Tire World - Gold,15239,Brampton Reds,3,15211,Colts,1,False,(1st Place ) vs (4th Place ),False,
+201205,lose2,A Division - Round 1,Game 2,Aug 08 09:00,Blue Rink,15186,Blue Devils,3,15339,Goon Squad,5,False,(2nd Place ) vs (3rd Place ),True,L
+201205,lose2,A Division - Round 2,Game 3,Aug 15 10:00,Tire World - Gold,15239,Brampton Reds,2,15339,Goon Squad,0,False,(Winner 1) vs (Winner 2),False,
+201205,lose2,A Division - Round 2,Game 4,Aug 15 10:00,Blue Rink,15211,Colts,3,15186,Blue Devils,5,False,(Loser 1) vs (Loser 2),True,W
+201205,lose2,A Division - Round 3,Game 5,Aug 22 08:15,Red Rink,15339,Goon Squad,4,15186,Blue Devils,6,False,(Loser 3) vs (Winner 4),True,W
+201205,lose2,A Division - Round 4,Game 6,Aug 29 09:15,Red Rink,15239,Brampton Reds,5,15186,Blue Devils,4,False,(Winner 3) vs (Winner 5),True,L
+201205,lose2,A Division - Round 5 (if needed),Game 7,Sep 05 09:00,Tire World - Gold,,,,15239,Brampton Reds,,False,(Loser 6 if 1st loss) vs Winner,False,
+201205,lose2,B Division - Round 1,Game 1,Aug 08 08:15,Red Rink,15247,Hellcats,4,15281,Battalion,2,False,(5th Place ) vs (8th Place ),False,
+201205,lose2,B Division - Round 1,Game 2,Aug 08 09:15,Red Rink,15323,Sitting Pucks,0,15314,Masked Minions,5,False,(6th Place ) vs (7th Place ),False,
+201205,lose2,B Division - Round 2,Game 3,Aug 15 08:15,Red Rink,15247,Hellcats,4,15314,Masked Minions,2,False,(Winner 1) vs (Winner 2),False,
+201205,lose2,B Division - Round 2,Game 4,Aug 15 09:15,Red Rink,15281,Battalion,0,15323,Sitting Pucks,5,False,(Loser 1) vs (Loser 2),False,
+201205,lose2,B Division - Round 3,Game 5,Aug 22 09:15,Red Rink,15314,Masked Minions,1,15323,Sitting Pucks,0,False,(Loser 3) vs (Winner 4),False,
+201205,lose2,B Division - Round 4,Game 6,Aug 29 08:15,Red Rink,15247,Hellcats,0,15314,Masked Minions,1,False,(Winner 3) vs (Winner 5),False,
+201205,lose2,B Division - Round 5 (if needed),Game 7,Sep 05 09:00,Blue Rink,15247,Hellcats,0,15314,Masked Minions,5,False,(Loser 6 if 1st loss) vs Winner,False,

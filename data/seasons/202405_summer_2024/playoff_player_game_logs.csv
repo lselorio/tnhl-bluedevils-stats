@@ -1,0 +1,39 @@
+game_id,season_id,bracket_or_stage,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,00,Peter Suchostawski,0,1,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,3,Aleks Uzelac,0,1,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,8,Corey Fung,1,0,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,14,Chris Krolick,2,0,2,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,15,William Rees,0,1,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,18,Simon Yang,0,1,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,29,Matthew Holton,0,0,0,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,39,Kyle Bowie,1,0,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,81,Arian Hunt,0,1,1,0
+1979,202405,Main Bracket - Round 1,2024-08-07,Trailer Park Rangers,L,88,Lemann Fung,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,1,Chad Pettitt,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,4,Scott Misirlis,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,8,Corey Fung,0,1,1,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,10,Jason Fisico,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,14,Chris Krolick,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,15,William Rees,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,18,Simon Yang,1,0,1,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,24,Lowell Selorio,0,1,1,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,29,Matthew Holton,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,39,Kyle Bowie,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,81,Arian Hunt,0,0,0,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,86,Wayne Andrejek,2,0,2,0
+1983,202405,Main Bracket - Round 2,2024-08-14,BlockBusters,W,88,Lemann Fung,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,00,Peter Suchostawski,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,3,Aleks Uzelac,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,15,William Rees,1,0,1,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,24,Lowell Selorio,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,29,Matthew Holton,0,0,0,0
+1985,202405,Main Bracket - Semi-Final,2024-08-21,Trailer Park Rangers,L,39,Kyle Bowie,0,0,0,8

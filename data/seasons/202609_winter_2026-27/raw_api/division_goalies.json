@@ -1,0 +1,116 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionGoalieStatsGrid",
+  "params": {
+    "divinstanceID": 267,
+    "pageSize": 200,
+    "sortNames": [
+      "gaa"
+    ],
+    "sortDirections": [
+      "asc"
+    ]
+  },
+  "count": 10,
+  "items": [
+    {
+      "id": 71790,
+      "name": "Eric Meiners",
+      "divteamID": 1151,
+      "team": "Blue Devils",
+      "gamesPlayed": 1,
+      "goalsAgainst": 2,
+      "gaa": 2,
+      "so": 0
+    },
+    {
+      "id": 65082,
+      "name": "Aaron Becker",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 7,
+      "goalsAgainst": 16,
+      "gaa": 2.29,
+      "so": 2
+    },
+    {
+      "id": 62301,
+      "name": "Domenic Strati",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 9,
+      "goalsAgainst": 26,
+      "gaa": 2.89,
+      "so": 1
+    },
+    {
+      "id": 71184,
+      "name": "Aaron Adair",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 1,
+      "goalsAgainst": 3,
+      "gaa": 3,
+      "so": 0
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 1151,
+      "team": "Blue Devils",
+      "gamesPlayed": 10,
+      "goalsAgainst": 35,
+      "gaa": 3.5,
+      "so": 2
+    },
+    {
+      "id": 59845,
+      "name": "Adam Seravalle",
+      "divteamID": 1176,
+      "team": "Patriots",
+      "gamesPlayed": 9,
+      "goalsAgainst": 33,
+      "gaa": 3.67,
+      "so": 1
+    },
+    {
+      "id": 70519,
+      "name": "Vince Vun",
+      "divteamID": 1319,
+      "team": "ReapStars",
+      "gamesPlayed": 11,
+      "goalsAgainst": 44,
+      "gaa": 4,
+      "so": 0
+    },
+    {
+      "id": 68009,
+      "name": "Richard Veldhoen",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 4,
+      "goalsAgainst": 16,
+      "gaa": 4,
+      "so": 1
+    },
+    {
+      "id": 59923,
+      "name": "Ben Bernatchez",
+      "divteamID": 1375,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 7,
+      "goalsAgainst": 28,
+      "gaa": 4,
+      "so": 0
+    },
+    {
+      "id": 60215,
+      "name": "James Belford",
+      "divteamID": 1176,
+      "team": "Patriots",
+      "gamesPlayed": 2,
+      "goalsAgainst": 8,
+      "gaa": 4,
+      "so": 0
+    }
+  ]
+}

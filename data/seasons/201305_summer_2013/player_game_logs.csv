@@ -1,0 +1,177 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+155445,201305,2013-05-08,Sitting Pucks,T,00,Alex Paquette,0,1,1,0
+155445,201305,2013-05-08,Sitting Pucks,T,1,Chad Pettitt,0,0,0,0
+155445,201305,2013-05-08,Sitting Pucks,T,3,Matthew Thompson,0,0,0,0
+155445,201305,2013-05-08,Sitting Pucks,T,4,Jason Fisico,0,1,1,0
+155445,201305,2013-05-08,Sitting Pucks,T,7,Anthony Persaud,1,1,2,0
+155445,201305,2013-05-08,Sitting Pucks,T,9,Lowell Selorio,0,3,3,0
+155445,201305,2013-05-08,Sitting Pucks,T,10,Simon Yang,0,1,1,0
+155445,201305,2013-05-08,Sitting Pucks,T,14,Soto Tsomokos,1,0,1,0
+155445,201305,2013-05-08,Sitting Pucks,T,19,Kevin King,2,0,2,0
+155445,201305,2013-05-08,Sitting Pucks,T,20,Serge Roy,0,1,1,0
+155445,201305,2013-05-08,Sitting Pucks,T,21,Jamie Taylor,0,0,0,0
+155445,201305,2013-05-08,Sitting Pucks,T,39,Allan MacDonald,0,0,0,0
+155445,201305,2013-05-08,Sitting Pucks,T,42,Matthew Holton,1,1,2,0
+155445,201305,2013-05-08,Sitting Pucks,T,73,Milan Maharaj,0,0,0,0
+155445,201305,2013-05-08,Sitting Pucks,T,88,Lemann Fung,0,1,1,0
+155578,201305,2013-05-15,Rangers Syndicate,L,00,Alex Paquette,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,1,Chad Pettitt,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,2,Thomas Anczurowski,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,4,Jason Fisico,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,7,Anthony Persaud,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,9,Lowell Selorio,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,10,Simon Yang,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,14,Soto Tsomokos,0,1,1,0
+155578,201305,2013-05-15,Rangers Syndicate,L,19,Kevin King,0,1,1,2
+155578,201305,2013-05-15,Rangers Syndicate,L,20,Serge Roy,1,0,1,0
+155578,201305,2013-05-15,Rangers Syndicate,L,39,Allan MacDonald,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,42,Matthew Holton,0,2,2,0
+155578,201305,2013-05-15,Rangers Syndicate,L,73,Milan Maharaj,2,0,2,0
+155578,201305,2013-05-15,Rangers Syndicate,L,88b,Corey Fung,0,0,0,0
+155578,201305,2013-05-15,Rangers Syndicate,L,997,Default Penalties,0,0,0,0
+155672,201305,2013-05-22,Patriots,T,1,Chad Pettitt,0,0,0,0
+155672,201305,2013-05-22,Patriots,T,2,Thomas Anczurowski,2,0,2,0
+155672,201305,2013-05-22,Patriots,T,4,Jason Fisico,0,0,0,0
+155672,201305,2013-05-22,Patriots,T,7,Anthony Persaud,0,2,2,0
+155672,201305,2013-05-22,Patriots,T,9,Lowell Selorio,0,1,1,0
+155672,201305,2013-05-22,Patriots,T,10,Simon Yang,0,1,1,0
+155672,201305,2013-05-22,Patriots,T,14,Soto Tsomokos,2,0,2,0
+155672,201305,2013-05-22,Patriots,T,19,Kevin King,1,1,2,0
+155672,201305,2013-05-22,Patriots,T,20,Serge Roy,0,1,1,0
+155672,201305,2013-05-22,Patriots,T,39,Allan MacDonald,0,2,2,0
+155672,201305,2013-05-22,Patriots,T,42,Matthew Holton,0,0,0,0
+155672,201305,2013-05-22,Patriots,T,88,Lemann Fung,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,00,Alex Paquette,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,1,Chad Pettitt,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,3,Matthew Thompson,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,4,Jason Fisico,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,7,Anthony Persaud,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,10,Simon Yang,1,0,1,0
+155816,201305,2013-05-29,Raiders,L,14,Soto Tsomokos,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,18,William Rees,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,19,Kevin King,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,20,Serge Roy,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,21,Jamie Taylor,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,39,Allan MacDonald,0,0,0,2
+155816,201305,2013-05-29,Raiders,L,42,Matthew Holton,0,0,0,0
+155816,201305,2013-05-29,Raiders,L,73,Milan Maharaj,0,1,1,0
+155816,201305,2013-05-29,Raiders,L,88,Lemann Fung,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,1,Chad Pettitt,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,2,Thomas Anczurowski,1,0,1,0
+155934,201305,2013-06-05,Goon Squad,L,3,Matthew Thompson,0,0,0,2
+155934,201305,2013-06-05,Goon Squad,L,4,Jason Fisico,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,7,Anthony Persaud,0,0,0,2
+155934,201305,2013-06-05,Goon Squad,L,9,Lowell Selorio,0,1,1,0
+155934,201305,2013-06-05,Goon Squad,L,10,Simon Yang,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,14,Soto Tsomokos,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,19,Kevin King,0,1,1,0
+155934,201305,2013-06-05,Goon Squad,L,20,Serge Roy,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,21,Jamie Taylor,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,39,Allan MacDonald,0,0,0,2
+155934,201305,2013-06-05,Goon Squad,L,42,Matthew Holton,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,73,Milan Maharaj,0,0,0,0
+155934,201305,2013-06-05,Goon Squad,L,88b,Corey Fung,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,00,Alex Paquette,0,0,0,2
+156068,201305,2013-06-12,Masked Minions,L,1,Chad Pettitt,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,2,Thomas Anczurowski,0,0,0,2
+156068,201305,2013-06-12,Masked Minions,L,3,Matthew Thompson,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,4,Jason Fisico,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,9,Lowell Selorio,1,0,1,0
+156068,201305,2013-06-12,Masked Minions,L,10,Simon Yang,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,14,Soto Tsomokos,0,1,1,0
+156068,201305,2013-06-12,Masked Minions,L,18,William Rees,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,19,Kevin King,1,1,2,2
+156068,201305,2013-06-12,Masked Minions,L,20,Serge Roy,0,0,0,2
+156068,201305,2013-06-12,Masked Minions,L,21,Jamie Taylor,1,0,1,0
+156068,201305,2013-06-12,Masked Minions,L,39,Allan MacDonald,0,1,1,2
+156068,201305,2013-06-12,Masked Minions,L,42,Matthew Holton,0,0,0,0
+156068,201305,2013-06-12,Masked Minions,L,88b,Corey Fung,0,0,0,0
+156196,201305,2013-06-19,Barstars,W,00,Alex Paquette,0,0,0,0
+156196,201305,2013-06-19,Barstars,W,1,Chad Pettitt,0,0,0,0
+156196,201305,2013-06-19,Barstars,W,2,Thomas Anczurowski,2,1,3,0
+156196,201305,2013-06-19,Barstars,W,3,Matthew Thompson,0,1,1,0
+156196,201305,2013-06-19,Barstars,W,4,Jason Fisico,0,0,0,0
+156196,201305,2013-06-19,Barstars,W,7,Anthony Persaud,0,1,1,0
+156196,201305,2013-06-19,Barstars,W,9,Lowell Selorio,1,0,1,0
+156196,201305,2013-06-19,Barstars,W,10,Simon Yang,0,1,1,0
+156196,201305,2013-06-19,Barstars,W,14,Soto Tsomokos,0,2,2,0
+156196,201305,2013-06-19,Barstars,W,19,Kevin King,1,1,2,0
+156196,201305,2013-06-19,Barstars,W,20,Serge Roy,1,0,1,0
+156196,201305,2013-06-19,Barstars,W,21,Jamie Taylor,0,0,0,0
+156196,201305,2013-06-19,Barstars,W,39,Allan MacDonald,0,1,1,0
+156196,201305,2013-06-19,Barstars,W,42,Matthew Holton,0,1,1,0
+156196,201305,2013-06-19,Barstars,W,88b,Corey Fung,1,0,1,0
+156327,201305,2013-06-26,Sitting Pucks,L,00,Alex Paquette,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,1,Chad Pettitt,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,4,Jason Fisico,0,0,0,2
+156327,201305,2013-06-26,Sitting Pucks,L,9,Lowell Selorio,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,10,Simon Yang,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,14,Soto Tsomokos,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,18,William Rees,1,0,1,0
+156327,201305,2013-06-26,Sitting Pucks,L,20,Serge Roy,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,21,Jamie Taylor,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,39,Allan MacDonald,0,0,0,2
+156327,201305,2013-06-26,Sitting Pucks,L,42,Matthew Holton,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,73,Milan Maharaj,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,88b,Corey Fung,0,0,0,0
+156327,201305,2013-06-26,Sitting Pucks,L,997,Default Penalties,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,1,Chad Pettitt,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,2,Thomas Anczurowski,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,3,Matthew Thompson,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,4,Jason Fisico,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,7,Anthony Persaud,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,10,Simon Yang,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,14,Soto Tsomokos,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,20,Serge Roy,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,39,Allan MacDonald,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,88,Lemann Fung,0,0,0,0
+156434,201305,2013-07-03,Thunderbirds,L,997,Default Penalties,0,0,0,0
+156583,201305,2013-07-10,Patriots,L,1,Chad Pettitt,0,0,0,0
+156583,201305,2013-07-10,Patriots,L,4,Jason Fisico,0,0,0,0
+156583,201305,2013-07-10,Patriots,L,7,Anthony Persaud,0,1,1,0
+156583,201305,2013-07-10,Patriots,L,10,Simon Yang,0,0,0,0
+156583,201305,2013-07-10,Patriots,L,20,Serge Roy,0,1,1,0
+156583,201305,2013-07-10,Patriots,L,39,Allan MacDonald,0,0,0,0
+156583,201305,2013-07-10,Patriots,L,42,Matthew Holton,1,0,1,0
+156583,201305,2013-07-10,Patriots,L,88,Lemann Fung,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,00,Alex Paquette,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,1,Chad Pettitt,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,2,Thomas Anczurowski,1,1,2,0
+156703,201305,2013-07-17,Raiders,W,3,Matthew Thompson,0,1,1,0
+156703,201305,2013-07-17,Raiders,W,4,Jason Fisico,0,1,1,0
+156703,201305,2013-07-17,Raiders,W,7,Anthony Persaud,0,1,1,2
+156703,201305,2013-07-17,Raiders,W,9,Lowell Selorio,0,1,1,0
+156703,201305,2013-07-17,Raiders,W,10,Simon Yang,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,14,Soto Tsomokos,0,1,1,0
+156703,201305,2013-07-17,Raiders,W,19,Kevin King,1,0,1,0
+156703,201305,2013-07-17,Raiders,W,20,Serge Roy,1,0,1,0
+156703,201305,2013-07-17,Raiders,W,39,Allan MacDonald,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,42,Matthew Holton,0,0,0,0
+156703,201305,2013-07-17,Raiders,W,73,Milan Maharaj,1,1,2,2
+156703,201305,2013-07-17,Raiders,W,88b,Corey Fung,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,1,Chad Pettitt,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,3,Matthew Thompson,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,4,Jason Fisico,0,0,0,2
+156836,201305,2013-07-24,Goon Squad,L,7,Anthony Persaud,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,9,Lowell Selorio,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,10,Simon Yang,2,0,2,0
+156836,201305,2013-07-24,Goon Squad,L,14,Soto Tsomokos,0,1,1,0
+156836,201305,2013-07-24,Goon Squad,L,19,Kevin King,0,0,0,4
+156836,201305,2013-07-24,Goon Squad,L,20,Serge Roy,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,42,Matthew Holton,0,0,0,0
+156836,201305,2013-07-24,Goon Squad,L,73,Milan Maharaj,0,1,1,0
+156836,201305,2013-07-24,Goon Squad,L,88,Lemann Fung,0,1,1,0
+156836,201305,2013-07-24,Goon Squad,L,997,Default Penalties,0,0,0,0
+156959,201305,2013-07-31,Masked Minions,T,1,Chad Pettitt,0,0,0,0
+156959,201305,2013-07-31,Masked Minions,T,4,Jason Fisico,0,0,0,0
+156959,201305,2013-07-31,Masked Minions,T,7,Anthony Persaud,0,0,0,2
+156959,201305,2013-07-31,Masked Minions,T,9,Lowell Selorio,0,2,2,2
+156959,201305,2013-07-31,Masked Minions,T,10,Simon Yang,1,1,2,0
+156959,201305,2013-07-31,Masked Minions,T,14,Soto Tsomokos,2,1,3,2
+156959,201305,2013-07-31,Masked Minions,T,19,Kevin King,1,2,3,2
+156959,201305,2013-07-31,Masked Minions,T,20,Serge Roy,0,0,0,4
+156959,201305,2013-07-31,Masked Minions,T,39,Allan MacDonald,0,1,1,2
+156959,201305,2013-07-31,Masked Minions,T,73,Milan Maharaj,0,0,0,12
+156959,201305,2013-07-31,Masked Minions,T,88b,Corey Fung,0,0,0,0
+156959,201305,2013-07-31,Masked Minions,T,88,Lemann Fung,0,1,1,0
+156959,201305,2013-07-31,Masked Minions,T,997,Default Penalties,0,0,0,0

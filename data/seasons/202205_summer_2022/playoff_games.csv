@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202205,round_robin,Group A Round Robin,1A,Aug 24 08:15,Red Rink,21556,Patriots,2,21557,Blue Devils,3,True,(3rd Place - 5th Place),True,W
+202205,round_robin,Group A Round Robin,1B,Aug 31 09:15,Red Rink,21657,Stingers,3,21557,Blue Devils,2,False,(1st Place - 5th Place),True,L
+202205,round_robin,Group A Round Robin,1C,Sep 07 08:15,Red Rink,21657,Stingers,5,21556,Patriots,0,False,(1st Place - 3rd Place),False,
+202205,round_robin,Semi-Final,Semi 1,Sep 14 08:15,Red Rink,21657,Stingers,3,21716,CCHC,2,False,(1st Group A - 2nd Group B),False,
+202205,round_robin,Final,Final,Sep 21 07:45,Red Rink,21657,Stingers,4,21586,Rangers,1,False,,False,
+202205,round_robin,Group B Round Robin,2A,Aug 24 09:15,Red Rink,21598,BlockBusters,1,21716,CCHC,3,False,(4th Place - 6th Place),False,
+202205,round_robin,Group B Round Robin,2B,Aug 31 08:15,Red Rink,21586,Rangers,3,21716,CCHC,2,True,(2nd Place - 6th Place),False,
+202205,round_robin,Group B Round Robin,2C,Sep 07 09:15,Red Rink,21586,Rangers,3,21598,BlockBusters,0,False,(2nd Place - 4th Place),False,
+202205,round_robin,Semi-Final,Semi 2,Sep 14 09:15,Red Rink,21586,Rangers,5,21557,Blue Devils,0,False,(1st Group B - 2nd Group A),True,L

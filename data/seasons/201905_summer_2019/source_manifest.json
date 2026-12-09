@@ -1,0 +1,19 @@
+{
+  "season_id": "201905",
+  "dir_name": "201905_summer_2019",
+  "label": "Summer 2019",
+  "year": 2019,
+  "term": "summer",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201905&stats_id=2",
+  "playoff_type": "round_robin",
+  "site_season_label": "Summer 2019",
+  "team_name": "Blue Devils",
+  "team_id": 20147,
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "division_id": 3035,
+  "division_name": "R-5",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=20147",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3035",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3035"
+}

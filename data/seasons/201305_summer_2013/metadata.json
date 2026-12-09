@@ -1,0 +1,47 @@
+{
+  "season_id": "201305",
+  "dir_name": "201305_summer_2013",
+  "label": "Summer 2013",
+  "site_season_label": "Summer 2013",
+  "year": 2013,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 2210,
+  "division_name": "Day",
+  "team_id": 15880,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "lose2",
+  "regular_season_record": {
+    "standing_pos": 8,
+    "division_teams": 8,
+    "gp": 13,
+    "w": 2,
+    "l": 8,
+    "t": 3,
+    "gf": 36,
+    "ga": 60,
+    "pts": 7,
+    "pim": 60,
+    "diff": -24
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 2,
+    "ga": 10
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201305&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=15880",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2210",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=2210"
+  }
+}

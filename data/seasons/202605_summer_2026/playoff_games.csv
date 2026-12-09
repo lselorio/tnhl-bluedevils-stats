@@ -1,0 +1,13 @@
+season_id,game_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202605,16352,lose2,A Division - Round 1,G1,Aug 12 07:00,Tire World - Gold,954,Patriots,0,971,Bardown,4,False,(1st Place) vs (4th Place),False,
+202605,16354,lose2,A Division - Round 1,G2,Aug 12 07:15,Red Rink,994,Coopers Pub,1,949,CCHC,0,True,(2nd Place) vs (3rd Place),False,
+202605,16360,lose2,A Division - Round 2,G3,Aug 19 08:00,Tire World - Gold,971,Bardown,3,994,Coopers Pub,1,False,(Winner 1) vs (Winner 2),False,
+202605,16362,lose2,A Division - Round 2,G4,Aug 19 08:15,Red Rink,954,Patriots,2,949,CCHC,4,False,(Loser 1) vs (Loser 2),False,
+202605,16368,lose2,A Division - Semi-Final,G5,Aug 26 06:30,Tire World - Gold,994,Coopers Pub,1,949,CCHC,4,False,(Loser 3) vs (Winner 4),False,
+202605,16372,lose2,A Division - Final,G6,Sep 02 09:15,Red Rink,971,Bardown,5,949,CCHC,4,False,(Winner 3) vs (Winner 5),False,
+202605,16356,lose2,B Division - Round 1,G7,Aug 12 08:00,Tire World - Gold,1104,Stingers,3,948,Blue Devils,6,False,(5th Place) vs (8th Place),True,W
+202605,16358,lose2,B Division - Round 1,G8,Aug 12 08:15,Red Rink,1036,Minotaurs,3,988,Trailer Park Rangers,1,False,(6th Place) vs (7th Place),False,
+202605,16364,lose2,B Division - Round 2,G9,Aug 19 09:00,Tire World - Gold,948,Blue Devils,4,1036,Minotaurs,3,False,(Winner 7) vs (Winner 8),True,W
+202605,16366,lose2,B Division - Round 2,G10,Aug 19 09:15,Red Rink,1104,Stingers,7,988,Trailer Park Rangers,5,False,(Loser 7) vs (Loser 8),False,
+202605,16370,lose2,B Division - Semi-Final,G11,Aug 26 06:45,Red Rink,1036,Minotaurs,3,1104,Stingers,4,False,(Loser 9) vs (Winner 10),False,
+202605,16374,lose2,B Division - Final,G12,Sep 02 10:15,Red Rink,948,Blue Devils,5,1104,Stingers,8,False,(Winner 9) vs (Winner 11),True,L

@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201209,lose2,A Division - Round 1,Game 1,Feb 27 07:15,Red Rink,15514,Rangers,7,15603,Sitting Pucks,2,False,(1st Place ) vs (4th Place ),False,
+201209,lose2,A Division - Round 1,Game 2,Feb 27 08:15,Red Rink,15638,True North Stars,4,15599,Brampton Roadrunners,7,False,(2nd Place ) vs (3rd Place ),False,
+201209,lose2,A Division - Round 2,Game 3,Mar 06 09:15,Red Rink,15514,Rangers,8,15599,Brampton Roadrunners,3,False,(Winner 1) vs (Winner 2),False,
+201209,lose2,A Division - Round 2,Game 4,Mar 06 10:15,Red Rink,15603,Sitting Pucks,4,15638,True North Stars,3,False,(Loser 1) vs (Loser 2),False,
+201209,lose2,A Division - Round 3,Game 5,Mar 13 10:00,Spectator,15599,Brampton Roadrunners,4,15603,Sitting Pucks,0,False,(Loser 3) vs (Winner 4),False,
+201209,lose2,A Division - Round 4,Game 6,Mar 20 08:00,Spectator,15514,Rangers,2,15599,Brampton Roadrunners,1,False,(Winner 3) vs (Winner 5),False,
+201209,lose2,A Division - Round 5 (if needed),Game 7,Mar 27 10:15,Tire World - Gold,,,,15514,Rangers,,False,(Loser 6 if 1st loss) vs Winner,False,
+201209,lose2,B Division - Round 1,Game 1,Feb 27 09:15,Red Rink,15636,Strikers,6,15602,Raiders,1,False,(5th Place ) vs (8th Place ),False,
+201209,lose2,B Division - Round 1,Game 2,Feb 27 10:15,Red Rink,15547,Masked Minions,4,15488,Blue Devils,1,False,(6th Place ) vs (7th Place ),True,L
+201209,lose2,B Division - Round 2,Game 3,Mar 06 07:15,Red Rink,15636,Strikers,2,15547,Masked Minions,1,False,(Winner 1) vs (Winner 2),False,
+201209,lose2,B Division - Round 2,Game 4,Mar 06 08:15,Red Rink,15602,Raiders,4,15488,Blue Devils,1,False,(Loser 1) vs (Loser 2),True,L
+201209,lose2,B Division - Round 3,Game 5,Mar 13 10:15,Tire World - Gold,15547,Masked Minions,1,15602,Raiders,2,False,(Loser 3) vs (Winner 4),False,
+201209,lose2,B Division - Round 4,Game 6,Mar 20 09:00,Spectator,15636,Strikers,4,15602,Raiders,1,False,(Winner 3) vs (Winner 5),False,
+201209,lose2,B Division - Round 5 (if needed),Game 7,Mar 27 09:15,Red Rink,,,,15636,Strikers,,False,(Loser 6 if 1st loss) vs Winner,False,

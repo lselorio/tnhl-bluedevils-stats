@@ -1,0 +1,200 @@
+[
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "2",
+    "player_name": "Thomas Anczurowski",
+    "gp": 20,
+    "g": 23,
+    "a": 13,
+    "pts": 36,
+    "pim": 18
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "18",
+    "player_name": "William Rees",
+    "gp": 20,
+    "g": 15,
+    "a": 8,
+    "pts": 23,
+    "pim": 4
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "10",
+    "player_name": "Simon Yang",
+    "gp": 18,
+    "g": 5,
+    "a": 7,
+    "pts": 12,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "42",
+    "player_name": "Matthew Holton",
+    "gp": 18,
+    "g": 4,
+    "a": 6,
+    "pts": 10,
+    "pim": 12
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "73",
+    "player_name": "Milan Maharaj",
+    "gp": 17,
+    "g": 3,
+    "a": 7,
+    "pts": 10,
+    "pim": 14
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "39",
+    "player_name": "Allan MacDonald",
+    "gp": 19,
+    "g": 1,
+    "a": 7,
+    "pts": 8,
+    "pim": 20
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "4",
+    "player_name": "Jason Fisico",
+    "gp": 19,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "29",
+    "player_name": "Enzo Lombardi",
+    "gp": 18,
+    "g": 3,
+    "a": 3,
+    "pts": 6,
+    "pim": 34
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "7",
+    "player_name": "Tony Persaud",
+    "gp": 17,
+    "g": 1,
+    "a": 4,
+    "pts": 5,
+    "pim": 4
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "88",
+    "player_name": "Lemann Fung",
+    "gp": 15,
+    "g": 1,
+    "a": 3,
+    "pts": 4,
+    "pim": 2
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "9",
+    "player_name": "Lowell Selorio",
+    "gp": 17,
+    "g": 1,
+    "a": 2,
+    "pts": 3,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "21",
+    "player_name": "Jamie Taylor",
+    "gp": 11,
+    "g": 0,
+    "a": 3,
+    "pts": 3,
+    "pim": 2
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "6",
+    "player_name": "Terry Anstey",
+    "gp": 16,
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "3",
+    "player_name": "Matthew Thompson",
+    "gp": 17,
+    "g": 1,
+    "a": 1,
+    "pts": 2,
+    "pim": 4
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "12",
+    "player_name": "Andrew Chung",
+    "gp": 13,
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 21,
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "21b",
+    "player_name": "Gene Ng - SUB",
+    "gp": 3,
+    "g": 1,
+    "a": 0,
+    "pts": 1,
+    "pim": 0
+  },
+  {
+    "season_id": "201109",
+    "team_id": 14801,
+    "jersey": "40",
+    "player_name": "Kevin Chiu - SUB",
+    "gp": 1,
+    "g": 0,
+    "a": 0,
+    "pts": 0,
+    "pim": 0
+  }
+]

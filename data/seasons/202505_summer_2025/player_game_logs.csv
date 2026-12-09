@@ -1,0 +1,160 @@
+game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
+7862,202505,2025-05-07,True North Stars,L,00,Peter Suchostawski,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,1,Chad Pettitt,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,4,Scott Misirlis,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,8,Corey Fung,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,15,William Rees,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,18,Simon Yang,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,20,Michael Zathureczky,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,24,Lowell Selorio,0,0,0,2
+7862,202505,2025-05-07,True North Stars,L,29,Matthew Holton,0,0,0,0
+7862,202505,2025-05-07,True North Stars,L,39,Kyle Bowie,0,0,0,0
+7877,202505,2025-05-14,NoDekes,W,00,Peter Suchostawski,0,0,0,0
+7877,202505,2025-05-14,NoDekes,W,3,Aleks Uzelac,0,1,1,0
+7877,202505,2025-05-14,NoDekes,W,8,Corey Fung,0,2,2,0
+7877,202505,2025-05-14,NoDekes,W,10,Jason Fisico,1,0,1,0
+7877,202505,2025-05-14,NoDekes,W,18,Simon Yang,0,1,1,0
+7877,202505,2025-05-14,NoDekes,W,20,Michael Zathureczky,0,1,1,0
+7877,202505,2025-05-14,NoDekes,W,24,Lowell Selorio,1,2,3,0
+7877,202505,2025-05-14,NoDekes,W,30,Brett Meiners,2,0,2,0
+7877,202505,2025-05-14,NoDekes,W,42,Nick Polito,1,0,1,0
+7877,202505,2025-05-14,NoDekes,W,81,Arian Hunt,0,0,0,0
+7877,202505,2025-05-14,NoDekes,W,86,Wayne Andrejek,0,1,1,0
+7890,202505,2025-05-21,BlockBusters,W,00,Peter Suchostawski,0,0,0,0
+7890,202505,2025-05-21,BlockBusters,W,1,Chad Pettitt,0,1,1,0
+7890,202505,2025-05-21,BlockBusters,W,3,Aleks Uzelac,0,0,0,0
+7890,202505,2025-05-21,BlockBusters,W,8,Corey Fung,0,2,2,0
+7890,202505,2025-05-21,BlockBusters,W,10,Jason Fisico,0,1,1,0
+7890,202505,2025-05-21,BlockBusters,W,14,Chris Krolick,1,1,2,0
+7890,202505,2025-05-21,BlockBusters,W,15,William Rees,1,1,2,0
+7890,202505,2025-05-21,BlockBusters,W,18,Simon Yang,1,0,1,0
+7890,202505,2025-05-21,BlockBusters,W,30,Brett Meiners,2,1,3,0
+7890,202505,2025-05-21,BlockBusters,W,42,Nick Polito,1,0,1,0
+7890,202505,2025-05-21,BlockBusters,W,81,Arian Hunt,0,0,0,0
+7890,202505,2025-05-21,BlockBusters,W,86,Wayne Andrejek,1,0,1,0
+7890,202505,2025-05-21,BlockBusters,W,88,Lemann Fung,0,1,1,0
+7905,202505,2025-05-28,Blades,W,00,Peter Suchostawski,0,0,0,0
+7905,202505,2025-05-28,Blades,W,1,Chad Pettitt,0,0,0,0
+7905,202505,2025-05-28,Blades,W,3,Aleks Uzelac,0,0,0,0
+7905,202505,2025-05-28,Blades,W,4,Scott Misirlis,1,1,2,0
+7905,202505,2025-05-28,Blades,W,8,Corey Fung,1,2,3,0
+7905,202505,2025-05-28,Blades,W,10,Jason Fisico,0,1,1,0
+7905,202505,2025-05-28,Blades,W,14,Chris Krolick,0,2,2,0
+7905,202505,2025-05-28,Blades,W,15,William Rees,1,0,1,0
+7905,202505,2025-05-28,Blades,W,18,Simon Yang,1,1,2,0
+7905,202505,2025-05-28,Blades,W,20,Michael Zathureczky,1,0,1,0
+7905,202505,2025-05-28,Blades,W,30,Brett Meiners,2,3,5,0
+7905,202505,2025-05-28,Blades,W,39,Kyle Bowie,0,1,1,0
+7905,202505,2025-05-28,Blades,W,42,Nick Polito,0,0,0,2
+7920,202505,2025-06-04,Unhandled Exceptions,W,00,Peter Suchostawski,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,1,Chad Pettitt,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,3,Aleks Uzelac,0,2,2,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,8,Corey Fung,1,0,1,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,10,Jason Fisico,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,14,Chris Krolick,2,1,3,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,17,Noah Gruneir,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,18,Simon Yang,0,1,1,4
+7920,202505,2025-06-04,Unhandled Exceptions,W,20,Michael Zathureczky,0,2,2,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,24,Lowell Selorio,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,30,Brett Meiners,2,1,3,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,42,Nick Polito,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,81,Arian Hunt,0,0,0,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,86,Wayne Andrejek,1,1,2,0
+7920,202505,2025-06-04,Unhandled Exceptions,W,88,Lemann Fung,0,0,0,2
+8629,202505,2025-06-11,True North Stars,L,00,Peter Suchostawski,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,1,Chad Pettitt,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,3,Aleks Uzelac,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,4,Scott Misirlis,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,10,Jason Fisico,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,14,Chris Krolick,0,2,2,2
+8629,202505,2025-06-11,True North Stars,L,18,Simon Yang,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,20,Michael Zathureczky,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,24,Lowell Selorio,0,0,0,0
+8629,202505,2025-06-11,True North Stars,L,30,Brett Meiners,3,0,3,0
+8629,202505,2025-06-11,True North Stars,L,39,Kyle Bowie,0,0,0,4
+8629,202505,2025-06-11,True North Stars,L,42,Nick Polito,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,00,Peter Suchostawski,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,1,Chad Pettitt,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,3,Aleks Uzelac,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,4,Scott Misirlis,0,1,1,0
+8648,202505,2025-06-18,Patriots,W,8,Corey Fung,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,14,Chris Krolick,1,2,3,0
+8648,202505,2025-06-18,Patriots,W,15,William Rees,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,18,Simon Yang,0,1,1,0
+8648,202505,2025-06-18,Patriots,W,20,Michael Zathureczky,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,24,Lowell Selorio,3,2,5,0
+8648,202505,2025-06-18,Patriots,W,29,Matthew Holton,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,30,Brett Meiners,2,3,5,0
+8648,202505,2025-06-18,Patriots,W,39,Kyle Bowie,0,1,1,0
+8648,202505,2025-06-18,Patriots,W,42,Nick Polito,0,0,0,0
+8648,202505,2025-06-18,Patriots,W,88,Lemann Fung,0,1,1,0
+8656,202505,2025-06-25,Raiders,L,00,Peter Suchostawski,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,1,Chad Pettitt,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,3,Aleks Uzelac,0,1,1,0
+8656,202505,2025-06-25,Raiders,L,4,Scott Misirlis,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,8,Corey Fung,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,10,Jason Fisico,0,3,3,0
+8656,202505,2025-06-25,Raiders,L,14,Chris Krolick,1,0,1,0
+8656,202505,2025-06-25,Raiders,L,15,William Rees,0,3,3,2
+8656,202505,2025-06-25,Raiders,L,18,Simon Yang,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,20,Michael Zathureczky,0,0,0,2
+8656,202505,2025-06-25,Raiders,L,24,Lowell Selorio,0,2,2,0
+8656,202505,2025-06-25,Raiders,L,30,Brett Meiners,1,0,1,0
+8656,202505,2025-06-25,Raiders,L,39,Kyle Bowie,0,0,0,0
+8656,202505,2025-06-25,Raiders,L,42,Nick Polito,2,0,2,0
+8656,202505,2025-06-25,Raiders,L,86,Wayne Andrejek,2,0,2,0
+8656,202505,2025-06-25,Raiders,L,88,Lemann Fung,0,0,0,0
+8663,202505,2025-07-02,Sitting Pucks,W,00,Peter Suchostawski,0,0,0,0
+8663,202505,2025-07-02,Sitting Pucks,W,1,Chad Pettitt,0,0,0,0
+8663,202505,2025-07-02,Sitting Pucks,W,4,Scott Misirlis,0,0,0,0
+8663,202505,2025-07-02,Sitting Pucks,W,8,Corey Fung,0,1,1,0
+8663,202505,2025-07-02,Sitting Pucks,W,14,Chris Krolick,2,0,2,0
+8663,202505,2025-07-02,Sitting Pucks,W,18,Simon Yang,1,2,3,0
+8663,202505,2025-07-02,Sitting Pucks,W,20,Michael Zathureczky,0,1,1,0
+8663,202505,2025-07-02,Sitting Pucks,W,30,Brett Meiners,3,0,3,0
+8663,202505,2025-07-02,Sitting Pucks,W,42,Nick Polito,1,1,2,0
+8663,202505,2025-07-02,Sitting Pucks,W,86,Wayne Andrejek,0,3,3,0
+8663,202505,2025-07-02,Sitting Pucks,W,88,Lemann Fung,0,0,0,0
+8683,202505,2025-07-09,Strikers,L,00,Peter Suchostawski,0,0,0,0
+8683,202505,2025-07-09,Strikers,L,1,Chad Pettitt,0,0,0,0
+8683,202505,2025-07-09,Strikers,L,3,Aleks Uzelac,0,1,1,0
+8683,202505,2025-07-09,Strikers,L,8,Corey Fung,2,0,2,0
+8683,202505,2025-07-09,Strikers,L,14,Chris Krolick,1,1,2,0
+8683,202505,2025-07-09,Strikers,L,18,Simon Yang,0,1,1,0
+8683,202505,2025-07-09,Strikers,L,20,Michael Zathureczky,0,0,0,0
+8683,202505,2025-07-09,Strikers,L,30,Brett Meiners,0,0,0,0
+8683,202505,2025-07-09,Strikers,L,42,Nick Polito,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,00,Peter Suchostawski,0,1,1,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,1,Chad Pettitt,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,3,Aleks Uzelac,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,4,Scott Misirlis,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,8,Corey Fung,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,10,Jason Fisico,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,14,Chris Krolick,1,0,1,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,18,Simon Yang,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,20,Michael Zathureczky,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,29,Matthew Holton,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,30,Brett Meiners,0,1,1,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,42,Nick Polito,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,81,Arian Hunt,0,0,0,0
+8693,202505,2025-07-16,Trailer Park Rangers,L,86,Wayne Andrejek,1,0,1,0
+8700,202505,2025-07-23,Stingers,L,00,Peter Suchostawski,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,1,Chad Pettitt,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,4,Scott Misirlis,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,10,Jason Fisico,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,14,Chris Krolick,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,15,William Rees,0,0,0,2
+8700,202505,2025-07-23,Stingers,L,18,Simon Yang,0,0,0,2
+8700,202505,2025-07-23,Stingers,L,20,Michael Zathureczky,0,1,1,2
+8700,202505,2025-07-23,Stingers,L,39,Kyle Bowie,0,0,0,2
+8700,202505,2025-07-23,Stingers,L,42,Nick Polito,0,0,0,0
+8700,202505,2025-07-23,Stingers,L,86,Wayne Andrejek,1,0,1,0
+8718,202505,2025-07-30,True North Stars,W,00,Peter Suchostawski,0,0,0,0
+8718,202505,2025-07-30,True North Stars,W,1,Chad Pettitt,0,0,0,0
+8718,202505,2025-07-30,True North Stars,W,8,Corey Fung,1,1,2,0
+8718,202505,2025-07-30,True North Stars,W,15,William Rees,1,1,2,0
+8718,202505,2025-07-30,True North Stars,W,17,Noah Gruneir,1,2,3,0
+8718,202505,2025-07-30,True North Stars,W,18,Simon Yang,0,0,0,0
+8718,202505,2025-07-30,True North Stars,W,24,Lowell Selorio,0,1,1,0
+8718,202505,2025-07-30,True North Stars,W,39,Kyle Bowie,1,1,2,0
+8718,202505,2025-07-30,True North Stars,W,42,Nick Polito,0,1,1,0

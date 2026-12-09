@@ -1,0 +1,22 @@
+[
+  {
+    "season_id": "202609",
+    "team_id": 1151,
+    "jersey": "G",
+    "player_name": "Eric Meiners",
+    "gp": 1,
+    "ga": 2,
+    "gaa": 2.0,
+    "sho": 0
+  },
+  {
+    "season_id": "202609",
+    "team_id": 1151,
+    "jersey": "G",
+    "player_name": "Chad Pettitt",
+    "gp": 10,
+    "ga": 35,
+    "gaa": 3.5,
+    "sho": 2
+  }
+]

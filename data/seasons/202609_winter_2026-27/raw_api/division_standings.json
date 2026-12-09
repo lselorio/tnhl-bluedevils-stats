@@ -1,0 +1,100 @@
+{
+  "url": "https://truenorthhockey.com/Stats/GetDivisionStatsGrid",
+  "params": {
+    "divinstanceID": 267,
+    "pageSize": 200
+  },
+  "count": 6,
+  "items": [
+    {
+      "id": 1375,
+      "teamID": 0,
+      "position": 5,
+      "teamName": "Sitting Pucks",
+      "gamesPlayed": 11,
+      "wins": 2,
+      "losses": 8,
+      "ties": 1,
+      "goalsFor": 23,
+      "goalsAgainst": 37,
+      "points": 5,
+      "pim": 12,
+      "diff": -14
+    },
+    {
+      "id": 1319,
+      "teamID": 0,
+      "position": 6,
+      "teamName": "ReapStars",
+      "gamesPlayed": 11,
+      "wins": 2,
+      "losses": 8,
+      "ties": 1,
+      "goalsFor": 21,
+      "goalsAgainst": 44,
+      "points": 5,
+      "pim": 42,
+      "diff": -23
+    },
+    {
+      "id": 1277,
+      "teamID": 0,
+      "position": 2,
+      "teamName": "Stingers",
+      "gamesPlayed": 11,
+      "wins": 8,
+      "losses": 3,
+      "ties": 0,
+      "goalsFor": 46,
+      "goalsAgainst": 33,
+      "points": 16,
+      "pim": 40,
+      "diff": 13
+    },
+    {
+      "id": 1246,
+      "teamID": 0,
+      "position": 3,
+      "teamName": "Dark Knights",
+      "gamesPlayed": 11,
+      "wins": 6,
+      "losses": 5,
+      "ties": 0,
+      "goalsFor": 38,
+      "goalsAgainst": 32,
+      "points": 12,
+      "pim": 51,
+      "diff": 6
+    },
+    {
+      "id": 1176,
+      "teamID": 0,
+      "position": 4,
+      "teamName": "Patriots",
+      "gamesPlayed": 11,
+      "wins": 5,
+      "losses": 6,
+      "ties": 0,
+      "goalsFor": 39,
+      "goalsAgainst": 41,
+      "points": 10,
+      "pim": 4,
+      "diff": -2
+    },
+    {
+      "id": 1151,
+      "teamID": 0,
+      "position": 1,
+      "teamName": "Blue Devils",
+      "gamesPlayed": 11,
+      "wins": 9,
+      "losses": 2,
+      "ties": 0,
+      "goalsFor": 53,
+      "goalsAgainst": 37,
+      "points": 18,
+      "pim": 8,
+      "diff": 16
+    }
+  ]
+}

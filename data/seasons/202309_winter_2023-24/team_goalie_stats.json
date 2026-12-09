@@ -1,0 +1,22 @@
+[
+  {
+    "season_id": "202309",
+    "team_id": 22249,
+    "jersey": "SUB GOAL",
+    "player_name": "Eric Meiners",
+    "gp": 2,
+    "ga": 4,
+    "gaa": 2.0,
+    "sho": 0
+  },
+  {
+    "season_id": "202309",
+    "team_id": 22249,
+    "jersey": "1",
+    "player_name": "Chad Pettitt",
+    "gp": 20,
+    "ga": 87,
+    "gaa": 4.35,
+    "sho": 0
+  }
+]

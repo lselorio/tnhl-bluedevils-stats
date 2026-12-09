@@ -1,0 +1,19 @@
+{
+  "season_id": "201305",
+  "dir_name": "201305_summer_2013",
+  "label": "Summer 2013",
+  "year": 2013,
+  "term": "summer",
+  "status": "found",
+  "stats_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201305&stats_id=2",
+  "playoff_type": "lose2",
+  "site_season_label": "Summer 2013",
+  "team_name": "Blue Devils",
+  "team_id": 15880,
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "division_id": 2210,
+  "division_name": "Day",
+  "team_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=15880",
+  "division_url": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=2210",
+  "playoff_url": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffLose2.aspx?division_id=2210"
+}

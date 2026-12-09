@@ -1,0 +1,15 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+,201005,2010-05-12,May 12,01:01 AM,Bye Week,Bye Week,13921,Short Circuits,,14064,Blue Devils,,False,13921,Short Circuits,,,BYE,,,,,,False
+137599,201005,2010-05-19,"Wednesday May 19, 2010",8:15PM,Red Rink,Final,13907,Colts,5,14064,Blue Devils,0,False,13907,Colts,0,5,L,Chad Pettitt,Default Goal,Chad Pettitt,,,True
+137676,201005,2010-05-26,"Wednesday May 26, 2010",11:00PM,Tire World - Gold,Final,14064,Blue Devils,2,13915,Playaz,7,True,13915,Playaz,2,7,L,Chad Pettitt,Chad Pettitt,James Tuck,10,,True
+137793,201005,2010-06-02,"Wednesday Jun 2, 2010",9:00PM,Blue Rink,Final,14064,Blue Devils,0,13929,Your Mom Says Hi,5,True,13929,Your Mom Says Hi,0,5,L,Chad Pettitt,Chad Pettitt,Dave Celamy,49,21,True
+137915,201005,2010-06-09,"Wednesday Jun 9, 2010",7:00PM,Tire World - Gold,Final,13922,Sitting Pucks,5,14064,Blue Devils,0,False,13922,Sitting Pucks,0,5,L,Chad Pettitt,Bruce Seeger,Chad Pettitt,,17,True
+138050,201005,2010-06-16,"Wednesday Jun 16, 2010",10:00PM,Tire World - Gold,Final,14064,Blue Devils,2,13925,TN Thundercats,7,True,13925,TN Thundercats,2,7,L,Chad Pettitt,Chad Pettitt,Julie Labelle - Goalie,,21,True
+138166,201005,2010-06-23,"Wednesday Jun 23, 2010",8:00PM,Blue Rink,Final,13898,Angry Pirates,5,14064,Blue Devils,0,False,13898,Angry Pirates,0,5,L,Chad Pettitt,Grant Stevens,Chad Pettitt,,49,True
+138311,201005,2010-06-30,"Wednesday Jun 30, 2010",11:00PM,Tire World - Gold,Final,14064,Blue Devils,5,13921,Short Circuits,10,True,13921,Short Circuits,5,10,L,Chad Pettitt,Chad Pettitt,Matt White,58,29,True
+138365,201005,2010-07-07,"Wednesday Jul 7, 2010",7:00PM,Blue Rink,Final,14064,Blue Devils,4,13907,Colts,6,True,13907,Colts,4,6,L,Chad Pettitt,Chad Pettitt,Rafeek Ullah,85,,True
+138489,201005,2010-07-14,"Wednesday Jul 14, 2010",6:00PM,Blue Rink,Final,13915,Playaz,5,14064,Blue Devils,4,False,13915,Playaz,4,5,L,Chad Pettitt,Default Goal,Chad Pettitt,,,True
+138635,201005,2010-07-21,"Wednesday Jul 21, 2010",10:00PM,Tire World - Gold,Final,13918,Red Wings,6,14064,Blue Devils,1,False,13918,Red Wings,1,6,L,Chad Pettitt,Jason Kirk,Chad Pettitt,85,,True
+138746,201005,2010-07-28,"Wednesday Jul 28, 2010",8:00PM,Blue Rink,Final,13907,Colts,6,14064,Blue Devils,3,False,13907,Colts,3,6,L,Chad Pettitt,Rafeek Ullah,Chad Pettitt,,,True
+138861,201005,2010-08-04,"Wednesday Aug 4, 2010",11:00PM,Blue Rink,Final,14064,Blue Devils,8,13915,Playaz,5,True,13915,Playaz,8,5,W,Chad Pettitt,Chad Pettitt,Nick Sousa - Sub,49,24,True
+138924,201005,2010-08-11,"Wednesday Aug 11, 2010",7:00PM,Blue Rink,Final,14064,Blue Devils,2,13898,Angry Pirates,7,True,13898,Angry Pirates,2,7,L,Chad Pettitt,Chad Pettitt,Grant Stevens,,,True

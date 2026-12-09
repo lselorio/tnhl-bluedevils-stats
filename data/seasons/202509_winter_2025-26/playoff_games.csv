@@ -1,0 +1,13 @@
+season_id,game_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+202509,13995,lose2,A Division - Round 1,G1,Mar 11 08:30,Spectator,819,Dark Knights,5,680,Red Wings,0,False,(1st Place) vs (4th Place),False,
+202509,13997,lose2,A Division - Round 1,G2,Mar 11 08:30,Blue Rink,669,Blue Devils,8,712,Slippery Pucks,3,False,(2nd Place) vs (3rd Place),True,W
+202509,14007,lose2,A Division - Round 2,G3,Mar 18 09:30,Spectator,819,Dark Knights,4,669,Blue Devils,5,False,(Winner 1) vs (Winner 2),True,W
+202509,14009,lose2,A Division - Round 2,G4,Mar 18 09:30,Blue Rink,680,Red Wings,0,712,Slippery Pucks,4,False,(Loser 1) vs (Loser 2),False,
+202509,14011,lose2,A Division - Semi-Final,G5,Mar 25 08:30,Spectator,819,Dark Knights,4,712,Slippery Pucks,1,False,(Loser 3) vs (Winner 4),False,
+202509,14017,lose2,A Division - Final,G6,Apr 01 09:30,Spectator,669,Blue Devils,6,819,Dark Knights,4,False,(Winner 3) vs (Winner 5),True,W
+202509,13999,lose2,B Division - Round 1,G7,Mar 11 09:30,Spectator,853,True North Stars,7,785,NoDekes,2,False,(5th Place) vs (8th Place),False,
+202509,14001,lose2,B Division - Round 1,G8,Mar 11 09:30,Blue Rink,913,Unhandled Exceptions,1,839,B&H Hockey Club,5,False,(6th Place) vs (7th Place),False,
+202509,14003,lose2,B Division - Round 2,G9,Mar 18 08:30,Spectator,853,True North Stars,3,839,B&H Hockey Club,1,False,(Winner 7) vs (Winner 8),False,
+202509,14005,lose2,B Division - Round 2,G10,Mar 18 08:30,Blue Rink,785,NoDekes,1,913,Unhandled Exceptions,3,False,(Loser 7) vs (Loser 8),False,
+202509,14013,lose2,B Division - Semi-Final,G11,Mar 25 09:30,Spectator,839,B&H Hockey Club,4,913,Unhandled Exceptions,2,False,(Loser 9) vs (Winner 10),False,
+202509,14015,lose2,B Division - Final,G12,Apr 01 08:30,Spectator,853,True North Stars,2,839,B&H Hockey Club,1,False,(Winner 9) vs (Winner 11),False,

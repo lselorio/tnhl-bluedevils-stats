@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201609,1,18589,Stingers,False,22,13,5,4,82,66,30,48,16
+201609,2,18362,Blue Devils,True,22,9,9,4,71,84,22,40,-13
+201609,3,18363,Raiders,False,22,7,9,6,74,72,20,66,2
+201609,4,18460,Barstars,False,22,7,10,5,62,70,19,62,-8
+201609,5,18522,Star Cheks Oldtimers,False,22,5,10,7,52,53,17,58,-1
+201609,6,18476,Brampton X-Men,False,22,6,12,4,62,82,16,78,-20

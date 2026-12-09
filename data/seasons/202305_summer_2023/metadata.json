@@ -1,0 +1,47 @@
+{
+  "season_id": "202305",
+  "dir_name": "202305_summer_2023",
+  "label": "Summer 2023",
+  "site_season_label": "Summer 2023",
+  "year": 2023,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3363,
+  "division_name": "Recreational Group F",
+  "team_id": 22042,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/1TNHC.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 4,
+    "division_teams": 6,
+    "gp": 13,
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "gf": 37,
+    "ga": 52,
+    "pts": 10,
+    "pim": 36,
+    "diff": -15
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 4,
+    "ga": 11
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=202305&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=22042",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3363",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3363"
+  }
+}

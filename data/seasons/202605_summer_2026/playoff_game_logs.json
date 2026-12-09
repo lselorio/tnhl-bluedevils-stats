@@ -1,0 +1,1096 @@
+[
+  {
+    "game_id": 16356,
+    "season_id": "202605",
+    "game_type": "playoff",
+    "bracket_or_stage": "B Division - Round 1",
+    "game_slot": "G7",
+    "is_ot": false,
+    "date_iso": "2026-08-12",
+    "date_raw": "Wednesday, August 12, 2026",
+    "time_raw": "8:00 PM",
+    "rink": "Tire World - Gold",
+    "status": "Finished - Final",
+    "league_banner": "Summer 2026 - 905 - Wednesday - Recreational Group 3",
+    "ref1": "32",
+    "ref2": "80",
+    "home_team_id": 1104,
+    "home_team": "Stingers",
+    "home_score": 3,
+    "away_team_id": 948,
+    "away_team": "Blue Devils",
+    "away_score": 6,
+    "is_blue_devils_home": false,
+    "opponent_id": 1104,
+    "opponent_name": "Stingers",
+    "bd_score": 6,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Default Goalie",
+    "away_goalie": "Chad Pettitt",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Kevin Porter",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jeff Grimshaw",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Clarke White",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "David Cornell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Mark Slonchka",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Mike Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Tom Huschilt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "57",
+        "player_name": "Keith Larkin",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "87",
+        "player_name": "Andrew Marangoni",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Brady Ricci",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Glen Copeland",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Milan Maharaj",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "02:27",
+        "scorer_jersey": "88",
+        "assist1_jersey": "2",
+        "assist2_jersey": "13",
+        "scorer_name": "Brady Ricci",
+        "assist1_name": "Kevin Porter",
+        "assist2_name": "Mark Slonchka"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:31",
+        "scorer_jersey": "88",
+        "assist1_jersey": "2",
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": "Kevin Porter",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:29",
+        "scorer_jersey": "88",
+        "assist1_jersey": "57",
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": "Keith Larkin",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "00:33",
+        "scorer_jersey": "14",
+        "assist1_jersey": "86",
+        "assist2_jersey": "30",
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": "Brett Meiners"
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:23",
+        "scorer_jersey": "30",
+        "assist1_jersey": "7",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Glen Copeland",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:18",
+        "scorer_jersey": "20",
+        "assist1_jersey": "8",
+        "assist2_jersey": "18",
+        "scorer_name": "Michael Zathureczky",
+        "assist1_name": "Corey Fung",
+        "assist2_name": "Simon Yang"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:06",
+        "scorer_jersey": "10",
+        "assist1_jersey": "30",
+        "assist2_jersey": "15",
+        "scorer_name": "Jason Fisico",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:30",
+        "scorer_jersey": "30",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:22",
+        "scorer_jersey": "14",
+        "assist1_jersey": "86",
+        "assist2_jersey": null,
+        "scorer_name": "Chris Krolick",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "01:13",
+        "player_jersey": "87",
+        "player_name": "Andrew Marangoni",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "01:45",
+        "player_jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:24",
+        "player_jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 16364,
+    "season_id": "202605",
+    "game_type": "playoff",
+    "bracket_or_stage": "B Division - Round 2",
+    "game_slot": "G9",
+    "is_ot": false,
+    "date_iso": "2026-08-19",
+    "date_raw": "Wednesday, August 19, 2026",
+    "time_raw": "9:00 PM",
+    "rink": "Tire World - Gold",
+    "status": "Finished - Final",
+    "league_banner": "Summer 2026 - 905 - Wednesday - Recreational Group 3",
+    "ref1": "66",
+    "ref2": "84",
+    "home_team_id": 948,
+    "home_team": "Blue Devils",
+    "home_score": 4,
+    "away_team_id": 1036,
+    "away_team": "Minotaurs",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 1036,
+    "opponent_name": "Minotaurs",
+    "bd_score": 4,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Kirill Bazhenov",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Glen Copeland",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 4,
+        "a": 0,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Milan Maharaj",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "6",
+        "player_name": "Joe Opres",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Hannah Stamper",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ted Agnolon",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Slava Bazhenov",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Matthew Stamper",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Walter Kirkness",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Ted STAMPER",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rick Wellen",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Raymond Teng",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "harold kirkness",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "G",
+        "player_name": "Kirill Bazhenov",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:40",
+        "scorer_jersey": "30",
+        "assist1_jersey": "15",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:55",
+        "scorer_jersey": "30",
+        "assist1_jersey": "86",
+        "assist2_jersey": "14",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": "Chris Krolick"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:38",
+        "scorer_jersey": "30",
+        "assist1_jersey": "7",
+        "assist2_jersey": "20",
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Glen Copeland",
+        "assist2_name": "Michael Zathureczky"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:24",
+        "scorer_jersey": "30",
+        "assist1_jersey": "14",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Chris Krolick",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:24",
+        "scorer_jersey": "13",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Walter Kirkness",
+        "assist1_name": "Ted Agnolon",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:29",
+        "scorer_jersey": "16",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Rick Wellen",
+        "assist1_name": "Ted Agnolon",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:39",
+        "scorer_jersey": "12",
+        "assist1_jersey": "88",
+        "assist2_jersey": null,
+        "scorer_name": "Matthew Stamper",
+        "assist1_name": "harold kirkness",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:46",
+        "player_jersey": "15",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:37",
+        "player_jersey": "7",
+        "player_name": "Glen Copeland",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:34",
+        "player_jersey": "14",
+        "player_name": "Chris Krolick",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "04:23",
+        "player_jersey": "88",
+        "player_name": "harold kirkness",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 16374,
+    "season_id": "202605",
+    "game_type": "playoff",
+    "bracket_or_stage": "B Division - Final",
+    "game_slot": "G12",
+    "is_ot": false,
+    "date_iso": "2026-09-02",
+    "date_raw": "Wednesday, September 02, 2026",
+    "time_raw": "10:15 PM",
+    "rink": "Red Rink",
+    "status": "Finished - Final",
+    "league_banner": "Summer 2026 - 905 - Wednesday - Recreational Group 3",
+    "ref1": "96",
+    "ref2": "32",
+    "home_team_id": 948,
+    "home_team": "Blue Devils",
+    "home_score": 5,
+    "away_team_id": 1104,
+    "away_team": "Stingers",
+    "away_score": 8,
+    "is_blue_devils_home": true,
+    "opponent_id": 1104,
+    "opponent_name": "Stingers",
+    "bd_score": 5,
+    "opp_score": 8,
+    "result": "L",
+    "home_goalie": "Chad Pettitt",
+    "away_goalie": "Default Goalie",
+    "bd_goalie": "Chad Pettitt",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Peter Suchostawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Chad Pettitt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Scott Misirlis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Glen Copeland",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Corey Fung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chris Krolick",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Simon Yang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "Brett Meiners",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Milan Maharaj",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "Wayne Andrejek",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Kevin Porter",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jeff Grimshaw",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Clarke White",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Marla Bigel",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Mark Slonchka",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Mike Richards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Tom Huschilt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "51",
+        "player_name": "Vince Strati",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "57",
+        "player_name": "Keith Larkin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Duncan McGregor",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "87",
+        "player_name": "Andrew Marangoni",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Brady Ricci",
+        "g": 4,
+        "a": 2,
+        "pts": 6,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "08:41",
+        "scorer_jersey": "7",
+        "assist1_jersey": "20",
+        "assist2_jersey": "3",
+        "scorer_name": "Glen Copeland",
+        "assist1_name": "Michael Zathureczky",
+        "assist2_name": "Aleks Uzelac"
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:35",
+        "scorer_jersey": "7",
+        "assist1_jersey": "86",
+        "assist2_jersey": null,
+        "scorer_name": "Glen Copeland",
+        "assist1_name": "Wayne Andrejek",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:08",
+        "scorer_jersey": "30",
+        "assist1_jersey": "8",
+        "assist2_jersey": null,
+        "scorer_name": "Brett Meiners",
+        "assist1_name": "Corey Fung",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:41",
+        "scorer_jersey": "86",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Wayne Andrejek",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "01:35",
+        "scorer_jersey": "7",
+        "assist1_jersey": "30",
+        "assist2_jersey": "73",
+        "scorer_name": "Glen Copeland",
+        "assist1_name": "Brett Meiners",
+        "assist2_name": "Milan Maharaj"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:51",
+        "scorer_jersey": "11",
+        "assist1_jersey": "88",
+        "assist2_jersey": null,
+        "scorer_name": "Marla Bigel",
+        "assist1_name": "Brady Ricci",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:30",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:21",
+        "scorer_jersey": "4",
+        "assist1_jersey": "88",
+        "assist2_jersey": "7",
+        "scorer_name": "Jeff Grimshaw",
+        "assist1_name": "Brady Ricci",
+        "assist2_name": "Clarke White"
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:31",
+        "scorer_jersey": "81",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Duncan McGregor",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:56",
+        "scorer_jersey": "88",
+        "assist1_jersey": "4",
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": "Jeff Grimshaw",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:35",
+        "scorer_jersey": "88",
+        "assist1_jersey": "2",
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": "Kevin Porter",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:39",
+        "scorer_jersey": "11",
+        "assist1_jersey": "7",
+        "assist2_jersey": "4",
+        "scorer_name": "Marla Bigel",
+        "assist1_name": "Clarke White",
+        "assist2_name": "Jeff Grimshaw"
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:29",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brady Ricci",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "08:46",
+        "player_jersey": "20",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:19",
+        "player_jersey": "8",
+        "player_name": "Corey Fung",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "08:46",
+        "player_jersey": "7",
+        "player_name": "Clarke White",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  }
+]

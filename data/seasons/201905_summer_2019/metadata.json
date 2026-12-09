@@ -1,0 +1,47 @@
+{
+  "season_id": "201905",
+  "dir_name": "201905_summer_2019",
+  "label": "Summer 2019",
+  "site_season_label": "Summer 2019",
+  "year": 2019,
+  "term": "summer",
+  "source_site": "historical_tnhl",
+  "status": "played",
+  "league": "905",
+  "day_of_week": "Wednesday",
+  "division_id": 3035,
+  "division_name": "R-5",
+  "team_id": 20147,
+  "team_name": "Blue Devils",
+  "logo_src": "/TeamLogos/BlueDevils1.png",
+  "playoff_format": "round_robin",
+  "regular_season_record": {
+    "standing_pos": 2,
+    "division_teams": 6,
+    "gp": 13,
+    "w": 5,
+    "l": 4,
+    "t": 4,
+    "gf": 40,
+    "ga": 36,
+    "pts": 14,
+    "pim": 34,
+    "diff": 4
+  },
+  "gamesheets_count": 13,
+  "playoff_record": {
+    "gp": 2,
+    "w": 0,
+    "l": 2,
+    "otl": 0,
+    "t": 0,
+    "gf": 4,
+    "ga": 7
+  },
+  "source_urls": {
+    "stats": "https://histroricalstats.truenorthhockey.com/asp_pages/Stats.aspx?season_id=201905&stats_id=2",
+    "team": "https://histroricalstats.truenorthhockey.com/asp_pages/Team.aspx?team_id=20147",
+    "division": "https://histroricalstats.truenorthhockey.com/asp_pages/Division.aspx?division_id=3035",
+    "playoff": "https://histroricalstats.truenorthhockey.com/asp_pages/DivisionPlayoffRR.aspx?division_id=3035"
+  }
+}

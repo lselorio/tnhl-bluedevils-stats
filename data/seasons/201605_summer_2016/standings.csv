@@ -1,0 +1,7 @@
+season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
+201605,1,18034,Blue Devils,True,13,9,4,0,72,47,18,36,25
+201605,2,18055,Barley Boys,False,13,8,4,1,50,40,17,54,10
+201605,3,18016,Scorgasms,False,13,7,4,2,52,51,16,42,1
+201605,4,18196,Rangers,False,13,6,5,2,38,42,14,50,-4
+201605,5,18223,Strikers,False,13,6,6,1,54,45,13,44,9
+201605,6,18113,Stingers,False,13,1,12,0,36,71,2,36,-35
