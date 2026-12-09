@@ -934,6 +934,120 @@ def main():
         for opp, v in sorted(mercy_opp.items(), key=lambda kv: (-(kv[1]["wins"] + kv[1]["losses"]), -kv[1]["wins"]))
     ]
 
+    # --- Franchise Streaks (Top 5 Win, Unbeaten, Losing, Winless — Regular & All Games) ---
+    def infer_po_iso(date_raw: str | None, sid: str) -> str:
+        s = (date_raw or "").strip()
+        m = re.match(r"^([A-Za-z]+)\s+(\d{1,2})", s)
+        if not m:
+            return f"{sid[:4]}-12-31"
+        base_yr = int(sid[:4])
+        term = sid[4:]
+        for fmt in ("%b %d", "%B %d"):
+            try:
+                d = dt.datetime.strptime(f"{m.group(1)} {m.group(2)}", fmt)
+                yr = base_yr + 1 if (term == "09" and d.month <= 6) else base_yr
+                return f"{yr:04d}-{d.month:02d}-{d.day:02d}"
+            except ValueError:
+                pass
+        return f"{base_yr}-12-31"
+
+    reg_chrono = [{
+        "season_id": g["season_id"],
+        "season_label": season_label_map.get(g["season_id"], g["season_id"]),
+        "date_iso": g["date_iso"] or "",
+        "game_id": g["game_id"] or 0,
+        "game_type": "regular",
+        "bd_score": g["bd_score"] or 0,
+        "opp_score": g["opp_score"] or 0,
+        "result": g["result"],
+    } for g in reg_games]
+    reg_chrono.sort(key=lambda x: (x["date_iso"], x["game_id"]))
+
+    po_chrono = []
+    for pg in all_po_games:
+        if not pg["involves_blue_devils"] or pg["home_score"] is None or pg["away_score"] is None:
+            continue
+        bs = po_bs_by_gid.get(pg["game_id"])
+        if bs:
+            d_iso = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
+            bd_sc, opp_sc, res = bs["bd_score"] or 0, bs["opp_score"] or 0, bs["result"]
+        else:
+            is_h = "blue devil" in (pg["home_team"] or "").lower()
+            d_iso = infer_po_iso(pg["date_raw"], pg["season_id"])
+            bd_sc = (pg["home_score"] if is_h else pg["away_score"]) or 0
+            opp_sc = (pg["away_score"] if is_h else pg["home_score"]) or 0
+            res = pg["bd_result"]
+        po_chrono.append({
+            "season_id": pg["season_id"],
+            "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
+            "date_iso": d_iso,
+            "game_id": pg["game_id"] or pg["id"],
+            "game_type": "playoff",
+            "bd_score": bd_sc,
+            "opp_score": opp_sc,
+            "result": res,
+        })
+
+    all_chrono = sorted(reg_chrono + po_chrono, key=lambda x: (x["date_iso"], 1 if x["game_type"] == "playoff" else 0, x["game_id"]))
+
+    def compute_streak_bundle(glist: list[dict]) -> dict:
+        def top_streaks(pred):
+            runs = []
+            cur = []
+            for g in glist:
+                if pred(g["result"]):
+                    cur.append(g)
+                else:
+                    if cur:
+                        runs.append(cur)
+                        cur = []
+            if cur:
+                runs.append(cur)
+            out = []
+            for st in runs:
+                is_active = (st[-1] is glist[-1]) if glist else False
+                w = sum(1 for x in st if x["result"] == "W")
+                l = sum(1 for x in st if x["result"] == "L")
+                t = sum(1 for x in st if x["result"] in ("T", "OTL"))
+                gf = sum(x["bd_score"] for x in st)
+                ga = sum(x["opp_score"] for x in st)
+                out.append({
+                    "len": len(st), "w": w, "l": l, "t": t,
+                    "gf": gf, "ga": ga, "diff": gf - ga,
+                    "start_date": st[0]["date_iso"], "end_date": st[-1]["date_iso"],
+                    "start_season_id": st[0]["season_id"], "end_season_id": st[-1]["season_id"],
+                    "start_season": st[0]["season_label"], "end_season": st[-1]["season_label"],
+                    "active": is_active,
+                })
+            out.sort(key=lambda x: (-x["len"], x["end_date"]), reverse=False)
+            out.sort(key=lambda x: (-x["len"], -int(x["end_date"].replace("-", "") or "0")))
+            return out[:5]
+
+        # Current active streak
+        cur_streak = {"type": "—", "len": 0}
+        if glist:
+            last_res = glist[-1]["result"]
+            cnt = 0
+            for g in reversed(glist):
+                if g["result"] == last_res:
+                    cnt += 1
+                else:
+                    break
+            cur_streak = {"type": last_res, "len": cnt}
+
+        return {
+            "current": cur_streak,
+            "win": top_streaks(lambda r: r == "W"),
+            "unbeaten": top_streaks(lambda r: r in ("W", "T")),
+            "losing": top_streaks(lambda r: r in ("L", "OTL")),
+            "winless": top_streaks(lambda r: r in ("L", "T", "OTL")),
+        }
+
+    streaks = {
+        "regular": compute_streak_bundle(reg_chrono),
+        "all": compute_streak_bundle(all_chrono),
+    }
+
     # Write core.json
     core_payload = {
         "generated_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
@@ -958,6 +1072,7 @@ def main():
             "losses": mercy_losses,
             "by_opponent": mercy_by_opp,
         },
+        "streaks": streaks,
         "playoff_boxscore_games": playoff_boxscore_games,
         "rivalries": rivalries,
         "opponent_players": opponent_players[:400],  # top 400 opponent players by pts

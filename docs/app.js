@@ -28,6 +28,7 @@
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
     goalieHistMode: 'all',        // 'all' | 'regular' | 'playoffs'
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
+    streaksMode: 'regular',       // 'regular' | 'all'
   };
 
   // ---- Utilities ----
@@ -322,6 +323,36 @@
     const b = state.core.banners;
     const cur = state.core.seasons.find((s) => s.status === 'in_progress');
     const activeSeasons = state.core.seasons.filter((s) => s.status === 'played' || s.status === 'in_progress');
+    const stData = state.core.streaks && state.core.streaks[state.streaksMode];
+    const curStreak = state.core.streaks && state.core.streaks.regular && state.core.streaks.regular.current;
+
+    const renderStreakTable = (title, rows, color, showRecord) => `
+      <div>
+        <h4 style="margin:0 0 8px;color:${color}">${title}</h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th class="num">Streak</th>${showRecord ? '<th class="num">Record</th>' : ''}<th class="num">GF-GA</th><th>Dates</th><th>Season(s)</th></tr>
+            </thead>
+            <tbody>
+              ${rows.map((r, i) => {
+                const spanHtml = r.start_season_id === r.end_season_id
+                  ? `<button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`
+                  : `<button class="link-btn" data-open-season="${r.start_season_id}">${esc(r.start_season)}</button> → <button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`;
+                return `<tr class="${r.active ? 'highlight-row' : ''}">
+                  <td class="num">${i + 1}</td>
+                  <td class="num"><strong style="color:${color}">${r.len} GP</strong> ${r.active ? '<span class="badge badge-w">ACTIVE</span>' : ''}</td>
+                  ${showRecord ? `<td class="num">${r.w}-${r.l}-${r.t}</td>` : ''}
+                  <td class="num">${r.gf}-${r.ga}</td>
+                  <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.start_date)} → ${esc(r.end_date)}</td>
+                  <td style="font-size:12px">${spanHtml}</td>
+                </tr>`;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
 
     el.innerHTML = `
       <div class="section-head">
@@ -344,7 +375,7 @@
         </div>
         <div class="kpi-card green">
           <div class="kpi-label">${cur ? esc(cur.label) + ' (Current)' : 'Latest Season'}</div>
-          <div class="kpi-value">${cur ? `${cur.w}-${cur.l}-${cur.t}` : '—'}</div>
+          <div class="kpi-value">${cur ? `${cur.w}-${cur.l}-${cur.t}` : '—'} ${curStreak && curStreak.len >= 2 ? `<span class="badge ${curStreak.type === 'W' ? 'badge-w' : 'badge-l'}" style="vertical-align:middle;font-size:12px">${curStreak.type}${curStreak.len}</span>` : ''}</div>
           <div class="kpi-detail">${cur ? `${cur.division_name} • Pos ${cur.standing_pos}/${cur.division_teams} • ${cur.gf} GF / ${cur.ga} GA (${fmtDiff(cur.diff)})` : ''}</div>
         </div>
         <div class="kpi-card purple">
@@ -440,6 +471,26 @@
         </div>
       </div>
 
+      ${stData ? `
+        <div class="card mb-24">
+          <div class="controls-bar">
+            <h3 class="card-title" style="margin:0">Franchise Streaks (Top 5 All-Time) <small>Active streak highlighted</small></h3>
+            <div class="pill-group" id="ov-streak-pills">
+              <button class="pill-btn ${state.streaksMode === 'regular' ? 'active' : ''}" data-sm="regular">Regular Season</button>
+              <button class="pill-btn ${state.streaksMode === 'all' ? 'active' : ''}" data-sm="all">All Games (incl. Playoffs)</button>
+            </div>
+          </div>
+          <div class="grid grid-2 mb-16">
+            ${renderStreakTable('5 Longest Winning Streaks', stData.win, '#34d399', false)}
+            ${renderStreakTable('5 Longest Unbeaten Streaks (No Losses)', stData.unbeaten, 'var(--cyan)', true)}
+          </div>
+          <div class="grid grid-2">
+            ${renderStreakTable('5 Longest Losing Streaks', stData.losing, '#f87171', false)}
+            ${renderStreakTable('5 Longest Winless Streaks (No Wins)', stData.winless, 'var(--gold)', true)}
+          </div>
+        </div>
+      ` : ''}
+
       <div class="card">
         <h3 class="card-title">Complete Franchise Timeline (2010–2027) <small>Click any played season to explore full stats &amp; box scores</small></h3>
         <div class="table-wrap">
@@ -487,6 +538,13 @@
         renderOverview();
       });
     });
+    el.querySelectorAll('#ov-streak-pills .pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.streaksMode = btn.dataset.sm;
+        renderOverview();
+      });
+    });
+    applyStickyColumns(el);
 
     // Render Trend Chart
     const labels = activeSeasons.map((s) => s.label.replace('Summer ', 'S').replace('Winter ', 'W'));
