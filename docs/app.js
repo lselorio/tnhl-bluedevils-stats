@@ -30,6 +30,7 @@
     goalieHistMode: 'all',        // 'all' | 'regular' | 'playoffs'
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
     streaksMode: 'regular',       // 'regular' | 'all'
+    penaltiesMode: 'all',         // 'all' | 'regular' | 'playoffs'
   };
 
   // ---- Utilities ----
@@ -275,6 +276,7 @@
       case 'goaltending': renderGoaltending(); break;
       case 'bestgames': renderBestGames(); break;
       case 'mercy': renderMercy(); break;
+      case 'penalties': renderPenalties(); break;
       case 'season': renderSeasonExplorer(); break;
       case 'rivalries': renderRivalries(); break;
       case 'splits': renderSplits(); break;
@@ -288,7 +290,7 @@
       const sid = h.split('/')[1];
       return { tab: 'season', seasonId: sid || '202609' };
     }
-    const valid = ['overview', 'playoffs', 'leaderboards', 'goaltending', 'bestgames', 'mercy', 'season', 'rivalries', 'splits'];
+    const valid = ['overview', 'playoffs', 'leaderboards', 'goaltending', 'bestgames', 'mercy', 'penalties', 'season', 'rivalries', 'splits'];
     return { tab: valid.includes(h) ? h : 'overview', seasonId: null };
   }
 
@@ -1422,6 +1424,160 @@
         state.mercyMode = b.dataset.m;
         renderMercy();
       });
+    });
+    applyStickyColumns(el);
+  }
+
+  // =========================================================================
+  // TAB 3D: SIN BIN / PENALTIES HUB
+  // =========================================================================
+  function renderPenalties() {
+    const el = document.getElementById('tab-penalties');
+    const mode = state.penaltiesMode;
+    const data = state.core.penalties[mode];
+    const sum = data.summary;
+    const topKing = data.leaders[0];
+
+    el.innerHTML = `
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Sin Bin — Penalty Breakdown</h2>
+          <p class="section-sub">100% infraction-level tracking across all 526 Blue Devils box scores (Summer 2010 – Winter 2026-27).</p>
+        </div>
+        <div class="pill-group" id="pen-mode-pills">
+          <button class="pill-btn ${mode === 'all' ? 'active' : ''}" data-m="all">All Games</button>
+          <button class="pill-btn ${mode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
+          <button class="pill-btn ${mode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4 mb-24">
+        <div class="kpi-card gold">
+          <div class="kpi-label">Blue Devils Penalties</div>
+          <div class="kpi-value">${sum.bd_pim} PIM</div>
+          <div class="kpi-detail">${sum.bd_calls} calls • ${sum.bd_pim_pg} PIM/G across ${sum.gp} GP</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Opponent Penalties</div>
+          <div class="kpi-value">${sum.opp_pim} PIM</div>
+          <div class="kpi-detail">${sum.opp_calls} calls • ${sum.opp_pim_pg} PIM/G (${sum.opp_pim > sum.bd_pim ? 'BD cleaner!' : 'Opp cleaner'})</div>
+        </div>
+        <div class="kpi-card purple">
+          <div class="kpi-label">Ejections &amp; Misconducts</div>
+          <div class="kpi-value">${sum.ejections} Eject</div>
+          <div class="kpi-detail">${sum.misconducts} Misconducts • ${data.majors.length} total major/eject events</div>
+        </div>
+        <div class="kpi-card green">
+          <div class="kpi-label">All-Time Sin Bin Leader</div>
+          <div class="kpi-value">${topKing ? esc(topKing.player_name) : '—'}</div>
+          <div class="kpi-detail">${topKing ? `${topKing.pim} PIM (${topKing.calls} calls) • Sig: ${esc(topKing.sig_infraction)}` : ''}</div>
+        </div>
+      </div>
+
+      <div class="card mb-24">
+        <h3 class="card-title">Top 12 Infractions — Blue Devils vs. Opponents</h3>
+        <div class="chart-box short">
+          <canvas id="chart-pen-infs"></canvas>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Penalty Breakdown &amp; "King of Each Penalty" <small>Click any player for their Penalty Log</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Infraction</th><th class="num">BD</th><th class="num">BD PIM</th><th class="num">Opp</th><th>Blue Devils King</th></tr>
+              </thead>
+              <tbody>
+                ${data.by_infraction.filter((x) => x.bd_calls > 0).map((x) => `
+                  <tr>
+                    <td><strong>${esc(x.infraction)}</strong></td>
+                    <td class="num"><strong>${x.bd_calls}</strong></td>
+                    <td class="num">${x.bd_pim}</td>
+                    <td class="num" style="color:var(--text-muted)">${x.opp_calls}</td>
+                    <td>${x.king ? `<button class="link-btn" data-open-player="${esc(x.king)}">${esc(x.king)}</button> <span style="font-size:11px;color:var(--text-muted)">(${x.king_calls}x)</span>` : '—'}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">All-Time Sin Bin Leaders <small>With each player's signature penalty</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>#</th><th>Player</th><th class="num">Calls</th><th class="num">PIM</th><th class="num">Eject</th><th>Signature Penalty</th></tr>
+              </thead>
+              <tbody>
+                ${data.leaders.map((l, i) => `
+                  <tr>
+                    <td class="num">${i + 1}</td>
+                    <td><button class="link-btn" data-open-player="${esc(l.player_name)}">${esc(l.player_name)}</button></td>
+                    <td class="num">${l.calls}</td>
+                    <td class="num"><strong style="color:var(--gold)">${l.pim}</strong></td>
+                    <td class="num">${l.ejections || '—'}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(l.sig_infraction)} (${l.sig_calls}x)</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Game Ejections, Misconducts &amp; 4+ Min Penalties (${data.majors.length}) <small>Click any row for box score</small></h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Date</th><th>Player</th><th>Infraction</th><th class="num">PIM</th><th>Per/Time</th><th>Opponent</th><th class="num">Score</th></tr>
+            </thead>
+            <tbody>
+              ${data.majors.length ? data.majors.map((r) => `
+                <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                  <td style="white-space:nowrap;font-size:12px">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
+                  <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                  <td><span class="badge ${r.infraction.toLowerCase().includes('ejection') || r.infraction.toLowerCase().includes('misconduct') ? 'badge-l' : 'badge-otl'}">${esc(r.infraction)}</span></td>
+                  <td class="num"><strong>${r.pim}</strong></td>
+                  <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${r.period ? `P${esc(r.period)}` : '—'} ${esc(r.time)}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                  <td class="num" style="white-space:nowrap">${esc(r.score)} ${resultBadge(r.result)}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No major penalties in this category.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+
+    el.querySelectorAll('#pen-mode-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.penaltiesMode = b.dataset.m;
+        renderPenalties();
+      });
+    });
+
+    const top12 = data.by_infraction.filter((x) => x.bd_calls > 0).slice(0, 12);
+    makeChart('pen_infs', 'chart-pen-infs', {
+      type: 'bar',
+      data: {
+        labels: top12.map((x) => x.infraction),
+        datasets: [
+          { label: 'Blue Devils', data: top12.map((x) => x.bd_calls), backgroundColor: '#3b82f6', borderRadius: 3 },
+          { label: 'Opponents', data: top12.map((x) => x.opp_calls), backgroundColor: 'rgba(245, 158, 11, 0.72)', borderRadius: 3 },
+        ],
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { labels: { color: '#cbd5e1' } } },
+        scales: {
+          x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+          y: { beginAtZero: true, ticks: { color: chartDefaults.tickColor }, grid: { color: chartDefaults.gridColor } },
+        },
+      },
     });
     applyStickyColumns(el);
   }
@@ -2602,6 +2758,7 @@
     const linemates = (pDetail && pDetail.linemates) || [];
     const games = (pDetail && pDetail.games) || [];
     const goals = (pDetail && pDetail.goals) || [];
+    const penalties = (pDetail && pDetail.penalties) || [];
 
     const winterSeasons = seasons.filter((s) => s.term === 'winter');
     const summerSeasons = seasons.filter((s) => s.term === 'summer');
@@ -2620,10 +2777,11 @@
     // Local modal state for sorting & term filtering
     let pmTerm = 'all'; // 'all' | 'winter' | 'summer'
     let pmSeasonSort = { col: 'season_id', dir: 'desc' };
-    let pmLogView = 'games'; // 'games' | 'goals'
+    let pmLogView = 'games'; // 'games' | 'goals' | 'penalties'
     let pmLogFilter = 'all'; // 'all' | 'R' | 'P'
     let pmLogSort = { col: 'd', dir: 'desc' };
     let pmGoalSort = { col: 'n', dir: 'desc' };
+    let pmPenSort = { col: 'd', dir: 'desc' };
 
     const updateSeasonChart = (filteredSeasons) => {
       const chartWrap = document.getElementById('pm-chart-wrap');
@@ -2825,6 +2983,78 @@
         return;
       }
 
+      if (pmLogView === 'penalties') {
+        const filtered = pmLogFilter === 'all' ? penalties : penalties.filter((p) => p.gt === pmLogFilter);
+        const dir = pmPenSort.dir === 'asc' ? 1 : -1;
+        const col = pmPenSort.col;
+        const sorted = [...filtered].sort((a, b) => {
+          const va = a[col] ?? '';
+          const vb = b[col] ?? '';
+          if (typeof va === 'string') return va.localeCompare(String(vb)) * dir;
+          return (va - vb) * dir;
+        });
+
+        if (summaryEl) {
+          const totPim = filtered.reduce((acc, x) => acc + (x.pim || 0), 0);
+          const counts = {};
+          filtered.forEach((x) => { counts[x.inf] = (counts[x.inf] || 0) + 1; });
+          const topInfs = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 5);
+          summaryEl.classList.remove('hidden');
+          summaryEl.innerHTML = `
+            <span class="badge badge-gold">Total: ${filtered.length} calls (${totPim} PIM)</span>
+            ${topInfs.map(([k, v]) => `<span class="badge badge-muted">${esc(k)}: ${v}</span>`).join('')}
+          `;
+        }
+
+        const th = (key, label, isNum = true) => {
+          const cls = [isNum ? 'num' : '', 'sortable', pmPenSort.col === key ? `sort-${pmPenSort.dir}` : ''].join(' ');
+          return `<th class="${cls}" data-pmp-sort="${key}">${label}</th>`;
+        };
+
+        wrap.innerHTML = `
+          <table class="data-table">
+            <thead>
+              <tr>
+                ${th('d', 'Date', false)}
+                <th>Type</th>
+                ${th('opp', 'Opponent', false)}
+                ${th('per', 'Per', false)}
+                <th>Time</th>
+                ${th('inf', 'Infraction', false)}
+                ${th('pim', 'PIM')}
+                <th class="num">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${sorted.length ? sorted.map((p) => `
+                <tr class="clickable" data-open-game="${p.sid}:${p.gid}:${p.gt === 'P' ? 'playoff' : 'regular'}">
+                  <td style="white-space:nowrap">${esc(p.d)}</td>
+                  <td>${p.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(p.opp)}">${esc(p.opp)}</button></td>
+                  <td>${p.per ? `P${esc(p.per)}` : '—'}</td>
+                  <td style="white-space:nowrap;color:var(--text-muted)">${esc(p.tm || '—')}</td>
+                  <td><strong>${esc(p.inf)}</strong></td>
+                  <td class="num"><strong style="color:var(--gold)">${p.pim}</strong></td>
+                  <td class="num" style="white-space:nowrap">${esc(p.sc)} ${resultBadge(p.res)}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="8" style="color:var(--text-dim)">No penalties in this category (Lady Byng material!).</td></tr>'}
+            </tbody>
+          </table>
+        `;
+
+        wrap.querySelectorAll('[data-pmp-sort]').forEach((h) => {
+          h.addEventListener('click', () => {
+            const k = h.dataset.pmpSort;
+            pmPenSort = pmPenSort.col === k
+              ? { col: k, dir: pmPenSort.dir === 'desc' ? 'asc' : 'desc' }
+              : { col: k, dir: (k === 'opp' || k === 'inf' || k === 'per') ? 'asc' : 'desc' };
+            renderLogSection();
+          });
+        });
+        applyStickyColumns(wrap);
+        return;
+      }
+
       if (summaryEl) summaryEl.classList.add('hidden');
       const filtered = pmLogFilter === 'all' ? games : games.filter((g) => g.gt === pmLogFilter);
       const dir = pmLogSort.dir === 'asc' ? 1 : -1;
@@ -2983,11 +3213,12 @@
           <div class="table-wrap mb-16" id="pm-season-table-wrap"></div>
         ` : ''}
 
-        ${(games.length || goals.length) ? `
+        ${(games.length || goals.length || penalties.length) ? `
           <div class="controls-bar" style="margin-bottom:8px">
             <div class="pill-group" id="pm-log-view">
               <button class="pill-btn active" data-v="games">Game Log (${games.length})</button>
               <button class="pill-btn" data-v="goals">Goal Log (${goals.length})</button>
+              <button class="pill-btn" data-v="penalties">Penalty Log (${penalties.length})</button>
             </div>
             <div class="pill-group" id="pm-log-filter">
               <button class="pill-btn active" data-f="all">All</button>

@@ -1117,6 +1117,108 @@ def main():
         "all": compute_streak_bundle(all_chrono),
     }
 
+    # --- Sin Bin / Penalties Hub (100% infraction coverage 2010 - 2026-27) ---
+    all_pen_rows = [dict(r) for r in c.execute("""
+        SELECT gp.season_id, gp.game_id, gp.game_type, gp.is_blue_devils,
+               gp.period, gp.time_remaining, gp.player_jersey, gp.player_name,
+               gp.pim, gp.infraction, g.date_iso, g.opponent_name, g.bd_score, g.opp_score, g.result
+        FROM game_penalties gp
+        JOIN games g ON g.game_id = gp.game_id AND g.season_id = gp.season_id
+        ORDER BY g.date_iso DESC, gp.game_id DESC, gp.id DESC
+    """).fetchall()]
+
+    def build_penalties_bundle(rows: list[dict], gp_count: int) -> dict:
+        bd_rows = [r for r in rows if r["is_blue_devils"]]
+        opp_rows = [r for r in rows if not r["is_blue_devils"]]
+
+        inf_map = defaultdict(lambda: {"bd_calls": 0, "bd_pim": 0, "opp_calls": 0, "opp_pim": 0, "bd_players": defaultdict(int)})
+        pl_map = defaultdict(lambda: {"calls": 0, "pim": 0, "ejections": 0, "misconducts": 0, "infs": defaultdict(int)})
+
+        for r in bd_rows:
+            inf = (r["infraction"] or "Unknown").strip()
+            pim = r["pim"] or 0
+            pname = (r["player_name"] or "").strip()
+            inf_map[inf]["bd_calls"] += 1
+            inf_map[inf]["bd_pim"] += pim
+            if pname:
+                inf_map[inf]["bd_players"][pname] += 1
+                pl_map[pname]["calls"] += 1
+                pl_map[pname]["pim"] += pim
+                pl_map[pname]["infs"][inf] += 1
+                if "ejection" in inf.lower():
+                    pl_map[pname]["ejections"] += 1
+                if "misconduct" in inf.lower():
+                    pl_map[pname]["misconducts"] += 1
+
+        for r in opp_rows:
+            inf = (r["infraction"] or "Unknown").strip()
+            pim = r["pim"] or 0
+            inf_map[inf]["opp_calls"] += 1
+            inf_map[inf]["opp_pim"] += pim
+
+        by_infraction = []
+        for inf, d in inf_map.items():
+            top_p, top_c = ("", 0)
+            if d["bd_players"]:
+                top_p, top_c = max(d["bd_players"].items(), key=lambda kv: (kv[1], kv[0]))
+            by_infraction.append({
+                "infraction": inf,
+                "bd_calls": d["bd_calls"], "bd_pim": d["bd_pim"],
+                "opp_calls": d["opp_calls"], "opp_pim": d["opp_pim"],
+                "king": top_p, "king_calls": top_c,
+            })
+        by_infraction.sort(key=lambda x: (-x["bd_calls"], -x["bd_pim"], x["infraction"]))
+
+        sin_bin_leaders = []
+        for pname, d in pl_map.items():
+            sig_inf, sig_cnt = max(d["infs"].items(), key=lambda kv: (kv[1], kv[0])) if d["infs"] else ("", 0)
+            sin_bin_leaders.append({
+                "player_name": pname,
+                "calls": d["calls"], "pim": d["pim"],
+                "ejections": d["ejections"], "misconducts": d["misconducts"],
+                "sig_infraction": sig_inf, "sig_calls": sig_cnt,
+            })
+        sin_bin_leaders.sort(key=lambda x: (-x["pim"], -x["calls"], x["player_name"]))
+
+        majors = [{
+            "season_id": r["season_id"],
+            "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+            "game_id": r["game_id"],
+            "game_type": r["game_type"],
+            "date_iso": r["date_iso"] or "",
+            "player_name": r["player_name"] or f"#{r['player_jersey']}",
+            "infraction": r["infraction"] or "",
+            "pim": r["pim"] or 0,
+            "period": r["period"] or "",
+            "time": r["time_remaining"] or "",
+            "opponent": r["opponent_name"] or "",
+            "score": f"{r['bd_score']}-{r['opp_score']}",
+            "result": r["result"] or "",
+        } for r in bd_rows if (r["pim"] or 0) >= 4 or "ejection" in (r["infraction"] or "").lower() or "misconduct" in (r["infraction"] or "").lower()]
+
+        bd_pim_tot = sum(r["pim"] or 0 for r in bd_rows)
+        opp_pim_tot = sum(r["pim"] or 0 for r in opp_rows)
+        return {
+            "summary": {
+                "gp": gp_count,
+                "bd_calls": len(bd_rows), "bd_pim": bd_pim_tot,
+                "bd_pim_pg": round(bd_pim_tot / gp_count, 2) if gp_count else 0.0,
+                "opp_calls": len(opp_rows), "opp_pim": opp_pim_tot,
+                "opp_pim_pg": round(opp_pim_tot / gp_count, 2) if gp_count else 0.0,
+                "ejections": sum(1 for r in bd_rows if "ejection" in (r["infraction"] or "").lower()),
+                "misconducts": sum(1 for r in bd_rows if "misconduct" in (r["infraction"] or "").lower()),
+            },
+            "by_infraction": by_infraction,
+            "leaders": sin_bin_leaders[:30],
+            "majors": majors,
+        }
+
+    penalties = {
+        "all": build_penalties_bundle(all_pen_rows, len(reg_games) + len(po_bs_games)),
+        "regular": build_penalties_bundle([r for r in all_pen_rows if r["game_type"] == "regular"], len(reg_games)),
+        "playoffs": build_penalties_bundle([r for r in all_pen_rows if r["game_type"] == "playoff"], len(po_bs_games)),
+    }
+
     # Write core.json
     core_payload = {
         "generated_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
@@ -1142,6 +1244,7 @@ def main():
             "by_opponent": mercy_by_opp,
         },
         "streaks": streaks,
+        "penalties": penalties,
         "playoff_boxscore_games": playoff_boxscore_games,
         "rivalries": rivalries,
         "opponent_players": opponent_players[:400],  # top 400 opponent players by pts
@@ -1236,6 +1339,24 @@ def main():
             "a2": a2,
         })
 
+    bd_pens_by_player = defaultdict(list)
+    for r in all_pen_rows:
+        if not r["is_blue_devils"] or not r["player_name"]:
+            continue
+        bd_pens_by_player[r["player_name"]].append({
+            "sid": r["season_id"],
+            "gid": r["game_id"],
+            "gt": "P" if r["game_type"] == "playoff" else "R",
+            "d": r["date_iso"] or "",
+            "opp": r["opponent_name"] or "",
+            "sc": f"{r['bd_score']}-{r['opp_score']}",
+            "res": r["result"] or "",
+            "per": r["period"] or "",
+            "tm": r["time_remaining"] or "",
+            "pim": r["pim"] or 0,
+            "inf": r["infraction"] or "",
+        })
+
     bd_players_detail = {}
     for name in all_bd_player_names:
         top_mates = [
@@ -1250,6 +1371,7 @@ def main():
             "linemates": top_mates,
             "games": bd_logs_by_player[name],
             "goals": list(reversed(glist)),
+            "penalties": bd_pens_by_player[name],
         }
 
     # Top 200 opponent players' game logs vs Blue Devils
