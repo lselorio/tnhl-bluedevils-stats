@@ -1255,6 +1255,50 @@ def main():
     write_json(OUT_DIR / "core.json", core_payload)
 
     # --- Per-season lazy bundles: docs/data/seasons/<season_id>.json ---
+    # Build lowercase -> canonical name map from the already-canonicalized SQLite DB
+    # plus NAME_ALIASES from build_database so Season Explorer rosters & Box Score links
+    # always resolve to players_detail.json.
+    from build_database import NAME_ALIASES, canon_name as _canon_name
+
+    canon_map = {}
+    for tbl, cols in [
+        ("player_season_stats", ["player_name"]),
+        ("goalie_season_stats", ["player_name"]),
+        ("division_leaders", ["player_name"]),
+        ("game_player_stats", ["player_name"]),
+        ("game_goals", ["scorer_name", "assist1_name", "assist2_name"]),
+        ("game_penalties", ["player_name"]),
+        ("games", ["home_goalie", "away_goalie", "bd_goalie"]),
+    ]:
+        for col in cols:
+            for (nm,) in c.execute(f"SELECT DISTINCT {col} FROM {tbl} WHERE {col} IS NOT NULL AND {col} != ''").fetchall():
+                canon_map.setdefault(nm.lower(), nm)
+    for alias_low, target in NAME_ALIASES.items():
+        canon_map[alias_low] = canon_map.get(target.lower(), target)
+
+    def normalize_name(raw: str | None) -> str | None:
+        return _canon_name(raw, canon_map)
+
+    def normalize_game_list(games_list: list) -> list:
+        for g in games_list:
+            for k in ("home_goalie", "away_goalie", "bd_goalie"):
+                if g.get(k):
+                    g[k] = normalize_name(g[k])
+            for side in ("home_roster", "away_roster"):
+                for pl in g.get(side, []):
+                    if pl.get("player_name"):
+                        pl["player_name"] = normalize_name(pl["player_name"])
+            for side in ("home_scoring", "away_scoring"):
+                for gl in g.get(side, []):
+                    for k in ("scorer_name", "assist1_name", "assist2_name"):
+                        if gl.get(k):
+                            gl[k] = normalize_name(gl[k])
+            for side in ("home_penalties", "away_penalties"):
+                for pn in g.get(side, []):
+                    if pn.get("player_name"):
+                        pn["player_name"] = normalize_name(pn["player_name"])
+        return games_list
+
     seasons_out = OUT_DIR / "seasons"
     seasons_out.mkdir(parents=True, exist_ok=True)
     for s in seasons:
@@ -1262,19 +1306,59 @@ def main():
         if not s["dir_name"]:
             continue
         sdir = SEASONS_SRC_DIR / s["dir_name"]
+
+        # Read canonicalized & merged season skater/goalie stats from DB-normalized rows
+        raw_skaters = json.loads((sdir / "team_roster_stats.json").read_text(encoding="utf-8"))
+        sk_merged = {}
+        for p in raw_skaters:
+            cname = normalize_name(p.get("player_name"))
+            if cname not in sk_merged:
+                sk_merged[cname] = dict(p, player_name=cname)
+            else:
+                m = sk_merged[cname]
+                if not m.get("jersey") and p.get("jersey"):
+                    m["jersey"] = p["jersey"]
+                for k in ("gp", "g", "a", "pts", "pim"):
+                    m[k] = (m.get(k) or 0) + (p.get(k) or 0)
+        skaters_list = sorted(sk_merged.values(), key=lambda x: (-(x.get("pts") or 0), -(x.get("g") or 0), x["player_name"]))
+
+        raw_goalies = json.loads((sdir / "team_goalie_stats.json").read_text(encoding="utf-8"))
+        gl_merged = {}
+        for g in raw_goalies:
+            cname = normalize_name(g.get("player_name"))
+            if cname not in gl_merged:
+                gl_merged[cname] = dict(g, player_name=cname)
+            else:
+                m = gl_merged[cname]
+                if not m.get("jersey") and g.get("jersey"):
+                    m["jersey"] = g["jersey"]
+                for k in ("gp", "ga", "sho"):
+                    m[k] = (m.get(k) or 0) + (g.get(k) or 0)
+                m["gaa"] = round(m["ga"] / m["gp"], 2) if m["gp"] else None
+        goalies_list = sorted(gl_merged.values(), key=lambda x: (-(x.get("gp") or 0), x["player_name"]))
+
+        div_leaders = json.loads((sdir / "division_leaders.json").read_text(encoding="utf-8"))
+        for cat in ("skaters", "goalies", "penalties"):
+            for r in div_leaders.get(cat, []):
+                if r.get("player_name"):
+                    r["player_name"] = normalize_name(r["player_name"])
+
+        game_logs = normalize_game_list(json.loads((sdir / "game_logs.json").read_text(encoding="utf-8")))
+        po_game_logs = normalize_game_list(
+            json.loads((sdir / "playoff_game_logs.json").read_text(encoding="utf-8"))
+            if (sdir / "playoff_game_logs.json").exists() else []
+        )
+
         bundle = {
             "metadata": json.loads((sdir / "metadata.json").read_text(encoding="utf-8")),
             "playoff_finish": s["playoff_finish"],
             "standings": json.loads((sdir / "standings.json").read_text(encoding="utf-8")),
-            "skaters": json.loads((sdir / "team_roster_stats.json").read_text(encoding="utf-8")),
-            "goalies": json.loads((sdir / "team_goalie_stats.json").read_text(encoding="utf-8")),
-            "division_leaders": json.loads((sdir / "division_leaders.json").read_text(encoding="utf-8")),
+            "skaters": skaters_list,
+            "goalies": goalies_list,
+            "division_leaders": div_leaders,
             "playoff_results": json.loads((sdir / "playoff_results.json").read_text(encoding="utf-8")),
-            "game_logs": json.loads((sdir / "game_logs.json").read_text(encoding="utf-8")),
-            "playoff_game_logs": (
-                json.loads((sdir / "playoff_game_logs.json").read_text(encoding="utf-8"))
-                if (sdir / "playoff_game_logs.json").exists() else []
-            ),
+            "game_logs": game_logs,
+            "playoff_game_logs": po_game_logs,
         }
         write_json(seasons_out / f"{sid}.json", bundle)
 

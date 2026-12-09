@@ -14,7 +14,9 @@ Usage:
 
 import csv
 import json
+import re
 import sqlite3
+from collections import defaultdict
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -396,7 +398,104 @@ ORDER BY season_id;
 """
 
 
-def insert_game_and_details(cur, g: dict, game_type: str):
+# Explicit canonical aliases (lowercase cleaned key -> canonical display name)
+# for confirmed spelling typos, spacing differences, and nicknames on the same player.
+NAME_ALIASES: dict[str, str] = {
+    "anthony di battista": "Anthony DiBattista",
+    "chris krokick": "Chris Krolick",
+    "mike aberdein": "Michael Aberdein",
+    "tony persaud": "Anthony Persaud",
+    "gary chang": "Gary Chang",
+}
+
+
+def strip_sub_suffix(name: str | None) -> str | None:
+    if name is None:
+        return None
+    s = re.sub(r"\s+", " ", name.replace("\xa0", " ")).strip()
+    if not s:
+        return s
+    # Keep placeholder goalies untouched
+    if "default goal" in s.lower():
+        return s
+    # Strip trailing "- SUB", "- Sub", "(Sub)", "SUB"
+    s = re.sub(r"\s*[-–(]?\s*\bsub\b\s*\)?\s*$", "", s, flags=re.I).strip()
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def build_canonical_name_map(season_dirs: dict) -> dict[str, str]:
+    """Scan all season JSONs to pick the best proper-cased canonical name per lowercase key."""
+    counts = defaultdict(lambda: defaultdict(int))
+
+    def record(raw: str | None):
+        cleaned = strip_sub_suffix(raw)
+        if not cleaned:
+            return
+        low = cleaned.lower()
+        if low in NAME_ALIASES:
+            cleaned = NAME_ALIASES[low]
+            low = cleaned.lower()
+        counts[low][cleaned] += 1
+
+    for _, (sdir, _) in season_dirs.items():
+        for fn in ("team_roster_stats.json", "team_goalie_stats.json"):
+            for r in json.loads((sdir / fn).read_text(encoding="utf-8")):
+                record(r.get("player_name"))
+        leaders = json.loads((sdir / "division_leaders.json").read_text(encoding="utf-8"))
+        for cat in ("skaters", "goalies", "penalties"):
+            for r in leaders.get(cat, []):
+                record(r.get("player_name"))
+        for fn in ("game_logs.json", "playoff_game_logs.json"):
+            p = sdir / fn
+            if not p.exists():
+                continue
+            for g in json.loads(p.read_text(encoding="utf-8")):
+                record(g.get("home_goalie"))
+                record(g.get("away_goalie"))
+                record(g.get("bd_goalie"))
+                for side in ("home_roster", "away_roster"):
+                    for pl in g.get(side, []):
+                        record(pl.get("player_name"))
+                for side in ("home_scoring", "away_scoring"):
+                    for gl in g.get(side, []):
+                        record(gl.get("scorer_name"))
+                        record(gl.get("assist1_name"))
+                        record(gl.get("assist2_name"))
+                for side in ("home_penalties", "away_penalties"):
+                    for pn in g.get(side, []):
+                        record(pn.get("player_name"))
+
+    canon_map = {}
+    for low_key, variants in counts.items():
+        def rank(item):
+            name, cnt = item
+            # Prefer proper mixed case (neither all-lower nor all-upper, and every word capitalized if possible)
+            is_mixed = (not name.islower()) and (not name.isupper())
+            words = name.split()
+            all_cap_start = all(w[0].isupper() for w in words if w and w[0].isalpha())
+            return (1 if is_mixed else 0, 1 if all_cap_start else 0, cnt)
+        best = max(variants.items(), key=rank)[0]
+        if best.islower() or best.isupper():
+            best = best.title()
+        canon_map[low_key] = best
+    for alias_low, target in NAME_ALIASES.items():
+        canon_map[alias_low] = canon_map.get(target.lower(), target)
+    return canon_map
+
+
+def canon_name(name: str | None, canon_map: dict[str, str]) -> str | None:
+    cleaned = strip_sub_suffix(name)
+    if not cleaned:
+        return cleaned
+    low = cleaned.lower()
+    if low in NAME_ALIASES:
+        target = NAME_ALIASES[low]
+        return canon_map.get(target.lower(), target)
+    return canon_map.get(low, cleaned)
+
+
+def insert_game_and_details(cur, g: dict, game_type: str, canon_map: dict[str, str]):
     cur.execute(
         """INSERT INTO games (
             game_id, season_id, game_type, bracket_or_stage, is_ot, date_iso, date_raw, time_raw,
@@ -410,8 +509,11 @@ def insert_game_and_details(cur, g: dict, game_type: str):
             g.get("league_banner"), g.get("ref1"), g.get("ref2"), g.get("home_team_id"), g.get("home_team"),
             g.get("home_score"), g.get("away_team_id"), g.get("away_team"), g.get("away_score"),
             int(bool(g.get("is_blue_devils_home"))), g.get("opponent_id"), g.get("opponent_name"),
-            g.get("bd_score"), g.get("opp_score"), g.get("result"), g.get("home_goalie"),
-            g.get("away_goalie"), g.get("bd_goalie"), int(bool(g.get("has_gamesheet"))),
+            g.get("bd_score"), g.get("opp_score"), g.get("result"),
+            canon_name(g.get("home_goalie"), canon_map),
+            canon_name(g.get("away_goalie"), canon_map),
+            canon_name(g.get("bd_goalie"), canon_map),
+            int(bool(g.get("has_gamesheet"))),
         ),
     )
 
@@ -432,7 +534,7 @@ def insert_game_and_details(cur, g: dict, game_type: str):
                 """INSERT INTO game_player_stats
                 (game_id, season_id, game_type, date_iso, side, team_name, is_blue_devils, jersey, player_name, g, a, pts, pim)
                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)""",
-                (gid, sid, game_type, date_iso, side, tname, int(is_bd), p["jersey"], p["player_name"], p["g"], p["a"], p["pts"], p["pim"]),
+                (gid, sid, game_type, date_iso, side, tname, int(is_bd), p["jersey"], canon_name(p["player_name"], canon_map), p["g"], p["a"], p["pts"], p["pim"]),
             )
         for gl in scoring:
             cur.execute(
@@ -442,7 +544,9 @@ def insert_game_and_details(cur, g: dict, game_type: str):
                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                 (gid, sid, game_type, side, tname, int(is_bd), gl["period"], gl["time_remaining"],
                  gl["scorer_jersey"], gl["assist1_jersey"], gl["assist2_jersey"],
-                 gl["scorer_name"], gl["assist1_name"], gl["assist2_name"]),
+                 canon_name(gl["scorer_name"], canon_map),
+                 canon_name(gl["assist1_name"], canon_map),
+                 canon_name(gl["assist2_name"], canon_map)),
             )
         for pn in penalties:
             cur.execute(
@@ -451,7 +555,7 @@ def insert_game_and_details(cur, g: dict, game_type: str):
                  player_jersey, player_name, pim, infraction)
                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
                 (gid, sid, game_type, side, tname, int(is_bd), pn["period"], pn["time_remaining"],
-                 pn["player_jersey"], pn["player_name"], pn["pim"], pn["infraction"]),
+                 pn["player_jersey"], canon_name(pn["player_name"], canon_map), pn["pim"], pn["infraction"]),
             )
 
 
@@ -479,6 +583,7 @@ def main():
             season_dirs[meta["season_id"]] = (sdir, meta)
 
     all_sids = sorted(set(not_found_by_sid.keys()) | set(season_dirs.keys()))
+    canon_map = build_canonical_name_map(season_dirs)
     seasons_index = []
 
     for sid in all_sids:
@@ -570,18 +675,63 @@ def main():
                  r["gp"], r["w"], r["l"], r["t"], r["gf"], r["ga"], r["pts"], r["pim"], r["diff"]),
             )
 
-        # Roster & Goalie stats
+        # Roster & Goalie stats (with canonical player names; merge any same-season SUB/case duplicates)
+        merged_skaters = {}
         for p in json.loads((sdir / "team_roster_stats.json").read_text(encoding="utf-8")):
+            cname = canon_name(p["player_name"], canon_map)
+            if cname not in merged_skaters:
+                merged_skaters[cname] = {
+                    "team_id": p["team_id"],
+                    "jersey": p["jersey"],
+                    "player_name": cname,
+                    "gp": p["gp"] or 0,
+                    "g": p["g"] or 0,
+                    "a": p["a"] or 0,
+                    "pts": p["pts"] or 0,
+                    "pim": p["pim"] or 0,
+                }
+            else:
+                m = merged_skaters[cname]
+                if not m["jersey"] and p["jersey"]:
+                    m["jersey"] = p["jersey"]
+                m["gp"] += p["gp"] or 0
+                m["g"] += p["g"] or 0
+                m["a"] += p["a"] or 0
+                m["pts"] += p["pts"] or 0
+                m["pim"] += p["pim"] or 0
+        for m in merged_skaters.values():
             cur.execute(
                 """INSERT INTO player_season_stats (season_id, team_id, jersey, player_name, gp, g, a, pts, pim)
                 VALUES (?,?,?,?,?,?,?,?,?)""",
-                (sid, p["team_id"], p["jersey"], p["player_name"], p["gp"], p["g"], p["a"], p["pts"], p["pim"]),
+                (sid, m["team_id"], m["jersey"], m["player_name"], m["gp"], m["g"], m["a"], m["pts"], m["pim"]),
             )
+
+        merged_goalies = {}
         for g in json.loads((sdir / "team_goalie_stats.json").read_text(encoding="utf-8")):
+            cname = canon_name(g["player_name"], canon_map)
+            if cname not in merged_goalies:
+                merged_goalies[cname] = {
+                    "team_id": g["team_id"],
+                    "jersey": g["jersey"],
+                    "player_name": cname,
+                    "gp": g["gp"] or 0,
+                    "ga": g["ga"] or 0,
+                    "gaa": g["gaa"],
+                    "sho": g["sho"] or 0,
+                }
+            else:
+                m = merged_goalies[cname]
+                if not m["jersey"] and g["jersey"]:
+                    m["jersey"] = g["jersey"]
+                m["gp"] += g["gp"] or 0
+                m["ga"] += g["ga"] or 0
+                m["sho"] += g["sho"] or 0
+                m["gaa"] = round(m["ga"] / m["gp"], 2) if m["gp"] else None
+        for m in merged_goalies.values():
             cur.execute(
                 """INSERT INTO goalie_season_stats (season_id, team_id, jersey, player_name, gp, ga, gaa, sho)
                 VALUES (?,?,?,?,?,?,?,?)""",
-                (sid, g["team_id"], g["jersey"], g["player_name"], g["gp"], g["ga"], g["gaa"], g["sho"]),
+                (sid, m["team_id"], m["jersey"], m["player_name"], m["gp"], m["ga"], m["gaa"], m["sho"]),
             )
 
         # Division leaders & schedule
@@ -590,21 +740,21 @@ def main():
             cur.execute(
                 """INSERT INTO division_leaders (season_id, category, pos, jersey, player_name, team_id, team_name, gp, g, a, pts, pim)
                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
-                (sid, "skaters", p["pos"], p["jersey"], p["player_name"], p["team_id"], p["team_name"],
+                (sid, "skaters", p["pos"], p["jersey"], canon_name(p["player_name"], canon_map), p["team_id"], p["team_name"],
                  p["gp"], p["g"], p["a"], p["pts"], p["pim"]),
             )
         for g in leaders.get("goalies", []):
             cur.execute(
                 """INSERT INTO division_leaders (season_id, category, pos, jersey, player_name, team_id, team_name, gp, ga, gaa, sho)
                 VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
-                (sid, "goalies", g["pos"], g["jersey"], g["player_name"], g["team_id"], g["team_name"],
+                (sid, "goalies", g["pos"], g["jersey"], canon_name(g["player_name"], canon_map), g["team_id"], g["team_name"],
                  g["gp"], g["ga"], g["gaa"], g["sho"]),
             )
         for pn in leaders.get("penalties", []):
             cur.execute(
                 """INSERT INTO division_leaders (season_id, category, pos, jersey, player_name, team_id, team_name, gp, pim)
                 VALUES (?,?,?,?,?,?,?,?,?)""",
-                (sid, "penalties", pn["pos"], pn["jersey"], pn["player_name"], pn["team_id"], pn["team_name"],
+                (sid, "penalties", pn["pos"], pn["jersey"], canon_name(pn["player_name"], canon_map), pn["team_id"], pn["team_name"],
                  pn["gp"], pn["pim"]),
             )
         for ds in json.loads((sdir / "division_schedule.json").read_text(encoding="utf-8")):
@@ -619,7 +769,7 @@ def main():
 
         # Regular-season game logs
         for g in json.loads((sdir / "game_logs.json").read_text(encoding="utf-8")):
-            insert_game_and_details(cur, g, "regular")
+            insert_game_and_details(cur, g, "regular", canon_map)
 
         # Playoff standings & games
         po = json.loads((sdir / "playoff_results.json").read_text(encoding="utf-8"))
@@ -649,7 +799,7 @@ def main():
         po_logs_path = sdir / "playoff_game_logs.json"
         if po_logs_path.exists():
             for pg in json.loads(po_logs_path.read_text(encoding="utf-8")):
-                insert_game_and_details(cur, pg, "playoff")
+                insert_game_and_details(cur, pg, "playoff", canon_map)
 
     conn.commit()
     conn.close()
