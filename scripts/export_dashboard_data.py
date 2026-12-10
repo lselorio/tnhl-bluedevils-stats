@@ -751,6 +751,90 @@ def main():
         },
     }
 
+    # --- Record When Leading / Tied / Trailing After 1st & 2nd Period + Scoring First (2012-13+) ---
+    goals_by_gid = defaultdict(list)
+    for gr in c.execute("""
+        SELECT season_id, game_id, is_blue_devils, period, time_remaining
+        FROM game_goals
+        ORDER BY id
+    """).fetchall():
+        goals_by_gid[(gr["season_id"], gr["game_id"])].append(gr)
+
+    def _parse_per(p):
+        if not p:
+            return None
+        s = str(p).strip().upper()
+        if s in ("1", "1ST"): return 1
+        if s in ("2", "2ND"): return 2
+        if s in ("3", "3RD"): return 3
+        if "OT" in s or s == "4": return 4
+        return None
+
+    def _parse_rem_sec(t):
+        if not t:
+            return -1
+        parts = str(t).strip().split(":")
+        if len(parts) == 2 and parts[0].isdigit() and parts[1].isdigit():
+            return int(parts[0]) * 60 + int(parts[1])
+        return -1
+
+    sit_buckets = {
+        m: {
+            "after_1": defaultdict(list),
+            "after_2": defaultdict(list),
+            "first_goal": defaultdict(list),
+            "games_count": 0,
+        }
+        for m in ("all", "regular", "playoffs")
+    }
+    for gm in (reg_games + po_bs_games):
+        if gm["season_id"] < "201209" or not gm["has_gamesheet"]:
+            continue
+        if gm["result"] not in ("W", "L", "T", "OTL"):
+            continue
+        glist = goals_by_gid[(gm["season_id"], gm["game_id"])]
+        pers = [_parse_per(x["period"]) for x in glist]
+        bd_cnt = sum(1 for x in glist if x["is_blue_devils"])
+        op_cnt = sum(1 for x in glist if not x["is_blue_devils"])
+        if bd_cnt != gm["bd_score"] or op_cnt != gm["opp_score"] or any(p is None for p in pers):
+            continue
+
+        bd_p1 = sum(1 for x, p in zip(glist, pers) if x["is_blue_devils"] and p == 1)
+        op_p1 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and p == 1)
+        bd_p2 = sum(1 for x, p in zip(glist, pers) if x["is_blue_devils"] and p <= 2)
+        op_p2 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and p <= 2)
+
+        s1 = "Leading" if bd_p1 > op_p1 else ("Trailing" if bd_p1 < op_p1 else "Tied")
+        s2 = "Leading" if bd_p2 > op_p2 else ("Trailing" if bd_p2 < op_p2 else "Tied")
+        if glist:
+            first_ev = min(zip(glist, pers), key=lambda xp: (xp[1], -_parse_rem_sec(xp[0]["time_remaining"])))[0]
+            fg = "Scored First" if first_ev["is_blue_devils"] else "Allowed First"
+        else:
+            fg = None
+
+        norm_row = {
+            "result": gm["result"],
+            "gf": gm["bd_score"] or 0,
+            "ga": gm["opp_score"] or 0,
+        }
+        modes_for_game = ("all", "playoffs" if gm["game_type"] == "playoff" else "regular")
+        for m in modes_for_game:
+            sit_buckets[m]["games_count"] += 1
+            sit_buckets[m]["after_1"][s1].append(norm_row)
+            sit_buckets[m]["after_2"][s2].append(norm_row)
+            if fg:
+                sit_buckets[m]["first_goal"][fg].append(norm_row)
+
+    splits["period_situational"] = {
+        m: {
+            "games_count": sit_buckets[m]["games_count"],
+            "after_1": [make_split_entry(lbl, sit_buckets[m]["after_1"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
+            "after_2": [make_split_entry(lbl, sit_buckets[m]["after_2"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
+            "first_goal": [make_split_entry(lbl, sit_buckets[m]["first_goal"][lbl]) for lbl in ("Scored First", "Allowed First")],
+        }
+        for m in ("all", "regular", "playoffs")
+    }
+
     # --- Chemistry (Top Blue Devils Goal/Assist Connections) ---
     duo_counts = defaultdict(lambda: {"total": 0, "primary": 0, "secondary": 0})
     player_chem = defaultdict(lambda: defaultdict(int))  # player -> teammate -> connections

@@ -2502,6 +2502,27 @@
     const timeRows = (sp[timeKeyMap[state.splitsTimeView]] && sp[timeKeyMap[state.splitsTimeView]][mode]) || [];
     const periodKey = mode.startsWith('playoffs') ? 'playoffs' : (mode === 'all' ? 'all' : 'regular');
     const periods = sp.by_period[periodKey] || [];
+    const sit = sp.period_situational && sp.period_situational[periodKey];
+    const renderSitTable = (rows) => `
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Situation</th><th class="num">GP</th><th class="num">Record</th><th class="num">Pts%</th><th class="num">GF-GA</th><th class="num">+/-</th></tr></thead>
+          <tbody>
+            ${rows.map((r) => {
+              const c = r.label === 'Leading' || r.label === 'Scored First' ? '#34d399' : (r.label === 'Trailing' || r.label === 'Allowed First' ? '#f87171' : '#cbd5e1');
+              return `<tr>
+                <td><strong style="color:${c}">${esc(r.label)}</strong></td>
+                <td class="num">${r.gp}</td>
+                <td class="num">${fmtRec(r)}</td>
+                <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
+                <td class="num">${r.gf}-${r.ga}</td>
+                <td class="num">${fmtDiff(r.diff)}</td>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
 
     const modeLabels = {
       all: 'All Games (2010–2026-27)',
@@ -2615,7 +2636,7 @@
         </div>
       </div>
 
-      <div class="grid grid-2">
+      <div class="grid grid-2 mb-24">
         <div class="card">
           <h3 class="card-title">Summer vs. Winter <small>Regular Season</small></h3>
           <div class="table-wrap">
@@ -2656,6 +2677,39 @@
           </div>
         </div>
       </div>
+
+      ${sit ? `
+        <div class="card mb-24">
+          <h3 class="card-title">
+            Record by Period State
+            <small>${periodKey === 'playoffs' ? '2024+ Playoff Box Scores' : 'Winter 2012-13 – Present'} (${sit.games_count} games with period-by-period scoring)</small>
+          </h3>
+          <div class="compare-box mb-16">
+            ${sit.first_goal.map((r, idx) => `
+              <div class="compare-side ${idx === 0 ? 'accent-green' : 'accent-gold'}">
+                <div class="compare-head">When Blue Devils ${esc(r.label)}</div>
+                <div class="compare-rec">${fmtRec(r)}</div>
+                <div class="compare-metrics">
+                  <span>GP: <strong>${r.gp}</strong></span>
+                  <span>Pts%: <strong>${r.pts_pct.toFixed(1)}%</strong></span>
+                  <span>GF-GA: <strong>${r.gf}-${r.ga}</strong></span>
+                  <span>Diff: ${fmtDiff(r.diff)}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+          <div class="grid grid-2">
+            <div>
+              <h4 style="margin:0 0 8px;color:var(--cyan)">After 1st Period</h4>
+              ${renderSitTable(sit.after_1)}
+            </div>
+            <div>
+              <h4 style="margin:0 0 8px;color:var(--cyan)">After 2nd Period</h4>
+              ${renderSitTable(sit.after_2)}
+            </div>
+          </div>
+        </div>
+      ` : ''}
     `;
 
     el.querySelectorAll('#splits-mode-pills .pill-btn').forEach((b) => {
@@ -2742,6 +2796,7 @@
         },
       },
     });
+    applyStickyColumns(el);
   }
 
   // =========================================================================
