@@ -1225,6 +1225,7 @@
     const chad = goalies.find((g) => g.player_name === 'Chad Pettitt') || goalies[0];
     const chadHistAll = state.core.goalie_histograms && state.core.goalie_histograms['Chad Pettitt'];
     const chadHist = chadHistAll ? chadHistAll[mode] : null;
+    const chadTracker = state.core.chad_ga_tracker;
 
     const modeLabel = mode === 'regular' ? 'Regular Season' : mode === 'playoffs' ? 'Playoffs' : 'Regular + Playoffs';
     const prePo = goalies.find((g) => g.is_pre2024_po);
@@ -1290,9 +1291,9 @@
           <div class="kpi-detail">Chad: ${shutouts.filter((s) => s.bd_goalie === 'Chad Pettitt').length}${mode !== 'regular' ? ' (incl. 2011 G7 Champs)' : ''} • Others: ${shutouts.filter((s) => s.bd_goalie !== 'Chad Pettitt').length}</div>
         </div>
         <div class="kpi-card purple">
-          <div class="kpi-label">Chad When Allowing 0–3 GA</div>
-          <div class="kpi-value">${chadHist ? `${chadHist.le3.pts_pct}%` : '—'}</div>
-          <div class="kpi-detail">${chadHist ? `${chadHist.le3.w}-${chadHist.le3.l}-${chadHist.le3.t} (${chadHist.le3.gp} GP) vs ${chadHist.ge4.pts_pct}% at 4+ GA` : ''}</div>
+          <div class="kpi-label">Recognized Reg-Season GA</div>
+          <div class="kpi-value">${chadTracker ? `#CHAD${chadTracker.current_ga}` : '—'}</div>
+          <div class="kpi-detail">${chadTracker ? `Reckoned from 1,999 entering Feb 4, 2026 (+${chadTracker.ga_since_anchor} GA in ${chadTracker.gp_since_anchor} GP since; incl. 2018-19 Mississauga)` : ''}</div>
         </div>
       </div>
 

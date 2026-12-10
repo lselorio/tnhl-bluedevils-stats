@@ -989,6 +989,23 @@ def main():
             "playoffs": pre_hist,
         }
 
+    # Recognized career regular-season GA tracker for Chad Pettitt:
+    # Anchored to 1,999 GA entering play on Feb 4, 2026 (1st GA vs NoDekes = #2,000),
+    # which accounts for the off-TNHL Winter 2018-19 Mississauga season.
+    chad_since_feb4 = c.execute("""
+        SELECT COUNT(*) AS gp, COALESCE(SUM(opp_score), 0) AS ga
+        FROM games
+        WHERE game_type='regular' AND bd_goalie='Chad Pettitt'
+          AND result IN ('W','L','T') AND date_iso >= '2026-02-04'
+    """).fetchone()
+    chad_ga_tracker = {
+        "anchor_date": "2026-02-04",
+        "anchor_prior_ga": 1999,
+        "gp_since_anchor": chad_since_feb4["gp"],
+        "ga_since_anchor": chad_since_feb4["ga"],
+        "current_ga": 1999 + chad_since_feb4["ga"],
+    }
+
     # --- Goaltending Season History ---
     goalie_season_history = [dict(r) for r in c.execute("""
         SELECT g.season_id, s.label AS season_label, s.division_name, s.term,
@@ -1312,6 +1329,7 @@ def main():
         "single_season_records": single_season_records,
         "best_games": best_games,
         "goalie_histograms": goalie_histograms,
+        "chad_ga_tracker": chad_ga_tracker,
         "mercy": {
             "wins": mercy_wins,
             "losses": mercy_losses,
