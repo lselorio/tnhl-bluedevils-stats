@@ -377,6 +377,7 @@ def main():
         goalies_career.append({
             "player_name": name,
             "seasons": r["seasons"],
+            "po_seasons": po.get("seasons", 0) or 0,
             "first_season": r["first_season"],
             "last_season": r["last_season"],
             "gp": r["gp"], "w": wlt.get("w", 0), "l": wlt.get("l", 0), "t": wlt.get("t", 0),
@@ -392,7 +393,8 @@ def main():
             pgp = po.get("gp", 0) or 0
             ga_row = c.execute("SELECT SUM(opp_score) FROM games WHERE game_type='regular' AND bd_goalie=?", (name,)).fetchone()[0] or 0
             goalies_career.append({
-                "player_name": name, "seasons": 1, "first_season": None, "last_season": None,
+                "player_name": name, "seasons": 1, "po_seasons": po.get("seasons", 0) or 0,
+                "first_season": None, "last_season": None,
                 "gp": wlt["bs_gp"], "w": wlt["w"], "l": wlt["l"], "t": wlt["t"],
                 "ga": ga_row, "gaa": round(ga_row / wlt["bs_gp"], 2) if wlt["bs_gp"] else 0.0,
                 "sho": wlt["bs_sho"],
@@ -400,7 +402,43 @@ def main():
                 "po_ga": po.get("ga", 0), "po_gaa": round((po.get("ga", 0) / pgp), 2) if pgp else None,
                 "po_sho": po.get("sho", 0),
             })
-    goalies_career.sort(key=lambda x: (-x["gp"], x["gaa"]))
+
+    # Aggregate all pre-2024 historical playoff games (no box-score goalie names; mostly Chad Pettitt)
+    pre24_po_rows = c.execute("""
+        SELECT pg.season_id, pg.date_raw, pg.rink, pg.bracket_or_stage,
+               pg.home_team, pg.away_team, pg.home_score, pg.away_score, pg.is_ot, pg.bd_result
+        FROM playoff_games pg
+        WHERE pg.involves_blue_devils = 1
+          AND pg.home_score IS NOT NULL AND pg.away_score IS NOT NULL
+          AND pg.season_id < '202405'
+        ORDER BY pg.season_id DESC, pg.id DESC
+    """).fetchall()
+    if pre24_po_rows:
+        pre_sids = {r["season_id"] for r in pre24_po_rows}
+        pre_gp = len(pre24_po_rows)
+        pre_w = sum(1 for r in pre24_po_rows if r["bd_result"] == "W")
+        pre_l = sum(1 for r in pre24_po_rows if r["bd_result"] == "L")
+        pre_otl = sum(1 for r in pre24_po_rows if r["bd_result"] in ("OTL", "T"))
+        pre_ga = 0
+        pre_sho = 0
+        for r in pre24_po_rows:
+            is_h = "blue devil" in (r["home_team"] or "").lower()
+            opp_sc = r["away_score"] if is_h else r["home_score"]
+            pre_ga += opp_sc
+            if opp_sc == 0:
+                pre_sho += 1
+        goalies_career.append({
+            "player_name": "Playoff Goalie",
+            "is_pre2024_po": True,
+            "seasons": 0,
+            "po_seasons": len(pre_sids),
+            "first_season": min(pre_sids),
+            "last_season": max(pre_sids),
+            "gp": 0, "w": 0, "l": 0, "t": 0, "ga": 0, "gaa": 0.0, "sho": 0,
+            "po_gp": pre_gp, "po_w": pre_w, "po_l": pre_l, "po_otl": pre_otl,
+            "po_ga": pre_ga, "po_gaa": round(pre_ga / pre_gp, 2), "po_sho": pre_sho,
+        })
+    goalies_career.sort(key=lambda x: (-x["gp"], -x["po_gp"], x["gaa"]))
 
     # --- Single-Season Records (Winter vs Summer vs Overall) ---
     def build_single_season(term_filter: str | None) -> dict:
@@ -914,6 +952,42 @@ def main():
                 "ge4": _sum_b(ge4_rows),
             }
         goalie_histograms[gname] = hist_modes
+
+    # Also build goals-allowed histogram for aggregated pre-2024 "Playoff Goalie"
+    if pre24_po_rows:
+        pre_by_ga = defaultdict(lambda: {"gp": 0, "w": 0, "l": 0, "t": 0})
+        for r in pre24_po_rows:
+            is_h = "blue devil" in (r["home_team"] or "").lower()
+            opp_sc = r["away_score"] if is_h else r["home_score"]
+            pre_by_ga[opp_sc]["gp"] += 1
+            if r["bd_result"] == "W":
+                pre_by_ga[opp_sc]["w"] += 1
+            elif r["bd_result"] == "L":
+                pre_by_ga[opp_sc]["l"] += 1
+            else:
+                pre_by_ga[opp_sc]["t"] += 1
+        max_ga = max(pre_by_ga.keys())
+        pre_buckets = [
+            {"ga": k, **pre_by_ga[k]} if k in pre_by_ga else {"ga": k, "gp": 0, "w": 0, "l": 0, "t": 0}
+            for k in range(0, max_ga + 1)
+        ]
+        def _sum_pre(blist):
+            gp = sum(x["gp"] for x in blist)
+            w = sum(x["w"] for x in blist)
+            l = sum(x["l"] for x in blist)
+            t = sum(x["t"] for x in blist)
+            return {"gp": gp, "w": w, "l": l, "t": t, "pts_pct": pct(w, t, 0, gp)}
+        pre_hist = {
+            "total_gp": sum(b["gp"] for b in pre_buckets),
+            "buckets": pre_buckets,
+            "le3": _sum_pre([b for b in pre_buckets if b["ga"] <= 3]),
+            "ge4": _sum_pre([b for b in pre_buckets if b["ga"] >= 4]),
+        }
+        goalie_histograms["Playoff Goalie"] = {
+            "all": pre_hist,
+            "regular": {"total_gp": 0, "buckets": [], "le3": None, "ge4": None},
+            "playoffs": pre_hist,
+        }
 
     # --- Goaltending Season History ---
     goalie_season_history = [dict(r) for r in c.execute("""
@@ -1461,6 +1535,33 @@ def main():
             "games": bd_logs_by_player[name],
             "goals": list(reversed(glist)),
             "penalties": bd_pens_by_player[name],
+        }
+
+    if pre24_po_rows:
+        pre_games_detail = []
+        for r in pre24_po_rows:
+            is_h = "blue devil" in (r["home_team"] or "").lower()
+            bd_sc = r["home_score"] if is_h else r["away_score"]
+            opp_sc = r["away_score"] if is_h else r["home_score"]
+            opp_nm = r["away_team"] if is_h else r["home_team"]
+            pre_games_detail.append({
+                "sid": r["season_id"],
+                "gid": None,
+                "gt": "P",
+                "d": f"{season_label_map.get(r['season_id'], r['season_id'])} ({r['date_raw'] or ''})".strip(),
+                "opp": opp_nm or "",
+                "sc": f"{bd_sc}-{opp_sc}",
+                "res": r["bd_result"] or "",
+                "rk": r["rink"] or "",
+                "st": r["bracket_or_stage"] or "Playoffs",
+                "g": 0, "a": 0, "p": 0, "pim": 0,
+            })
+        bd_players_detail["Playoff Goalie"] = {
+            "seasons": [],
+            "linemates": [],
+            "games": pre_games_detail,
+            "goals": [],
+            "penalties": [],
         }
 
     # Top 200 opponent players' game logs vs Blue Devils
