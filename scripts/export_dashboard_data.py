@@ -754,7 +754,7 @@ def main():
     # --- Record When Leading / Tied / Trailing After 1st & 2nd Period + Scoring First (2012-13+) ---
     goals_by_gid = defaultdict(list)
     for gr in c.execute("""
-        SELECT season_id, game_id, is_blue_devils, period, time_remaining
+        SELECT season_id, game_id, is_blue_devils, period, time_remaining, scorer_name
         FROM game_goals
         ORDER BY id
     """).fetchall():
@@ -971,9 +971,11 @@ def main():
                 })
         shutouts.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
 
-        # Biggest Comeback Wins & Biggest Blown Leads (Winter 2012-13+ goal-by-goal replay)
+        # Biggest & Latest Comeback Wins / Blown Leads (Winter 2012-13+ goal-by-goal replay)
         comebacks = []
         blown_leads = []
+        latest_comebacks = []
+        latest_blown_leads = []
         for gm in (reg_games + po_bs_games):
             if gm["season_id"] < "201209" or not gm["has_gamesheet"]:
                 continue
@@ -989,7 +991,8 @@ def main():
                 p = _parse_per(x["period"])
                 if p is None:
                     continue
-                events.append((p, -_parse_rem_sec(x["time_remaining"]), x["is_blue_devils"], x["time_remaining"] or ""))
+                rem_s = _parse_rem_sec(x["time_remaining"])
+                events.append((p, -rem_s, rem_s, x["is_blue_devils"], x["time_remaining"] or "", x["scorer_name"] or ""))
             if len(events) != (gm["bd_score"] or 0) + (gm["opp_score"] or 0):
                 continue
             events.sort(key=lambda e: (e[0], e[1]))
@@ -998,20 +1001,33 @@ def main():
             max_def_state = None
             max_lead = 0
             max_lead_state = None
-            for p, _, is_bd, tr in events:
+            last_tie_from_behind = None
+            last_bd_gwg = None
+            last_tie_from_ahead = None
+            last_opp_gwg = None
+            for p, neg_s, rem_s, is_bd, tr, sc in events:
+                prev_diff = bd - op
+                prev_score = (bd, op)
                 if is_bd:
                     bd += 1
                 else:
                     op += 1
                 diff = bd - op
-                # Track largest deficit (and latest moment if tied on deficit)
                 if -diff >= max_def and -diff > 0:
                     max_def = -diff
                     max_def_state = (bd, op, p, tr)
-                # Track largest lead (and latest moment if tied on lead)
                 if diff >= max_lead and diff > 0:
                     max_lead = diff
                     max_lead_state = (bd, op, p, tr)
+                if prev_diff < 0 and diff >= 0:
+                    last_tie_from_behind = (p, neg_s, tr, prev_score)
+                if prev_diff <= 0 and diff > 0:
+                    last_bd_gwg = (p, tr, sc)
+                if prev_diff > 0 and diff <= 0:
+                    last_tie_from_ahead = (p, neg_s, tr, prev_score)
+                if prev_diff >= 0 and diff < 0:
+                    last_opp_gwg = (p, tr, sc)
+
             if gm["result"] == "W" and max_def >= 1 and max_def_state:
                 bd_s, op_s, per_s, tr_s = max_def_state
                 comebacks.append({
@@ -1020,6 +1036,25 @@ def main():
                     "peak_when": f"P{per_s} {tr_s}".strip(),
                     "peak_per": per_s,
                     "swing": max_def + (gm["bd_score"] - gm["opp_score"]),
+                    "game_id": gm["game_id"], "season_id": gm["season_id"],
+                    "season_label": season_label_map.get(gm["season_id"], gm["season_id"]),
+                    "game_type": gm["game_type"], "date_iso": gm["date_iso"],
+                    "opponent": gm["opponent_name"],
+                    "bd_score": gm["bd_score"], "opp_score": gm["opp_score"],
+                    "result": gm["result"], "rink": gm["rink"],
+                })
+            if gm["result"] == "W" and last_tie_from_behind and last_bd_gwg:
+                tp, tneg, ttr, (pbd, pop) = last_tie_from_behind
+                gp, gtr, gsc = last_bd_gwg
+                gp_lbl = "OT" if gp == 4 else f"P{gp}"
+                tp_lbl = "OT" if tp == 4 else f"P{tp}"
+                latest_comebacks.append({
+                    "sort_per": tp,
+                    "sort_neg_rem": tneg,
+                    "trailed_score": f"{pbd}-{pop}",
+                    "until_when": f"{tp_lbl} {ttr}".strip(),
+                    "gwg_when": f"{gp_lbl} {gtr}".strip(),
+                    "gwg_scorer": gsc,
                     "game_id": gm["game_id"], "season_id": gm["season_id"],
                     "season_label": season_label_map.get(gm["season_id"], gm["season_id"]),
                     "game_type": gm["game_type"], "date_iso": gm["date_iso"],
@@ -1042,8 +1077,29 @@ def main():
                     "bd_score": gm["bd_score"], "opp_score": gm["opp_score"],
                     "result": gm["result"], "rink": gm["rink"],
                 })
-        comebacks.sort(key=lambda r: (-r["deficit"], -r["swing"], -r["peak_per"], r["date_iso"]), reverse=False)
-        blown_leads.sort(key=lambda r: (-r["lead"], -r["swing"], -r["peak_per"], r["date_iso"]), reverse=False)
+            if gm["result"] in ("L", "OTL") and last_tie_from_ahead and last_opp_gwg:
+                tp, tneg, ttr, (pbd, pop) = last_tie_from_ahead
+                gp, gtr, gsc = last_opp_gwg
+                gp_lbl = "OT" if gp == 4 else f"P{gp}"
+                tp_lbl = "OT" if tp == 4 else f"P{tp}"
+                latest_blown_leads.append({
+                    "sort_per": tp,
+                    "sort_neg_rem": tneg,
+                    "led_score": f"{pbd}-{pop}",
+                    "until_when": f"{tp_lbl} {ttr}".strip(),
+                    "opp_gwg_when": f"{gp_lbl} {gtr}".strip(),
+                    "opp_gwg_scorer": gsc,
+                    "game_id": gm["game_id"], "season_id": gm["season_id"],
+                    "season_label": season_label_map.get(gm["season_id"], gm["season_id"]),
+                    "game_type": gm["game_type"], "date_iso": gm["date_iso"],
+                    "opponent": gm["opponent_name"],
+                    "bd_score": gm["bd_score"], "opp_score": gm["opp_score"],
+                    "result": gm["result"], "rink": gm["rink"],
+                })
+        comebacks.sort(key=lambda r: (-r["deficit"], -r["swing"], -r["peak_per"], r["date_iso"]))
+        blown_leads.sort(key=lambda r: (-r["lead"], -r["swing"], -r["peak_per"], r["date_iso"]))
+        latest_comebacks.sort(key=lambda r: (-r["sort_per"], -r["sort_neg_rem"], r["date_iso"]))
+        latest_blown_leads.sort(key=lambda r: (-r["sort_per"], -r["sort_neg_rem"], r["date_iso"]))
 
         return {
             "ind_points": q_ind("gps.pts DESC, gps.g DESC", "AND gps.pts > 0"),
@@ -1058,6 +1114,8 @@ def main():
             "shutouts": shutouts,
             "comebacks": comebacks[:10],
             "blown_leads": blown_leads[:10],
+            "latest_comebacks": latest_comebacks[:5],
+            "latest_blown_leads": latest_blown_leads[:5],
         }
 
     best_games = {

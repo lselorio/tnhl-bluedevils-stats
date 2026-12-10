@@ -1912,6 +1912,52 @@
           </div>
         </div>
       </div>
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Latest Comeback Wins (Top 5) <small>Trailed latest in 3rd before tying &amp; winning</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>#</th><th>Trailed Until</th><th>GWG</th><th class="num">Final</th><th>Opponent</th><th>Date</th></tr>
+              </thead>
+              <tbody>
+                ${(bg.latest_comebacks && bg.latest_comebacks.length) ? bg.latest_comebacks.map((r, i) => `
+                  <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                    <td class="num">${i + 1}</td>
+                    <td style="white-space:nowrap"><strong style="color:#34d399">${esc(r.until_when)}</strong> <span style="font-size:12px;color:var(--text-muted)">(${esc(r.trailed_score)})</span></td>
+                    <td style="white-space:nowrap;font-size:12px">${esc(r.gwg_when)}${r.gwg_scorer ? ` • <button class="link-btn" data-open-player="${esc(r.gwg_scorer)}">${esc(r.gwg_scorer)}</button>` : ''}</td>
+                    <td class="num" style="white-space:nowrap"><strong>${r.bd_score}-${r.opp_score}</strong> ${resultBadge(r.result)}</td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                    <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="6" style="color:var(--text-dim)">No comeback wins in this category.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Latest Blown Leads (Top 5) <small>Led latest in 3rd before losing lead &amp; game</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>#</th><th>Led Until</th><th>Opp GWG</th><th class="num">Final</th><th>Opponent</th><th>Date</th></tr>
+              </thead>
+              <tbody>
+                ${(bg.latest_blown_leads && bg.latest_blown_leads.length) ? bg.latest_blown_leads.map((r, i) => `
+                  <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                    <td class="num">${i + 1}</td>
+                    <td style="white-space:nowrap"><strong style="color:#f87171">${esc(r.until_when)}</strong> <span style="font-size:12px;color:var(--text-muted)">(${esc(r.led_score)})</span></td>
+                    <td style="white-space:nowrap;font-size:12px">${esc(r.opp_gwg_when)}</td>
+                    <td class="num" style="white-space:nowrap"><strong>${r.bd_score}-${r.opp_score}</strong> ${resultBadge(r.result)}</td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                    <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="6" style="color:var(--text-dim)">No blown leads in this category.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
       <div class="grid grid-2">
         <div class="card">
           <h3 class="card-title">All-Time Shutouts (${(bg.shutouts || []).length}) <small>Includes regular season, playoffs &amp; forfeit markers</small></h3>
