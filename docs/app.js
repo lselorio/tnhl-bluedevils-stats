@@ -195,15 +195,17 @@
   }
 
   // ---- Data Loaders ----
+  const dataVer = () => (state.core && state.core.generated_at ? `?v=${encodeURIComponent(state.core.generated_at)}` : '');
+
   async function loadCore() {
-    const res = await fetch('data/core.json');
+    const res = await fetch('data/core.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('Failed to load core.json');
     state.core = await res.json();
   }
 
   async function loadSeason(seasonId) {
     if (state.seasonCache.has(seasonId)) return state.seasonCache.get(seasonId);
-    const res = await fetch(`data/seasons/${seasonId}.json`);
+    const res = await fetch(`data/seasons/${seasonId}.json${dataVer()}`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`Failed to load season ${seasonId}`);
     const data = await res.json();
     state.seasonCache.set(seasonId, data);
@@ -212,7 +214,7 @@
 
   async function loadPlayersDetail() {
     if (state.playersDetail) return state.playersDetail;
-    const res = await fetch('data/players_detail.json');
+    const res = await fetch(`data/players_detail.json${dataVer()}`, { cache: 'no-cache' });
     if (!res.ok) throw new Error('Failed to load players_detail.json');
     state.playersDetail = await res.json();
     return state.playersDetail;
@@ -220,7 +222,7 @@
 
   async function loadOpponentsDetail() {
     if (state.opponentsDetail) return state.opponentsDetail;
-    const res = await fetch('data/opponents_detail.json');
+    const res = await fetch(`data/opponents_detail.json${dataVer()}`, { cache: 'no-cache' });
     if (!res.ok) throw new Error('Failed to load opponents_detail.json');
     state.opponentsDetail = await res.json();
     return state.opponentsDetail;
