@@ -933,6 +933,90 @@ def main():
         "playoffs_boxscore": build_division_splits(po_bs_norm, "playoffs_boxscore"),
     }
 
+    # --- Record & PIM by Referee (deduplicating ref1 == ref2 per game, skipping '-' placeholders) ---
+    pim_by_game = defaultdict(lambda: [0, 0])  # (sid, gid) -> [bd_pim, opp_pim]
+    for pr in c.execute("""
+        SELECT season_id, game_id, is_blue_devils, COALESCE(SUM(pim), 0) AS pim
+        FROM game_penalties
+        GROUP BY season_id, game_id, is_blue_devils
+    """).fetchall():
+        if pr["is_blue_devils"]:
+            pim_by_game[(pr["season_id"], pr["game_id"])][0] += pr["pim"] or 0
+        else:
+            pim_by_game[(pr["season_id"], pr["game_id"])][1] += pr["pim"] or 0
+
+    def clean_ref(val: str | None) -> str | None:
+        s = (val or "").strip()
+        if not s or s == "-":
+            return None
+        if s.isdigit():
+            return str(int(s))
+        return s
+
+    ref_games_by_mode = {m: defaultdict(list) for m in ("all", "regular", "playoffs")}
+    ref_detail_games = defaultdict(list)
+
+    for gm in (reg_games + po_bs_games):
+        if not gm["has_gamesheet"] or gm["result"] not in ("W", "L", "T", "OTL"):
+            continue
+        r1 = clean_ref(gm["ref1"])
+        r2 = clean_ref(gm["ref2"])
+        refs = sorted({r for r in (r1, r2) if r}, key=lambda x: (int(x) if x.isdigit() else 999999, x))
+        if not refs:
+            continue
+        bd_pim, opp_pim = pim_by_game[(gm["season_id"], gm["game_id"])]
+        entry_game = {
+            "season_id": gm["season_id"],
+            "result": gm["result"],
+            "gf": gm["bd_score"] or 0,
+            "ga": gm["opp_score"] or 0,
+            "bd_pim": bd_pim,
+            "opp_pim": opp_pim,
+        }
+        gmode = "playoffs" if gm["game_type"] == "playoff" else "regular"
+        for rf in refs:
+            ref_games_by_mode["all"][rf].append(entry_game)
+            ref_games_by_mode[gmode][rf].append(entry_game)
+            partner = [x for x in refs if x != rf]
+            ref_detail_games[rf].append({
+                "sid": gm["season_id"],
+                "gid": gm["game_id"],
+                "gt": "P" if gm["game_type"] == "playoff" else "R",
+                "d": gm["date_iso"] or "",
+                "opp": gm["opponent_name"] or "",
+                "sc": f"{gm['bd_score']}-{gm['opp_score']}",
+                "res": gm["result"] or "",
+                "rk": gm["rink"] or "",
+                "bd_pim": bd_pim,
+                "opp_pim": opp_pim,
+                "partner": partner[0] if partner else "",
+            })
+
+    def build_referee_splits(ref_map: dict) -> list[dict]:
+        out = []
+        for rf, grp in ref_map.items():
+            entry = make_split_entry(f"Ref #{rf}", grp)
+            entry["ref"] = rf
+            sids = [x["season_id"] for x in grp]
+            entry["first_season"] = min(sids)
+            entry["last_season"] = max(sids)
+            bd_p = sum(x["bd_pim"] for x in grp)
+            op_p = sum(x["opp_pim"] for x in grp)
+            entry["bd_pim"] = bd_p
+            entry["opp_pim"] = op_p
+            entry["bd_pim_pg"] = per_game(bd_p, entry["gp"])
+            entry["opp_pim_pg"] = per_game(op_p, entry["gp"])
+            entry["pim_diff"] = op_p - bd_p  # positive = opponents penalized more than BD
+            out.append(entry)
+        out.sort(key=lambda x: (-x["gp"], -x["pts_pct"], int(x["ref"]) if x["ref"].isdigit() else 999999))
+        return out
+
+    splits["by_referee"] = {
+        "all": build_referee_splits(ref_games_by_mode["all"]),
+        "regular": build_referee_splits(ref_games_by_mode["regular"]),
+        "playoffs": build_referee_splits(ref_games_by_mode["playoffs"]),
+    }
+
     # --- Chemistry (Top Blue Devils Goal/Assist Connections) ---
     duo_counts = defaultdict(lambda: {"total": 0, "primary": 0, "secondary": 0})
     player_chem = defaultdict(lambda: defaultdict(int))  # player -> teammate -> connections
@@ -1943,10 +2027,15 @@ def main():
             "rk": r["rink"] or "",
         } for r in rows]
 
+    referees_detail = {}
+    for rf, glist in ref_detail_games.items():
+        referees_detail[rf] = sorted(glist, key=lambda x: (x["d"], x["gid"] or 0), reverse=True)
+
     write_json(OUT_DIR / "players_detail.json", {
         "blue_devils": bd_players_detail,
         "opponents": opp_detail,
         "opponent_goalies": opp_goalies_detail,
+        "referees": referees_detail,
     })
 
     # --- Lazy Opponent Team Detail Bundle: docs/data/opponents_detail.json ---
