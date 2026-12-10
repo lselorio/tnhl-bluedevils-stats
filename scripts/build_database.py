@@ -398,6 +398,11 @@ ORDER BY season_id;
 """
 
 
+# Players who have ONLY ever played goal for the Blue Devils (never skated out).
+# If they appear on the BD game-sheet roster, credit them as the BD goalie even if
+# the scorekeeper left the goalie slot as Default Goal/Goalie or mis-selected #00.
+PURE_GOALIES: set[str] = {"Chad Pettitt"}
+
 # Explicit canonical aliases (lowercase cleaned key -> canonical display name)
 # for confirmed spelling typos, spacing differences, and nicknames on the same player.
 NAME_ALIASES: dict[str, str] = {
@@ -496,6 +501,23 @@ def canon_name(name: str | None, canon_map: dict[str, str]) -> str | None:
 
 
 def insert_game_and_details(cur, g: dict, game_type: str, canon_map: dict[str, str]):
+    is_bd_home = bool(g.get("is_blue_devils_home"))
+    home_goalie = canon_name(g.get("home_goalie"), canon_map)
+    away_goalie = canon_name(g.get("away_goalie"), canon_map)
+    bd_goalie = canon_name(g.get("bd_goalie"), canon_map)
+
+    if g.get("has_gamesheet"):
+        bd_roster = g.get("home_roster", []) if is_bd_home else g.get("away_roster", [])
+        for p in bd_roster:
+            cname = canon_name(p.get("player_name"), canon_map)
+            if cname in PURE_GOALIES:
+                bd_goalie = cname
+                if is_bd_home:
+                    home_goalie = cname
+                else:
+                    away_goalie = cname
+                break
+
     cur.execute(
         """INSERT INTO games (
             game_id, season_id, game_type, bracket_or_stage, is_ot, date_iso, date_raw, time_raw,
@@ -508,11 +530,11 @@ def insert_game_and_details(cur, g: dict, game_type: str, canon_map: dict[str, s
             g.get("date_iso"), g.get("date_raw"), g.get("time_raw"), g.get("rink"), g.get("status"),
             g.get("league_banner"), g.get("ref1"), g.get("ref2"), g.get("home_team_id"), g.get("home_team"),
             g.get("home_score"), g.get("away_team_id"), g.get("away_team"), g.get("away_score"),
-            int(bool(g.get("is_blue_devils_home"))), g.get("opponent_id"), g.get("opponent_name"),
+            int(is_bd_home), g.get("opponent_id"), g.get("opponent_name"),
             g.get("bd_score"), g.get("opp_score"), g.get("result"),
-            canon_name(g.get("home_goalie"), canon_map),
-            canon_name(g.get("away_goalie"), canon_map),
-            canon_name(g.get("bd_goalie"), canon_map),
+            home_goalie,
+            away_goalie,
+            bd_goalie,
             int(bool(g.get("has_gamesheet"))),
         ),
     )
@@ -523,7 +545,6 @@ def insert_game_and_details(cur, g: dict, game_type: str, canon_map: dict[str, s
     gid = g["game_id"]
     sid = g["season_id"]
     date_iso = g.get("date_iso")
-    is_bd_home = bool(g.get("is_blue_devils_home"))
 
     for side, roster, scoring, penalties, tname, is_bd in [
         ("home", g.get("home_roster", []), g.get("home_scoring", []), g.get("home_penalties", []), g.get("home_team"), is_bd_home),
@@ -770,6 +791,38 @@ def main():
         # Regular-season game logs
         for g in json.loads((sdir / "game_logs.json").read_text(encoding="utf-8")):
             insert_game_and_details(cur, g, "regular", canon_map)
+
+        # Reconcile goalie_season_stats for PURE_GOALIES whenever a regular-season game
+        # was reassigned from Default Goal/Goalie (or mis-assigned) to them.
+        for pg_name in PURE_GOALIES:
+            row_gm = cur.execute(
+                """SELECT COUNT(*) AS gp,
+                          COALESCE(SUM(opp_score), 0) AS ga,
+                          COALESCE(SUM(CASE WHEN opp_score = 0 THEN 1 ELSE 0 END), 0) AS sho
+                   FROM games
+                   WHERE season_id = ? AND game_type = 'regular'
+                     AND bd_goalie = ? AND result IN ('W', 'L', 'T')""",
+                (sid, pg_name),
+            ).fetchone()
+            gm_gp, gm_ga, gm_sho = row_gm[0], row_gm[1], row_gm[2]
+            if gm_gp > 0:
+                existing = cur.execute(
+                    "SELECT id, gp FROM goalie_season_stats WHERE season_id = ? AND player_name = ?",
+                    (sid, pg_name),
+                ).fetchone()
+                gm_gaa = round(gm_ga / gm_gp, 3)
+                if existing:
+                    if gm_gp > (existing[1] or 0):
+                        cur.execute(
+                            "UPDATE goalie_season_stats SET gp = ?, ga = ?, gaa = ?, sho = ? WHERE id = ?",
+                            (gm_gp, gm_ga, gm_gaa, gm_sho, existing[0]),
+                        )
+                else:
+                    cur.execute(
+                        """INSERT INTO goalie_season_stats (season_id, team_id, jersey, player_name, gp, ga, gaa, sho)
+                           VALUES (?, ?, '1', ?, ?, ?, ?, ?)""",
+                        (sid, meta.get("team_id"), pg_name, gm_gp, gm_ga, gm_gaa, gm_sho),
+                    )
 
         # Playoff standings & games
         po = json.loads((sdir / "playoff_results.json").read_text(encoding="utf-8"))

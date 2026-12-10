@@ -1258,7 +1258,7 @@ def main():
     # Build lowercase -> canonical name map from the already-canonicalized SQLite DB
     # plus NAME_ALIASES from build_database so Season Explorer rosters & Box Score links
     # always resolve to players_detail.json.
-    from build_database import NAME_ALIASES, canon_name as _canon_name
+    from build_database import NAME_ALIASES, PURE_GOALIES, canon_name as _canon_name
 
     canon_map = {}
     for tbl, cols in [
@@ -1288,6 +1288,17 @@ def main():
                 for pl in g.get(side, []):
                     if pl.get("player_name"):
                         pl["player_name"] = normalize_name(pl["player_name"])
+            # Credit pure goalies (e.g. Chad Pettitt) if listed on the BD roster
+            is_bd_home = bool(g.get("is_blue_devils_home"))
+            bd_roster = g.get("home_roster", []) if is_bd_home else g.get("away_roster", [])
+            for pl in bd_roster:
+                if pl.get("player_name") in PURE_GOALIES:
+                    g["bd_goalie"] = pl["player_name"]
+                    if is_bd_home:
+                        g["home_goalie"] = pl["player_name"]
+                    else:
+                        g["away_goalie"] = pl["player_name"]
+                    break
             for side in ("home_scoring", "away_scoring"):
                 for gl in g.get(side, []):
                     for k in ("scorer_name", "assist1_name", "assist2_name"):
@@ -1322,20 +1333,14 @@ def main():
                     m[k] = (m.get(k) or 0) + (p.get(k) or 0)
         skaters_list = sorted(sk_merged.values(), key=lambda x: (-(x.get("pts") or 0), -(x.get("g") or 0), x["player_name"]))
 
-        raw_goalies = json.loads((sdir / "team_goalie_stats.json").read_text(encoding="utf-8"))
-        gl_merged = {}
-        for g in raw_goalies:
-            cname = normalize_name(g.get("player_name"))
-            if cname not in gl_merged:
-                gl_merged[cname] = dict(g, player_name=cname)
-            else:
-                m = gl_merged[cname]
-                if not m.get("jersey") and g.get("jersey"):
-                    m["jersey"] = g["jersey"]
-                for k in ("gp", "ga", "sho"):
-                    m[k] = (m.get(k) or 0) + (g.get(k) or 0)
-                m["gaa"] = round(m["ga"] / m["gp"], 2) if m["gp"] else None
-        goalies_list = sorted(gl_merged.values(), key=lambda x: (-(x.get("gp") or 0), x["player_name"]))
+        # Use reconciled goalie_season_stats directly from SQLite so Season Explorer matches Goaltending Hub
+        goalies_list = [
+            dict(r) for r in c.execute(
+                """SELECT team_id, jersey, player_name, gp, ga, ROUND(gaa, 2) AS gaa, sho
+                   FROM goalie_season_stats WHERE season_id = ? ORDER BY gp DESC, player_name""",
+                (sid,),
+            ).fetchall()
+        ]
 
         div_leaders = json.loads((sdir / "division_leaders.json").read_text(encoding="utf-8"))
         for cat in ("skaters", "goalies", "penalties"):
