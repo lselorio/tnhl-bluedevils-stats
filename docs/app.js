@@ -230,15 +230,37 @@
     if (!root) return;
     root.querySelectorAll('table.data-table').forEach((tbl) => {
       const ths = tbl.querySelectorAll('thead th');
-      if (ths.length < 5) return; // narrow tables already fit on mobile
-      const firstTxt = (ths[0].textContent || '').trim().toLowerCase();
-      const idx = (firstTxt === '#' || firstTxt === 'pos') && ths.length > 1 ? 1 : 0;
-      ths[idx].classList.add('col-sticky');
-      tbl.querySelectorAll('tbody tr').forEach((tr) => {
-        const td = tr.children[idx];
-        if (td && !td.hasAttribute('colspan')) td.classList.add('col-sticky');
-      });
+      if (ths.length >= 5) {
+        const firstTxt = (ths[0].textContent || '').trim().toLowerCase();
+        const idx = (firstTxt === '#' || firstTxt === 'pos') && ths.length > 1 ? 1 : 0;
+        ths[idx].classList.add('col-sticky');
+        tbl.querySelectorAll('tbody tr').forEach((tr) => {
+          const td = tr.children[idx];
+          if (td && !td.hasAttribute('colspan')) td.classList.add('col-sticky');
+        });
+      }
     });
+    // Mark horizontally overflowing table wrappers so mobile shows a subtle swipe cue
+    const updateScrollHints = () => {
+      root.querySelectorAll('.table-wrap').forEach((wrap) => {
+        const canScroll = wrap.scrollWidth > wrap.clientWidth + 2;
+        wrap.classList.toggle('is-scrollable', canScroll);
+        if (canScroll) {
+          wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
+        } else {
+          wrap.classList.remove('at-end');
+        }
+        if (!wrap.dataset.scrollBound) {
+          wrap.dataset.scrollBound = '1';
+          wrap.addEventListener('scroll', () => {
+            if (wrap.classList.contains('is-scrollable')) {
+              wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
+            }
+          }, { passive: true });
+        }
+      });
+    };
+    requestAnimationFrame(updateScrollHints);
   }
 
   // ---- Navigation & Routing ----
@@ -3443,6 +3465,7 @@
           renderOppLog();
         });
       });
+      applyStickyColumns(wrap);
     };
 
     openModal(
