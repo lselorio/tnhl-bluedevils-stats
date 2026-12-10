@@ -406,11 +406,71 @@ PURE_GOALIES: set[str] = {"Chad Pettitt"}
 # Explicit canonical aliases (lowercase cleaned key -> canonical display name)
 # for confirmed spelling typos, spacing differences, and nicknames on the same player.
 NAME_ALIASES: dict[str, str] = {
+    # Blue Devils confirmed aliases
     "anthony di battista": "Anthony DiBattista",
     "chris krokick": "Chris Krolick",
     "mike aberdein": "Michael Aberdein",
     "tony persaud": "Anthony Persaud",
     "gary chang": "Gary Chang",
+    # Opponent confirmed same-team / same-jersey duplicates & typos
+    "christopher w seaton": "Chris Seaton",
+    "christoper w seaton": "Chris Seaton",
+    "ricky di giovanni": "Ricky DiGiovanni",
+    "fernando di giovanni": "Fernando DiGiovanni",
+    "franco digiovanni": "Frank DiGiovanni",
+    "frank digiovanni": "Frank DiGiovanni",
+    "mark hudson": "Mark Hudon",
+    "tom huschlt": "Tom Huschilt",
+    "alex trracey": "Alex Tracey",
+    "alexander wilbur": "Alex Wilbur",
+    "jean alain lising": "Jean-Alain Lising",
+    "matthew fernandes": "Matt Fernandes",
+    "raj randhawa": "Rajveer Randhawa",
+    "bill ford": "William Ford",
+    "steve medeiros": "Steven Medeiros",
+    "cam fraser": "Campbell Fraser",
+    "robert ford": "Rob Ford",
+    "tedy agnolon": "Ted Agnolon",
+    "david gallany": "David Gallant",
+    "joe dasilva": "Jose DaSilva",
+    "lennie courneyea": "Leonard Courneyea",
+    "paddy obrien": "Paddy O'Brien",
+    "chuck mason": "Charles Mason",
+    "matt lane": "Matthew Lane",
+    "michael klaas": "Mike Klaas",
+    "rich height": "Richard Height",
+    "lawrence gilbert": "Lorne Gilbert",
+    "mike rosada": "Michael Rosada",
+    "sarvejt nagi": "Sarvejit Nagi",
+    "jeffrey leung": "Jeff Leung",
+    "joshua matier": "Josh Matier",
+    "manav greawl": "Manav Grewal",
+    "wesley hutton": "Wes Hutton",
+    "zachary payne": "Zack Payne",
+    "dave frade": "David Frade",
+    "gordon hill": "Gord Hill",
+    "ted gonsalves": "Tedlyn Gonsalves",
+    "dave kang": "David Kang",
+    "david maackay": "David Mackay",
+    "jeffrey dunmall": "Jeff Dunmall",
+    "mike kinchsular": "Michael Kinchsular",
+    "jason lockmam": "Jason Lockman",
+    "michael fyfe": "Mike Fyfe",
+    "mike goharty": "Mike Gogarty",
+    "norman panou": "Norm Panou",
+    "adrian macmillian": "Adrian MacMillan",
+    "brata eisfeld": "Beata Eisfeld",
+    "kev kwok": "Kevin Kwok",
+    "steven lambie": "Steve Lambie",
+    "tim chung": "Timothy Chung",
+    "timoithy chung": "Timothy Chung",
+    "jaamrrod bourgeois": "Jarrod Bourgeois",
+    "roberrt wagner": "Robert Wagner",
+    "riichard hunt": "Richard Hunt",
+    # Confirmed rare-name cross-team opponent aliases
+    "christopher compierchio": "Chris Compierchio",
+    "sylvain cole": "Syl Cole",
+    "j paul barbosa": "Paul Barbosa",
 }
 
 
@@ -423,8 +483,9 @@ def strip_sub_suffix(name: str | None) -> str | None:
     # Keep placeholder goalies untouched
     if "default goal" in s.lower():
         return s
-    # Strip trailing "- SUB", "- Sub", "(Sub)", "SUB"
-    s = re.sub(r"\s*[-–(]?\s*\bsub\b\s*\)?\s*$", "", s, flags=re.I).strip()
+    # Strip trailing "- SUB", "- Sub", "(Sub)", "SUB", "- Goalie", "( Goalie )"
+    s = re.sub(r"\s*(?:[-–]\s*|\(\s*)(?:sub|goalie)\s*\)?\s*$", "", s, flags=re.I).strip()
+    s = re.sub(r"\s+\bsub\b\s*$", "", s, flags=re.I).strip()
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
