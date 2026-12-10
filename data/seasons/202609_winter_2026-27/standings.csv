@@ -1,7 +1,7 @@
 season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
-202609,1,1151,Blue Devils,True,11,9,2,0,53,37,18,8,16
-202609,2,1277,Stingers,False,11,8,3,0,46,33,16,40,13
-202609,3,1246,Dark Knights,False,11,6,5,0,38,32,12,51,6
-202609,4,1176,Patriots,False,11,5,6,0,39,41,10,4,-2
-202609,5,1375,Sitting Pucks,False,11,2,8,1,23,37,5,12,-14
-202609,6,1319,ReapStars,False,11,2,8,1,21,44,5,42,-23
+202609,1,1151,Blue Devils,True,12,9,3,0,57,43,18,14,14
+202609,2,1277,Stingers,False,12,9,3,0,52,37,18,46,15
+202609,3,1246,Dark Knights,False,12,7,5,0,44,33,14,51,11
+202609,4,1176,Patriots,False,12,5,7,0,39,44,10,4,-5
+202609,5,1319,ReapStars,False,12,3,8,1,24,44,7,42,-20
+202609,6,1375,Sitting Pucks,False,12,2,9,1,24,43,5,14,-19

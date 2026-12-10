@@ -333,10 +333,11 @@
     el.innerHTML = `
       ${cur ? `<button class="live-pill" id="jump-current-season"><span class="live-dot"></span>${esc(cur.label)}: ${cur.w}-${cur.l}-${cur.t} (${ordinal(cur.standing_pos)})</button>` : ''}
       <span class="badge badge-blue">${cov.active_seasons} Seasons • ${cov.total_boxscores} Box Scores</span>
+      <span class="badge badge-muted" title="Last data refresh">Updated ${esc(state.core.generated_at)}</span>
     `;
     const btn = document.getElementById('jump-current-season');
     if (btn && cur) btn.addEventListener('click', () => switchTab('season', cur.season_id));
-    document.getElementById('footer-updated').textContent = `Data updated: ${state.core.generated_at}`;
+    document.getElementById('footer-updated').textContent = `Last updated: ${state.core.generated_at}`;
   }
 
   // =========================================================================
@@ -385,7 +386,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Franchise Overview</h2>
-          <p class="section-sub">Every Blue Devils season from Summer 2010 through Winter 2026-27 (regular season &amp; playoffs separated).</p>
+          <p class="section-sub">Every Blue Devils season from Summer 2010 through Winter 2026-27 • <strong>Last updated: ${esc(state.core.generated_at)}</strong></p>
         </div>
       </div>
 

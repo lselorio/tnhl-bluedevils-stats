@@ -11,7 +11,7 @@ game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,
 18704,202609,2026-11-18,"Wednesday, November 18, 2026",10:45 PM,Tire World - Gold,Finished - Final,1246,Dark Knights,2,1151,Blue Devils,6,False,1246,Dark Knights,6,2,W,Chad Pettitt,Richard Veldhoen,Chad Pettitt,79,24,True
 18708,202609,2026-11-25,"Wednesday, November 25, 2026",8:30 PM,Spectator,Finished - Final,1151,Blue Devils,4,1375,Sitting Pucks,0,True,1375,Sitting Pucks,4,0,W,Chad Pettitt,Chad Pettitt,Nick Maguire,90,18,True
 18728,202609,2026-12-02,"Wednesday, December 02, 2026",9:45 PM,Red Rink,Finished - Final,1319,ReapStars,2,1151,Blue Devils,5,False,1319,ReapStars,5,2,W,Eric Meiners,Vince Vun,Eric Meiners,10,78,True
-18744,202609,2026-12-09,Dec 09,10:30,Spectator,Scheduled,1151,Blue Devils,,1277,Stingers,,True,1277,Stingers,,,SCHEDULED,,,,,,False
+18744,202609,2026-12-09,"Wednesday, December 09, 2026",10:30 PM,Spectator,Finished - Final,1151,Blue Devils,4,1277,Stingers,6,True,1277,Stingers,4,6,L,Chad Pettitt,Chad Pettitt,Domenic Strati,99,18,True
 18750,202609,2026-12-16,Dec 16,08:30,Blue Rink,Scheduled,1176,Patriots,,1151,Blue Devils,,False,1176,Patriots,,,SCHEDULED,,,,,,False
 18770,202609,2026-12-23,Dec 23,09:45,Red Rink,Scheduled,1151,Blue Devils,,1246,Dark Knights,,True,1246,Dark Knights,,,SCHEDULED,,,,,,False
 18788,202609,2027-01-06,Jan 06,10:45,Tire World - Gold,Scheduled,1375,Sitting Pucks,,1151,Blue Devils,,False,1375,Sitting Pucks,,,SCHEDULED,,,,,,False

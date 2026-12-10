@@ -27,20 +27,10 @@
       "name": "Aaron Becker",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 7,
-      "goalsAgainst": 16,
-      "gaa": 2.29,
+      "gamesPlayed": 8,
+      "goalsAgainst": 17,
+      "gaa": 2.12,
       "so": 2
-    },
-    {
-      "id": 62301,
-      "name": "Domenic Strati",
-      "divteamID": 1277,
-      "team": "Stingers",
-      "gamesPlayed": 9,
-      "goalsAgainst": 26,
-      "gaa": 2.89,
-      "so": 1
     },
     {
       "id": 71184,
@@ -53,23 +43,23 @@
       "so": 0
     },
     {
-      "id": 59489,
-      "name": "Chad Pettitt",
-      "divteamID": 1151,
-      "team": "Blue Devils",
+      "id": 62301,
+      "name": "Domenic Strati",
+      "divteamID": 1277,
+      "team": "Stingers",
       "gamesPlayed": 10,
-      "goalsAgainst": 35,
-      "gaa": 3.5,
-      "so": 2
+      "goalsAgainst": 30,
+      "gaa": 3,
+      "so": 1
     },
     {
       "id": 59845,
       "name": "Adam Seravalle",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 9,
-      "goalsAgainst": 33,
-      "gaa": 3.67,
+      "gamesPlayed": 10,
+      "goalsAgainst": 36,
+      "gaa": 3.6,
       "so": 1
     },
     {
@@ -77,10 +67,20 @@
       "name": "Vince Vun",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "goalsAgainst": 44,
-      "gaa": 4,
-      "so": 0
+      "gaa": 3.67,
+      "so": 1
+    },
+    {
+      "id": 59489,
+      "name": "Chad Pettitt",
+      "divteamID": 1151,
+      "team": "Blue Devils",
+      "gamesPlayed": 11,
+      "goalsAgainst": 41,
+      "gaa": 3.73,
+      "so": 2
     },
     {
       "id": 68009,
@@ -93,16 +93,6 @@
       "so": 1
     },
     {
-      "id": 59923,
-      "name": "Ben Bernatchez",
-      "divteamID": 1375,
-      "team": "Sitting Pucks",
-      "gamesPlayed": 7,
-      "goalsAgainst": 28,
-      "gaa": 4,
-      "so": 0
-    },
-    {
       "id": 60215,
       "name": "James Belford",
       "divteamID": 1176,
@@ -110,6 +100,16 @@
       "gamesPlayed": 2,
       "goalsAgainst": 8,
       "gaa": 4,
+      "so": 0
+    },
+    {
+      "id": 59923,
+      "name": "Ben Bernatchez",
+      "divteamID": 1375,
+      "team": "Sitting Pucks",
+      "gamesPlayed": 8,
+      "goalsAgainst": 34,
+      "gaa": 4.25,
       "so": 0
     }
   ]

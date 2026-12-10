@@ -27,7 +27,7 @@
       "name": "Adam Miller",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 7,
+      "gamesPlayed": 8,
       "pim": 10
     },
     {
@@ -36,7 +36,7 @@
       "name": "Jeff Grimshaw",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "pim": 10
     },
     {
@@ -49,12 +49,21 @@
       "pim": 8
     },
     {
+      "id": 61940,
+      "number": "7",
+      "name": "Clarke White",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 9,
+      "pim": 8
+    },
+    {
       "id": 70518,
       "number": "57",
       "name": "Mike Hynes",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 4,
+      "gamesPlayed": 5,
       "pim": 6
     },
     {
@@ -63,16 +72,16 @@
       "name": "Ryan Doyle",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 7,
+      "gamesPlayed": 8,
       "pim": 6
     },
     {
-      "id": 61940,
-      "number": "7",
-      "name": "Clarke White",
+      "id": 59610,
+      "number": "8",
+      "name": "David Cornell",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 8,
+      "gamesPlayed": 11,
       "pim": 6
     },
     {
@@ -81,7 +90,7 @@
       "name": "Oliver Wilkinson",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "pim": 6
     },
     {
@@ -90,7 +99,7 @@
       "name": "John Starkey",
       "divteamID": 1375,
       "team": "Sitting Pucks",
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "pim": 6
     },
     {
@@ -108,7 +117,7 @@
       "name": "Brady Ricci",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 5,
+      "gamesPlayed": 6,
       "pim": 4
     },
     {
@@ -135,7 +144,7 @@
       "name": "Steven Rye",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 8,
+      "gamesPlayed": 9,
       "pim": 4
     },
     {
@@ -144,7 +153,16 @@
       "name": "Steven Smith",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 9,
+      "gamesPlayed": 10,
+      "pim": 4
+    },
+    {
+      "id": 61388,
+      "number": "14",
+      "name": "Chris Krolick",
+      "divteamID": 1151,
+      "team": "Blue Devils",
+      "gamesPlayed": 11,
       "pim": 4
     },
     {
@@ -153,7 +171,7 @@
       "name": "Vince Strati",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "pim": 4
     },
     {
@@ -172,24 +190,6 @@
       "divteamID": 1319,
       "team": "ReapStars",
       "gamesPlayed": 3,
-      "pim": 2
-    },
-    {
-      "id": 60936,
-      "number": "TBD-1",
-      "name": "Lucas Casey",
-      "divteamID": 1319,
-      "team": "ReapStars",
-      "gamesPlayed": 3,
-      "pim": 2
-    },
-    {
-      "id": 69541,
-      "number": "41",
-      "name": "Derek Harding",
-      "divteamID": 1277,
-      "team": "Stingers",
-      "gamesPlayed": 5,
       "pim": 2
     }
   ]

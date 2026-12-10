@@ -1593,9 +1593,20 @@ def main():
         "playoffs": build_penalties_bundle([r for r in all_pen_rows if r["game_type"] == "playoff"], len(po_bs_games)),
     }
 
-    # Write core.json
+    # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
+    try:
+        from zoneinfo import ZoneInfo
+        now_et = dt.datetime.now(ZoneInfo("America/Toronto"))
+        generated_at_str = now_et.strftime("%b %d, %Y %I:%M %p %Z").replace(" 0", " ")
+        generated_at_iso = now_et.isoformat(timespec="seconds")
+    except Exception:
+        now_et = dt.datetime.now()
+        generated_at_str = now_et.strftime("%Y-%m-%d %H:%M")
+        generated_at_iso = now_et.isoformat(timespec="seconds")
+
     core_payload = {
-        "generated_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "generated_at": generated_at_str,
+        "generated_at_iso": generated_at_iso,
         "coverage": {
             "seasons_checked": len(seasons),
             "active_seasons": sum(1 for s in seasons if s["status"] in ("played", "in_progress")),

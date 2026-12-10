@@ -713,11 +713,11 @@
     "rink": "Spectator",
     "home_team_id": 1151,
     "home_team": "Blue Devils",
-    "home_score": null,
+    "home_score": 4,
     "away_team_id": 1277,
     "away_team": "Stingers",
-    "away_score": null,
-    "status": "Scheduled"
+    "away_score": 6,
+    "status": "Final"
   },
   {
     "season_id": "202609",
@@ -728,11 +728,11 @@
     "rink": "Blue Rink",
     "home_team_id": 1375,
     "home_team": "Sitting Pucks",
-    "home_score": null,
+    "home_score": 1,
     "away_team_id": 1246,
     "away_team": "Dark Knights",
-    "away_score": null,
-    "status": "Scheduled"
+    "away_score": 6,
+    "status": "Final"
   },
   {
     "season_id": "202609",
@@ -743,11 +743,11 @@
     "rink": "Tire World - Gold",
     "home_team_id": 1319,
     "home_team": "ReapStars",
-    "home_score": null,
+    "home_score": 3,
     "away_team_id": 1176,
     "away_team": "Patriots",
-    "away_score": null,
-    "status": "Scheduled"
+    "away_score": 0,
+    "status": "Final"
   },
   {
     "season_id": "202609",
