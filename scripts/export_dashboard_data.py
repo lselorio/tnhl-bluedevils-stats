@@ -835,6 +835,71 @@ def main():
         for m in ("all", "regular", "playoffs")
     }
 
+    # --- Record & PIM by Division ---
+    div_by_sid = {s["season_id"]: s["division_name"] for s in seasons if s["division_name"]}
+    # Official regular-season standings PIM per season + playoff box-score PIM per game
+    reg_pim_by_div = defaultdict(int)
+    reg_seasons_by_div = defaultdict(set)
+    for s in seasons:
+        if s["status"] in ("played", "in_progress") and s["division_name"]:
+            reg_pim_by_div[s["division_name"]] += (s["pim"] or 0)
+            reg_seasons_by_div[s["division_name"]].add(s["season_id"])
+
+    po_pim_by_div = defaultdict(int)
+    for r in c.execute("""
+        SELECT g.season_id, COALESCE(SUM(gps.pim), 0) AS pim
+        FROM games g
+        LEFT JOIN game_player_stats gps ON gps.game_id = g.game_id AND gps.season_id = g.season_id AND gps.is_blue_devils = 1
+        WHERE g.game_type = 'playoff' AND g.result IN ('W','L','T','OTL')
+        GROUP BY g.season_id
+    """).fetchall():
+        dname = div_by_sid.get(r["season_id"])
+        if dname:
+            po_pim_by_div[dname] += (r["pim"] or 0)
+
+    def build_division_splits(rows: list[dict], pim_mode: str) -> list[dict]:
+        grouped = defaultdict(list)
+        sids_by_div = defaultdict(set)
+        for r in rows:
+            dname = div_by_sid.get(r["season_id"])
+            if not dname:
+                continue
+            grouped[dname].append(r)
+            sids_by_div[dname].add(r["season_id"])
+        out = []
+        for dname, grp in grouped.items():
+            entry = make_split_entry(dname, grp)
+            entry["seasons"] = len(sids_by_div[dname])
+            entry["first_season"] = min(sids_by_div[dname])
+            entry["last_season"] = max(sids_by_div[dname])
+            if pim_mode == "regular":
+                pim_val = reg_pim_by_div[dname]
+                entry["pim"] = pim_val
+                entry["pim_pg"] = per_game(pim_val, entry["gp"])
+            elif pim_mode == "playoffs_boxscore":
+                pim_val = po_pim_by_div[dname]
+                entry["pim"] = pim_val
+                entry["pim_pg"] = per_game(pim_val, entry["gp"])
+            elif pim_mode == "all":
+                pim_val = reg_pim_by_div[dname] + po_pim_by_div[dname]
+                # PIM coverage is all regular games + 2024+ playoff box scores
+                pim_gp = sum(1 for x in grp if x["game_type"] == "regular" or x["season_id"] >= "202405")
+                entry["pim"] = pim_val
+                entry["pim_pg"] = per_game(pim_val, pim_gp)
+            else:
+                entry["pim"] = None
+                entry["pim_pg"] = None
+            out.append(entry)
+        out.sort(key=lambda x: (-x["gp"], -x["pts_pct"], x["label"]))
+        return out
+
+    splits["by_division"] = {
+        "all": build_division_splits(reg_norm + po_all_norm, "all"),
+        "regular": build_division_splits(reg_norm, "regular"),
+        "playoffs_all": build_division_splits(po_all_norm, "playoffs_all"),
+        "playoffs_boxscore": build_division_splits(po_bs_norm, "playoffs_boxscore"),
+    }
+
     # --- Chemistry (Top Blue Devils Goal/Assist Connections) ---
     duo_counts = defaultdict(lambda: {"total": 0, "primary": 0, "secondary": 0})
     player_chem = defaultdict(lambda: defaultdict(int))  # player -> teammate -> connections

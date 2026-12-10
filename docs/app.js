@@ -2596,6 +2596,7 @@
     const timeRows = (sp[timeKeyMap[state.splitsTimeView]] && sp[timeKeyMap[state.splitsTimeView]][mode]) || [];
     const periodKey = mode.startsWith('playoffs') ? 'playoffs' : (mode === 'all' ? 'all' : 'regular');
     const periods = sp.by_period[periodKey] || [];
+    const divisions = (sp.by_division && sp.by_division[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
     const renderSitTable = (rows) => `
       <div class="table-wrap">
@@ -2804,6 +2805,49 @@
           </div>
         </div>
       ` : ''}
+
+      <div class="card">
+        <h3 class="card-title">
+          Record &amp; PIM by Division
+          <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM available for 2024+ playoff box scores' : ''}</small>
+        </h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Division</th>
+                <th class="num">Seasons</th>
+                <th>Span</th>
+                <th class="num">GP</th>
+                <th class="num">Record</th>
+                <th class="num">Pts%</th>
+                <th class="num">GF</th>
+                <th class="num">GA</th>
+                <th class="num">+/-</th>
+                <th class="num">PIM</th>
+                <th class="num">PIM/G</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${divisions.length ? divisions.map((r) => `
+                <tr>
+                  <td><strong>${esc(r.label)}</strong></td>
+                  <td class="num">${r.seasons}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
+                  <td class="num">${r.gp}</td>
+                  <td class="num">${fmtRec(r)}</td>
+                  <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
+                  <td class="num" style="color:#34d399">${r.gf}</td>
+                  <td class="num" style="color:#f87171">${r.ga}</td>
+                  <td class="num">${fmtDiff(r.diff)}</td>
+                  <td class="num" style="color:var(--gold)">${r.pim != null ? r.pim : '—'}</td>
+                  <td class="num">${r.pim_pg != null ? r.pim_pg.toFixed(2) : '—'}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="11" style="color:var(--text-dim)">No division data for this filter.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
     `;
 
     el.querySelectorAll('#splits-mode-pills .pill-btn').forEach((b) => {
