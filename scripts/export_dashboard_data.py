@@ -77,36 +77,69 @@ def determine_playoff_finish(season_row: dict, po_games: list[dict]) -> str:
         return "In Progress"
     if season_row["status"] in ("not_found", "cancelled_no_games"):
         return "—"
-    if sid == "201909":
-        return "Cancelled (COVID)"
     bd_games = [g for g in po_games if g["involves_blue_devils"] and g["home_score"] is not None]
+    if sid == "201909" and not bd_games:
+        return "Cancelled (COVID)"
     if not bd_games:
         return "No Playoffs"
 
-    last = bd_games[-1]
-    stage = (last["bracket_or_stage"] or "").lower()
-    res = last["bd_result"]
     fmt = season_row["playoff_format"]
 
-    if fmt == "lose2":
-        if "b division" in stage:
-            if ("round 4" in stage or "round 5" in stage or "final" in stage) and "semi" not in stage:
-                return "B Div Champs" if res == "W" else "B Div Finalist"
-            if "semi" in stage or "round 3" in stage:
-                return "B Div Semi-Final"
-            return "B Div Eliminated"
-        else:
-            if ("round 4" in stage or "round 5" in stage or "final" in stage) and "semi" not in stage:
-                return "A Div Champs" if res == "W" else "A Div Finalist"
-            if "semi" in stage or "round 3" in stage:
-                return "Semi-Final"
-            return "Eliminated"
-    elif fmt == "round_robin":
-        if "final" in stage and "semi" not in stage:
-            return "Champions" if res == "W" else "Finalist"
-        if "semi" in stage:
+    if fmt == "round_robin":
+        # PlayoffRR.aspx DOM order is visual (Group A -> Semi 1 -> Final -> Semi 2 -> Group B),
+        # so inspect stage priority explicitly instead of relying on list order.
+        final_games = [
+            g for g in bd_games
+            if "final" in (g["bracket_or_stage"] or "").lower()
+            and "semi" not in (g["bracket_or_stage"] or "").lower()
+        ]
+        if final_games:
+            return "Champions" if final_games[-1]["bd_result"] == "W" else "Finalist"
+        semi_games = [g for g in bd_games if "semi" in (g["bracket_or_stage"] or "").lower()]
+        if semi_games:
             return "Semi-Final"
         return "Round Robin"
+
+    if fmt == "lose2":
+        def bracket_key(g: dict) -> str:
+            st = (g["bracket_or_stage"] or "").lower()
+            return "b" if "b division" in st else "a"
+
+        last = bd_games[-1]
+        bkey = bracket_key(last)
+        is_b = (bkey == "b")
+        res = last["bd_result"]
+
+        same_bracket_played = [
+            g for g in po_games
+            if g["home_score"] is not None and g["away_score"] is not None and bracket_key(g) == bkey
+        ]
+        bracket_final_game = same_bracket_played[-1] if same_bracket_played else last
+        is_final_game = (
+            last.get("id") == bracket_final_game.get("id")
+            and last.get("game_slot") == bracket_final_game.get("game_slot")
+        ) or (
+            "final" in (last["bracket_or_stage"] or "").lower()
+            and "semi" not in (last["bracket_or_stage"] or "").lower()
+        )
+
+        if is_final_game:
+            if is_b:
+                return "B Div Champs" if res == "W" else "B Div Finalist"
+            return "A Div Champs" if res == "W" else "A Div Finalist"
+
+        is_semi = "semi" in (last["bracket_or_stage"] or "").lower()
+        if not is_semi and same_bracket_played:
+            has_if_needed_played = "if needed" in (bracket_final_game.get("bracket_or_stage") or "").lower()
+            semi_idx = -3 if has_if_needed_played else -2
+            if len(same_bracket_played) >= abs(semi_idx):
+                semi_game = same_bracket_played[semi_idx]
+                if last.get("id") == semi_game.get("id") and last.get("game_slot") == semi_game.get("game_slot"):
+                    is_semi = True
+        if is_semi:
+            return "B Div Semi-Final" if is_b else "Semi-Final"
+        return "B Div Eliminated" if is_b else "Eliminated"
+
     return "Playoffs"
 
 
