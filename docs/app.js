@@ -1866,6 +1866,52 @@
         ${renderTeamCard('Biggest Blowout Wins (Largest Margin)', bg.team_blowouts, (r) => `<strong style="color:#34d399">+${r.margin}</strong>`, 'Margin')}
         ${renderTeamCard('Highest-Scoring Games (Combined Goals)', bg.team_shootouts, (r) => `<strong style="color:var(--cyan)">${r.total_goals}</strong>`, 'Total G')}
       </div>
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Biggest Comeback Wins (Top 10) <small>Winter 2012-13 – Present • Click for box score</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>#</th><th class="num">Deficit</th><th>Trailed</th><th class="num">Final</th><th>Opponent</th><th>Date</th></tr>
+              </thead>
+              <tbody>
+                ${(bg.comebacks && bg.comebacks.length) ? bg.comebacks.map((r, i) => `
+                  <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                    <td class="num">${i + 1}</td>
+                    <td class="num"><strong style="color:#34d399">Down ${r.deficit}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px">${esc(r.peak_score)} <span style="color:var(--text-muted)">(${esc(r.peak_when)})</span></td>
+                    <td class="num" style="white-space:nowrap"><strong>${r.bd_score}-${r.opp_score}</strong> ${resultBadge(r.result)}</td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                    <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="6" style="color:var(--text-dim)">No comeback wins in this category.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Biggest Blown Leads (Top 10) <small>Winter 2012-13 – Present • Click for box score</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>#</th><th class="num">Lead</th><th>Led</th><th class="num">Final</th><th>Opponent</th><th>Date</th></tr>
+              </thead>
+              <tbody>
+                ${(bg.blown_leads && bg.blown_leads.length) ? bg.blown_leads.map((r, i) => `
+                  <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                    <td class="num">${i + 1}</td>
+                    <td class="num"><strong style="color:#f87171">Up ${r.lead}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px">${esc(r.peak_score)} <span style="color:var(--text-muted)">(${esc(r.peak_when)})</span></td>
+                    <td class="num" style="white-space:nowrap"><strong>${r.bd_score}-${r.opp_score}</strong> ${resultBadge(r.result)}</td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                    <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="6" style="color:var(--text-dim)">No blown leads in this category.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
       <div class="grid grid-2">
         <div class="card">
           <h3 class="card-title">All-Time Shutouts (${(bg.shutouts || []).length}) <small>Includes regular season, playoffs &amp; forfeit markers</small></h3>

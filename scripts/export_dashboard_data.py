@@ -971,6 +971,80 @@ def main():
                 })
         shutouts.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
 
+        # Biggest Comeback Wins & Biggest Blown Leads (Winter 2012-13+ goal-by-goal replay)
+        comebacks = []
+        blown_leads = []
+        for gm in (reg_games + po_bs_games):
+            if gm["season_id"] < "201209" or not gm["has_gamesheet"]:
+                continue
+            if gm["result"] not in ("W", "L", "OTL"):
+                continue
+            if "regular" in gtype_where and gm["game_type"] != "regular":
+                continue
+            if "playoff" in gtype_where and gm["game_type"] != "playoff":
+                continue
+            glist = goals_by_gid[(gm["season_id"], gm["game_id"])]
+            events = []
+            for x in glist:
+                p = _parse_per(x["period"])
+                if p is None:
+                    continue
+                events.append((p, -_parse_rem_sec(x["time_remaining"]), x["is_blue_devils"], x["time_remaining"] or ""))
+            if len(events) != (gm["bd_score"] or 0) + (gm["opp_score"] or 0):
+                continue
+            events.sort(key=lambda e: (e[0], e[1]))
+            bd = op = 0
+            max_def = 0
+            max_def_state = None
+            max_lead = 0
+            max_lead_state = None
+            for p, _, is_bd, tr in events:
+                if is_bd:
+                    bd += 1
+                else:
+                    op += 1
+                diff = bd - op
+                # Track largest deficit (and latest moment if tied on deficit)
+                if -diff >= max_def and -diff > 0:
+                    max_def = -diff
+                    max_def_state = (bd, op, p, tr)
+                # Track largest lead (and latest moment if tied on lead)
+                if diff >= max_lead and diff > 0:
+                    max_lead = diff
+                    max_lead_state = (bd, op, p, tr)
+            if gm["result"] == "W" and max_def >= 1 and max_def_state:
+                bd_s, op_s, per_s, tr_s = max_def_state
+                comebacks.append({
+                    "deficit": max_def,
+                    "peak_score": f"{bd_s}-{op_s}",
+                    "peak_when": f"P{per_s} {tr_s}".strip(),
+                    "peak_per": per_s,
+                    "swing": max_def + (gm["bd_score"] - gm["opp_score"]),
+                    "game_id": gm["game_id"], "season_id": gm["season_id"],
+                    "season_label": season_label_map.get(gm["season_id"], gm["season_id"]),
+                    "game_type": gm["game_type"], "date_iso": gm["date_iso"],
+                    "opponent": gm["opponent_name"],
+                    "bd_score": gm["bd_score"], "opp_score": gm["opp_score"],
+                    "result": gm["result"], "rink": gm["rink"],
+                })
+            if gm["result"] in ("L", "OTL") and max_lead >= 1 and max_lead_state:
+                bd_s, op_s, per_s, tr_s = max_lead_state
+                blown_leads.append({
+                    "lead": max_lead,
+                    "peak_score": f"{bd_s}-{op_s}",
+                    "peak_when": f"P{per_s} {tr_s}".strip(),
+                    "peak_per": per_s,
+                    "swing": max_lead + (gm["opp_score"] - gm["bd_score"]),
+                    "game_id": gm["game_id"], "season_id": gm["season_id"],
+                    "season_label": season_label_map.get(gm["season_id"], gm["season_id"]),
+                    "game_type": gm["game_type"], "date_iso": gm["date_iso"],
+                    "opponent": gm["opponent_name"],
+                    "bd_score": gm["bd_score"], "opp_score": gm["opp_score"],
+                    "result": gm["result"], "rink": gm["rink"],
+                })
+        comebacks.sort(key=lambda r: (-r["deficit"], -r["swing"], -r["peak_per"], r["date_iso"]), reverse=False)
+        blown_leads.sort(key=lambda r: (-r["lead"], -r["swing"], -r["peak_per"], r["date_iso"]), reverse=False)
+
         return {
             "ind_points": q_ind("gps.pts DESC, gps.g DESC", "AND gps.pts > 0"),
             "ind_goals": q_ind("gps.g DESC, gps.pts DESC", "AND gps.g > 0"),
@@ -982,6 +1056,8 @@ def main():
             "team_shootouts": q_team("total_goals DESC, g.bd_score DESC"),
             "team_pim": q_team("team_pim DESC, g.bd_score DESC", "AND team_pim > 0"),
             "shutouts": shutouts,
+            "comebacks": comebacks[:10],
+            "blown_leads": blown_leads[:10],
         }
 
     best_games = {
