@@ -27,7 +27,7 @@
     splitsMode: 'regular',        // 'all' | 'regular' | 'playoffs_all' | 'playoffs_boxscore'
     splitsTimeView: 'hour',       // 'hour' | 'exact' | 'bucket'
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
-    goalieHistMode: 'all',        // 'all' | 'regular' | 'playoffs'
+    goalieHistMode: 'regular',    // 'regular' | 'playoffs' | 'all'
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
     streaksMode: 'regular',       // 'regular' | 'all'
     penaltiesMode: 'all',         // 'all' | 'regular' | 'playoffs'
@@ -890,48 +890,79 @@
         </div>
       `;
     } else if (state.lbSubTab === 'goalies') {
+      const gMode = state.goalieHistMode; // 'regular' | 'playoffs' | 'all'
       const chadHistAll = state.core.goalie_histograms && state.core.goalie_histograms['Chad Pettitt'];
-      const chadHist = chadHistAll ? chadHistAll[state.goalieHistMode] : null;
+      const chadHist = chadHistAll ? chadHistAll[gMode] : null;
+      const gRows = state.core.goalies_career
+        .map((g) => {
+          const totGp = (g.gp || 0) + (g.po_gp || 0);
+          const totGa = (g.ga || 0) + (g.po_ga || 0);
+          const totW = (g.w || 0) + (g.po_w || 0);
+          const totL = (g.l || 0) + (g.po_l || 0);
+          const totT = (g.t || 0) + (g.po_otl || 0);
+          const totSho = (g.sho || 0) + (g.po_sho || 0);
+          return { ...g, totGp, totGa, totW, totL, totT, totSho, totGaa: totGp ? totGa / totGp : 0 };
+        })
+        .filter((g) => (gMode === 'playoffs' ? g.po_gp > 0 : true))
+        .sort((a, b) => (gMode === 'playoffs' ? b.po_gp - a.po_gp : gMode === 'all' ? b.totGp - a.totGp : b.gp - a.gp));
+      const modeTitle = gMode === 'regular' ? 'Regular Season' : gMode === 'playoffs' ? 'Playoffs (2024+ Box Scores)' : 'Regular Season + Playoffs (2024+)';
       tableHtml = `
+        <div class="controls-bar" style="margin-bottom:12px">
+          <div style="font-size:13px;color:var(--text-muted)">Showing goaltending stats for <strong>${modeTitle}</strong>.</div>
+          <div class="pill-group" id="lb-ghist-pills">
+            <button class="pill-btn ${gMode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
+            <button class="pill-btn ${gMode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
+            <button class="pill-btn ${gMode === 'all' ? 'active' : ''}" data-m="all">Both</button>
+          </div>
+        </div>
         <div class="table-wrap mb-24">
           <table class="data-table">
             <thead>
               <tr>
-                <th>Goalie</th><th class="num">Seasons</th><th class="num">Reg GP</th><th class="num">Reg W-L-T</th>
-                <th class="num">Reg GA</th><th class="num">Reg GAA</th><th class="num">ShO</th>
-                <th class="num">PO GP (24+)</th><th class="num">PO W-L</th><th class="num">PO GAA</th>
+                <th>Goalie</th>
+                ${gMode === 'playoffs' ? `
+                  <th class="num">PO GP</th><th class="num">PO W-L</th><th class="num">PO GA</th><th class="num">PO GAA</th><th class="num">ShO</th>
+                ` : gMode === 'all' ? `
+                  <th class="num">Seasons</th><th class="num">Total GP</th><th class="num">W-L-T</th><th class="num">Total GA</th><th class="num">GAA</th><th class="num">ShO</th><th class="num">Reg / PO Split</th>
+                ` : `
+                  <th class="num">Seasons</th><th class="num">Reg GP</th><th class="num">Reg W-L-T</th><th class="num">Reg GA</th><th class="num">Reg GAA</th><th class="num">ShO</th>
+                `}
               </tr>
             </thead>
             <tbody>
-              ${state.core.goalies_career.map((g) => `
+              ${gRows.map((g) => `
                 <tr>
                   <td><button class="link-btn" data-open-player="${esc(g.player_name)}">${esc(g.player_name)}</button></td>
-                  <td class="num">${g.seasons}</td>
-                  <td class="num"><strong>${g.gp}</strong></td>
-                  <td class="num">${g.w}-${g.l}-${g.t}</td>
-                  <td class="num">${g.ga}</td>
-                  <td class="num"><strong>${g.gaa.toFixed(2)}</strong></td>
-                  <td class="num">${g.sho}</td>
-                  <td class="num">${g.po_gp || '—'}</td>
-                  <td class="num">${g.po_gp ? `${g.po_w}-${g.po_l}` : '—'}</td>
-                  <td class="num">${g.po_gaa != null ? g.po_gaa.toFixed(2) : '—'}</td>
+                  ${gMode === 'playoffs' ? `
+                    <td class="num"><strong>${g.po_gp}</strong></td>
+                    <td class="num">${g.po_w}-${g.po_l}${g.po_otl ? `-${g.po_otl}` : ''}</td>
+                    <td class="num">${g.po_ga}</td>
+                    <td class="num"><strong>${g.po_gaa != null ? g.po_gaa.toFixed(2) : '—'}</strong></td>
+                    <td class="num">${g.po_sho}</td>
+                  ` : gMode === 'all' ? `
+                    <td class="num">${g.seasons}</td>
+                    <td class="num"><strong>${g.totGp}</strong></td>
+                    <td class="num">${g.totW}-${g.totL}-${g.totT}</td>
+                    <td class="num">${g.totGa}</td>
+                    <td class="num"><strong>${g.totGaa.toFixed(2)}</strong></td>
+                    <td class="num">${g.totSho}</td>
+                    <td class="num" style="font-size:12px;color:var(--text-muted)">${g.gp} Reg${g.po_gp ? ` + ${g.po_gp} PO` : ''}</td>
+                  ` : `
+                    <td class="num">${g.seasons}</td>
+                    <td class="num"><strong>${g.gp}</strong></td>
+                    <td class="num">${g.w}-${g.l}-${g.t}</td>
+                    <td class="num">${g.ga}</td>
+                    <td class="num"><strong>${g.gaa.toFixed(2)}</strong></td>
+                    <td class="num">${g.sho}</td>
+                  `}
                 </tr>
               `).join('')}
             </tbody>
           </table>
         </div>
         ${chadHistAll ? `
-          <div class="controls-bar" style="margin-bottom:10px">
-            <div>
-              <h3 class="card-title" style="margin:0">Chad Pettitt — Goals Allowed Histogram <small>${chadHist ? `${chadHist.total_gp} Box-Score Starts` : ''}</small></h3>
-            </div>
-            <div class="pill-group" id="lb-ghist-pills">
-              <button class="pill-btn ${state.goalieHistMode === 'all' ? 'active' : ''}" data-m="all">All Starts</button>
-              <button class="pill-btn ${state.goalieHistMode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
-              <button class="pill-btn ${state.goalieHistMode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
-            </div>
-          </div>
-          ${goalieHistBlockHtml('Chad Pettitt', chadHist, 'lb-chad-hist', state.goalieHistMode)}
+          <h3 class="card-title" style="margin:0 0 10px">Chad Pettitt — Goals Allowed Histogram <small>${chadHist ? `${chadHist.total_gp} Starts (${modeTitle})` : ''}</small></h3>
+          ${goalieHistBlockHtml('Chad Pettitt', chadHist, 'lb-chad-hist', gMode)}
         ` : ''}
       `;
     } else {
@@ -1141,13 +1172,36 @@
   // =========================================================================
   function renderGoaltending() {
     const el = document.getElementById('tab-goaltending');
+    const mode = state.goalieHistMode; // 'regular' | 'playoffs' | 'all'
     const goalies = state.core.goalies_career || [];
     const histRows = state.core.goalie_season_history || [];
-    const shutouts = (state.core.best_games && state.core.best_games.all && state.core.best_games.all.shutouts) || [];
+    const shutouts = (state.core.best_games && state.core.best_games[mode] && state.core.best_games[mode].shutouts) || [];
     const chad = goalies.find((g) => g.player_name === 'Chad Pettitt') || goalies[0];
     const chadHistAll = state.core.goalie_histograms && state.core.goalie_histograms['Chad Pettitt'];
-    const chadHist = chadHistAll ? chadHistAll[state.goalieHistMode] : null;
-    const chadAllHist = chadHistAll ? chadHistAll.all : null;
+    const chadHist = chadHistAll ? chadHistAll[mode] : null;
+
+    const modeLabel = mode === 'regular' ? 'Regular Season' : mode === 'playoffs' ? 'Playoffs (2024+)' : 'Regular + Playoffs';
+    const chadGp = chad ? (mode === 'regular' ? chad.gp : mode === 'playoffs' ? chad.po_gp : chad.gp + chad.po_gp) : 0;
+    const chadGa = chad ? (mode === 'regular' ? chad.ga : mode === 'playoffs' ? chad.po_ga : chad.ga + chad.po_ga) : 0;
+    const chadGaa = chadGp ? (chadGa / chadGp) : 0;
+    const chadRec = !chad ? '' : mode === 'regular'
+      ? `${chad.seasons} Seasons • ${chad.w}-${chad.l}-${chad.t}`
+      : mode === 'playoffs'
+        ? `2024+ Box Scores • ${chad.po_w}-${chad.po_l}`
+        : `${chad.gp} Reg + ${chad.po_gp} PO • ${chad.w + chad.po_w}-${chad.l + chad.po_l}-${chad.t}`;
+
+    const gRows = goalies
+      .map((g) => {
+        const totGp = (g.gp || 0) + (g.po_gp || 0);
+        const totGa = (g.ga || 0) + (g.po_ga || 0);
+        const totW = (g.w || 0) + (g.po_w || 0);
+        const totL = (g.l || 0) + (g.po_l || 0);
+        const totT = (g.t || 0) + (g.po_otl || 0);
+        const totSho = (g.sho || 0) + (g.po_sho || 0);
+        return { ...g, totGp, totGa, totW, totL, totT, totSho, totGaa: totGp ? totGa / totGp : 0 };
+      })
+      .filter((g) => (mode === 'playoffs' ? g.po_gp > 0 : true))
+      .sort((a, b) => (mode === 'playoffs' ? b.po_gp - a.po_gp : mode === 'all' ? b.totGp - a.totGp : b.gp - a.gp));
 
     const chadSeasonsChrono = [...histRows]
       .filter((r) => r.player_name === 'Chad Pettitt')
@@ -1157,47 +1211,52 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Goaltending Hub</h2>
-          <p class="section-sub">Career crease stats, Chad Pettitt's goals-allowed histogram, season-by-season GAA progression, and all-time shutouts.</p>
+          <p class="section-sub">Career crease stats, Chad Pettitt's goals-allowed histogram, season-by-season GAA progression, and shutouts.</p>
+        </div>
+        <div class="pill-group" id="gt-mode-pills">
+          <button class="pill-btn ${mode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
+          <button class="pill-btn ${mode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
+          <button class="pill-btn ${mode === 'all' ? 'active' : ''}" data-m="all">Both</button>
         </div>
       </div>
 
       <div class="grid grid-4 mb-24">
         <div class="kpi-card">
-          <div class="kpi-label">Chad Pettitt — Career Starts</div>
-          <div class="kpi-value">${chadAllHist ? chadAllHist.total_gp : (chad ? chad.gp : 0)} GP</div>
-          <div class="kpi-detail">${chad ? `${chad.seasons} Seasons • Reg: ${chad.w}-${chad.l}-${chad.t} (${chad.gaa.toFixed(2)} GAA)` : ''}</div>
+          <div class="kpi-label">Chad Pettitt — Starts (${modeLabel})</div>
+          <div class="kpi-value">${chadGp} GP</div>
+          <div class="kpi-detail">${chadRec}</div>
         </div>
         <div class="kpi-card gold">
-          <div class="kpi-label">Playoff Crease (2024+ Box)</div>
-          <div class="kpi-value">${chad && chad.po_gp ? `${chad.po_gaa.toFixed(2)} GAA` : '—'}</div>
-          <div class="kpi-detail">${chad && chad.po_gp ? `Chad: ${chad.po_gp} GP (${chad.po_w}-${chad.po_l}) • ${chad.po_ga} GA` : ''}</div>
+          <div class="kpi-label">Chad Pettitt — GAA (${modeLabel})</div>
+          <div class="kpi-value">${chadGp ? `${chadGaa.toFixed(2)} GAA` : '—'}</div>
+          <div class="kpi-detail">${chadGp ? `${chadGa} GA across ${chadGp} starts` : ''}</div>
         </div>
         <div class="kpi-card green">
-          <div class="kpi-label">All-Time Team Shutouts</div>
+          <div class="kpi-label">Team Shutouts (${modeLabel})</div>
           <div class="kpi-value">${shutouts.length} ShO</div>
-          <div class="kpi-detail">Chad: ${shutouts.filter((s) => s.bd_goalie === 'Chad Pettitt').length} (incl. 2011 G7 Champs) • Others: ${shutouts.filter((s) => s.bd_goalie !== 'Chad Pettitt').length}</div>
+          <div class="kpi-detail">Chad: ${shutouts.filter((s) => s.bd_goalie === 'Chad Pettitt').length}${mode !== 'regular' ? ' (incl. 2011 G7 Champs)' : ''} • Others: ${shutouts.filter((s) => s.bd_goalie !== 'Chad Pettitt').length}</div>
         </div>
         <div class="kpi-card purple">
           <div class="kpi-label">Chad When Allowing 0–3 GA</div>
-          <div class="kpi-value">${chadAllHist ? `${chadAllHist.le3.pts_pct}%` : '—'}</div>
-          <div class="kpi-detail">${chadAllHist ? `${chadAllHist.le3.w}-${chadAllHist.le3.l}-${chadAllHist.le3.t} (${chadAllHist.le3.gp} GP) vs ${chadAllHist.ge4.pts_pct}% at 4+ GA` : ''}</div>
+          <div class="kpi-value">${chadHist ? `${chadHist.le3.pts_pct}%` : '—'}</div>
+          <div class="kpi-detail">${chadHist ? `${chadHist.le3.w}-${chadHist.le3.l}-${chadHist.le3.t} (${chadHist.le3.gp} GP) vs ${chadHist.ge4.pts_pct}% at 4+ GA` : ''}</div>
         </div>
       </div>
 
       <div class="card mb-24">
         <div class="controls-bar" style="margin-bottom:10px">
-          <h3 class="card-title" style="margin:0">Chad Pettitt — Goals Allowed Histogram <small>${chadHist ? `${chadHist.total_gp} Box-Score Starts` : ''}</small></h3>
+          <h3 class="card-title" style="margin:0">Chad Pettitt — Goals Allowed Histogram <small>${chadHist ? `${chadHist.total_gp} Starts (${modeLabel})` : ''}</small></h3>
           <div class="pill-group" id="gt-ghist-pills">
-            <button class="pill-btn ${state.goalieHistMode === 'all' ? 'active' : ''}" data-m="all">All Starts</button>
-            <button class="pill-btn ${state.goalieHistMode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
-            <button class="pill-btn ${state.goalieHistMode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
+            <button class="pill-btn ${mode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
+            <button class="pill-btn ${mode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (2024+)</button>
+            <button class="pill-btn ${mode === 'all' ? 'active' : ''}" data-m="all">Both</button>
           </div>
         </div>
-        ${goalieHistBlockHtml('Chad Pettitt', chadHist, 'gt-chad-hist', state.goalieHistMode)}
+        ${goalieHistBlockHtml('Chad Pettitt', chadHist, 'gt-chad-hist', mode)}
       </div>
 
       <div class="card mb-24">
-        <h3 class="card-title">Chad Pettitt — Season-by-Season GAA Trend (2010–2026-27)</h3>
+        <h3 class="card-title">Chad Pettitt — Season-by-Season GAA Trend <small>Regular Season (2010–2026-27)</small></h3>
         <div class="chart-box short">
           <canvas id="chart-chad-gaa-trend"></canvas>
         </div>
@@ -1205,25 +1264,47 @@
 
       <div class="grid grid-2 mb-24">
         <div class="card">
-          <h3 class="card-title">All-Time Blue Devils Goalies <small>Click any goalie for full profile</small></h3>
+          <h3 class="card-title">All-Time Blue Devils Goalies <small>${modeLabel} • Click any goalie for profile</small></h3>
           <div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Goalie</th><th class="num">Seasons</th><th class="num">Reg GP</th><th class="num">Reg W-L-T</th>
-                  <th class="num">GAA</th><th class="num">ShO</th><th class="num">PO (24+)</th>
+                  <th>Goalie</th>
+                  ${mode === 'playoffs' ? `
+                    <th class="num">PO GP</th><th class="num">PO W-L</th><th class="num">PO GA</th><th class="num">GAA</th><th class="num">ShO</th>
+                  ` : mode === 'all' ? `
+                    <th class="num">Seasons</th><th class="num">Total GP</th><th class="num">W-L-T</th><th class="num">GA</th><th class="num">GAA</th><th class="num">ShO</th><th class="num">Split</th>
+                  ` : `
+                    <th class="num">Seasons</th><th class="num">Reg GP</th><th class="num">Reg W-L-T</th><th class="num">GA</th><th class="num">GAA</th><th class="num">ShO</th>
+                  `}
                 </tr>
               </thead>
               <tbody>
-                ${goalies.map((g) => `
+                ${gRows.map((g) => `
                   <tr>
                     <td><button class="link-btn" data-open-player="${esc(g.player_name)}">${esc(g.player_name)}</button></td>
-                    <td class="num">${g.seasons}</td>
-                    <td class="num"><strong>${g.gp}</strong></td>
-                    <td class="num">${g.w}-${g.l}-${g.t}</td>
-                    <td class="num"><strong>${g.gaa.toFixed(2)}</strong></td>
-                    <td class="num">${g.sho}</td>
-                    <td class="num">${g.po_gp ? `${g.po_w}-${g.po_l} (${g.po_gaa.toFixed(2)})` : '—'}</td>
+                    ${mode === 'playoffs' ? `
+                      <td class="num"><strong>${g.po_gp}</strong></td>
+                      <td class="num">${g.po_w}-${g.po_l}${g.po_otl ? `-${g.po_otl}` : ''}</td>
+                      <td class="num">${g.po_ga}</td>
+                      <td class="num"><strong>${g.po_gaa != null ? g.po_gaa.toFixed(2) : '—'}</strong></td>
+                      <td class="num">${g.po_sho}</td>
+                    ` : mode === 'all' ? `
+                      <td class="num">${g.seasons}</td>
+                      <td class="num"><strong>${g.totGp}</strong></td>
+                      <td class="num">${g.totW}-${g.totL}-${g.totT}</td>
+                      <td class="num">${g.totGa}</td>
+                      <td class="num"><strong>${g.totGaa.toFixed(2)}</strong></td>
+                      <td class="num">${g.totSho}</td>
+                      <td class="num" style="font-size:12px;color:var(--text-muted)">${g.gp}${g.po_gp ? `+${g.po_gp}` : ''}</td>
+                    ` : `
+                      <td class="num">${g.seasons}</td>
+                      <td class="num"><strong>${g.gp}</strong></td>
+                      <td class="num">${g.w}-${g.l}-${g.t}</td>
+                      <td class="num">${g.ga}</td>
+                      <td class="num"><strong>${g.gaa.toFixed(2)}</strong></td>
+                      <td class="num">${g.sho}</td>
+                    `}
                   </tr>
                 `).join('')}
               </tbody>
@@ -1232,7 +1313,7 @@
         </div>
 
         <div class="card">
-          <h3 class="card-title">All-Time Shutouts (${shutouts.length}) <small>Click any row for box score</small></h3>
+          <h3 class="card-title">Shutouts — ${modeLabel} (${shutouts.length}) <small>Click any row for box score</small></h3>
           <div class="table-wrap">
             <table class="data-table">
               <thead><tr><th>#</th><th class="num">Score</th><th>Goalie</th><th>Opponent</th><th>Date</th><th>Rink</th></tr></thead>
@@ -1256,7 +1337,7 @@
       </div>
 
       <div class="card">
-        <h3 class="card-title">Season-by-Season Goaltending Log (2010–2026-27)</h3>
+        <h3 class="card-title">Season-by-Season Goaltending Log <small>Regular Season (2010–2026-27)</small></h3>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr><th>Season</th><th>Division</th><th>Goalie</th><th class="num">GP</th><th class="num">GA</th><th class="num">GAA</th><th class="num">ShO</th></tr></thead>
@@ -1278,14 +1359,15 @@
       </div>
     `;
 
+    el.querySelectorAll('#gt-mode-pills .pill-btn, #gt-ghist-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.goalieHistMode = b.dataset.m;
+        renderGoaltending();
+      });
+    });
+
     if (chadHistAll) {
       renderGoalieHistChart('gt_chad_hist', 'gt-chad-hist-canvas', chadHist);
-      el.querySelectorAll('#gt-ghist-pills .pill-btn').forEach((b) => {
-        b.addEventListener('click', () => {
-          state.goalieHistMode = b.dataset.m;
-          renderGoaltending();
-        });
-      });
     }
 
     makeChart('chad_gaa_trend', 'chart-chad-gaa-trend', {
@@ -1305,6 +1387,7 @@
         },
       },
     });
+    applyStickyColumns(el);
   }
 
   // =========================================================================
@@ -2743,7 +2826,7 @@
     const pCareer = state.core.skaters_career.find((x) => x.player_name === playerName);
     const gCareer = state.core.goalies_career.find((x) => x.player_name === playerName);
     const gHistAll = state.core.goalie_histograms && state.core.goalie_histograms[playerName];
-    let pmGoalieHistMode = 'all';
+    let pmGoalieHistMode = (gHistAll && gHistAll.regular && gHistAll.regular.total_gp > 0) ? 'regular' : 'all';
 
     if (!pDetail && !pCareer && !gCareer) {
       openModal(`<h3 class="modal-title">${esc(playerName)}</h3>`, `<p>No detailed stats found.</p>`);
@@ -3146,14 +3229,14 @@
         ${gHistAll && gHistAll.all && gHistAll.all.total_gp > 0 ? `
           <div class="card mb-16" style="background:var(--bg-card)">
             <div class="controls-bar" style="margin-bottom:10px">
-              <h4 style="margin:0;color:var(--cyan)">Goals Allowed Histogram (${gHistAll.all.total_gp} Box-Score Starts)</h4>
+              <h4 style="margin:0;color:var(--cyan)" id="pm-ghist-title">Goals Allowed Histogram (${(gHistAll[pmGoalieHistMode] || gHistAll.all).total_gp} Starts)</h4>
               <div class="pill-group" id="pm-ghist-pills">
-                <button class="pill-btn active" data-m="all">All</button>
-                <button class="pill-btn" data-m="regular">Regular</button>
-                <button class="pill-btn" data-m="playoffs">Playoffs (24+)</button>
+                <button class="pill-btn ${pmGoalieHistMode === 'regular' ? 'active' : ''}" data-m="regular">Regular</button>
+                <button class="pill-btn ${pmGoalieHistMode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs (24+)</button>
+                <button class="pill-btn ${pmGoalieHistMode === 'all' ? 'active' : ''}" data-m="all">Both</button>
               </div>
             </div>
-            <div id="pm-ghist-body">${goalieHistBlockHtml(playerName, gHistAll.all, 'pm-ghist', 'all')}</div>
+            <div id="pm-ghist-body">${goalieHistBlockHtml(playerName, gHistAll[pmGoalieHistMode] || gHistAll.all, 'pm-ghist', pmGoalieHistMode)}</div>
           </div>
         ` : ''}
 
@@ -3271,7 +3354,7 @@
     if (seasons.length) renderSeasonSection();
     if (games.length || goals.length) renderLogSection();
     if (gHistAll && gHistAll.all && gHistAll.all.total_gp > 0) {
-      renderGoalieHistChart('pm_goalie_hist', 'pm-ghist-canvas', gHistAll.all);
+      renderGoalieHistChart('pm_goalie_hist', 'pm-ghist-canvas', gHistAll[pmGoalieHistMode] || gHistAll.all);
       const ghPills = document.getElementById('pm-ghist-pills');
       if (ghPills) {
         ghPills.querySelectorAll('.pill-btn').forEach((b) => {
@@ -3279,8 +3362,11 @@
             ghPills.querySelectorAll('.pill-btn').forEach((x) => x.classList.remove('active'));
             b.classList.add('active');
             pmGoalieHistMode = b.dataset.m;
-            document.getElementById('pm-ghist-body').innerHTML = goalieHistBlockHtml(playerName, gHistAll[pmGoalieHistMode], 'pm-ghist', pmGoalieHistMode);
-            renderGoalieHistChart('pm_goalie_hist', 'pm-ghist-canvas', gHistAll[pmGoalieHistMode]);
+            const curH = gHistAll[pmGoalieHistMode];
+            const tEl = document.getElementById('pm-ghist-title');
+            if (tEl && curH) tEl.textContent = `Goals Allowed Histogram (${curH.total_gp} Starts)`;
+            document.getElementById('pm-ghist-body').innerHTML = goalieHistBlockHtml(playerName, curH, 'pm-ghist', pmGoalieHistMode);
+            renderGoalieHistChart('pm_goalie_hist', 'pm-ghist-canvas', curH);
           });
         });
       }
