@@ -2240,10 +2240,15 @@
         return `<th class="${cls}" data-oppl-sort="${key}">${label}</th>`;
       };
 
+      const showAll = !!state.rivSearch || !!state.oppShowAll;
+      const visibleRows = showAll ? rows : rows.slice(0, 150);
       contentHtml = `
-        <p style="margin:0 0 12px;color:var(--text-muted);font-size:12px">
-          Compiled from all 526 Blue Devils box scores (opponent rosters). Click any opponent player to view their games against the Blue Devils.
-        </p>
+        <div class="controls-bar" style="margin:0 0 10px">
+          <p style="margin:0;color:var(--text-muted);font-size:12px">
+            Showing <strong>${visibleRows.length}</strong> of <strong>${rows.length}</strong> opponent skaters across all 526 Blue Devils box scores. Click any player for their full game log.
+          </p>
+          ${!showAll && rows.length > 150 ? `<button class="pill-btn" id="btn-opp-show-all" style="border:1px solid var(--border-light)">Show all ${rows.length}</button>` : ''}
+        </div>
         <div class="table-wrap">
           <table class="data-table">
             <thead>
@@ -2261,7 +2266,7 @@
               </tr>
             </thead>
             <tbody>
-              ${rows.slice(0, 150).map((p, i) => `
+              ${visibleRows.map((p, i) => `
                 <tr>
                   <td class="num">${i + 1}</td>
                   <td><button class="link-btn" data-open-opp="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
@@ -2445,6 +2450,14 @@
         renderRivalries();
       });
     });
+
+    const showAllBtn = document.getElementById('btn-opp-show-all');
+    if (showAllBtn) {
+      showAllBtn.addEventListener('click', () => {
+        state.oppShowAll = true;
+        renderRivalries();
+      });
+    }
 
     if (state.rivSubTab === 'teams') {
       const top12 = state.core.rivalries

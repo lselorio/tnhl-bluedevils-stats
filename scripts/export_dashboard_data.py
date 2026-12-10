@@ -519,7 +519,7 @@ def main():
     opp_by_name = defaultdict(lambda: {"regular": [], "playoffs": [], "teams": set(), "seasons": set()})
     for r in opp_player_rows:
         name = (r["player_name"] or "").strip()
-        if not name:
+        if not name or name.lower().startswith("default "):
             continue
         bucket = "playoffs" if r["game_type"] == "playoff" else "regular"
         opp_by_name[name][bucket].append(r)
@@ -1321,7 +1321,7 @@ def main():
         "penalties": penalties,
         "playoff_boxscore_games": playoff_boxscore_games,
         "rivalries": rivalries,
-        "opponent_players": opponent_players[:400],  # top 400 opponent players by pts
+        "opponent_players": opponent_players,
         "opponent_goalies": opponent_goalies,
         "splits": splits,
         "chemistry": top_duos,
@@ -1564,10 +1564,10 @@ def main():
             "penalties": [],
         }
 
-    # Top 200 opponent players' game logs vs Blue Devils
-    top_opp_names = {p["player_name"] for p in opponent_players[:200]}
+    # All opponent players' game logs vs Blue Devils
     opp_detail = {}
-    for name in top_opp_names:
+    for p in opponent_players:
+        name = p["player_name"]
         rows = sorted(opp_by_name[name]["regular"] + opp_by_name[name]["playoffs"],
                       key=lambda x: (x["date_iso"] or "", x["game_id"] or 0), reverse=True)
         opp_detail[name] = [{
