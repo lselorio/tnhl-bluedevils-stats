@@ -183,6 +183,228 @@ def make_split_entry(label: str, rows: list[dict]) -> dict:
     }
 
 
+ST_PER_LEN = {1: 600, 2: 600, 3: 720, 4: 300}
+ST_PER_OFF = {1: 0, 2: 600, 3: 1200, 4: 1920}
+
+
+def _st_parse_period(period_val) -> int | None:
+    s = str(period_val or "").strip().upper()
+    if s in ("1", "1ST"):
+        return 1
+    if s in ("2", "2ND"):
+        return 2
+    if s in ("3", "3RD"):
+        return 3
+    if "OT" in s or s == "4":
+        return 4
+    return None
+
+
+def _st_to_abs_sec(period_val, time_val) -> int | None:
+    pnum = _st_parse_period(period_val)
+    if pnum is None:
+        return None
+    parts = str(time_val or "").strip().split(":")
+    if len(parts) != 2 or not parts[0].isdigit() or not parts[1].isdigit():
+        return None
+    rem = int(parts[0]) * 60 + int(parts[1])
+    plen = ST_PER_LEN.get(pnum, 600)
+    elapsed_in_p = max(0, min(plen, plen - rem))
+    return ST_PER_OFF.get(pnum, 1920) + elapsed_in_p
+
+
+def simulate_game_special_teams(goal_events: list[dict], pen_events: list[dict]) -> dict:
+    """
+    Estimate Special Teams (PP/PK/SH) for a single timestamped True North game
+    (10-10-12 period lengths, 2:00 stop-time minors on game clock).
+
+    Each goal_event: {'key', 'is_bd' (0|1), 'period', 'time_remaining'}
+    Each pen_event:  {'is_bd' (0|1), 'period', 'time_remaining', 'pim'}
+    """
+    goals_at: dict[int, list[dict]] = defaultdict(list)
+    for go in goal_events:
+        t = _st_to_abs_sec(go.get("period"), go.get("time_remaining"))
+        if t is not None:
+            goals_at[t].append(go)
+
+    pens_at: dict[int, list[dict]] = defaultdict(list)
+    for pn in pen_events:
+        pim = int(pn.get("pim") or 0)
+        if pim in (2, 4, 5):
+            t = _st_to_abs_sec(pn.get("period"), pn.get("time_remaining"))
+            if t is not None:
+                pens_at[t].append(pn)
+
+    all_ts = list(goals_at.keys()) + list(pens_at.keys())
+    game_end_t = max([1920] + all_ts)
+
+    active: dict[int, list[dict]] = {0: [], 1: []}
+    queued: dict[int, list[dict]] = {0: [], 1: []}
+    pp_opps = {0: 0, 1: 0}
+    in_pp = {0: False, 1: False}
+    pp_sec = {0: 0, 1: 0}
+    pp_goals = {0: 0, 1: 0}
+    sh_goals = {0: 0, 1: 0}
+    ev_goals = {0: 0, 1: 0}
+    five_on_three = {0: 0, 1: 0}
+    in_5v3 = {0: False, 1: False}
+    coinc_cancelled = 0
+    goal_tags: dict = {}
+    last_t = 0
+
+    def acc_toi(new_t: int):
+        nonlocal last_t
+        clamped = min(new_t, game_end_t)
+        if clamped > last_t:
+            dt_sec = clamped - last_t
+            bd_sk = 5 - len(active[1])
+            opp_sk = 5 - len(active[0])
+            if bd_sk > opp_sk:
+                pp_sec[1] += dt_sec
+            elif opp_sk > bd_sk:
+                pp_sec[0] += dt_sec
+            last_t = clamped
+
+    def update_pp_state(t: int, scored_ppg_team: int | None = None):
+        bd_sk = 5 - len(active[1])
+        opp_sk = 5 - len(active[0])
+        now_pp = {1: bd_sk > opp_sk, 0: opp_sk > bd_sk}
+        now_5v3 = {1: (bd_sk == 5 and opp_sk == 3), 0: (opp_sk == 5 and bd_sk == 3)}
+        for team in (0, 1):
+            if t < game_end_t:
+                if now_pp[team] and not in_pp[team]:
+                    pp_opps[team] += 1
+                elif now_pp[team] and scored_ppg_team == team:
+                    pp_opps[team] += 1
+                if now_5v3[team] and not in_5v3[team]:
+                    five_on_three[team] += 1
+            in_pp[team] = now_pp[team]
+            in_5v3[team] = now_5v3[team]
+
+    def advance_to(t: int):
+        while True:
+            earliest_t = earliest_team = earliest_idx = None
+            for team in (0, 1):
+                for idx, slot in enumerate(active[team]):
+                    if slot["end_t"] <= t:
+                        if earliest_t is None or slot["end_t"] < earliest_t:
+                            earliest_t, earliest_team, earliest_idx = slot["end_t"], team, idx
+            if earliest_t is None:
+                break
+            acc_toi(earliest_t)
+            slot = active[earliest_team][earliest_idx]
+            slot["rem_segs"].pop(0)
+            if slot["rem_segs"]:
+                slot["end_t"] = earliest_t + slot["rem_segs"][0]
+            else:
+                active[earliest_team].pop(earliest_idx)
+                if queued[earliest_team]:
+                    q = queued[earliest_team].pop(0)
+                    q["end_t"] = earliest_t + q["rem_segs"][0]
+                    active[earliest_team].append(q)
+            update_pp_state(earliest_t)
+        acc_toi(t)
+
+    for cur_t in sorted(set(goals_at.keys()) | set(pens_at.keys())):
+        advance_to(cur_t)
+        update_pp_state(cur_t)
+
+        # 1. Process Goals at cur_t BEFORE new penalties at the exact same timestamp
+        for go in goals_at.get(cur_t, []):
+            team = 1 if go["is_bd"] else 0
+            opp = 1 - team
+            t_sk = 5 - len(active[team])
+            o_sk = 5 - len(active[opp])
+            if t_sk > o_sk:
+                strength = "PP"
+                pp_goals[team] += 1
+                exp_cands = [(i, s) for i, s in enumerate(active[opp]) if s["expirable"]]
+                if exp_cands:
+                    exp_cands.sort(key=lambda x: x[1]["end_t"])
+                    idx_e, slot = exp_cands[0]
+                    slot["rem_segs"].pop(0)
+                    if slot["rem_segs"]:
+                        slot["end_t"] = cur_t + slot["rem_segs"][0]
+                    else:
+                        active[opp].pop(idx_e)
+                        if queued[opp]:
+                            q = queued[opp].pop(0)
+                            q["end_t"] = cur_t + q["rem_segs"][0]
+                            active[opp].append(q)
+                update_pp_state(cur_t, scored_ppg_team=team)
+            elif t_sk < o_sk:
+                strength = "SH"
+                sh_goals[team] += 1
+            else:
+                strength = "EV"
+                ev_goals[team] += 1
+            goal_tags[go["key"]] = (strength, f"{t_sk}v{o_sk}")
+
+        # 2. Process Penalties at cur_t with exact coincidental cancellation
+        plist = pens_at.get(cur_t, [])
+        if plist:
+            units: dict[int, list[int]] = {0: [], 1: []}
+            for pn in plist:
+                units[1 if pn["is_bd"] else 0].append(int(pn["pim"]))
+
+            # Step 2a: Exact matches (5v5, 4v4, 2v2)
+            for val in (5, 4, 2):
+                while val in units[0] and val in units[1]:
+                    units[0].remove(val)
+                    units[1].remove(val)
+                    coinc_cancelled += 1
+
+            # Step 2b: 4 vs (2 + 2) -> cancels completely
+            for a, b in ((0, 1), (1, 0)):
+                while 4 in units[a] and units[b].count(2) >= 2:
+                    units[a].remove(4)
+                    units[b].remove(2)
+                    units[b].remove(2)
+                    coinc_cancelled += 2
+
+            # Step 2c: 4 vs 2 -> leaves one 2 on the 4-min team
+            for a, b in ((0, 1), (1, 0)):
+                while 4 in units[a] and 2 in units[b]:
+                    units[a].remove(4)
+                    units[b].remove(2)
+                    units[a].append(2)
+                    coinc_cancelled += 1
+
+            for team in (0, 1):
+                for val in units[team]:
+                    if val == 2:
+                        slot = {"rem_segs": [120], "expirable": True, "end_t": cur_t + 120}
+                    elif val == 4:
+                        slot = {"rem_segs": [120, 120], "expirable": True, "end_t": cur_t + 120}
+                    else:
+                        slot = {"rem_segs": [300], "expirable": False, "end_t": cur_t + 300}
+                    if len(active[team]) < 2:
+                        active[team].append(slot)
+                    else:
+                        queued[team].append(slot)
+
+            update_pp_state(cur_t)
+
+    advance_to(game_end_t)
+
+    return {
+        "bd_ppg": pp_goals[1],
+        "bd_ppo": pp_opps[1],
+        "bd_shg": sh_goals[1],
+        "bd_evg": ev_goals[1],
+        "bd_pp_sec": pp_sec[1],
+        "bd_5v3": five_on_three[1],
+        "opp_ppg": pp_goals[0],
+        "opp_ppo": pp_opps[0],
+        "opp_shg": sh_goals[0],
+        "opp_evg": ev_goals[0],
+        "opp_pp_sec": pp_sec[0],
+        "opp_5v3": five_on_three[0],
+        "coinc_cancelled": coinc_cancelled,
+        "goal_tags": goal_tags,
+    }
+
+
 def write_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
@@ -1831,6 +2053,262 @@ def main():
         "playoffs": build_penalties_bundle([r for r in all_pen_rows if r["game_type"] == "playoff"], len(po_bs_games)),
     }
 
+    # --- Estimated Special Teams (Winter 2012-13+ timestamped box scores) ---
+    st_games_rows = [dict(r) for r in c.execute("""
+        SELECT game_id, season_id, game_type, date_iso, opponent_name, bd_score, opp_score, result, rink
+        FROM games
+        WHERE season_id >= '201209' AND has_gamesheet = 1
+        ORDER BY date_iso, game_id
+    """).fetchall()]
+
+    st_goals_by_game = defaultdict(list)
+    for gr in c.execute("""
+        SELECT id, game_id, season_id, is_blue_devils, period, time_remaining,
+               scorer_name, assist1_name, assist2_name
+        FROM game_goals
+        WHERE season_id >= '201209'
+        ORDER BY id
+    """).fetchall():
+        st_goals_by_game[(gr["season_id"], gr["game_id"])].append(dict(gr))
+
+    st_pens_by_game = defaultdict(list)
+    for pr in c.execute("""
+        SELECT id, game_id, season_id, is_blue_devils, period, time_remaining, pim
+        FROM game_penalties
+        WHERE season_id >= '201209'
+        ORDER BY id
+    """).fetchall():
+        st_pens_by_game[(pr["season_id"], pr["game_id"])].append(dict(pr))
+
+    goal_strength_by_id: dict[int, str] = {}
+    st_game_results = []
+    for g in st_games_rows:
+        gkey = (g["season_id"], g["game_id"])
+        g_ev = [{
+            "key": r["id"],
+            "is_bd": r["is_blue_devils"],
+            "period": r["period"],
+            "time_remaining": r["time_remaining"],
+        } for r in st_goals_by_game[gkey]]
+        p_ev = [{
+            "is_bd": r["is_blue_devils"],
+            "period": r["period"],
+            "time_remaining": r["time_remaining"],
+            "pim": r["pim"],
+        } for r in st_pens_by_game[gkey]]
+        sim = simulate_game_special_teams(g_ev, p_ev)
+        for gid_row, (strength, _mp) in sim["goal_tags"].items():
+            goal_strength_by_id[gid_row] = strength
+        st_game_results.append((g, sim, st_goals_by_game[gkey]))
+
+    season_meta_map = {s["season_id"]: s for s in seasons}
+
+    def build_special_teams_bundle(scope_filter: str | None) -> dict:
+        gp = 0
+        bd_ppg = bd_ppo = bd_shg = bd_evg = bd_pp_sec = bd_5v3 = 0
+        opp_ppg = opp_ppo = opp_shg = opp_evg = opp_pp_sec = opp_5v3 = 0
+        coinc = 0
+        by_sid = defaultdict(lambda: {
+            "gp": 0, "ppg": 0, "ppo": 0, "ppga": 0, "pko": 0, "shg": 0, "shga": 0,
+            "pp_sec": 0, "pk_sec": 0,
+        })
+        sk_map = defaultdict(lambda: {"ppg": 0, "ppa": 0, "shg": 0, "sha": 0})
+        ss_ppg_map = defaultdict(int)
+        ss_shg_map = defaultdict(int)
+        best_pp_games = []
+        best_sh_games = []
+
+        for g, sim, g_goals in st_game_results:
+            if scope_filter and g["game_type"] != scope_filter:
+                continue
+            gp += 1
+            bd_ppg += sim["bd_ppg"]
+            bd_ppo += sim["bd_ppo"]
+            bd_shg += sim["bd_shg"]
+            bd_evg += sim["bd_evg"]
+            bd_pp_sec += sim["bd_pp_sec"]
+            bd_5v3 += sim["bd_5v3"]
+            opp_ppg += sim["opp_ppg"]
+            opp_ppo += sim["opp_ppo"]
+            opp_shg += sim["opp_shg"]
+            opp_evg += sim["opp_evg"]
+            opp_pp_sec += sim["opp_pp_sec"]
+            opp_5v3 += sim["opp_5v3"]
+            coinc += sim["coinc_cancelled"]
+
+            sd = by_sid[g["season_id"]]
+            sd["gp"] += 1
+            sd["ppg"] += sim["bd_ppg"]
+            sd["ppo"] += sim["bd_ppo"]
+            sd["ppga"] += sim["opp_ppg"]
+            sd["pko"] += sim["opp_ppo"]
+            sd["shg"] += sim["bd_shg"]
+            sd["shga"] += sim["opp_shg"]
+            sd["pp_sec"] += sim["bd_pp_sec"]
+            sd["pk_sec"] += sim["opp_pp_sec"]
+
+            if sim["bd_ppg"] >= 2 or (scope_filter == "playoff" and sim["bd_ppg"] >= 1):
+                best_pp_games.append({
+                    "season_id": g["season_id"],
+                    "season_label": season_label_map.get(g["season_id"], g["season_id"]),
+                    "game_id": g["game_id"],
+                    "game_type": g["game_type"],
+                    "date_iso": g["date_iso"] or "",
+                    "opponent": g["opponent_name"] or "",
+                    "score": f"{g['bd_score']}-{g['opp_score']}",
+                    "result": g["result"] or "",
+                    "ppg": sim["bd_ppg"],
+                    "ppo": sim["bd_ppo"],
+                    "pp_pct": round(100.0 * sim["bd_ppg"] / sim["bd_ppo"], 1) if sim["bd_ppo"] else 0.0,
+                })
+            if sim["bd_shg"] >= 1:
+                best_sh_games.append({
+                    "season_id": g["season_id"],
+                    "season_label": season_label_map.get(g["season_id"], g["season_id"]),
+                    "game_id": g["game_id"],
+                    "game_type": g["game_type"],
+                    "date_iso": g["date_iso"] or "",
+                    "opponent": g["opponent_name"] or "",
+                    "score": f"{g['bd_score']}-{g['opp_score']}",
+                    "result": g["result"] or "",
+                    "shg": sim["bd_shg"],
+                    "kills": max(0, sim["opp_ppo"] - sim["opp_ppg"]),
+                    "pko": sim["opp_ppo"],
+                })
+
+            for gl in g_goals:
+                if not gl["is_blue_devils"]:
+                    continue
+                strength = goal_strength_by_id.get(gl["id"], "EV")
+                if strength not in ("PP", "SH"):
+                    continue
+                sc = gl["scorer_name"]
+                if sc:
+                    if strength == "PP":
+                        sk_map[sc]["ppg"] += 1
+                        ss_ppg_map[(g["season_id"], sc)] += 1
+                    else:
+                        sk_map[sc]["shg"] += 1
+                        ss_shg_map[(g["season_id"], sc)] += 1
+                for ak in ("assist1_name", "assist2_name"):
+                    an = gl[ak]
+                    if an:
+                        if strength == "PP":
+                            sk_map[an]["ppa"] += 1
+                        else:
+                            sk_map[an]["sha"] += 1
+
+        bd_kills = max(0, opp_ppo - opp_ppg)
+        pp_pct = round(100.0 * bd_ppg / bd_ppo, 1) if bd_ppo else 0.0
+        pk_pct = round(100.0 * bd_kills / opp_ppo, 1) if opp_ppo else 0.0
+        net_st = (bd_ppg + bd_shg) - (opp_ppg + opp_shg)
+
+        by_season = []
+        for sid in sorted(by_sid.keys()):
+            sd = by_sid[sid]
+            smeta = season_meta_map.get(sid, {})
+            s_kills = max(0, sd["pko"] - sd["ppga"])
+            s_pp_pct = round(100.0 * sd["ppg"] / sd["ppo"], 1) if sd["ppo"] else 0.0
+            s_pk_pct = round(100.0 * s_kills / sd["pko"], 1) if sd["pko"] else 0.0
+            by_season.append({
+                "season_id": sid,
+                "label": season_label_map.get(sid, sid),
+                "term": smeta.get("term") or "",
+                "division": smeta.get("division_name") or "",
+                "gp": sd["gp"],
+                "ppg": sd["ppg"],
+                "ppo": sd["ppo"],
+                "pp_pct": s_pp_pct,
+                "kills": s_kills,
+                "pko": sd["pko"],
+                "ppga": sd["ppga"],
+                "pk_pct": s_pk_pct,
+                "shg": sd["shg"],
+                "shga": sd["shga"],
+                "net_st": (sd["ppg"] + sd["shg"]) - (sd["ppga"] + sd["shga"]),
+                "pp_min": round(sd["pp_sec"] / 60.0, 1),
+                "pk_min": round(sd["pk_sec"] / 60.0, 1),
+            })
+
+        skater_leaders = []
+        for pname, d in sk_map.items():
+            ppp = d["ppg"] + d["ppa"]
+            shp = d["shg"] + d["sha"]
+            skater_leaders.append({
+                "player_name": pname,
+                "ppg": d["ppg"], "ppa": d["ppa"], "ppp": ppp,
+                "shg": d["shg"], "sha": d["sha"], "shp": shp,
+                "st_pts": ppp + shp,
+            })
+        skater_leaders.sort(key=lambda x: (-x["st_pts"], -x["ppg"], -x["shg"], x["player_name"]))
+
+        ss_ppg = [{
+            "season_id": sid,
+            "season_label": season_label_map.get(sid, sid),
+            "term": (season_meta_map.get(sid) or {}).get("term") or "",
+            "player_name": nm,
+            "ppg": cnt,
+        } for (sid, nm), cnt in ss_ppg_map.items()]
+        ss_ppg.sort(key=lambda x: (-x["ppg"], -int(x["season_id"]), x["player_name"]))
+
+        ss_shg = [{
+            "season_id": sid,
+            "season_label": season_label_map.get(sid, sid),
+            "term": (season_meta_map.get(sid) or {}).get("term") or "",
+            "player_name": nm,
+            "shg": cnt,
+        } for (sid, nm), cnt in ss_shg_map.items()]
+        ss_shg.sort(key=lambda x: (-x["shg"], -int(x["season_id"]), x["player_name"]))
+
+        best_pp_games.sort(key=lambda x: (-x["ppg"], -x["pp_pct"], x["ppo"], -int(x["season_id"]), x["date_iso"]))
+        best_sh_games.sort(key=lambda x: (-x["shg"], -int(x["season_id"]), x["date_iso"]))
+
+        return {
+            "summary": {
+                "gp": gp,
+                "bd_ppg": bd_ppg, "bd_ppo": bd_ppo, "pp_pct": pp_pct,
+                "bd_pp_min": round(bd_pp_sec / 60.0, 1),
+                "bd_shga": opp_shg,
+                "opp_ppg": opp_ppg, "opp_ppo": opp_ppo, "bd_kills": bd_kills, "pk_pct": pk_pct,
+                "bd_pk_min": round(opp_pp_sec / 60.0, 1),
+                "bd_shg": bd_shg,
+                "net_st": net_st,
+                "bd_evg": bd_evg, "opp_evg": opp_evg,
+                "five_on_three": bd_5v3, "three_on_five": opp_5v3,
+                "coinc_cancelled": coinc,
+            },
+            "by_season": by_season,
+            "skater_leaders": skater_leaders,
+            "single_season_ppg": ss_ppg[:12],
+            "single_season_shg": ss_shg[:12],
+            "best_pp_games": best_pp_games[:12],
+            "best_sh_games": best_sh_games[:12],
+        }
+
+    special_teams = {
+        "regular": build_special_teams_bundle("regular"),
+        "playoffs": build_special_teams_bundle("playoff"),
+        "all": build_special_teams_bundle(None),
+    }
+
+    # Attach per-season estimated special teams directly to seasons[] for Overview Timeline & Season Explorer
+    st_reg_by_sid = {r["season_id"]: r for r in special_teams["regular"]["by_season"]}
+    st_po_by_sid = {r["season_id"]: r for r in special_teams["playoffs"]["by_season"]}
+    for s in seasons:
+        sid = s["season_id"]
+        sr = st_reg_by_sid.get(sid)
+        sp = st_po_by_sid.get(sid)
+        s["st_reg"] = {
+            "gp": sr["gp"], "ppg": sr["ppg"], "ppo": sr["ppo"], "pp_pct": sr["pp_pct"],
+            "kills": sr["kills"], "pko": sr["pko"], "ppga": sr["ppga"], "pk_pct": sr["pk_pct"],
+            "shg": sr["shg"], "shga": sr["shga"], "net_st": sr["net_st"],
+        } if sr else None
+        s["st_po"] = {
+            "gp": sp["gp"], "ppg": sp["ppg"], "ppo": sp["ppo"], "pp_pct": sp["pp_pct"],
+            "kills": sp["kills"], "pko": sp["pko"], "ppga": sp["ppga"], "pk_pct": sp["pk_pct"],
+            "shg": sp["shg"], "shga": sp["shga"], "net_st": sp["net_st"],
+        } if sp else None
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
@@ -1869,6 +2347,7 @@ def main():
         },
         "streaks": streaks,
         "penalties": penalties,
+        "special_teams": special_teams,
         "playoff_boxscore_games": playoff_boxscore_games,
         "rivalries": rivalries,
         "opponent_players": opponent_players,
@@ -1947,6 +2426,41 @@ def main():
                 for pn in g.get(side, []):
                     if pn.get("player_name"):
                         pn["player_name"] = normalize_name(pn["player_name"])
+            # Estimate Special Teams & tag goal strengths (Winter 2012-13+ timestamped box scores)
+            if (g.get("season_id") or "") >= "201209" and g.get("has_gamesheet"):
+                g_ev = []
+                g_refs = {}
+                for side_name, side_is_home in (("home_scoring", True), ("away_scoring", False)):
+                    side_is_bd = 1 if (side_is_home == is_bd_home) else 0
+                    for i_g, gl in enumerate(g.get(side_name, [])):
+                        ek = (side_name, i_g)
+                        g_refs[ek] = gl
+                        g_ev.append({
+                            "key": ek,
+                            "is_bd": side_is_bd,
+                            "period": gl.get("period"),
+                            "time_remaining": gl.get("time_remaining"),
+                        })
+                p_ev = []
+                for side_name, side_is_home in (("home_penalties", True), ("away_penalties", False)):
+                    side_is_bd = 1 if (side_is_home == is_bd_home) else 0
+                    for pn in g.get(side_name, []):
+                        p_ev.append({
+                            "is_bd": side_is_bd,
+                            "period": pn.get("period"),
+                            "time_remaining": pn.get("time_remaining"),
+                            "pim": pn.get("pim"),
+                        })
+                sim = simulate_game_special_teams(g_ev, p_ev)
+                for ek, (strength, mp) in sim["goal_tags"].items():
+                    g_refs[ek]["strength"] = strength
+                    if strength != "EV":
+                        g_refs[ek]["manpower"] = mp
+                g["st"] = {
+                    "bd_ppg": sim["bd_ppg"], "bd_ppo": sim["bd_ppo"],
+                    "opp_ppg": sim["opp_ppg"], "opp_ppo": sim["opp_ppo"],
+                    "bd_shg": sim["bd_shg"], "opp_shg": sim["opp_shg"],
+                }
         return games_list
 
     seasons_out = OUT_DIR / "seasons"
@@ -1996,6 +2510,7 @@ def main():
         bundle = {
             "metadata": json.loads((sdir / "metadata.json").read_text(encoding="utf-8")),
             "playoff_finish": s["playoff_finish"],
+            "special_teams": {"regular": s["st_reg"], "playoffs": s["st_po"]},
             "standings": json.loads((sdir / "standings.json").read_text(encoding="utf-8")),
             "skaters": skaters_list,
             "goalies": goalies_list,
@@ -2068,6 +2583,9 @@ def main():
         }
         if r["goal_row_id"] in gwg_goal_ids:
             g_entry["gwg"] = 1
+        st_tag = goal_strength_by_id.get(r["goal_row_id"])
+        if st_tag in ("PP", "SH"):
+            g_entry["st"] = st_tag
         bd_goals_by_player[r["scorer_name"]].append(g_entry)
 
     bd_pens_by_player = defaultdict(list)

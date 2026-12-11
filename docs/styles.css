@@ -602,7 +602,36 @@ table.data-table tbody tr.clickable {
 .badge-otl { background: rgba(249, 115, 22, 0.18); color: #fb923c; border: 1px solid rgba(249, 115, 22, 0.35); }
 .badge-gold { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45); }
 .badge-blue { background: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.4); }
+.badge-cyan { background: rgba(56, 189, 248, 0.2); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.45); }
+.badge-purple { background: rgba(168, 85, 247, 0.22); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.45); }
 .badge-muted { background: rgba(99, 119, 153, 0.18); color: var(--text-muted); border: 1px solid rgba(99, 119, 153, 0.3); }
+
+.st-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  background: rgba(56, 189, 248, 0.06);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 10px;
+  font-size: 13px;
+}
+.st-strip-title {
+  font-weight: 700;
+  color: var(--cyan);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.st-strip-item {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.st-strip-item strong {
+  color: var(--text);
+}
 
 .pos-diff { color: #34d399; font-weight: 600; }
 .neg-diff { color: #f87171; font-weight: 600; }
