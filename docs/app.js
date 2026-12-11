@@ -883,7 +883,7 @@
       const dir = state.lbSort.dir === 'asc' ? 1 : -1;
       const getVal = (p, c) => {
         if (isPo) {
-          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, gwg: p.po_gwg || 0, hat_tricks: p.po_hat_tricks };
+          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, pp_g: p.po_pp_g || 0, sh_g: p.po_sh_g || 0, gwg: p.po_gwg || 0, hat_tricks: p.po_hat_tricks };
           return map[c] ?? 0;
         }
         return p[c] ?? 0;
@@ -912,8 +912,10 @@
                 ${th('g', 'G')}
                 ${th('a', 'A')}
                 ${th('pts', 'Pts')}
-                ${th('ppg', 'PPG')}
+                ${th('ppg', 'P/G')}
                 ${th('pim', 'PIM')}
+                ${th('pp_g', 'PPG*')}
+                ${th('sh_g', 'SHG*')}
                 ${th('gwg', 'GWG*')}
                 ${th('hat_tricks', 'Hat Tricks')}
                 ${!isPo ? th('multi_pt_games', '2+ Pt Gms') : ''}
@@ -922,6 +924,9 @@
             <tbody>
               ${rows.map((p, i) => {
                 const gwgVal = isPo ? (p.po_gwg || 0) : (p.gwg || 0);
+                const ppgVal = isPo ? (p.po_pp_g || 0) : (p.pp_g || 0);
+                const shgVal = isPo ? (p.po_sh_g || 0) : (p.sh_g || 0);
+                const gtCode = isPo ? 'P' : 'R';
                 return `
                 <tr>
                   <td class="num">${i + 1}</td>
@@ -934,7 +939,9 @@
                   <td class="num"><strong>${isPo ? p.po_pts : p.pts}</strong></td>
                   <td class="num">${(isPo ? p.po_ppg : p.ppg).toFixed(2)}</td>
                   <td class="num">${isPo ? p.po_pim : p.pim}</td>
-                  <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${isPo ? 'P' : 'R'}">${gwgVal}</button>` : '—'}</td>
+                  <td class="num">${ppgVal > 0 ? `<button class="link-btn" style="color:var(--cyan)" title="View ${ppgVal} estimated power-play goal${ppgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|ppg|${gtCode}|">${ppgVal}</button>` : '—'}</td>
+                  <td class="num">${shgVal > 0 ? `<button class="link-btn" style="color:#c084fc" title="View ${shgVal} estimated shorthanded goal${shgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|shg|${gtCode}|">${shgVal}</button>` : '—'}</td>
+                  <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${gtCode}">${gwgVal}</button>` : '—'}</td>
                   <td class="num">${isPo ? p.po_hat_tricks : p.hat_tricks}</td>
                   ${!isPo ? `<td class="num">${p.multi_pt_games}</td>` : ''}
                 </tr>
@@ -943,7 +950,7 @@
             </tbody>
           </table>
         </div>
-        <p style="margin:8px 0 0;font-size:11px;color:var(--text-dim)">* GWG (Game-Winning Goals) tracked from Winter 2012-13 onward (timestamped box scores). Click any GWG count to jump straight to that player's GWG game log.</p>
+        <p style="margin:8px 0 0;font-size:11px;color:var(--text-dim)">* PPG (Power Play Goals), SHG (Shorthanded Goals), and GWG (Game-Winning Goals) are estimated/tracked from Winter 2012-13 onward (timestamped box scores). Click any count to jump straight to that player's filtered goal log. P/G = Points per Game.</p>
       `;
     } else if (state.lbSubTab === 'goalies') {
       const gMode = state.goalieHistMode; // 'regular' | 'playoffs' | 'all'

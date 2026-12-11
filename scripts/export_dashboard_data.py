@@ -2315,6 +2315,18 @@ def main():
             "shg": sp["shg"], "shga": sp["shga"], "net_st": sp["net_st"],
         } if sp else None
 
+    # Attach career estimated PPG & SHG directly onto skaters_career for the main Leaderboards
+    st_reg_sk = {r["player_name"]: r for r in special_teams["regular"]["skater_leaders"]}
+    st_po_sk = {r["player_name"]: r for r in special_teams["playoffs"]["skater_leaders"]}
+    for sk in skaters_career:
+        nm = sk["player_name"]
+        rs = st_reg_sk.get(nm)
+        ps = st_po_sk.get(nm)
+        sk["pp_g"] = rs["ppg"] if rs else 0
+        sk["sh_g"] = rs["shg"] if rs else 0
+        sk["po_pp_g"] = ps["ppg"] if ps else 0
+        sk["po_sh_g"] = ps["shg"] if ps else 0
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
