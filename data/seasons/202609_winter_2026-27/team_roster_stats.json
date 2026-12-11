@@ -68,6 +68,17 @@
   {
     "season_id": "202609",
     "team_id": 1151,
+    "jersey": "18",
+    "player_name": "Simon Yang",
+    "gp": 11,
+    "g": 1,
+    "a": 5,
+    "pts": 6,
+    "pim": 2
+  },
+  {
+    "season_id": "202609",
+    "team_id": 1151,
     "jersey": "3",
     "player_name": "Aleks Uzelac",
     "gp": 8,
@@ -75,17 +86,6 @@
     "a": 6,
     "pts": 6,
     "pim": 0
-  },
-  {
-    "season_id": "202609",
-    "team_id": 1151,
-    "jersey": "18",
-    "player_name": "Simon Yang",
-    "gp": 11,
-    "g": 1,
-    "a": 4,
-    "pts": 5,
-    "pim": 2
   },
   {
     "season_id": "202609",
@@ -156,17 +156,6 @@
   {
     "season_id": "202609",
     "team_id": 1151,
-    "jersey": "00",
-    "player_name": "Peter Suchostawski",
-    "gp": 10,
-    "g": 0,
-    "a": 3,
-    "pts": 3,
-    "pim": 2
-  },
-  {
-    "season_id": "202609",
-    "team_id": 1151,
     "jersey": "20",
     "player_name": "Michael Zathureczky",
     "gp": 6,
@@ -181,6 +170,17 @@
     "jersey": "39",
     "player_name": "Kyle Bowie",
     "gp": 3,
+    "g": 0,
+    "a": 2,
+    "pts": 2,
+    "pim": 2
+  },
+  {
+    "season_id": "202609",
+    "team_id": 1151,
+    "jersey": "00",
+    "player_name": "Peter Suchostawski",
+    "gp": 10,
     "g": 0,
     "a": 2,
     "pts": 2,

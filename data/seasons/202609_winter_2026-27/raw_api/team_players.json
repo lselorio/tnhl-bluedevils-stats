@@ -67,6 +67,16 @@
       "pim": 0
     },
     {
+      "id": 59994,
+      "number": "18",
+      "name": "Simon Yang",
+      "gamesPlayed": 11,
+      "goals": 1,
+      "assists": 5,
+      "points": 6,
+      "pim": 2
+    },
+    {
       "id": 59513,
       "number": "4",
       "name": "Scott Misirlis",
@@ -85,16 +95,6 @@
       "assists": 6,
       "points": 6,
       "pim": 0
-    },
-    {
-      "id": 59994,
-      "number": "18",
-      "name": "Simon Yang",
-      "gamesPlayed": 11,
-      "goals": 1,
-      "assists": 4,
-      "points": 5,
-      "pim": 2
     },
     {
       "id": 61391,
@@ -147,16 +147,6 @@
       "pim": 0
     },
     {
-      "id": 59877,
-      "number": "00",
-      "name": "Peter Suchostawski",
-      "gamesPlayed": 10,
-      "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "pim": 2
-    },
-    {
       "id": 59780,
       "number": "88",
       "name": "Lemann Fung",
@@ -173,6 +163,16 @@
       "gamesPlayed": 6,
       "goals": 1,
       "assists": 1,
+      "points": 2,
+      "pim": 2
+    },
+    {
+      "id": 59877,
+      "number": "00",
+      "name": "Peter Suchostawski",
+      "gamesPlayed": 10,
+      "goals": 0,
+      "assists": 2,
       "points": 2,
       "pim": 2
     },

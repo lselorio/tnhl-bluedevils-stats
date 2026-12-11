@@ -3875,8 +3875,8 @@
         "jersey": "00",
         "player_name": "Peter Suchostawski",
         "g": 0,
-        "a": 1,
-        "pts": 1,
+        "a": 0,
+        "pts": 0,
         "pim": 2
       },
       {
@@ -3939,8 +3939,8 @@
         "jersey": "18",
         "player_name": "Simon Yang",
         "g": 0,
-        "a": 0,
-        "pts": 0,
+        "a": 1,
+        "pts": 1,
         "pim": 0
       },
       {
@@ -4097,10 +4097,10 @@
         "period": "2",
         "time_remaining": "06:32",
         "scorer_jersey": "14",
-        "assist1_jersey": "00",
+        "assist1_jersey": "18",
         "assist2_jersey": "30",
         "scorer_name": "Chris Krolick",
-        "assist1_name": "Peter Suchostawski",
+        "assist1_name": "Simon Yang",
         "assist2_name": "Brett Meiners"
       },
       {
