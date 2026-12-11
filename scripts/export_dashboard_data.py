@@ -60,6 +60,27 @@ def parse_hour(time_raw: str | None) -> int | None:
     return h
 
 
+def infer_po_iso(date_raw: str | None, sid: str) -> str:
+    """Convert historical playoff date_raw like 'Mar 02 11:00' or 'Feb 29 10:15' into YYYY-MM-DD.
+    Winter seasons (sid ending in '09') play Jan–Jun playoffs in year+1; Summer ('05') in year.
+    Uses a leap year (2020) when parsing month/day so Feb 29 (e.g. 2012-02-29) parses cleanly."""
+    s = (date_raw or "").strip()
+    base_yr = int(sid[:4])
+    term = sid[4:]
+    m = re.search(r"([A-Za-z]{3,9})\s+(\d{1,2})", s)
+    if m:
+        mon_str, day_str = m.group(1), m.group(2)
+        for fmt in ("%Y %b %d", "%Y %B %d"):
+            try:
+                d = dt.datetime.strptime(f"2020 {mon_str} {day_str}", fmt)
+                yr = base_yr + 1 if (term == "09" and d.month <= 6) else base_yr
+                return f"{yr:04d}-{d.month:02d}-{d.day:02d}"
+            except ValueError:
+                pass
+    yr = base_yr + 1 if term == "09" else base_yr
+    return f"{yr:04d}-12-31"
+
+
 def time_bucket(time_raw: str | None) -> str | None:
     h = parse_hour(time_raw)
     if h is None:
@@ -1142,7 +1163,7 @@ def main():
                     "game_id": pg["game_id"], "season_id": pg["season_id"],
                     "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
                     "game_type": "playoff",
-                    "date_iso": (bs["date_iso"] if bs else f"{pg['season_id'][:4]} ({pg['date_raw']})"),
+                    "date_iso": (bs["date_iso"] if bs and bs["date_iso"] else infer_po_iso(pg["date_raw"], pg["season_id"])),
                     "opponent": opp,
                     "bd_score": bd_sc, "opp_score": 0,
                     "result": "W", "rink": (bs["rink"] if bs else pg["rink"]) or "",
@@ -1151,7 +1172,7 @@ def main():
                     "has_gamesheet": bool(bs),
                     "stage": pg["bracket_or_stage"] or "Playoffs",
                 })
-        shutouts.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+        shutouts.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
 
         # Biggest & Latest Comeback Wins / Blown Leads (Winter 2012-13+ goal-by-goal replay)
         comebacks = []
@@ -1464,7 +1485,7 @@ def main():
             "game_id": pg["game_id"], "season_id": pg["season_id"],
             "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
             "game_type": "playoff",
-            "date_iso": f"{pg['season_id'][:4]} ({pg['date_raw']})",
+            "date_iso": infer_po_iso(pg["date_raw"], pg["season_id"]),
             "opponent": opp,
             "bd_score": bd_sc, "opp_score": opp_sc,
             "margin": margin, "rink": pg["rink"] or "",
@@ -1479,8 +1500,8 @@ def main():
         else:
             mercy_losses.append(entry)
 
-    mercy_wins.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
-    mercy_losses.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+    mercy_wins.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
+    mercy_losses.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
 
     mercy_opp = defaultdict(lambda: {"wins": 0, "losses": 0})
     for g in mercy_wins:
@@ -1495,22 +1516,6 @@ def main():
     ]
 
     # --- Franchise Streaks (Top 5 Win, Unbeaten, Losing, Winless — Regular & All Games) ---
-    def infer_po_iso(date_raw: str | None, sid: str) -> str:
-        s = (date_raw or "").strip()
-        m = re.match(r"^([A-Za-z]+)\s+(\d{1,2})", s)
-        if not m:
-            return f"{sid[:4]}-12-31"
-        base_yr = int(sid[:4])
-        term = sid[4:]
-        for fmt in ("%b %d", "%B %d"):
-            try:
-                d = dt.datetime.strptime(f"{m.group(1)} {m.group(2)}", fmt)
-                yr = base_yr + 1 if (term == "09" and d.month <= 6) else base_yr
-                return f"{yr:04d}-{d.month:02d}-{d.day:02d}"
-            except ValueError:
-                pass
-        return f"{base_yr}-12-31"
-
     reg_chrono = [{
         "season_id": g["season_id"],
         "season_label": season_label_map.get(g["season_id"], g["season_id"]),
@@ -1977,7 +1982,7 @@ def main():
                 "sid": r["season_id"],
                 "gid": None,
                 "gt": "P",
-                "d": f"{season_label_map.get(r['season_id'], r['season_id'])} ({r['date_raw'] or ''})".strip(),
+                "d": infer_po_iso(r["date_raw"], r["season_id"]),
                 "opp": opp_nm or "",
                 "sc": f"{bd_sc}-{opp_sc}",
                 "res": r["bd_result"] or "",
@@ -1985,6 +1990,7 @@ def main():
                 "st": r["bracket_or_stage"] or "Playoffs",
                 "g": 0, "a": 0, "p": 0, "pim": 0,
             })
+        pre_games_detail.sort(key=lambda x: x["d"], reverse=True)
         bd_players_detail["Playoff Goalie"] = {
             "seasons": [],
             "linemates": [],
@@ -2069,7 +2075,7 @@ def main():
             is_home = bool(bs["is_blue_devils_home"])
             bd_sc, opp_sc = bs["bd_score"], bs["opp_score"]
             res = bs["result"]
-            d_str = bs["date_iso"] or pg["date_raw"] or ""
+            d_str = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
             rk = bs["rink"] or pg["rink"] or ""
             gl = bs["bd_goalie"] or ""
             has_bs = 1
@@ -2079,7 +2085,7 @@ def main():
             bd_sc = pg["home_score"] if is_home else pg["away_score"]
             opp_sc = pg["away_score"] if is_home else pg["home_score"]
             res = pg["bd_result"]
-            d_str = pg["date_raw"] or ""
+            d_str = infer_po_iso(pg["date_raw"], pg["season_id"])
             rk = pg["rink"] or ""
             gl = ""
             has_bs = 0
