@@ -296,6 +296,12 @@ def simulate_game_special_teams(goal_events: list[dict], pen_events: list[dict])
             slot["rem_segs"].pop(0)
             if slot["rem_segs"]:
                 slot["end_t"] = earliest_t + slot["rem_segs"][0]
+                # NHL rule: when the 1st 2-min segment of a 4-min double minor expires
+                # naturally and the 2nd segment starts with game time remaining, the
+                # advantaged team (if currently on a PP) begins a 2nd PP opportunity.
+                adv_team = 1 - earliest_team
+                if earliest_t < game_end_t and (5 - len(active[adv_team])) > (5 - len(active[earliest_team])):
+                    pp_opps[adv_team] += 1
             else:
                 active[earliest_team].pop(earliest_idx)
                 if queued[earliest_team]:
