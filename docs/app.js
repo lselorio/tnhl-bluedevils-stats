@@ -356,7 +356,7 @@
     const stData = state.core.streaks && state.core.streaks[state.streaksMode];
     const curStreak = state.core.streaks && state.core.streaks.regular && state.core.streaks.regular.current;
 
-    const renderStreakTable = (title, rows, color, showRecord) => `
+    const renderStreakTable = (catKey, title, rows, color, showRecord) => `
       <div>
         <h4 style="margin:0 0 8px;color:${color}">${title}</h4>
         <div class="table-wrap">
@@ -369,7 +369,7 @@
                 const spanHtml = r.start_season_id === r.end_season_id
                   ? `<button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`
                   : `<button class="link-btn" data-open-season="${r.start_season_id}">${esc(r.start_season)}</button> → <button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`;
-                return `<tr class="${r.active ? 'highlight-row' : ''}">
+                return `<tr class="clickable${r.active ? ' highlight-row' : ''}" data-open-streak="${state.streaksMode}:${catKey}:${i}" title="Click to view all ${r.len} games in this streak">
                   <td class="num">${i + 1}</td>
                   <td class="num"><strong style="color:${color}">${r.len} GP</strong> ${r.active ? '<span class="badge badge-w">ACTIVE</span>' : ''}</td>
                   ${showRecord ? `<td class="num">${r.w}-${r.l}-${r.t}</td>` : ''}
@@ -504,19 +504,19 @@
       ${stData ? `
         <div class="card mb-24">
           <div class="controls-bar">
-            <h3 class="card-title" style="margin:0">Franchise Streaks (Top 5 All-Time) <small>Active streak highlighted</small></h3>
+            <h3 class="card-title" style="margin:0">Franchise Streaks (Top 5 All-Time) <small>Click any streak for full game log</small></h3>
             <div class="pill-group" id="ov-streak-pills">
               <button class="pill-btn ${state.streaksMode === 'regular' ? 'active' : ''}" data-sm="regular">Regular Season</button>
               <button class="pill-btn ${state.streaksMode === 'all' ? 'active' : ''}" data-sm="all">All Games (incl. Playoffs)</button>
             </div>
           </div>
           <div class="grid grid-2 mb-16">
-            ${renderStreakTable('5 Longest Winning Streaks', stData.win, '#34d399', false)}
-            ${renderStreakTable('5 Longest Unbeaten Streaks (No Losses)', stData.unbeaten, 'var(--cyan)', true)}
+            ${renderStreakTable('win', '5 Longest Winning Streaks', stData.win, '#34d399', false)}
+            ${renderStreakTable('unbeaten', '5 Longest Unbeaten Streaks (No Losses)', stData.unbeaten, 'var(--cyan)', true)}
           </div>
           <div class="grid grid-2">
-            ${renderStreakTable('5 Longest Losing Streaks', stData.losing, '#f87171', false)}
-            ${renderStreakTable('5 Longest Winless Streaks (No Wins)', stData.winless, 'var(--gold)', true)}
+            ${renderStreakTable('losing', '5 Longest Losing Streaks', stData.losing, '#f87171', false)}
+            ${renderStreakTable('winless', '5 Longest Winless Streaks (No Wins)', stData.winless, 'var(--gold)', true)}
           </div>
         </div>
       ` : ''}
@@ -4332,6 +4332,76 @@
     }
   }
 
+  function openStreakModal(modeKey, catKey, idx) {
+    const bundle = state.core.streaks && state.core.streaks[modeKey];
+    const streak = bundle && bundle[catKey] && bundle[catKey][Number(idx)];
+    if (!streak) return;
+    const titles = {
+      win: 'Winning Streak',
+      unbeaten: 'Unbeaten Streak',
+      losing: 'Losing Streak',
+      winless: 'Winless Streak',
+    };
+    const badgeCls = (catKey === 'win' || catKey === 'unbeaten') ? 'badge-w' : 'badge-l';
+    const games = streak.games || [];
+    const spanLabel = streak.start_season_id === streak.end_season_id
+      ? streak.end_season
+      : `${streak.start_season} → ${streak.end_season}`;
+
+    openModal(
+      `
+        <h3 class="modal-title">${streak.len}-Game ${titles[catKey] || 'Streak'} ${streak.active ? '<span class="badge badge-w">ACTIVE</span>' : `<span class="badge ${badgeCls}">${modeKey === 'all' ? 'ALL GAMES' : 'REGULAR SEASON'}</span>`}</h3>
+        <p class="modal-sub">${esc(streak.start_date)} → ${esc(streak.end_date)} • ${esc(spanLabel)}</p>
+      `,
+      `
+        <div class="grid grid-4 mb-16">
+          <div class="kpi-card">
+            <div class="kpi-label">Streak Length</div>
+            <div class="kpi-value">${streak.len} GP</div>
+            <div class="kpi-detail">${streak.active ? 'Active streak' : 'Completed streak'}</div>
+          </div>
+          <div class="kpi-card ${catKey === 'win' || catKey === 'unbeaten' ? 'green' : ''}">
+            <div class="kpi-label">Record</div>
+            <div class="kpi-value">${streak.w}-${streak.l}-${streak.t}</div>
+            <div class="kpi-detail">${(((streak.w * 2 + streak.t) / (streak.len * 2)) * 100).toFixed(1)}% Pts%</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-label">Goals For / Against</div>
+            <div class="kpi-value">${streak.gf}-${streak.ga}</div>
+            <div class="kpi-detail">Diff: ${fmtDiff(streak.diff)} (${(streak.gf / streak.len).toFixed(2)} GF/G)</div>
+          </div>
+          <div class="kpi-card purple">
+            <div class="kpi-label">Season Span</div>
+            <div class="kpi-value" style="font-size:20px">${esc(streak.start_season_id === streak.end_season_id ? streak.end_season : `${streak.start_season.slice(0, 11)}…`)}</div>
+            <div class="kpi-detail">${esc(streak.start_date)} → ${esc(streak.end_date)}</div>
+          </div>
+        </div>
+        <h4 style="margin:0 0 8px">Games in Streak (${games.length}) <small style="color:var(--text-muted);font-weight:400">— click any game for full box score</small></h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th class="num">Score</th><th>Goalie</th><th>Rink</th></tr>
+            </thead>
+            <tbody>
+              ${games.length ? games.map((g, i) => `
+                <tr class="clickable" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : `data-open-season="${g.sid}"`}>
+                  <td class="num">${i + 1}</td>
+                  <td style="white-space:nowrap">${esc(g.d)}</td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+                  <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                  <td class="num" style="white-space:nowrap"><strong>${esc(g.sc)}</strong> ${resultBadge(g.res)}</td>
+                  <td style="white-space:nowrap">${g.gl && !g.gl.toLowerCase().includes('default') ? `<button class="link-btn" data-open-player="${esc(g.gl)}">${esc(g.gl)}</button>` : (g.gl ? '<span class="badge badge-muted">Rental</span>' : '—')}</td>
+                  <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk || '—')}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="8" style="color:var(--text-dim)">No games recorded.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const gwgBtn = e.target.closest('[data-open-gwg]');
@@ -4376,6 +4446,12 @@
       e.stopPropagation();
       closeModal();
       switchTab('season', seasonBtn.dataset.openSeason);
+      return;
+    }
+    const streakRow = e.target.closest('[data-open-streak]');
+    if (streakRow) {
+      const [sm, cat, idx] = streakRow.dataset.openStreak.split(':');
+      openStreakModal(sm, cat, idx);
       return;
     }
     const gameEl = e.target.closest('[data-open-game]');

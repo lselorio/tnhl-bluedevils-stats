@@ -1610,6 +1610,10 @@ def main():
         "date_iso": g["date_iso"] or "",
         "game_id": g["game_id"] or 0,
         "game_type": "regular",
+        "opponent": g["opponent_name"] or "",
+        "rink": g["rink"] or "",
+        "bd_goalie": g["bd_goalie"] or "",
+        "has_gamesheet": bool(g["has_gamesheet"]),
         "bd_score": g["bd_score"] or 0,
         "opp_score": g["opp_score"] or 0,
         "result": g["result"],
@@ -1624,18 +1628,30 @@ def main():
         if bs:
             d_iso = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
             bd_sc, opp_sc, res = bs["bd_score"] or 0, bs["opp_score"] or 0, bs["result"]
+            opp_nm = bs["opponent_name"] or ""
+            rk = bs["rink"] or pg["rink"] or ""
+            gl = bs["bd_goalie"] or ""
+            has_bs = True
         else:
             is_h = "blue devil" in (pg["home_team"] or "").lower()
             d_iso = infer_po_iso(pg["date_raw"], pg["season_id"])
             bd_sc = (pg["home_score"] if is_h else pg["away_score"]) or 0
             opp_sc = (pg["away_score"] if is_h else pg["home_score"]) or 0
             res = pg["bd_result"]
+            opp_nm = (pg["away_team"] if is_h else pg["home_team"]) or ""
+            rk = pg["rink"] or ""
+            gl = ""
+            has_bs = False
         po_chrono.append({
             "season_id": pg["season_id"],
             "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
             "date_iso": d_iso,
             "game_id": pg["game_id"] or pg["id"],
             "game_type": "playoff",
+            "opponent": opp_nm,
+            "rink": rk,
+            "bd_goalie": gl,
+            "has_gamesheet": has_bs,
             "bd_score": bd_sc,
             "opp_score": opp_sc,
             "result": res,
@@ -1671,8 +1687,20 @@ def main():
                     "start_season_id": st[0]["season_id"], "end_season_id": st[-1]["season_id"],
                     "start_season": st[0]["season_label"], "end_season": st[-1]["season_label"],
                     "active": is_active,
+                    "games": [{
+                        "sid": x["season_id"],
+                        "slbl": x["season_label"],
+                        "gid": x["game_id"],
+                        "gt": "P" if x["game_type"] == "playoff" else "R",
+                        "d": x["date_iso"],
+                        "opp": x["opponent"],
+                        "sc": f"{x['bd_score']}-{x['opp_score']}",
+                        "res": x["result"],
+                        "rk": x["rink"],
+                        "gl": x["bd_goalie"],
+                        "bs": 1 if x["has_gamesheet"] else 0,
+                    } for x in st],
                 })
-            out.sort(key=lambda x: (-x["len"], x["end_date"]), reverse=False)
             out.sort(key=lambda x: (-x["len"], -int(x["end_date"].replace("-", "") or "0")))
             return out[:5]
 
