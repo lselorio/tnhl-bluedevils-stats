@@ -2327,6 +2327,280 @@ def main():
         sk["po_pp_g"] = ps["ppg"] if ps else 0
         sk["po_sh_g"] = ps["shg"] if ps else 0
 
+    # --- Category 1A: Active Milestone Watch (latest played/in_progress season roster) ---
+    latest_active_season = next(
+        (s for s in reversed(seasons) if s["status"] == "in_progress"),
+        next((s for s in reversed(seasons) if s["status"] == "played"), None),
+    )
+    milestones_watch = {"season_id": None, "season_label": "", "items": []}
+    if latest_active_season:
+        lsid = latest_active_season["season_id"]
+        active_roster_names = {
+            r["player_name"] for r in c.execute(
+                "SELECT DISTINCT player_name FROM player_season_stats WHERE season_id = ? AND COALESCE(gp, 0) > 0",
+                (lsid,),
+            ).fetchall()
+        }
+        sk_by_name = {sk["player_name"]: sk for sk in skaters_career}
+
+        def _next_ms(val: int, steps: list[int]):
+            for m in steps:
+                if val < m:
+                    return m, m - val
+            return None, None
+
+        ms_specs = [
+            ("GP", "gp", [50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 600], 15, 0),
+            ("Goals", "g", [25, 50, 75, 100, 125, 150, 200, 250, 300], 10, 1),
+            ("Assists", "a", [25, 50, 75, 100, 125, 150, 200, 250, 300], 12, 1),
+            ("Points", "pts", [50, 100, 150, 200, 250, 300, 350, 400, 500], 15, 0),
+            ("PIM", "pim", [50, 100, 150, 200, 250], 10, 2),
+        ]
+        ms_items = []
+        for nm in sorted(active_roster_names):
+            sk = sk_by_name.get(nm)
+            if not sk:
+                continue
+            for label, col, steps, max_rem, prio in ms_specs:
+                cur = sk.get(col) or 0
+                if cur <= 0:
+                    continue
+                tgt, rem = _next_ms(cur, steps)
+                if tgt and rem <= max_rem:
+                    prev_step = steps[steps.index(tgt) - 1] if steps.index(tgt) > 0 else 0
+                    ms_items.append({
+                        "player_name": nm,
+                        "stat": label,
+                        "current": cur,
+                        "target": tgt,
+                        "remaining": rem,
+                        "pct": round(100.0 * cur / tgt, 1),
+                        "prev_step": prev_step,
+                        "_prio": prio,
+                    })
+        ms_items.sort(key=lambda x: (x["remaining"], x["_prio"], -x["target"], x["player_name"]))
+        for it in ms_items:
+            it.pop("_prio", None)
+        milestones_watch = {
+            "season_id": lsid,
+            "season_label": latest_active_season["label"],
+            "items": ms_items,
+        }
+
+    # --- Category 1B: Individual Point / Goal / Assist Streaks & Ironman (Reg Season Boxscores) ---
+    reg_bs_ordered = [dict(r) for r in c.execute("""
+        SELECT game_id, season_id, date_iso, opponent_name, bd_score, opp_score, result
+        FROM games
+        WHERE game_type = 'regular' AND has_gamesheet = 1 AND result IN ('W','L','T')
+        ORDER BY date_iso ASC, game_id ASC
+    """).fetchall()]
+    reg_game_idx = {(g["season_id"], g["game_id"]): i for i, g in enumerate(reg_bs_ordered)}
+    last_team_game_idx = len(reg_bs_ordered) - 1
+
+    gps_reg_ordered = [dict(r) for r in c.execute("""
+        SELECT gps.player_name, gps.season_id, gps.game_id, gps.g, gps.a, gps.pts,
+               g.date_iso, g.opponent_name, g.bd_score, g.opp_score, g.result
+        FROM game_player_stats gps
+        JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+        WHERE gps.is_blue_devils = 1 AND g.game_type = 'regular' AND g.has_gamesheet = 1 AND g.result IN ('W','L','T')
+        ORDER BY g.date_iso ASC, g.game_id ASC
+    """).fetchall()]
+    gps_by_player_reg = defaultdict(list)
+    for r in gps_reg_ordered:
+        gps_by_player_reg[r["player_name"]].append(r)
+
+    def _pack_pstreak(nm: str, seq: list[dict], is_active: bool) -> dict:
+        return {
+            "player_name": nm,
+            "length": len(seq),
+            "active": is_active,
+            "start_date": seq[0]["date_iso"] or "",
+            "end_date": seq[-1]["date_iso"] or "",
+            "start_season": season_label_map.get(seq[0]["season_id"], seq[0]["season_id"]),
+            "end_season": season_label_map.get(seq[-1]["season_id"], seq[-1]["season_id"]),
+            "g": sum(x["g"] or 0 for x in seq),
+            "a": sum(x["a"] or 0 for x in seq),
+            "pts": sum(x["pts"] or 0 for x in seq),
+            "games": [{
+                "sid": x["season_id"],
+                "gid": x["game_id"],
+                "d": x["date_iso"] or "",
+                "opp": x["opponent_name"] or "",
+                "sc": f"{x['bd_score']}-{x['opp_score']}",
+                "res": x["result"] or "",
+                "g": x["g"] or 0,
+                "a": x["a"] or 0,
+                "p": x["pts"] or 0,
+            } for x in seq],
+        }
+
+    all_pt_streaks = []
+    all_g_streaks = []
+    all_a_streaks = []
+    all_ironman = []
+
+    for nm, glist in gps_by_player_reg.items():
+        # Ironman: consecutive team game indices
+        cur = []
+        prev_i = None
+        for gm in glist:
+            idx = reg_game_idx[(gm["season_id"], gm["game_id"])]
+            if prev_i is not None and idx == prev_i + 1:
+                cur.append(gm)
+            else:
+                if len(cur) >= 15:
+                    all_ironman.append(_pack_pstreak(nm, cur, False))
+                cur = [gm]
+            prev_i = idx
+        if len(cur) >= 15:
+            all_ironman.append(_pack_pstreak(nm, cur, prev_i == last_team_game_idx))
+
+        # Point / Goal / Assist streaks across player's consecutive played games
+        for col, min_len, bucket in (("pts", 4, all_pt_streaks), ("g", 3, all_g_streaks), ("a", 3, all_a_streaks)):
+            cur = []
+            for gm in glist:
+                if (gm[col] or 0) > 0:
+                    cur.append(gm)
+                else:
+                    if len(cur) >= min_len:
+                        bucket.append(_pack_pstreak(nm, cur, False))
+                    cur = []
+            if len(cur) >= min_len:
+                # Active if player is on latest active roster AND streak ended on their most recent game
+                last_idx = reg_game_idx[(cur[-1]["season_id"], cur[-1]["game_id"])]
+                is_act = (latest_active_season is not None and cur[-1]["season_id"] == latest_active_season["season_id"] and last_idx >= last_team_game_idx - 2)
+                bucket.append(_pack_pstreak(nm, cur, is_act))
+
+    all_pt_streaks.sort(key=lambda x: (-x["length"], -x["pts"], -x["g"], x["end_date"]), reverse=False)
+    all_g_streaks.sort(key=lambda x: (-x["length"], -x["g"], -x["pts"], x["end_date"]), reverse=False)
+    all_a_streaks.sort(key=lambda x: (-x["length"], -x["a"], -x["pts"], x["end_date"]), reverse=False)
+    all_ironman.sort(key=lambda x: (-x["length"], x["end_date"], x["player_name"]), reverse=False)
+
+    player_streaks = {
+        "point": all_pt_streaks[:10],
+        "goal": all_g_streaks[:10],
+        "assist": all_a_streaks[:10],
+        "ironman": all_ironman[:10],
+    }
+
+    # --- Category 1C: Mr. Clutch Breakdown (Winter 2012-13+ timestamped goals) ---
+    gtg_goal_ids: set[int] = set()
+    last2_goal_ids: set[int] = set()
+    first_goal_ids: set[int] = set()
+    clutch_counts = {
+        "regular": defaultdict(lambda: {"p3": 0, "last2": 0, "gtg": 0, "first": 0, "gwg": 0}),
+        "playoffs": defaultdict(lambda: {"p3": 0, "last2": 0, "gtg": 0, "first": 0, "gwg": 0}),
+        "all": defaultdict(lambda: {"p3": 0, "last2": 0, "gtg": 0, "first": 0, "gwg": 0}),
+    }
+
+    for g in st_games_rows:
+        gkey = (g["season_id"], g["game_id"])
+        gls = list(st_goals_by_game[gkey])
+        if not gls:
+            continue
+        gls.sort(key=lambda x: (
+            _st_parse_period(x["period"]) or 9,
+            -(_gwg_parse_rem(x["time_remaining"])),
+            x["id"],
+        ))
+        scopes = ["playoffs", "all"] if g["game_type"] == "playoff" else ["regular", "all"]
+        bd_sc = opp_sc = 0
+        for idx, go in enumerate(gls):
+            sc = go["scorer_name"]
+            pn = _st_parse_period(go["period"])
+            rs = _gwg_parse_rem(go["time_remaining"])
+            if go["is_blue_devils"]:
+                was_trailing = (bd_sc < opp_sc)
+                bd_sc += 1
+                is_first = (idx == 0)
+                is_p3 = (pn == 3)
+                is_l2 = (pn == 3 and 0 <= rs <= 120)
+                is_gtg = (was_trailing and bd_sc == opp_sc)
+                is_gwg = (go["id"] in gwg_goal_ids)
+                if is_first:
+                    first_goal_ids.add(go["id"])
+                if is_l2:
+                    last2_goal_ids.add(go["id"])
+                if is_gtg:
+                    gtg_goal_ids.add(go["id"])
+                if sc:
+                    for sc_key in scopes:
+                        d = clutch_counts[sc_key][sc]
+                        if is_p3: d["p3"] += 1
+                        if is_l2: d["last2"] += 1
+                        if is_gtg: d["gtg"] += 1
+                        if is_first: d["first"] += 1
+                        if is_gwg: d["gwg"] += 1
+            else:
+                opp_sc += 1
+
+    clutch_leaders = {}
+    for sc_key in ("regular", "playoffs", "all"):
+        rows_c = [{
+            "player_name": nm,
+            "p3": d["p3"], "last2": d["last2"], "gtg": d["gtg"],
+            "first": d["first"], "gwg": d["gwg"],
+        } for nm, d in clutch_counts[sc_key].items() if (d["p3"] + d["last2"] + d["gtg"] + d["first"] + d["gwg"]) > 0]
+        rows_c.sort(key=lambda x: (-x["p3"], -x["gwg"], -x["gtg"], -x["last2"], x["player_name"]))
+        clutch_leaders[sc_key] = rows_c
+
+    # --- Category 1D: Team Record WITH vs. WITHOUT Each Player ("Lineup Impact") ---
+    reg_games_by_sid = defaultdict(list)
+    for g in reg_bs_ordered:
+        reg_games_by_sid[g["season_id"]].append(g)
+
+    dressed_in_game = defaultdict(set)
+    p_season_gp = defaultdict(lambda: defaultdict(int))
+    for r in gps_reg_ordered:
+        dressed_in_game[(r["season_id"], r["game_id"])].add(r["player_name"])
+        p_season_gp[r["player_name"]][r["season_id"]] += 1
+
+    def _impact_rec(glist: list[dict]) -> dict:
+        gp = len(glist)
+        w = sum(1 for g in glist if g["result"] == "W")
+        l = sum(1 for g in glist if g["result"] == "L")
+        t = sum(1 for g in glist if g["result"] == "T")
+        gf = sum(g["bd_score"] or 0 for g in glist)
+        ga = sum(g["opp_score"] or 0 for g in glist)
+        return {
+            "gp": gp, "w": w, "l": l, "t": t,
+            "pts_pct": round(100.0 * (w * 2 + t) / (gp * 2), 1) if gp else 0.0,
+            "diff_pg": round((gf - ga) / gp, 2) if gp else 0.0,
+        }
+
+    lineup_impact = []
+    impact_by_player = {}
+    for nm, s_map in p_season_gp.items():
+        # Include seasons where player played >= 2 GP (actual rostered seasons, filtering 1-game emergency subs)
+        qual_sids = [sid for sid, cnt in s_map.items() if cnt >= 2]
+        if not qual_sids:
+            continue
+        w_games = []
+        wo_games = []
+        for sid in qual_sids:
+            for g in reg_games_by_sid[sid]:
+                if nm in dressed_in_game[(sid, g["game_id"])]:
+                    w_games.append(g)
+                else:
+                    wo_games.append(g)
+        ws = _impact_rec(w_games)
+        wos = _impact_rec(wo_games)
+        entry = {
+            "player_name": nm,
+            "seasons": len(qual_sids),
+            "with_gp": ws["gp"], "with_w": ws["w"], "with_l": ws["l"], "with_t": ws["t"],
+            "with_pts_pct": ws["pts_pct"], "with_diff_pg": ws["diff_pg"],
+            "wo_gp": wos["gp"], "wo_w": wos["w"], "wo_l": wos["l"], "wo_t": wos["t"],
+            "wo_pts_pct": wos["pts_pct"], "wo_diff_pg": wos["diff_pg"],
+            "delta_pts_pct": round(ws["pts_pct"] - wos["pts_pct"], 1) if wos["gp"] > 0 else None,
+            "delta_diff_pg": round(ws["diff_pg"] - wos["diff_pg"], 2) if wos["gp"] > 0 else None,
+        }
+        impact_by_player[nm] = entry
+        if ws["gp"] >= 10 and wos["gp"] >= 3:
+            lineup_impact.append(entry)
+
+    lineup_impact.sort(key=lambda x: (-(x["delta_pts_pct"] if x["delta_pts_pct"] is not None else -999), -x["with_gp"], x["player_name"]))
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
@@ -2364,6 +2638,10 @@ def main():
             "by_opponent": mercy_by_opp,
         },
         "streaks": streaks,
+        "player_streaks": player_streaks,
+        "clutch_leaders": clutch_leaders,
+        "lineup_impact": lineup_impact,
+        "milestones_watch": milestones_watch,
         "penalties": penalties,
         "special_teams": special_teams,
         "playoff_boxscore_games": playoff_boxscore_games,
@@ -2601,6 +2879,12 @@ def main():
         }
         if r["goal_row_id"] in gwg_goal_ids:
             g_entry["gwg"] = 1
+        if r["goal_row_id"] in gtg_goal_ids:
+            g_entry["gtg"] = 1
+        if r["goal_row_id"] in last2_goal_ids:
+            g_entry["l2"] = 1
+        if r["goal_row_id"] in first_goal_ids:
+            g_entry["fg"] = 1
         st_tag = goal_strength_by_id.get(r["goal_row_id"])
         if st_tag in ("PP", "SH"):
             g_entry["st"] = st_tag
@@ -2624,6 +2908,26 @@ def main():
             "inf": r["infraction"] or "",
         })
 
+    # Category 1E: Per-player Favorite Opponents ("Opponent Killer") across all boxscores
+    bd_vs_opps_by_player = defaultdict(list)
+    for r in c.execute("""
+        SELECT gps.player_name, g.opponent_name,
+               COUNT(*) AS gp, SUM(gps.g) AS g, SUM(gps.a) AS a, SUM(gps.pts) AS pts, SUM(gps.pim) AS pim
+        FROM game_player_stats gps
+        JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+        WHERE gps.is_blue_devils = 1 AND g.opponent_name IS NOT NULL
+        GROUP BY gps.player_name, g.opponent_name
+        ORDER BY gps.player_name, pts DESC, g DESC, gp ASC
+    """).fetchall():
+        gp_o = r["gp"] or 0
+        pts_o = r["pts"] or 0
+        bd_vs_opps_by_player[r["player_name"]].append({
+            "opp": r["opponent_name"],
+            "gp": gp_o, "g": r["g"] or 0, "a": r["a"] or 0, "pts": pts_o,
+            "pim": r["pim"] or 0,
+            "ppg": round(pts_o / gp_o, 2) if gp_o else 0.0,
+        })
+
     bd_players_detail = {}
     for name in all_bd_player_names:
         top_mates = [
@@ -2636,6 +2940,8 @@ def main():
         bd_players_detail[name] = {
             "seasons": bd_seasons_by_player[name],
             "linemates": top_mates,
+            "vs_opponents": bd_vs_opps_by_player[name],
+            "impact": impact_by_player.get(name),
             "games": bd_logs_by_player[name],
             "goals": list(reversed(glist)),
             "penalties": bd_pens_by_player[name],
