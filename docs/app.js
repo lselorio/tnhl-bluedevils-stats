@@ -3240,6 +3240,8 @@
     const periodKey = mode.startsWith('playoffs') ? 'playoffs' : (mode === 'all' ? 'all' : 'regular');
     const periods = sp.by_period[periodKey] || [];
     const divisions = (sp.by_division && sp.by_division[mode]) || [];
+    const months = (sp.by_month && sp.by_month[mode]) || [];
+    const margins = (sp.by_margin && sp.by_margin[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
     const allRefRows = (sp.by_referee && sp.by_referee[periodKey]) || [];
     const refRows = allRefRows
@@ -3465,6 +3467,58 @@
         </div>
       ` : ''}
 
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Record by Month <small>${esc(modeLabels[mode])}</small></h3>
+          <div class="chart-box short mb-16">
+            <canvas id="chart-splits-month"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Month</th><th class="num">GP</th><th class="num">Record</th><th class="num">Pts%</th><th class="num">GF/G</th><th class="num">GA/G</th><th class="num">+/-</th></tr></thead>
+              <tbody>
+                ${months.length ? months.map((r) => `
+                  <tr>
+                    <td><strong>${esc(r.label)}</strong></td>
+                    <td class="num">${r.gp}</td>
+                    <td class="num" style="white-space:nowrap">${fmtRec(r)}</td>
+                    <td class="num"><strong style="color:${r.pts_pct >= 50 ? '#34d399' : r.pts_pct < 40 ? '#f87171' : 'var(--text)'}">${r.pts_pct.toFixed(1)}%</strong></td>
+                    <td class="num">${r.gf_pg.toFixed(2)}</td>
+                    <td class="num">${r.ga_pg.toFixed(2)}</td>
+                    <td class="num">${fmtDiff(r.diff)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No monthly data for this filter.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Record by Margin of Victory <small>${esc(modeLabels[mode])}</small></h3>
+          <div class="chart-box short mb-16">
+            <canvas id="chart-splits-margin"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Margin</th><th class="num">GP</th><th class="num">% Gms</th><th class="num">Record</th><th class="num">Pts%</th><th class="num">GF-GA</th><th class="num">+/-</th></tr></thead>
+              <tbody>
+                ${margins.length ? margins.map((r) => `
+                  <tr>
+                    <td><strong>${esc(r.label)}</strong></td>
+                    <td class="num">${r.gp}</td>
+                    <td class="num" style="color:var(--text-muted)">${r.share_pct.toFixed(1)}%</td>
+                    <td class="num" style="white-space:nowrap">${fmtRec(r)}</td>
+                    <td class="num"><strong style="color:${r.pts_pct >= 50 ? '#34d399' : r.pts_pct < 40 ? '#f87171' : 'var(--text)'}">${r.pts_pct.toFixed(1)}%</strong></td>
+                    <td class="num" style="white-space:nowrap">${r.gf}-${r.ga}</td>
+                    <td class="num">${fmtDiff(r.diff)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No margin data for this filter.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
       <div class="card mb-24">
         <h3 class="card-title">
           Record &amp; PIM by Division
@@ -3660,6 +3714,77 @@
         },
       },
     });
+
+    if (months.length) {
+      makeChart('splits_month', 'chart-splits-month', {
+        type: 'bar',
+        data: {
+          labels: months.map((r) => r.short),
+          datasets: [
+            {
+              label: 'Points %',
+              data: months.map((r) => r.pts_pct),
+              backgroundColor: months.map((r) => r.pts_pct >= 50 ? '#10b981' : r.pts_pct < 40 ? '#ef4444' : '#38bdf8'),
+              borderRadius: 4,
+            },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                afterLabel: (ctx) => {
+                  const r = months[ctx.dataIndex];
+                  return `${fmtRec(r)} (${r.gp} GP) • GF/G ${r.gf_pg.toFixed(2)} / GA/G ${r.ga_pg.toFixed(2)}`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { min: 0, max: 100, ticks: { color: chartDefaults.tickColor, callback: (v) => v + '%' }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_month');
+    }
+
+    const decidedMargins = margins.filter((r) => r.short !== 'Tie');
+    if (decidedMargins.length) {
+      makeChart('splits_margin', 'chart-splits-margin', {
+        type: 'bar',
+        data: {
+          labels: decidedMargins.map((r) => r.short),
+          datasets: [
+            { label: 'Wins', data: decidedMargins.map((r) => r.w), backgroundColor: '#10b981', borderRadius: 4 },
+            { label: 'Losses / OTL', data: decidedMargins.map((r) => r.l + (r.otl || 0)), backgroundColor: '#ef4444', borderRadius: 4 },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            tooltip: {
+              callbacks: {
+                afterBody: (items) => {
+                  const r = decidedMargins[items[0].dataIndex];
+                  return `Record: ${fmtRec(r)} (${r.pts_pct.toFixed(1)}%) • ${r.share_pct.toFixed(1)}% of games`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { beginAtZero: true, ticks: { color: chartDefaults.tickColor }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_margin');
+    }
     applyStickyColumns(el);
   }
 

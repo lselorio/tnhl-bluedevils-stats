@@ -455,6 +455,7 @@ def main():
         "gf": g["bd_score"],
         "ga": g["opp_score"],
         "result": g["result"],
+        "date_iso": g["date_iso"] or "",
         "time_raw": g["time_raw"],
         "term": "summer" if g["season_id"].endswith("05") else "winter",
     } for g in reg_games]
@@ -475,6 +476,7 @@ def main():
             res = bs["result"]
             rink = bs["rink"] or pg["rink"] or "Unknown"
             traw = bs["time_raw"]
+            diso = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
         else:
             is_home = "blue devil" in (pg["home_team"] or "").lower()
             opp = pg["away_team"] if is_home else pg["home_team"]
@@ -485,6 +487,7 @@ def main():
             # extract time from date_raw like "Aug 18 08:15"
             tm = re.search(r"(\d{1,2}:\d{2})", pg["date_raw"] or "")
             traw = tm.group(1) if tm else None
+            diso = infer_po_iso(pg["date_raw"], pg["season_id"])
         po_all_norm.append({
             "season_id": pg["season_id"],
             "game_type": "playoff",
@@ -494,6 +497,7 @@ def main():
             "gf": gf,
             "ga": ga,
             "result": res,
+            "date_iso": diso or "",
             "time_raw": traw,
             "term": "summer" if pg["season_id"].endswith("05") else "winter",
         })
@@ -1079,12 +1083,66 @@ def main():
         out.sort(key=lambda x: sort_keys[x["label"]])
         return out
 
+    MONTH_NAMES = [
+        "", "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "December",
+    ]
+
+    def group_month_splits(rows: list[dict]) -> list[dict]:
+        grouped = defaultdict(list)
+        for r in rows:
+            diso = r.get("date_iso") or ""
+            if len(diso) >= 7 and diso[5:7].isdigit():
+                mnum = int(diso[5:7])
+                if 1 <= mnum <= 12:
+                    grouped[mnum].append(r)
+        out = []
+        for mnum in sorted(grouped.keys()):
+            e = make_split_entry(MONTH_NAMES[mnum], grouped[mnum])
+            e["month_num"] = mnum
+            e["short"] = MONTH_NAMES[mnum][:3]
+            out.append(e)
+        return out
+
+    def group_margin_splits(rows: list[dict]) -> list[dict]:
+        buckets = [
+            ("1-Goal Games", "1G", lambda d: d == 1),
+            ("2-Goal Games", "2G", lambda d: d == 2),
+            ("3-Goal Games", "3G", lambda d: d == 3),
+            ("4-Goal Games", "4G", lambda d: d == 4),
+            ("5+ Goal Games (Mercy)", "5+G", lambda d: d >= 5),
+            ("Tie Games (0-Goal)", "Tie", lambda d: d == 0),
+        ]
+        total_gp = len(rows)
+        out = []
+        for lbl, short_lbl, pred in buckets:
+            sub = [r for r in rows if r["gf"] is not None and r["ga"] is not None and pred(abs(r["gf"] - r["ga"]))]
+            if not sub:
+                continue
+            e = make_split_entry(lbl, sub)
+            e["short"] = short_lbl
+            e["share_pct"] = round(100.0 * len(sub) / total_gp, 1) if total_gp else 0.0
+            out.append(e)
+        return out
+
     splits = {
         "home_away": {
             "all": home_away_pair(reg_norm + po_all_norm),
             "regular": home_away_pair(reg_norm),
             "playoffs_all": home_away_pair(po_all_norm),
             "playoffs_boxscore": home_away_pair(po_bs_norm),
+        },
+        "by_month": {
+            "all": group_month_splits(reg_norm + po_all_norm),
+            "regular": group_month_splits(reg_norm),
+            "playoffs_all": group_month_splits(po_all_norm),
+            "playoffs_boxscore": group_month_splits(po_bs_norm),
+        },
+        "by_margin": {
+            "all": group_margin_splits(reg_norm + po_all_norm),
+            "regular": group_margin_splits(reg_norm),
+            "playoffs_all": group_margin_splits(po_all_norm),
+            "playoffs_boxscore": group_margin_splits(po_bs_norm),
         },
         "by_rink": {
             "all": group_splits(reg_norm + po_all_norm, lambda r: r["rink"]),
