@@ -1206,6 +1206,62 @@ def main():
             return int(parts[0]) * 60 + int(parts[1])
         return -1
 
+    # --- Goal-Timing Heatmap (2-minute buckets across 10-10-12 clock, Winter 2012-13+) ---
+    hm_buckets = {
+        m: defaultdict(lambda: [0, 0])
+        for m in ("all", "regular", "playoffs")
+    }
+    hm_games = {"all": 0, "regular": 0, "playoffs": 0}
+    for gm in (reg_games + po_bs_games):
+        if gm["season_id"] < "201209" or not gm["has_gamesheet"]:
+            continue
+        scopes = ["playoffs", "all"] if gm["game_type"] == "playoff" else ["regular", "all"]
+        for sc in scopes:
+            hm_games[sc] += 1
+        for gr in goals_by_gid[(gm["season_id"], gm["game_id"])]:
+            p = _parse_per(gr["period"])
+            if p not in (1, 2, 3):
+                continue
+            rem = _parse_rem_sec(gr["time_remaining"])
+            if rem < 0:
+                continue
+            plen = 600 if p < 3 else 720
+            elapsed = max(0, min(plen - 1, plen - rem))
+            slot = elapsed // 120
+            idx_side = 0 if gr["is_blue_devils"] else 1
+            for sc in scopes:
+                hm_buckets[sc][(p, slot)][idx_side] += 1
+
+    splits["goal_heatmap"] = {}
+    for m in ("all", "regular", "playoffs"):
+        rows_hm = []
+        tot_gf = tot_ga = 0
+        for p in (1, 2, 3):
+            nb = 5 if p < 3 else 6
+            plen_m = 10 if p < 3 else 12
+            for slot in range(nb):
+                gf_v, ga_v = hm_buckets[m][(p, slot)]
+                tot_gf += gf_v
+                tot_ga += ga_v
+                hi_m = plen_m - slot * 2
+                lo_m = plen_m - (slot + 1) * 2
+                rows_hm.append({
+                    "period": p,
+                    "slot": slot,
+                    "label": f"P{p} {slot * 2}–{(slot + 1) * 2}m",
+                    "clock": f"{hi_m}:00–{lo_m}:00",
+                    "gf": gf_v,
+                    "ga": ga_v,
+                    "diff": gf_v - ga_v,
+                    "total": gf_v + ga_v,
+                })
+        splits["goal_heatmap"][m] = {
+            "games": hm_games[m],
+            "total_gf": tot_gf,
+            "total_ga": tot_ga,
+            "buckets": rows_hm,
+        }
+
     sit_buckets = {
         m: {
             "after_1": defaultdict(list),

@@ -678,6 +678,68 @@ table.data-table tbody tr.clickable {
   background: linear-gradient(90deg, #f59e0b, #fbbf24);
 }
 
+.hm-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+.hm-row {
+  display: grid;
+  grid-template-columns: 92px repeat(6, minmax(92px, 1fr));
+  gap: 6px;
+  align-items: stretch;
+  min-width: 660px;
+}
+.hm-period {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text);
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.hm-period small {
+  font-weight: 400;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+.hm-cell {
+  border-radius: 8px;
+  padding: 8px 6px;
+  text-align: center;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+}
+.hm-cell.empty {
+  background: transparent;
+  border: 1px dashed rgba(148, 163, 184, 0.12);
+}
+.hm-clock {
+  font-size: 10px;
+  color: rgba(226, 232, 240, 0.78);
+  letter-spacing: 0.02em;
+}
+.hm-val {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.05;
+}
+.hm-sub {
+  font-size: 11px;
+  color: rgba(226, 232, 240, 0.82);
+}
+
 .pos-diff { color: #34d399; font-weight: 600; }
 .neg-diff { color: #f87171; font-weight: 600; }
 

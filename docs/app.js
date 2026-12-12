@@ -26,6 +26,7 @@
     oppGoalieSort: { col: 'gp', dir: 'desc' },
     splitsMode: 'regular',        // 'all' | 'regular' | 'playoffs_all' | 'playoffs_boxscore'
     splitsTimeView: 'hour',       // 'hour' | 'exact' | 'bucket'
+    heatmapMetric: 'diff',        // 'diff' | 'gf' | 'ga'
     refMinGp: 1,
     refSort: { col: 'gp', dir: 'desc' },
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
@@ -3243,6 +3244,8 @@
     const months = (sp.by_month && sp.by_month[mode]) || [];
     const margins = (sp.by_margin && sp.by_margin[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
+    const hm = sp.goal_heatmap && sp.goal_heatmap[periodKey];
+    const hmMetric = state.heatmapMetric;
     const allRefRows = (sp.by_referee && sp.by_referee[periodKey]) || [];
     const refRows = allRefRows
       .filter((r) => r.gp >= state.refMinGp)
@@ -3467,6 +3470,85 @@
         </div>
       ` : ''}
 
+      ${hm && hm.buckets && hm.buckets.length ? (() => {
+        const bks = hm.buckets;
+        const maxAbsDiff = Math.max(1, ...bks.map((b) => Math.abs(b.diff)));
+        const maxGf = Math.max(1, ...bks.map((b) => b.gf));
+        const minGf = Math.min(...bks.map((b) => b.gf));
+        const maxGa = Math.max(1, ...bks.map((b) => b.ga));
+        const minGa = Math.min(...bks.map((b) => b.ga));
+        const cellStyle = (b) => {
+          if (hmMetric === 'diff') {
+            const ratio = Math.min(1, Math.abs(b.diff) / maxAbsDiff);
+            const alpha = (0.12 + ratio * 0.48).toFixed(2);
+            if (b.diff > 0) return `background:rgba(16,185,129,${alpha});border-color:rgba(16,185,129,0.45)`;
+            if (b.diff < 0) return `background:rgba(239,68,68,${alpha});border-color:rgba(239,68,68,0.45)`;
+            return 'background:rgba(148,163,184,0.12)';
+          }
+          if (hmMetric === 'gf') {
+            const ratio = maxGf === minGf ? 0.5 : (b.gf - minGf) / (maxGf - minGf);
+            const alpha = (0.10 + ratio * 0.50).toFixed(2);
+            return `background:rgba(56,189,248,${alpha});border-color:rgba(56,189,248,0.4)`;
+          }
+          const ratio = maxGa === minGa ? 0.5 : (b.ga - minGa) / (maxGa - minGa);
+          const alpha = (0.10 + ratio * 0.50).toFixed(2);
+          return `background:rgba(249,115,22,${alpha});border-color:rgba(249,115,22,0.45)`;
+        };
+        const renderHmRow = (pNum, pTitle, pLenLabel) => {
+          const rowB = bks.filter((b) => b.period === pNum);
+          const cells = [];
+          for (let s = 0; s < 6; s++) {
+            const b = rowB.find((x) => x.slot === s);
+            if (!b) {
+              cells.push('<div class="hm-cell empty"></div>');
+            } else {
+              const mainVal = hmMetric === 'diff'
+                ? (b.diff > 0 ? `+${b.diff}` : `${b.diff}`)
+                : hmMetric === 'gf' ? `${b.gf} GF` : `${b.ga} GA`;
+              const mainColor = hmMetric === 'diff'
+                ? (b.diff > 0 ? '#6ee7b7' : b.diff < 0 ? '#fca5a5' : '#e2e8f0')
+                : hmMetric === 'gf' ? '#7dd3fc' : '#fdba74';
+              cells.push(`
+                <div class="hm-cell" style="${cellStyle(b)}" title="${esc(b.label)} (${esc(b.clock)}): ${b.gf} GF, ${b.ga} GA (${b.diff >= 0 ? '+' : ''}${b.diff})">
+                  <div class="hm-clock">${esc(b.clock)}</div>
+                  <div class="hm-val" style="color:${mainColor}">${mainVal}</div>
+                  <div class="hm-sub">${b.gf}–${b.ga}</div>
+                </div>
+              `);
+            }
+          }
+          return `
+            <div class="hm-row">
+              <div class="hm-period">${pTitle}<small>${pLenLabel}</small></div>
+              ${cells.join('')}
+            </div>
+          `;
+        };
+        return `
+          <div class="card mb-24">
+            <div class="controls-bar" style="margin-bottom:12px">
+              <h3 class="card-title" style="margin:0">
+                Goal-Timing Heatmap (2-Minute Scoring Flow)
+                <small>${periodKey === 'playoffs' ? '2024+ Playoff Box Scores' : 'Winter 2012-13 – Present'} (${hm.games} GP • ${hm.total_gf} GF – ${hm.total_ga} GA)</small>
+              </h3>
+              <div class="pill-group" id="splits-hm-pills">
+                <button class="pill-btn ${hmMetric === 'diff' ? 'active' : ''}" data-hm="diff">Goal Diff (+/-)</button>
+                <button class="pill-btn ${hmMetric === 'gf' ? 'active' : ''}" data-hm="gf">Blue Devils GF</button>
+                <button class="pill-btn ${hmMetric === 'ga' ? 'active' : ''}" data-hm="ga">Goals Against</button>
+              </div>
+            </div>
+            <div class="hm-wrap mb-16">
+              ${renderHmRow(1, 'Period 1', '10:00')}
+              ${renderHmRow(2, 'Period 2', '10:00')}
+              ${renderHmRow(3, 'Period 3', '12:00')}
+            </div>
+            <div class="chart-box short">
+              <canvas id="chart-goal-heatmap"></canvas>
+            </div>
+          </div>
+        `;
+      })() : ''}
+
       <div class="grid grid-2 mb-24">
         <div class="card">
           <h3 class="card-title">Record by Month <small>${esc(modeLabels[mode])}</small></h3>
@@ -3623,6 +3705,12 @@
     el.querySelectorAll('#splits-time-pills .pill-btn').forEach((b) => {
       b.addEventListener('click', () => {
         state.splitsTimeView = b.dataset.tv;
+        renderSplits();
+      });
+    });
+    el.querySelectorAll('#splits-hm-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.heatmapMetric = b.dataset.hm;
         renderSplits();
       });
     });
@@ -3784,6 +3872,44 @@
       });
     } else {
       destroyChart('splits_margin');
+    }
+
+    if (hm && hm.buckets && hm.buckets.length) {
+      makeChart('splits_heatmap', 'chart-goal-heatmap', {
+        type: 'bar',
+        data: {
+          labels: hm.buckets.map((b) => b.label),
+          datasets: [
+            { label: 'Blue Devils GF', data: hm.buckets.map((b) => b.gf), backgroundColor: 'rgba(16, 185, 129, 0.82)', borderRadius: 3 },
+            { label: 'Opponent GA', data: hm.buckets.map((b) => b.ga), backgroundColor: 'rgba(239, 68, 68, 0.72)', borderRadius: 3 },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            tooltip: {
+              callbacks: {
+                title: (items) => {
+                  const b = hm.buckets[items[0].dataIndex];
+                  return `${b.label} (Clock ${b.clock})`;
+                },
+                afterBody: (items) => {
+                  const b = hm.buckets[items[0].dataIndex];
+                  return `Goal Diff: ${b.diff > 0 ? '+' : ''}${b.diff}`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { beginAtZero: true, ticks: { color: chartDefaults.tickColor }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_heatmap');
     }
     applyStickyColumns(el);
   }
