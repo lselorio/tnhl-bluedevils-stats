@@ -48,6 +48,7 @@
     timelineTerm: 'all',          // 'all' | 'winter' | 'summer'
     timelineSort: { col: 'season_id', dir: 'desc' },
     seRosterSort: { col: 'pts', dir: 'desc' },
+    jerseySort: { col: 'pts', dir: 'desc' },
   };
 
   // ---- Utilities ----
@@ -1752,6 +1753,61 @@
           </table>
         </div>
       `;
+    } else if (state.lbSubTab === 'jerseys') {
+      const rawJ = state.core.jersey_numbers || [];
+      const jCol = state.jerseySort.col;
+      const jDir = state.jerseySort.dir === 'asc' ? 1 : -1;
+      const rows = [...rawJ].sort((a, b) => {
+        const va = a[jCol] ?? 0, vb = b[jCol] ?? 0;
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * jDir;
+        if (va !== vb) return (va - vb) * jDir;
+        return (b.pts - a.pts) || (a.sort_num - b.sort_num);
+      });
+      const thJ = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', jCol === key ? `sort-${state.jerseySort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-jersey-sort="${key}">${label}</th>`;
+      };
+      tableHtml = `
+        <p style="font-size:12px;color:var(--text-muted);margin:0 0 12px">
+          Regular-season stats aggregated by Blue Devils sweater number (Summer 2010 – Winter 2026-27 • ${rawJ.length} jersey numbers). Click any row to see every player who wore that jersey and their stats in it.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                ${thJ('sort_num', 'Jersey #', false)}
+                <th>Current / Last Worn By</th>
+                ${thJ('players_count', 'Players')}
+                ${thJ('seasons_count', 'Seasons')}
+                ${thJ('gp', 'GP')}
+                ${thJ('g', 'G')}
+                ${thJ('a', 'A')}
+                ${thJ('pts', 'Pts')}
+                ${thJ('ppg', 'P/G')}
+                ${thJ('pim', 'PIM')}
+                <th>Top Scorer in #</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map((r) => `
+                <tr class="clickable" data-open-jersey="${esc(r.jersey)}">
+                  <td style="white-space:nowrap"><button class="link-btn" style="font-size:15px;font-weight:800;color:var(--cyan)" data-open-jersey="${esc(r.jersey)}">#${esc(r.jersey)}</button></td>
+                  <td style="white-space:nowrap">${r.current_wearer ? `<strong>${esc(r.current_wearer)}</strong> <span class="badge badge-w">26-27</span>` : `<span style="color:var(--text-muted)">${esc(r.last_wearer)}</span>`}</td>
+                  <td class="num"><strong>${r.players_count}</strong></td>
+                  <td class="num">${r.seasons_count}</td>
+                  <td class="num">${r.gp}</td>
+                  <td class="num">${r.g}</td>
+                  <td class="num">${r.a}</td>
+                  <td class="num"><strong style="color:var(--gold)">${r.pts}</strong></td>
+                  <td class="num">${r.ppg.toFixed(2)}</td>
+                  <td class="num">${r.pim}</td>
+                  <td style="font-size:12px;white-space:nowrap">${r.top_scorer ? `<button class="link-btn" data-open-player="${esc(r.top_scorer)}">${esc(r.top_scorer)}</button> <span style="color:var(--text-muted)">(${r.top_scorer_pts}P)</span>` : '—'}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
     }
 
     const showFilters = state.lbSubTab === 'skaters_reg' || state.lbSubTab === 'skaters_po';
@@ -1773,6 +1829,7 @@
             <button class="pill-btn ${state.lbSubTab === 'streaks' ? 'active' : ''}" data-sub="streaks">Streaks &amp; Ironman</button>
             <button class="pill-btn ${state.lbSubTab === 'clutch' ? 'active' : ''}" data-sub="clutch">Mr. Clutch</button>
             <button class="pill-btn ${state.lbSubTab === 'impact' ? 'active' : ''}" data-sub="impact">Lineup Impact</button>
+            <button class="pill-btn ${state.lbSubTab === 'jerseys' ? 'active' : ''}" data-sub="jerseys">By Jersey #</button>
           </div>
           ${showFilters ? `
             <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
@@ -1870,6 +1927,18 @@
           state.impactSort = state.impactSort.col === k
             ? { col: k, dir: state.impactSort.dir === 'desc' ? 'asc' : 'desc' }
             : { col: k, dir: k === 'player_name' ? 'asc' : 'desc' };
+          renderLeaderboards();
+        });
+      });
+    }
+
+    if (state.lbSubTab === 'jerseys') {
+      el.querySelectorAll('[data-jersey-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.jerseySort;
+          state.jerseySort = state.jerseySort.col === k
+            ? { col: k, dir: state.jerseySort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: k === 'sort_num' ? 'asc' : 'desc' };
           renderLeaderboards();
         });
       });
@@ -5968,6 +6037,87 @@
     );
   }
 
+  function openJerseyModal(jnum) {
+    const jList = state.core.jersey_numbers || [];
+    const item = jList.find((x) => x.jersey === String(jnum));
+    if (!item) return;
+    const spanStr = item.first_season.slice(0, 4) === item.last_season.slice(0, 4)
+      ? item.first_season.slice(0, 4)
+      : `${item.first_season.slice(0, 4)}–${item.last_season.slice(0, 4)}`;
+    openModal(
+      `
+        <h3 class="modal-title">Blue Devils Jersey #${esc(item.jersey)} ${item.current_wearer ? `<span class="badge badge-w">Current: ${esc(item.current_wearer)}</span>` : ''}</h3>
+        <p class="modal-sub">${item.players_count} player${item.players_count === 1 ? '' : 's'} • ${item.seasons_count} season${item.seasons_count === 1 ? '' : 's'} (${spanStr}) • Regular Season stats worn in #${esc(item.jersey)}</p>
+      `,
+      `
+        <div class="grid grid-4 mb-16">
+          <div class="kpi-card gold">
+            <div class="kpi-label">Total Points in #${esc(item.jersey)}</div>
+            <div class="kpi-value">${item.pts} Pts</div>
+            <div class="kpi-detail">${item.g} G • ${item.a} A • ${item.ppg.toFixed(2)} P/G</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Games &amp; PIM</div>
+            <div class="kpi-value">${item.gp} GP</div>
+            <div class="kpi-detail">${item.pim} PIM across ${item.seasons_count} seasons</div>
+          </div>
+          <div class="kpi-card green">
+            <div class="kpi-label">Top Scorer in #${esc(item.jersey)}</div>
+            <div class="kpi-value" style="font-size:20px">${esc(item.top_scorer || '—')}</div>
+            <div class="kpi-detail">${item.top_scorer_pts} Pts while wearing #${esc(item.jersey)}</div>
+          </div>
+          <div class="kpi-card purple">
+            <div class="kpi-label">Most Games in #${esc(item.jersey)}</div>
+            <div class="kpi-value" style="font-size:20px">${esc(item.most_gp_player || '—')}</div>
+            <div class="kpi-detail">${item.most_gp_val} GP while wearing #${esc(item.jersey)}</div>
+          </div>
+        </div>
+
+        <h4 style="margin:0 0 8px;color:var(--cyan)">Players Who Wore #${esc(item.jersey)} (${item.wearers.length}) <small style="color:var(--text-muted);font-weight:400">— stats strictly while wearing #${esc(item.jersey)}</small></h4>
+        <div class="table-wrap mb-16">
+          <table class="data-table">
+            <thead><tr><th>Player</th><th>Span</th><th class="num">Seasons</th><th class="num">GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th class="num">P/G</th><th class="num">PIM</th></tr></thead>
+            <tbody>
+              ${item.wearers.map((w) => `
+                <tr class="${w.is_current ? 'highlight-row' : ''}">
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(w.player_name)}">${esc(w.player_name)}</button>${w.is_current ? ' <span class="badge badge-w">CURRENT</span>' : ''}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${w.first_season === w.last_season ? w.first_season.slice(0, 4) : `${w.first_season.slice(0, 4)}–${w.last_season.slice(0, 4)}`}</td>
+                  <td class="num">${w.seasons}</td>
+                  <td class="num">${w.gp}</td>
+                  <td class="num">${w.g}</td>
+                  <td class="num">${w.a}</td>
+                  <td class="num"><strong style="color:var(--gold)">${w.pts}</strong></td>
+                  <td class="num">${w.ppg.toFixed(2)}</td>
+                  <td class="num">${w.pim}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin:0 0 8px;color:var(--gold)">Season-by-Season Lineage of #${esc(item.jersey)} (${item.lineage.length})</h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Season</th><th>Player</th><th class="num">GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th class="num">PIM</th></tr></thead>
+            <tbody>
+              ${item.lineage.map((l) => `
+                <tr class="${l.is_current ? 'highlight-row' : ''}">
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${l.sid}">${esc(l.slbl)}</button></td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(l.player_name)}">${esc(l.player_name)}</button></td>
+                  <td class="num">${l.gp}</td>
+                  <td class="num">${l.g}</td>
+                  <td class="num">${l.a}</td>
+                  <td class="num"><strong>${l.pts}</strong></td>
+                  <td class="num">${l.pim}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const gwgBtn = e.target.closest('[data-open-gwg]');
@@ -6038,6 +6188,12 @@
       e.stopPropagation();
       const [pk, lk] = lateBtn.dataset.openLate.split(':');
       openLateGamesModal(pk, lk);
+      return;
+    }
+    const jerseyEl = e.target.closest('[data-open-jersey]');
+    if (jerseyEl) {
+      e.stopPropagation();
+      openJerseyModal(jerseyEl.dataset.openJersey);
       return;
     }
     const gameEl = e.target.closest('[data-open-game]');

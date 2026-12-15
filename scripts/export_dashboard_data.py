@@ -3157,6 +3157,114 @@ def main():
             "same_term": _build_pace_scope(cur_term),
         }
 
+    # --- Stats by Jersey Number (Regular Season, 2010–2026-27) ---
+    def _clean_jersey(raw_j: str | None, pname: str) -> str | None:
+        s = (raw_j or "").strip()
+        if not s:
+            return None
+        if s.upper() == "G" and pname == "Chad Pettitt":
+            return "1"
+        if s.upper().startswith("SUB") or s == "??" or s.upper() == "G":
+            return None
+        m = re.match(r"^(\d{1,2})(?:[a-zA-Z?]|[\s-]*(?:SUB|2))?$", s)
+        if not m:
+            return None
+        num_str = m.group(1)
+        if num_str == "00":
+            return "00"
+        return str(int(num_str))
+
+    latest_sid_for_j = latest_active_season["season_id"] if latest_active_season else ""
+    j_rows_raw = [dict(r) for r in c.execute("""
+        SELECT season_id, jersey, player_name, gp, g, a, pts, pim
+        FROM player_season_stats
+        WHERE COALESCE(gp, 0) > 0
+        ORDER BY season_id DESC, pts DESC, player_name
+    """).fetchall()]
+
+    j_groups = defaultdict(list)
+    for r in j_rows_raw:
+        cj = _clean_jersey(r["jersey"], r["player_name"])
+        if not cj:
+            continue
+        j_groups[cj].append(r)
+
+    jersey_numbers = []
+    for jnum, rows_j in j_groups.items():
+        by_wearer = defaultdict(lambda: {
+            "seasons": [], "gp": 0, "g": 0, "a": 0, "pts": 0, "pim": 0, "is_current": False,
+        })
+        distinct_sids = set()
+        lineage = []
+        for r in rows_j:
+            sid = r["season_id"]
+            nm = r["player_name"]
+            distinct_sids.add(sid)
+            w = by_wearer[nm]
+            w["seasons"].append(sid)
+            w["gp"] += r["gp"] or 0
+            w["g"] += r["g"] or 0
+            w["a"] += r["a"] or 0
+            w["pts"] += r["pts"] or 0
+            w["pim"] += r["pim"] or 0
+            if sid == latest_sid_for_j:
+                w["is_current"] = True
+            lineage.append({
+                "sid": sid,
+                "slbl": season_label_map.get(sid, sid),
+                "player_name": nm,
+                "gp": r["gp"] or 0, "g": r["g"] or 0, "a": r["a"] or 0,
+                "pts": r["pts"] or 0, "pim": r["pim"] or 0,
+                "is_current": sid == latest_sid_for_j,
+            })
+
+        wearers = []
+        for nm, d in by_wearer.items():
+            s_sorted = sorted(set(d["seasons"]))
+            gp_w = d["gp"]
+            wearers.append({
+                "player_name": nm,
+                "seasons": len(s_sorted),
+                "first_season": s_sorted[0],
+                "last_season": s_sorted[-1],
+                "is_current": d["is_current"],
+                "gp": gp_w, "g": d["g"], "a": d["a"], "pts": d["pts"], "pim": d["pim"],
+                "ppg": round(d["pts"] / gp_w, 2) if gp_w else 0.0,
+            })
+        wearers.sort(key=lambda x: (-x["pts"], -x["g"], -x["gp"], x["player_name"]))
+        lineage.sort(key=lambda x: (x["sid"], x["pts"], x["player_name"]), reverse=True)
+
+        tot_gp = sum(x["gp"] for x in wearers)
+        tot_g = sum(x["g"] for x in wearers)
+        tot_a = sum(x["a"] for x in wearers)
+        tot_pts = sum(x["pts"] for x in wearers)
+        tot_pim = sum(x["pim"] for x in wearers)
+        cur_wearers = [x["player_name"] for x in wearers if x["is_current"]]
+        last_wearer = lineage[0]["player_name"] if lineage else ""
+        top_wearer = wearers[0] if wearers else None
+        most_gp_wearer = max(wearers, key=lambda x: (x["gp"], x["pts"])) if wearers else None
+
+        jersey_numbers.append({
+            "jersey": jnum,
+            "sort_num": -1 if jnum == "00" else int(jnum),
+            "players_count": len(wearers),
+            "seasons_count": len(distinct_sids),
+            "first_season": min(distinct_sids),
+            "last_season": max(distinct_sids),
+            "current_wearer": ", ".join(cur_wearers) if cur_wearers else None,
+            "last_wearer": last_wearer,
+            "top_scorer": top_wearer["player_name"] if top_wearer else "",
+            "top_scorer_pts": top_wearer["pts"] if top_wearer else 0,
+            "most_gp_player": most_gp_wearer["player_name"] if most_gp_wearer else "",
+            "most_gp_val": most_gp_wearer["gp"] if most_gp_wearer else 0,
+            "gp": tot_gp, "g": tot_g, "a": tot_a, "pts": tot_pts, "pim": tot_pim,
+            "ppg": round(tot_pts / tot_gp, 2) if tot_gp else 0.0,
+            "wearers": wearers,
+            "lineage": lineage,
+        })
+
+    jersey_numbers.sort(key=lambda x: (-x["pts"], -x["gp"], x["sort_num"]))
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
@@ -3200,6 +3308,7 @@ def main():
         "milestones_watch": milestones_watch,
         "upcoming_games": upcoming_games,
         "season_pace": season_pace,
+        "jersey_numbers": jersey_numbers,
         "penalties": penalties,
         "special_teams": special_teams,
         "playoff_boxscore_games": playoff_boxscore_games,
