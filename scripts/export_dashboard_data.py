@@ -1266,7 +1266,14 @@ def main():
         m: {
             "after_1": defaultdict(list),
             "after_2": defaultdict(list),
+            "at_5min": defaultdict(list),
+            "at_2min": defaultdict(list),
             "first_goal": defaultdict(list),
+            "blown_5min": [],
+            "blown_any5min": [],
+            "comeback_5min": [],
+            "blown_2min": [],
+            "comeback_2min": [],
             "games_count": 0,
         }
         for m in ("all", "regular", "playoffs")
@@ -1287,9 +1294,31 @@ def main():
         op_p1 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and p == 1)
         bd_p2 = sum(1 for x, p in zip(glist, pers) if x["is_blue_devils"] and p <= 2)
         op_p2 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and p <= 2)
+        bd_5 = sum(1 for x, p in zip(glist, pers) if x["is_blue_devils"] and (p < 3 or (p == 3 and _parse_rem_sec(x["time_remaining"]) > 300)))
+        op_5 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and (p < 3 or (p == 3 and _parse_rem_sec(x["time_remaining"]) > 300)))
+        bd_2 = sum(1 for x, p in zip(glist, pers) if x["is_blue_devils"] and (p < 3 or (p == 3 and _parse_rem_sec(x["time_remaining"]) > 120)))
+        op_2 = sum(1 for x, p in zip(glist, pers) if not x["is_blue_devils"] and (p < 3 or (p == 3 and _parse_rem_sec(x["time_remaining"]) > 120)))
 
         s1 = "Leading" if bd_p1 > op_p1 else ("Trailing" if bd_p1 < op_p1 else "Tied")
         s2 = "Leading" if bd_p2 > op_p2 else ("Trailing" if bd_p2 < op_p2 else "Tied")
+        s5 = "Leading" if bd_5 > op_5 else ("Trailing" if bd_5 < op_5 else "Tied")
+        s2m = "Leading" if bd_2 > op_2 else ("Trailing" if bd_2 < op_2 else "Tied")
+
+        # Check if Blue Devils held a lead at ANY point inside the final 5:00 (at 5:00 or after a late goal)
+        led_any_5 = (bd_5 > op_5)
+        if not led_any_5 and glist:
+            evs_l5 = sorted(
+                [(p, -_parse_rem_sec(x["time_remaining"]), i_x, x["is_blue_devils"], _parse_rem_sec(x["time_remaining"])) for i_x, (x, p) in enumerate(zip(glist, pers))],
+                key=lambda e: (e[0], e[1], e[2]),
+            )
+            b_run = o_run = 0
+            for p_e, _, _, is_bd_e, rem_e in evs_l5:
+                if is_bd_e: b_run += 1
+                else: o_run += 1
+                if p_e == 3 and rem_e <= 300 and b_run > o_run:
+                    led_any_5 = True
+                    break
+
         if glist:
             first_ev = min(zip(glist, pers), key=lambda xp: (xp[1], -_parse_rem_sec(xp[0]["time_remaining"])))[0]
             fg = "Scored First" if first_ev["is_blue_devils"] else "Allowed First"
@@ -1301,20 +1330,52 @@ def main():
             "gf": gm["bd_score"] or 0,
             "ga": gm["opp_score"] or 0,
         }
+        def _late_game_row(mark_bd, mark_op):
+            return {
+                "sid": gm["season_id"],
+                "slbl": season_label_map.get(gm["season_id"], gm["season_id"]),
+                "gid": gm["game_id"],
+                "gt": "P" if gm["game_type"] == "playoff" else "R",
+                "d": gm["date_iso"] or "",
+                "opp": gm["opponent_name"] or "",
+                "at": f"{mark_bd}-{mark_op}",
+                "sc": f"{gm['bd_score']}-{gm['opp_score']}",
+                "res": gm["result"] or "",
+            }
+
         modes_for_game = ("all", "playoffs" if gm["game_type"] == "playoff" else "regular")
         for m in modes_for_game:
             sit_buckets[m]["games_count"] += 1
             sit_buckets[m]["after_1"][s1].append(norm_row)
             sit_buckets[m]["after_2"][s2].append(norm_row)
+            sit_buckets[m]["at_5min"][s5].append(norm_row)
+            sit_buckets[m]["at_2min"][s2m].append(norm_row)
             if fg:
                 sit_buckets[m]["first_goal"][fg].append(norm_row)
+            if s5 == "Leading" and gm["result"] in ("L", "T", "OTL"):
+                sit_buckets[m]["blown_5min"].append(_late_game_row(bd_5, op_5))
+            if led_any_5 and gm["result"] in ("L", "T", "OTL"):
+                sit_buckets[m]["blown_any5min"].append(_late_game_row(bd_5, op_5))
+            if s5 == "Trailing" and gm["result"] in ("W", "T"):
+                sit_buckets[m]["comeback_5min"].append(_late_game_row(bd_5, op_5))
+            if s2m == "Leading" and gm["result"] in ("L", "T", "OTL"):
+                sit_buckets[m]["blown_2min"].append(_late_game_row(bd_2, op_2))
+            if s2m == "Trailing" and gm["result"] in ("W", "T"):
+                sit_buckets[m]["comeback_2min"].append(_late_game_row(bd_2, op_2))
 
     splits["period_situational"] = {
         m: {
             "games_count": sit_buckets[m]["games_count"],
             "after_1": [make_split_entry(lbl, sit_buckets[m]["after_1"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
             "after_2": [make_split_entry(lbl, sit_buckets[m]["after_2"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
+            "at_5min": [make_split_entry(lbl, sit_buckets[m]["at_5min"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
+            "at_2min": [make_split_entry(lbl, sit_buckets[m]["at_2min"][lbl]) for lbl in ("Leading", "Tied", "Trailing")],
             "first_goal": [make_split_entry(lbl, sit_buckets[m]["first_goal"][lbl]) for lbl in ("Scored First", "Allowed First")],
+            "blown_5min": sorted(sit_buckets[m]["blown_5min"], key=lambda x: (x["d"], x["gid"]), reverse=True),
+            "blown_any5min": sorted(sit_buckets[m]["blown_any5min"], key=lambda x: (x["d"], x["gid"]), reverse=True),
+            "comeback_5min": sorted(sit_buckets[m]["comeback_5min"], key=lambda x: (x["d"], x["gid"]), reverse=True),
+            "blown_2min": sorted(sit_buckets[m]["blown_2min"], key=lambda x: (x["d"], x["gid"]), reverse=True),
+            "comeback_2min": sorted(sit_buckets[m]["comeback_2min"], key=lambda x: (x["d"], x["gid"]), reverse=True),
         }
         for m in ("all", "regular", "playoffs")
     }

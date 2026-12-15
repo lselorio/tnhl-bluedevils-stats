@@ -3708,7 +3708,7 @@
               </div>
             `).join('')}
           </div>
-          <div class="grid grid-2">
+          <div class="grid grid-2 mb-16">
             <div>
               <h4 style="margin:0 0 8px;color:var(--cyan)">After 1st Period</h4>
               ${renderSitTable(sit.after_1)}
@@ -3718,6 +3718,44 @@
               ${renderSitTable(sit.after_2)}
             </div>
           </div>
+          ${(sit.at_5min && sit.at_2min) ? (() => {
+            const b5 = sit.blown_5min || [];
+            const bAny5 = sit.blown_any5min || [];
+            const c5 = sit.comeback_5min || [];
+            const b2 = sit.blown_2min || [];
+            const c2 = sit.comeback_2min || [];
+            const cntLT = (arr) => {
+              const l = arr.filter((x) => x.res === 'L' || x.res === 'OTL').length;
+              const t = arr.filter((x) => x.res === 'T').length;
+              return `${l}L, ${t}T`;
+            };
+            const cntWT = (arr) => {
+              const w = arr.filter((x) => x.res === 'W').length;
+              const t = arr.filter((x) => x.res === 'T').length;
+              return `${w}W, ${t}T`;
+            };
+            return `
+              <div class="grid grid-2">
+                <div>
+                  <h4 style="margin:0 0 8px;color:#fbbf24">With 5:00 Left in 3rd Period</h4>
+                  ${renderSitTable(sit.at_5min)}
+                  <div style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:12px;color:var(--text-muted)">
+                    ${b5.length ? `<button class="link-btn" style="color:#f87171;font-size:12px" data-open-late="${periodKey}:blown_5min">Blew lead at 5:00: <strong>${b5.length}</strong> (${cntLT(b5)}) →</button>` : '<span>0 blown leads at 5:00</span>'}
+                    ${bAny5.length > b5.length ? `<button class="link-btn" style="color:#fbbf24;font-size:12px" data-open-late="${periodKey}:blown_any5min">Led any time ≤5:00 &amp; L/T: <strong>${bAny5.length}</strong> (${cntLT(bAny5)}) →</button>` : ''}
+                    ${c5.length ? `<button class="link-btn" style="color:#34d399;font-size:12px" data-open-late="${periodKey}:comeback_5min">Trailed at 5:00 &amp; W/T: <strong>${c5.length}</strong> (${cntWT(c5)}) →</button>` : ''}
+                  </div>
+                </div>
+                <div>
+                  <h4 style="margin:0 0 8px;color:#fbbf24">With 2:00 Left in 3rd Period</h4>
+                  ${renderSitTable(sit.at_2min)}
+                  <div style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:12px;color:var(--text-muted)">
+                    ${b2.length ? `<button class="link-btn" style="color:#f87171;font-size:12px" data-open-late="${periodKey}:blown_2min">Blew lead at 2:00: <strong>${b2.length}</strong> (${cntLT(b2)}) →</button>` : '<span>0 blown leads at 2:00</span>'}
+                    ${c2.length ? `<button class="link-btn" style="color:#34d399;font-size:12px" data-open-late="${periodKey}:comeback_2min">Trailed at 2:00 &amp; W/T: <strong>${c2.length}</strong> (${cntWT(c2)}) →</button>` : ''}
+                  </div>
+                </div>
+              </div>
+            `;
+          })() : ''}
         </div>
       ` : ''}
 
@@ -5707,6 +5745,46 @@
     );
   }
 
+  function openLateGamesModal(periodKey, listKey) {
+    const sit = state.core.splits && state.core.splits.period_situational && state.core.splits.period_situational[periodKey];
+    const rows = sit && sit[listKey];
+    if (!rows || !rows.length) return;
+    const titles = {
+      blown_5min: 'Leading With 5:00 Left in P3 — Lost or Tied',
+      blown_any5min: 'Led at Any Point in Final 5:00 — Lost or Tied',
+      comeback_5min: 'Trailing With 5:00 Left in P3 — Won or Tied',
+      blown_2min: 'Leading With 2:00 Left in P3 — Lost or Tied',
+      comeback_2min: 'Trailing With 2:00 Left in P3 — Won or Tied',
+    };
+    const colLbl = listKey.includes('2min') ? 'At 2:00' : 'At 5:00';
+    const scopeLbl = periodKey === 'playoffs' ? 'Playoffs (2024+)' : periodKey === 'all' ? 'All Games (2012-13+)' : 'Regular Season (2012-13+)';
+    openModal(
+      `
+        <h3 class="modal-title">${esc(titles[listKey] || 'Late-Game Situations')}</h3>
+        <p class="modal-sub">${esc(scopeLbl)} • ${rows.length} game${rows.length === 1 ? '' : 's'} — click any game for full box score</p>
+      `,
+      `
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th class="num">${colLbl}</th><th class="num">Final</th></tr></thead>
+            <tbody>
+              ${rows.map((g) => `
+                <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
+                  <td style="white-space:nowrap">${esc(g.d)}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(g.slbl)}</td>
+                  <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                  <td class="num" style="white-space:nowrap"><strong>${esc(g.at)}</strong></td>
+                  <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const gwgBtn = e.target.closest('[data-open-gwg]');
@@ -5770,6 +5848,13 @@
     if (pStreakRow) {
       const [cat, idx] = pStreakRow.dataset.openPstreak.split(':');
       openPlayerStreakModal(cat, idx);
+      return;
+    }
+    const lateBtn = e.target.closest('[data-open-late]');
+    if (lateBtn) {
+      e.stopPropagation();
+      const [pk, lk] = lateBtn.dataset.openLate.split(':');
+      openLateGamesModal(pk, lk);
       return;
     }
     const gameEl = e.target.closest('[data-open-game]');
