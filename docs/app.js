@@ -47,6 +47,7 @@
     pacePlayerMetric: 'points',   // 'points' | 'goals'
     timelineTerm: 'all',          // 'all' | 'winter' | 'summer'
     timelineSort: { col: 'season_id', dir: 'desc' },
+    seRosterSort: { col: 'pts', dir: 'desc' },
   };
 
   // ---- Utilities ----
@@ -3116,25 +3117,8 @@
         </div>
 
         <div class="card">
-          <h3 class="card-title">Blue Devils Roster &amp; Goalies</h3>
-          <div class="table-wrap mb-16">
-            <table class="data-table">
-              <thead><tr><th>#</th><th>Player</th><th class="num">GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th class="num">PIM</th></tr></thead>
-              <tbody>
-                ${(data.skaters || []).map((p) => `
-                  <tr>
-                    <td style="color:var(--text-muted)">${esc(p.jersey)}</td>
-                    <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
-                    <td class="num">${p.gp}</td>
-                    <td class="num">${p.g}</td>
-                    <td class="num">${p.a}</td>
-                    <td class="num"><strong>${p.pts}</strong></td>
-                    <td class="num">${p.pim}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
-          </div>
+          <h3 class="card-title">Blue Devils Roster &amp; Goalies <small>Click column headers to sort</small></h3>
+          <div class="table-wrap mb-16" id="se-roster-wrap"></div>
           ${(data.goalies && data.goalies.length) ? `
             <div class="table-wrap">
               <table class="data-table">
@@ -3256,6 +3240,74 @@
         </div>
       ` : ''}
     `;
+    const renderSeRoster = () => {
+      const wrap = document.getElementById('se-roster-wrap');
+      if (!wrap) return;
+      const col = state.seRosterSort.col;
+      const dir = state.seRosterSort.dir === 'asc' ? 1 : -1;
+      const enriched = (data.skaters || []).map((p) => ({
+        ...p,
+        ppg: p.gp ? +(p.pts / p.gp).toFixed(2) : 0,
+      }));
+      enriched.sort((a, b) => {
+        if (col === 'jersey') {
+          const na = parseInt(a.jersey, 10), nb = parseInt(b.jersey, 10);
+          const va = isNaN(na) ? 9999 : na, vb = isNaN(nb) ? 9999 : nb;
+          if (va !== vb) return (va - vb) * dir;
+          return (a.player_name || '').localeCompare(b.player_name || '');
+        }
+        const va = a[col] ?? '', vb = b[col] ?? '';
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * dir;
+        if (va !== vb) return (va - vb) * dir;
+        return (b.pts - a.pts) || (b.g - a.g) || (a.player_name || '').localeCompare(b.player_name || '');
+      });
+      const thR = (k, lbl, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', col === k ? `sort-${state.seRosterSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-ser-sort="${k}">${lbl}</th>`;
+      };
+      wrap.innerHTML = `
+        <table class="data-table">
+          <thead>
+            <tr>
+              ${thR('jersey', '#', false)}
+              ${thR('player_name', 'Player', false)}
+              ${thR('gp', 'GP')}
+              ${thR('g', 'G')}
+              ${thR('a', 'A')}
+              ${thR('pts', 'Pts')}
+              ${thR('ppg', 'P/G')}
+              ${thR('pim', 'PIM')}
+            </tr>
+          </thead>
+          <tbody>
+            ${enriched.map((p) => `
+              <tr>
+                <td style="color:var(--text-muted)">${esc(p.jersey)}</td>
+                <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
+                <td class="num">${p.gp}</td>
+                <td class="num">${p.g}</td>
+                <td class="num">${p.a}</td>
+                <td class="num"><strong>${p.pts}</strong></td>
+                <td class="num" style="color:var(--text-muted)">${p.ppg.toFixed(2)}</td>
+                <td class="num">${p.pim}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+      wrap.querySelectorAll('[data-ser-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.serSort;
+          const ascDef = k === 'player_name' || k === 'jersey';
+          state.seRosterSort = state.seRosterSort.col === k
+            ? { col: k, dir: state.seRosterSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: ascDef ? 'asc' : 'desc' };
+          renderSeRoster();
+        });
+      });
+      applyStickyColumns(wrap);
+    };
+    renderSeRoster();
     applyStickyColumns(container);
   }
 
