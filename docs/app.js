@@ -403,7 +403,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Franchise Overview</h2>
-          <p class="section-sub">Every Blue Devils season from Summer 2010 through Winter 2026-27 • <strong>Last updated: ${esc(state.core.generated_at)}</strong></p>
+          <p class="section-sub">Every Blue Devils season at True North Brampton from Summer 2010 through Winter 2026-27 • <strong>Last updated: ${esc(state.core.generated_at)}</strong></p>
         </div>
       </div>
 
@@ -894,9 +894,14 @@
               ${sortedList.map((s) => {
                 const active = s.status === 'played' || s.status === 'in_progress';
                 if (!active) {
+                  const gapNote = s.season_id === '201809'
+                    ? 'Played away from True North (Mississauga — stats not in TNHL archive)'
+                    : (s.status === 'cancelled_no_games' || ['202005', '202009', '202105'].includes(s.season_id))
+                      ? 'Cancelled (COVID — 0 GP)'
+                      : 'Did not play at True North';
                   return `<tr>
                     <td>${esc(s.label)}</td>
-                    <td colspan="17" style="color:var(--text-dim)">${s.status === 'cancelled_no_games' ? 'Cancelled (COVID — 0 GP)' : 'No Blue Devils team'}</td>
+                    <td colspan="17" style="color:var(--text-dim)">${gapNote}</td>
                   </tr>`;
                 }
                 const poRec = s.playoff_gp ? `${s.playoff_w}-${s.playoff_l}${s.playoff_otl ? `-${s.playoff_otl}` : ''}` : '—';
