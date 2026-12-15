@@ -45,6 +45,8 @@
     upcomingIdx: 0,
     paceScope: 'all',             // 'all' | 'same_term'
     pacePlayerMetric: 'points',   // 'points' | 'goals'
+    timelineTerm: 'all',          // 'all' | 'winter' | 'summer'
+    timelineSort: { col: 'season_id', dir: 'desc' },
   };
 
   // ---- Utilities ----
@@ -800,30 +802,105 @@
         </div>
       ` : ''}
 
+      ${(() => {
+        const tlTerm = state.timelineTerm;
+        const tlCol = state.timelineSort.col;
+        const tlDir = state.timelineSort.dir;
+        const showGaps = (tlTerm === 'all' && tlCol === 'season_id');
+        const termMatch = (s) => tlTerm === 'all' || (s.term || '').toLowerCase() === tlTerm;
+        const rawList = state.core.seasons.filter((s) => {
+          const isAct = s.status === 'played' || s.status === 'in_progress';
+          if (!isAct) return showGaps;
+          return termMatch(s);
+        });
+        const getVal = (s, col) => {
+          if (col === 'season_id') return s.season_id || '';
+          if (col === 'division_name') return s.division_name || '';
+          if (col === 'pts_pct') return s.gp ? +(((s.w * 2 + s.t) / (s.gp * 2)) * 100).toFixed(2) : -1;
+          if (col === 'pp_pct') return s.st_reg ? s.st_reg.pp_pct : -1;
+          if (col === 'pk_pct') return s.st_reg ? s.st_reg.pk_pct : -1;
+          if (col === 'shg') return s.st_reg ? s.st_reg.shg : -1;
+          return s[col] ?? -9999;
+        };
+        const mul = tlDir === 'asc' ? 1 : -1;
+        const sortedList = [...rawList].sort((a, b) => {
+          const va = getVal(a, tlCol);
+          const vb = getVal(b, tlCol);
+          if (typeof va === 'string') return va.localeCompare(String(vb)) * mul;
+          if (va !== vb) return (va - vb) * mul;
+          return (b.season_id || '').localeCompare(a.season_id || '');
+        });
+        const activeShown = sortedList.filter((s) => s.status === 'played' || s.status === 'in_progress');
+        const tot = activeShown.reduce((acc, s) => {
+          acc.gp += s.gp || 0;
+          acc.w += s.w || 0;
+          acc.l += s.l || 0;
+          acc.t += s.t || 0;
+          acc.pts += s.pts || 0;
+          acc.gf += s.gf || 0;
+          acc.ga += s.ga || 0;
+          acc.pim += s.pim || 0;
+          if (s.st_reg) {
+            acc.ppg += s.st_reg.ppg; acc.ppo += s.st_reg.ppo;
+            acc.kills += s.st_reg.kills; acc.pko += s.st_reg.pko;
+            acc.shg += s.st_reg.shg;
+          }
+          return acc;
+        }, { gp: 0, w: 0, l: 0, t: 0, pts: 0, gf: 0, ga: 0, pim: 0, ppg: 0, ppo: 0, kills: 0, pko: 0, shg: 0 });
+        const totPtsPct = tot.gp ? ((tot.w * 2 + tot.t) / (tot.gp * 2)) * 100 : 0;
+        const totPpPct = tot.ppo ? (tot.ppg / tot.ppo) * 100 : 0;
+        const totPkPct = tot.pko ? (tot.kills / tot.pko) * 100 : 0;
+        const thT = (key, label, isNum = true, title = '') => {
+          const cls = [isNum ? 'num' : '', 'sortable', tlCol === key ? `sort-${tlDir}` : ''].join(' ');
+          return `<th class="${cls}" data-tl-sort="${key}"${title ? ` title="${esc(title)}"` : ''}>${label}</th>`;
+        };
+        const wCnt = state.core.seasons.filter((s) => (s.status === 'played' || s.status === 'in_progress') && (s.term || '').toLowerCase() === 'winter').length;
+        const sCnt = state.core.seasons.filter((s) => (s.status === 'played' || s.status === 'in_progress') && (s.term || '').toLowerCase() === 'summer').length;
+        return `
       <div class="card">
-        <h3 class="card-title">Complete Franchise Timeline (2010–2027) <small>Click any played season to explore full stats &amp; box scores</small></h3>
+        <div class="controls-bar" style="margin-bottom:10px">
+          <h3 class="card-title" style="margin:0">Complete Franchise Timeline (2010–2027) <small>Click any column header to sort • Click any season for full stats</small></h3>
+          <div class="pill-group" id="ov-tl-term-pills">
+            <button class="pill-btn ${tlTerm === 'all' ? 'active' : ''}" data-tlt="all">Overall (${wCnt + sCnt})</button>
+            <button class="pill-btn ${tlTerm === 'winter' ? 'active' : ''}" data-tlt="winter">Winter (${wCnt})</button>
+            <button class="pill-btn ${tlTerm === 'summer' ? 'active' : ''}" data-tlt="summer">Summer (${sCnt})</button>
+          </div>
+        </div>
         <div class="table-wrap">
           <table class="data-table">
             <thead>
               <tr>
-                <th>Season</th><th>Division</th><th class="num">Pos</th><th class="num">GP</th>
-                <th class="num">W-L-T</th><th class="num">Pts</th><th class="num">GF-GA</th>
-                <th class="num">+/-</th><th class="num" title="Estimated Power Play from timestamps (2012-13+)">PP (Est.)</th>
-                <th class="num" title="Estimated Penalty Kill from timestamps (2012-13+)">PK (Est.)</th>
-                <th class="num" title="Estimated Shorthanded Goals (2012-13+)">SHG</th>
-                <th class="num">Playoffs</th><th>Playoff Finish</th>
+                ${thT('season_id', 'Season', false)}
+                ${thT('division_name', 'Division', false)}
+                ${thT('standing_pos', 'Pos')}
+                ${thT('gp', 'GP')}
+                ${thT('w', 'W')}
+                ${thT('l', 'L')}
+                ${thT('t', 'T')}
+                ${thT('pts', 'Pts')}
+                ${thT('pts_pct', 'Pts%')}
+                ${thT('gf', 'GF')}
+                ${thT('ga', 'GA')}
+                ${thT('diff', '+/-')}
+                ${thT('pim', 'PIM')}
+                ${thT('pp_pct', 'PP (Est.)', true, 'Estimated Power Play from timestamps (2012-13+)')}
+                ${thT('pk_pct', 'PK (Est.)', true, 'Estimated Penalty Kill from timestamps (2012-13+)')}
+                ${thT('shg', 'SHG', true, 'Estimated Shorthanded Goals (2012-13+)')}
+                <th class="num">Playoffs</th>
+                <th>Playoff Finish</th>
               </tr>
             </thead>
             <tbody>
-              ${[...state.core.seasons].reverse().map((s) => {
+              ${sortedList.map((s) => {
                 const active = s.status === 'played' || s.status === 'in_progress';
                 if (!active) {
                   return `<tr>
                     <td>${esc(s.label)}</td>
-                    <td colspan="12" style="color:var(--text-dim)">${s.status === 'cancelled_no_games' ? 'Cancelled (COVID — 0 GP)' : 'No Blue Devils team'}</td>
+                    <td colspan="17" style="color:var(--text-dim)">${s.status === 'cancelled_no_games' ? 'Cancelled (COVID — 0 GP)' : 'No Blue Devils team'}</td>
                   </tr>`;
                 }
                 const poRec = s.playoff_gp ? `${s.playoff_w}-${s.playoff_l}${s.playoff_otl ? `-${s.playoff_otl}` : ''}` : '—';
+                const ptsPct = s.gp ? (((s.w * 2 + s.t) / (s.gp * 2)) * 100).toFixed(1) : '0.0';
                 const sr = s.st_reg;
                 const ppCell = sr
                   ? `<span style="color:var(--cyan);font-weight:600">${sr.pp_pct.toFixed(1)}%</span> <span style="font-size:11px;color:var(--text-muted)">(${sr.ppg}/${sr.ppo})</span>`
@@ -835,25 +912,51 @@
                   ? (sr.shg ? `<strong style="color:#c084fc">${sr.shg}</strong>` : '<span style="color:var(--text-dim)">0</span>')
                   : '<span style="color:var(--text-dim)">—</span>';
                 return `<tr class="clickable ${s.status === 'in_progress' ? 'highlight-row' : ''}" data-open-season="${s.season_id}">
-                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
-                  <td>${esc(s.division_name)}</td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
+                  <td style="white-space:nowrap">${esc(s.division_name)}</td>
                   <td class="num">${s.standing_pos}/${s.division_teams}</td>
                   <td class="num">${s.gp}</td>
-                  <td class="num">${s.w}-${s.l}-${s.t}</td>
+                  <td class="num" style="color:#34d399">${s.w}</td>
+                  <td class="num" style="color:#f87171">${s.l}</td>
+                  <td class="num">${s.t}</td>
                   <td class="num"><strong>${s.pts}</strong></td>
-                  <td class="num">${s.gf}-${s.ga}</td>
+                  <td class="num">${ptsPct}%</td>
+                  <td class="num">${s.gf}</td>
+                  <td class="num">${s.ga}</td>
                   <td class="num">${fmtDiff(s.diff)}</td>
+                  <td class="num" style="color:var(--gold)">${s.pim ?? '—'}</td>
                   <td class="num" style="white-space:nowrap">${ppCell}</td>
                   <td class="num" style="white-space:nowrap">${pkCell}</td>
                   <td class="num">${shgCell}</td>
-                  <td class="num">${poRec}</td>
-                  <td>${finishBadge(s.playoff_finish)}</td>
+                  <td class="num" style="white-space:nowrap">${poRec}</td>
+                  <td style="white-space:nowrap">${finishBadge(s.playoff_finish)}</td>
                 </tr>`;
               }).join('')}
+              ${activeShown.length > 1 ? `
+                <tr class="highlight-row">
+                  <td colspan="3"><strong>${tlTerm === 'all' ? 'All Played Seasons' : tlTerm === 'winter' ? 'Winter Total' : 'Summer Total'} (${activeShown.length})</strong></td>
+                  <td class="num"><strong>${tot.gp}</strong></td>
+                  <td class="num"><strong style="color:#34d399">${tot.w}</strong></td>
+                  <td class="num"><strong style="color:#f87171">${tot.l}</strong></td>
+                  <td class="num"><strong>${tot.t}</strong></td>
+                  <td class="num"><strong>${tot.pts}</strong></td>
+                  <td class="num"><strong>${totPtsPct.toFixed(1)}%</strong></td>
+                  <td class="num"><strong>${tot.gf}</strong></td>
+                  <td class="num"><strong>${tot.ga}</strong></td>
+                  <td class="num"><strong>${fmtDiff(tot.gf - tot.ga)}</strong></td>
+                  <td class="num"><strong style="color:var(--gold)">${tot.pim}</strong></td>
+                  <td class="num" style="white-space:nowrap"><strong style="color:var(--cyan)">${totPpPct.toFixed(1)}%</strong> <span style="font-size:11px;color:var(--text-muted)">(${tot.ppg}/${tot.ppo})</span></td>
+                  <td class="num" style="white-space:nowrap"><strong style="color:#34d399">${totPkPct.toFixed(1)}%</strong> <span style="font-size:11px;color:var(--text-muted)">(${tot.kills}/${tot.pko})</span></td>
+                  <td class="num"><strong style="color:#c084fc">${tot.shg}</strong></td>
+                  <td colspan="2"></td>
+                </tr>
+              ` : ''}
             </tbody>
           </table>
         </div>
       </div>
+        `;
+      })()}
     `;
 
     // Wire pills
@@ -891,6 +994,22 @@
     el.querySelectorAll('#ov-pace-metric-pills .pill-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.pacePlayerMetric = btn.dataset.pm;
+        renderOverview();
+      });
+    });
+    el.querySelectorAll('#ov-tl-term-pills .pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.timelineTerm = btn.dataset.tlt;
+        renderOverview();
+      });
+    });
+    el.querySelectorAll('[data-tl-sort]').forEach((h) => {
+      h.addEventListener('click', () => {
+        const k = h.dataset.tlSort;
+        const ascDefault = ['standing_pos', 'ga', 'l', 'division_name'].includes(k);
+        state.timelineSort = state.timelineSort.col === k
+          ? { col: k, dir: state.timelineSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col: k, dir: ascDefault ? 'asc' : 'desc' };
         renderOverview();
       });
     });
