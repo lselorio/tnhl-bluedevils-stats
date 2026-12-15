@@ -2886,12 +2886,14 @@ def main():
         for g in reg_games:
             diso = g.get("date_iso") or ""
             if len(diso) >= 10:
+                _, tm_exact, _, _ = parse_time_parts(g.get("time_raw"))
                 hist_by_mmdd[diso[5:10]].append({
                     "sid": g["season_id"],
                     "slbl": season_label_map.get(g["season_id"], g["season_id"]),
                     "gid": g["game_id"],
                     "gt": "R",
                     "d": diso,
+                    "tm": tm_exact or (g.get("time_raw") or ""),
                     "opp": g["opponent_name"] or "",
                     "rk": g["rink"] or "",
                     "ha": "H" if g["is_blue_devils_home"] else "A",
@@ -2912,6 +2914,8 @@ def main():
                 gf_v, ga_v = bs["bd_score"] or 0, bs["opp_score"] or 0
                 res_v = bs["result"] or ""
                 rk_v = bs["rink"] or pg["rink"] or ""
+                _, tm_exact, _, _ = parse_time_parts(bs.get("time_raw"))
+                tm_v = tm_exact or (bs.get("time_raw") or "")
                 has_bs = 1
             else:
                 diso = infer_po_iso(pg["date_raw"], pg["season_id"])
@@ -2921,6 +2925,9 @@ def main():
                 ga_v = (pg["away_score"] if is_h else pg["home_score"]) or 0
                 res_v = pg["bd_result"] or ""
                 rk_v = pg["rink"] or ""
+                tm_m = re.search(r"(\d{1,2}:\d{2})", pg["date_raw"] or "")
+                _, tm_exact, _, _ = parse_time_parts(tm_m.group(1) if tm_m else None)
+                tm_v = tm_exact or ""
                 has_bs = 0
             if diso and len(diso) >= 10:
                 hist_by_mmdd[diso[5:10]].append({
@@ -2929,6 +2936,7 @@ def main():
                     "gid": pg["game_id"],
                     "gt": "P",
                     "d": diso,
+                    "tm": tm_v,
                     "opp": opp_nm,
                     "rk": rk_v,
                     "ha": "H" if is_h else "A",
@@ -3062,7 +3070,7 @@ def main():
                     },
                     "games": [{
                         "sid": x["sid"], "slbl": x["slbl"], "gid": x["gid"], "gt": x["gt"],
-                        "d": x["d"], "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],
+                        "d": x["d"], "tm": x.get("tm", ""), "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],
                         "sc": x["sc"], "res": x["res"], "bs": x["bs"],
                         "exact": 1 if x["d"][5:10] == mm_dd else 0,
                         "leaders": _top_bd_scorers(x["sid"], x["gid"]) if x["bs"] else [],

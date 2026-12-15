@@ -535,7 +535,7 @@
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
-                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th class="num">Result</th><th>Top Scorers</th><th>Rink</th></tr></thead>
+                    <thead><tr><th>Date</th><th>Opponent</th><th class="num">Result</th><th>Top Scorers</th><th>Rink</th><th>Time</th></tr></thead>
                     <tbody>
                       ${otd.games.map((g) => {
                         const fmtSc = (l) => {
@@ -548,12 +548,12 @@
                         const rowCls = [g.bs ? 'clickable' : '', g.exact ? 'highlight-row' : ''].filter(Boolean).join(' ');
                         return `
                         <tr class="${rowCls}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
-                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span style="color:#fbbf24" title="Exact date match">★</span>' : ''}</td>
-                          <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span style="color:#fbbf24" title="Exact date match">★</span>' : ''}${g.gt === 'P' ? ' <span class="badge badge-gold">PO</span>' : ''}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                           <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
                           <td style="font-size:12px">${leadersHtml}</td>
                           <td style="font-size:12px;color:var(--text-muted)" title="${esc(g.rk || '')}">${esc(shortRink(g.rk) || '—')}</td>
+                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(g.tm || '—')}</td>
                         </tr>
                       `;
                       }).join('')}
