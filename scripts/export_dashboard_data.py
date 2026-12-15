@@ -1795,6 +1795,26 @@ def main():
         latest_comebacks.sort(key=lambda r: (-r["sort_per"], -r["sort_neg_rem"], r["date_iso"]))
         latest_blown_leads.sort(key=lambda r: (-r["sort_per"], -r["sort_neg_rem"], r["date_iso"]))
 
+        hat_tricks_log = [{
+            "player_name": r["player_name"],
+            "g": r["g"], "a": r["a"], "pts": r["pts"],
+            "game_id": r["game_id"], "season_id": r["season_id"],
+            "season_label": season_label_map.get(r["season_id"], r["season_id"]),
+            "game_type": r["game_type"], "date_iso": r["date_iso"] or "",
+            "opponent": r["opponent_name"] or "",
+            "bd_score": r["bd_score"], "opp_score": r["opp_score"],
+            "result": r["result"] or "", "rink": r["rink"] or "",
+        } for r in c.execute(f"""
+            SELECT gps.player_name, gps.g, gps.a, gps.pts,
+                   g.game_id, g.season_id, g.game_type, g.date_iso,
+                   g.opponent_name, g.bd_score, g.opp_score, g.result, g.rink
+            FROM game_player_stats gps
+            JOIN games g ON g.game_id = gps.game_id AND g.season_id = gps.season_id
+            WHERE gps.is_blue_devils = 1 AND g.has_gamesheet = 1
+              AND gps.g >= 3 AND {gtype_where}
+            ORDER BY g.date_iso DESC, gps.g DESC, gps.pts DESC, gps.player_name ASC
+        """).fetchall()]
+
         return {
             "ind_points": q_ind("gps.pts DESC, gps.g DESC", "AND gps.pts > 0"),
             "ind_goals": q_ind("gps.g DESC, gps.pts DESC", "AND gps.g > 0"),
@@ -1806,6 +1826,7 @@ def main():
             "team_shootouts": q_team("total_goals DESC, g.bd_score DESC"),
             "team_pim": q_team("team_pim DESC, g.bd_score DESC", "AND team_pim > 0"),
             "shutouts": shutouts,
+            "hat_tricks": hat_tricks_log,
             "comebacks": comebacks[:10],
             "blown_leads": blown_leads[:10],
             "latest_comebacks": latest_comebacks[:5],

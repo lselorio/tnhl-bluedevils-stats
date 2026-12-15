@@ -30,6 +30,7 @@
     refMinGp: 1,
     refSort: { col: 'gp', dir: 'desc' },
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
+    bgHtPlayer: '',
     goalieHistMode: 'regular',    // 'regular' | 'playoffs' | 'all'
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
     streaksMode: 'regular',       // 'regular' | 'all'
@@ -1372,7 +1373,7 @@
                   <td class="num">${ppgVal > 0 ? `<button class="link-btn" style="color:var(--cyan)" title="View ${ppgVal} estimated power-play goal${ppgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|ppg|${gtCode}|">${ppgVal}</button>` : '—'}</td>
                   <td class="num">${shgVal > 0 ? `<button class="link-btn" style="color:#c084fc" title="View ${shgVal} estimated shorthanded goal${shgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|shg|${gtCode}|">${shgVal}</button>` : '—'}</td>
                   <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${gtCode}">${gwgVal}</button>` : '—'}</td>
-                  <td class="num">${isPo ? p.po_hat_tricks : p.hat_tricks}</td>
+                  <td class="num">${(isPo ? p.po_hat_tricks : p.hat_tricks) > 0 ? `<button class="link-btn" style="color:#34d399;font-weight:700" title="View ${isPo ? p.po_hat_tricks : p.hat_tricks} hat trick${(isPo ? p.po_hat_tricks : p.hat_tricks) === 1 ? '' : 's'}" data-open-ht="${esc(p.player_name)}|${isPo ? 'playoffs' : 'regular'}">${isPo ? p.po_hat_tricks : p.hat_tricks}</button>` : '—'}</td>
                   ${!isPo ? `<td class="num">${p.multi_pt_games}</td>` : ''}
                   ${!isPo ? `<td style="font-size:12px;color:var(--text-muted)">${p.first_season ? p.first_season.slice(0, 4) : ''}–${p.last_season ? p.last_season.slice(0, 4) : ''}</td>` : ''}
                 </tr>
@@ -3071,6 +3072,68 @@
         </div>
         ${renderTeamCard('Most Team Penalty Minutes (PIM) in a Game', bg.team_pim, (r) => `<strong style="color:var(--gold)">${r.team_pim}m</strong>`, 'Team PIM')}
       </div>
+
+      ${(() => {
+        const allHt = bg.hat_tricks || [];
+        const htCounts = {};
+        allHt.forEach((r) => { htCounts[r.player_name] = (htCounts[r.player_name] || 0) + 1; });
+        const htPlayers = Object.entries(htCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+        if (state.bgHtPlayer && !htCounts[state.bgHtPlayer]) state.bgHtPlayer = '';
+        const shownHt = state.bgHtPlayer ? allHt.filter((r) => r.player_name === state.bgHtPlayer) : allHt;
+        const fourPlus = shownHt.filter((r) => r.g >= 4).length;
+        const fivePlus = shownHt.filter((r) => r.g >= 5).length;
+        return `
+          <div class="card mt-16" style="margin-top:24px">
+            <div class="controls-bar" style="margin-bottom:10px">
+              <h3 class="card-title" style="margin:0">
+                All-Time Blue Devils Hat Tricks (${shownHt.length})
+                <small>${fourPlus ? `${fourPlus} four-goal+` : ''}${fivePlus ? ` • ${fivePlus} five-goal+` : ''} • Click any row for full box score</small>
+              </h3>
+              ${htPlayers.length > 1 ? `
+                <select class="select-input" id="bg-ht-player" style="max-width:240px">
+                  <option value="">All Players (${allHt.length})</option>
+                  ${htPlayers.map(([nm, cnt]) => `<option value="${esc(nm)}" ${state.bgHtPlayer === nm ? 'selected' : ''}>${esc(nm)} (${cnt})</option>`).join('')}
+                </select>
+              ` : ''}
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th class="hide-mobile">#</th>
+                    <th>Date</th>
+                    <th>Player</th>
+                    <th class="num">G</th>
+                    <th class="num">A</th>
+                    <th class="num">Pts</th>
+                    <th>Opponent</th>
+                    <th class="num">Final</th>
+                    <th>Rink</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${shownHt.length ? shownHt.map((r, i) => {
+                    const gCol = r.g >= 5 ? '#fbbf24' : r.g === 4 ? 'var(--cyan)' : '#34d399';
+                    return `
+                      <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                        <td class="num hide-mobile" style="color:var(--text-muted)">${i + 1}</td>
+                        <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)}${r.game_type === 'playoff' ? ' <span class="badge badge-gold">PO</span>' : ''}</td>
+                        <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                        <td class="num"><strong style="color:${gCol}">${r.g}G</strong></td>
+                        <td class="num">${r.a}</td>
+                        <td class="num"><strong>${r.pts}</strong></td>
+                        <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                        <td class="num" style="white-space:nowrap">${r.bd_score}-${r.opp_score} ${resultBadge(r.result)}</td>
+                        <td style="font-size:12px;color:var(--text-muted)" title="${esc(r.rink)}">${esc(shortRink(r.rink) || '—')}</td>
+                      </tr>
+                    `;
+                  }).join('') : '<tr><td colspan="9" style="color:var(--text-dim)">No hat tricks in this category.</td></tr>'}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      })()}
     `;
 
     el.querySelectorAll('#bg-mode-pills .pill-btn').forEach((b) => {
@@ -3079,6 +3142,13 @@
         renderBestGames();
       });
     });
+    const htSel = document.getElementById('bg-ht-player');
+    if (htSel) {
+      htSel.addEventListener('change', (e) => {
+        state.bgHtPlayer = e.target.value;
+        renderBestGames();
+      });
+    }
     applyStickyColumns(el);
   }
 
@@ -6139,6 +6209,45 @@
     );
   }
 
+  function openHatTricksModal(playerName, scope = 'all') {
+    const bg = state.core.best_games && state.core.best_games[scope];
+    const rows = ((bg && bg.hat_tricks) || []).filter((r) => r.player_name === playerName);
+    if (!rows.length) return;
+    const scopeLbl = scope === 'playoffs' ? 'Playoffs (2024+)' : scope === 'regular' ? 'Regular Season' : 'All Games';
+    const totG = rows.reduce((s, r) => s + r.g, 0);
+    const totP = rows.reduce((s, r) => s + r.pts, 0);
+    const maxG = Math.max(...rows.map((r) => r.g));
+    openModal(
+      `
+        <h3 class="modal-title">${esc(playerName)} — Hat Tricks (${rows.length})</h3>
+        <p class="modal-sub">${esc(scopeLbl)} • ${totG} Goals, ${totP} Pts across ${rows.length} hat trick${rows.length === 1 ? '' : 's'} (Best: ${maxG}G) • Click any game for box score</p>
+      `,
+      `
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th>Opponent</th><th class="num">Final</th><th>Rink</th></tr></thead>
+            <tbody>
+              ${rows.map((r) => {
+                const gCol = r.g >= 5 ? '#fbbf24' : r.g === 4 ? 'var(--cyan)' : '#34d399';
+                return `
+                  <tr class="clickable" data-open-game="${r.season_id}:${r.game_id}:${r.game_type}">
+                    <td style="white-space:nowrap">${esc(r.date_iso)}${r.game_type === 'playoff' ? ' <span class="badge badge-gold">PO</span>' : ''}</td>
+                    <td class="num"><strong style="color:${gCol}">${r.g}G</strong></td>
+                    <td class="num">${r.a}</td>
+                    <td class="num"><strong>${r.pts}</strong></td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
+                    <td class="num" style="white-space:nowrap">${r.bd_score}-${r.opp_score} ${resultBadge(r.result)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)" title="${esc(r.rink)}">${esc(shortRink(r.rink) || '—')}</td>
+                  </tr>
+                `;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const gwgBtn = e.target.closest('[data-open-gwg]');
@@ -6215,6 +6324,13 @@
     if (jerseyEl) {
       e.stopPropagation();
       openJerseyModal(jerseyEl.dataset.openJersey);
+      return;
+    }
+    const htBtn = e.target.closest('[data-open-ht]');
+    if (htBtn) {
+      e.stopPropagation();
+      const [pname, sc] = htBtn.dataset.openHt.split('|');
+      openHatTricksModal(pname, sc || 'all');
       return;
     }
     const gameEl = e.target.closest('[data-open-game]');
