@@ -597,22 +597,18 @@
               <div class="kpi-card green">
                 <div class="kpi-label">Team Start Through ${sp.games_played} GP</div>
                 <div class="kpi-value">${ct.w}-${ct.l}-${ct.t} <span style="font-size:15px;color:var(--cyan)">(${teamRankTxt} in Pts)</span></div>
-                <div class="kpi-detail">${ct.pts} Pts • ${ct.gf}-${ct.ga} (${fmtDiff(ct.diff)}) • ${sp.season_length}-GP pace: <strong>${Math.round(ct.pts * scale)} Pts, ${Math.round(ct.gf * scale)} GF</strong></div>
+                <div class="kpi-detail">${ct.pts} Pts • ${sp.season_length}-GP pace: <strong>${Math.round(ct.pts * scale)} Pts</strong>${sp.record_team_pts ? ` (${termLbl} rec: ${sp.record_team_pts.val}, ${esc(sp.record_team_pts.season_label)})` : ''}</div>
               </div>
-              ${cg ? `
-                <div class="kpi-card gold">
-                  <div class="kpi-label">Top Goal Pace — ${esc(cg.player_name)} (${sp.season_length}-GP)</div>
-                  <div class="kpi-value">${Math.round(cg.g * scale)} G <span style="font-size:15px;color:#fbbf24">(${ord(cg.rank_g)} thru G${sp.games_played})</span></div>
-                  <div class="kpi-detail"><strong>${cg.g} G</strong> in ${cg.gp} GP (${ord(cg.rank_g)} of ${sc.player_seasons_compared})${sp.record_goals ? ` • ${termLbl} rec: ${sp.record_goals.val} G (${esc(sp.record_goals.player_name)})` : ''}</div>
-                </div>
-              ` : ''}
-              ${cp ? `
-                <div class="kpi-card">
-                  <div class="kpi-label">Top Point Pace — ${esc(cp.player_name)} (${sp.season_length}-GP)</div>
-                  <div class="kpi-value">${Math.round(cp.pts * scale)} Pts <span style="font-size:15px;color:var(--cyan)">(${ord(cp.rank_pts)} thru G${sp.games_played})</span></div>
-                  <div class="kpi-detail"><strong>${cp.pts} Pts</strong> (${cp.g}G-${cp.a}A) in ${cp.gp} GP (${ord(cp.rank_pts)} of ${sc.player_seasons_compared})${sp.record_points ? ` • ${termLbl} rec: ${sp.record_points.val} P` : ''}</div>
-                </div>
-              ` : ''}
+              <div class="kpi-card gold">
+                <div class="kpi-label">Team Goals For Pace (${sp.season_length}-GP)</div>
+                <div class="kpi-value">${Math.round(ct.gf * scale)} GF <span style="font-size:15px;color:#fbbf24">(${ct.gf_tied_cnt > 1 ? `T-${ord(ct.gf_rank)}` : ord(ct.gf_rank)} thru G${sp.games_played})</span></div>
+                <div class="kpi-detail"><strong>${ct.gf} GF</strong> (${(ct.gf / sp.games_played).toFixed(2)}/G • ${ct.gf_tied_cnt > 1 ? `T-${ord(ct.gf_rank)}` : ord(ct.gf_rank)} of ${sc.seasons_compared})${sp.record_team_gf ? ` • ${termLbl} rec: ${sp.record_team_gf.val} (${esc(sp.record_team_gf.season_label)})` : ''}</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-label">Team Goals Against Pace (${sp.season_length}-GP)</div>
+                <div class="kpi-value">${Math.round(ct.ga * scale)} GA <span style="font-size:15px;color:var(--cyan)">(${ct.ga_tied_cnt > 1 ? `T-${ord(ct.ga_rank)}` : ord(ct.ga_rank)} lowest thru G${sp.games_played})</span></div>
+                <div class="kpi-detail"><strong>${ct.ga} GA</strong> (${(ct.ga / sp.games_played).toFixed(2)}/G • ${ct.ga_tied_cnt > 1 ? `T-${ord(ct.ga_rank)}` : ord(ct.ga_rank)} best of ${sc.seasons_compared})${sp.record_team_ga ? ` • Best ${termLbl}: ${sp.record_team_ga.val} (${esc(sp.record_team_ga.season_label)})` : ''}</div>
+              </div>
             </div>
 
             <div class="grid grid-2">

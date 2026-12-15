@@ -3093,6 +3093,10 @@ def main():
                 row["rank"] = idx
                 row["pts_tied_rank"] = sum(1 for y in ts if y["pts"] > row["pts"]) + 1
                 row["pts_tied_cnt"] = sum(1 for y in ts if y["pts"] == row["pts"])
+                row["gf_rank"] = sum(1 for y in ts if y["gf"] > row["gf"]) + 1
+                row["gf_tied_cnt"] = sum(1 for y in ts if y["gf"] == row["gf"])
+                row["ga_rank"] = sum(1 for y in ts if y["ga"] < row["ga"]) + 1
+                row["ga_tied_cnt"] = sum(1 for y in ts if y["ga"] == row["ga"])
             cur_team_row = next((x for x in ts if x["is_cur"]), None)
 
             # Top 8 + guarantee current season is included
@@ -3129,10 +3133,14 @@ def main():
                 "players_g_top": g_top,
             }
 
-        # Single-season same-term records for pace context
+        # Single-season same-term team & player records for pace context
         ssr_term = single_season_records.get(cur_term, {})
         rec_g_row = (ssr_term.get("goals") or [None])[0]
         rec_pts_row = (ssr_term.get("points") or [None])[0]
+        completed_same_term = [s for s in seasons if s["status"] == "played" and (s.get("term") or "").lower() == cur_term and (s.get("gp") or 0) > 0]
+        rec_t_pts = max(completed_same_term, key=lambda s: (s.get("pts") or 0, s.get("w") or 0)) if completed_same_term else None
+        rec_t_gf = max(completed_same_term, key=lambda s: s.get("gf") or 0) if completed_same_term else None
+        rec_t_ga = min(completed_same_term, key=lambda s: s.get("ga") if s.get("ga") is not None else 9999) if completed_same_term else None
 
         season_pace = {
             "season_id": cur_sid,
@@ -3142,6 +3150,9 @@ def main():
             "season_length": full_len,
             "record_goals": {"player_name": rec_g_row["player_name"], "val": rec_g_row["g"], "season_label": rec_g_row["season_label"]} if rec_g_row else None,
             "record_points": {"player_name": rec_pts_row["player_name"], "val": rec_pts_row["pts"], "season_label": rec_pts_row["season_label"]} if rec_pts_row else None,
+            "record_team_pts": {"val": rec_t_pts["pts"], "season_label": rec_t_pts["label"]} if rec_t_pts else None,
+            "record_team_gf": {"val": rec_t_gf["gf"], "season_label": rec_t_gf["label"]} if rec_t_gf else None,
+            "record_team_ga": {"val": rec_t_ga["ga"], "season_label": rec_t_ga["label"]} if rec_t_ga else None,
             "all": _build_pace_scope(None),
             "same_term": _build_pace_scope(cur_term),
         }
