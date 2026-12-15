@@ -1090,7 +1090,11 @@ table.data-table tbody tr.clickable {
     padding: 0 12px;
   }
 
-  /* Compact sticky header on phones */
+  /* Unstick header on phones so wrapped nav tabs show everything cleanly without hogging scroll space */
+  .site-header {
+    position: static;
+  }
+
   .header-inner {
     flex-direction: row;
     align-items: center;
@@ -1131,23 +1135,22 @@ table.data-table tbody tr.clickable {
   }
 
   .nav-bar::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 28px;
-    pointer-events: none;
-    background: linear-gradient(90deg, transparent, rgba(7, 13, 25, 0.92));
+    display: none;
   }
 
   .nav-inner {
-    padding-right: 26px;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
   }
 
   .nav-btn {
-    padding: 7px 11px;
-    font-size: 12px;
+    padding: 5px 9px;
+    font-size: 11.5px;
+    background: rgba(30, 48, 84, 0.45);
+    border-color: rgba(56, 86, 138, 0.35);
   }
 
   .main-content {
@@ -1236,14 +1239,16 @@ table.data-table tbody tr.clickable {
   }
 
   .pill-group {
+    width: auto;
     max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 4px;
+    padding: 4px;
   }
 
   .pill-btn {
-    padding: 6px 10px;
+    padding: 5px 9px;
     font-size: 11.5px;
     white-space: nowrap;
   }
