@@ -526,7 +526,7 @@
             <div>
               <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px">
                 <h4 style="margin:0;font-size:13px;color:var(--gold)">
-                  This Week in Blue Devils History — ${esc(otd.label)} <small style="color:var(--text-muted);font-weight:400">(±3 days around ${esc(otd.exact_label || ng.date_short)})</small>
+                  This Week in Blue Devils History — ${esc(otd.label)} <small style="color:var(--text-muted);font-weight:400">(±3 days around ${esc(otd.exact_label || ng.date_short)} • <span style="color:#fbbf24">★</span> = exact date)</small>
                 </h4>
                 <span style="font-size:12px;color:var(--text-muted)">
                   ${otdSum.gp ? `All-Time (${esc(otd.label)}): <strong style="color:var(--text)">${fmtRec(otdSum)}</strong> (${otdSum.pts_pct.toFixed(1)}% • ${otdSum.gf} GF – ${otdSum.ga} GA)` : `No prior games during ${esc(otd.label)}`}
@@ -535,7 +535,7 @@
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
-                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th>Top Scorers</th><th class="hide-mobile">Rink</th><th class="num">Result</th></tr></thead>
+                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th class="num">Result</th><th>Top Scorers</th><th>Rink</th></tr></thead>
                     <tbody>
                       ${otd.games.map((g) => {
                         const fmtSc = (l) => {
@@ -548,12 +548,12 @@
                         const rowCls = [g.bs ? 'clickable' : '', g.exact ? 'highlight-row' : ''].filter(Boolean).join(' ');
                         return `
                         <tr class="${rowCls}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
-                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span class="badge badge-gold">EXACT</span>' : ''}</td>
+                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span style="color:#fbbf24" title="Exact date match">★</span>' : ''}</td>
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
-                          <td style="font-size:12px">${leadersHtml}</td>
-                          <td class="hide-mobile" style="font-size:12px;color:var(--text-muted)" title="${esc(g.rk || '')}">${esc(shortRink(g.rk) || '—')}</td>
                           <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
+                          <td style="font-size:12px">${leadersHtml}</td>
+                          <td style="font-size:12px;color:var(--text-muted)" title="${esc(g.rk || '')}">${esc(shortRink(g.rk) || '—')}</td>
                         </tr>
                       `;
                       }).join('')}
@@ -1338,7 +1338,6 @@
                 <th class="hide-mobile">#</th>
                 ${th('player_name', 'Player', false)}
                 ${th('seasons', 'Ssn')}
-                ${!isPo ? '<th class="hide-mobile">Span</th>' : ''}
                 ${th('gp', 'GP')}
                 ${th('g', 'G')}
                 ${th('a', 'A')}
@@ -1350,6 +1349,7 @@
                 ${th('gwg', 'GWG*')}
                 ${th('hat_tricks', 'HT')}
                 ${!isPo ? th('multi_pt_games', '2+P') : ''}
+                ${!isPo ? '<th>Span</th>' : ''}
               </tr>
             </thead>
             <tbody>
@@ -1363,7 +1363,6 @@
                   <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
                   <td class="num">${isPo ? p.po_seasons : p.seasons}</td>
-                  ${!isPo ? `<td class="hide-mobile" style="font-size:12px;color:var(--text-muted)">${p.first_season ? p.first_season.slice(0, 4) : ''}–${p.last_season ? p.last_season.slice(0, 4) : ''}</td>` : ''}
                   <td class="num">${isPo ? p.po_gp : p.gp}</td>
                   <td class="num">${isPo ? p.po_g : p.g}</td>
                   <td class="num">${isPo ? p.po_a : p.a}</td>
@@ -1375,6 +1374,7 @@
                   <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${gtCode}">${gwgVal}</button>` : '—'}</td>
                   <td class="num">${isPo ? p.po_hat_tricks : p.hat_tricks}</td>
                   ${!isPo ? `<td class="num">${p.multi_pt_games}</td>` : ''}
+                  ${!isPo ? `<td style="font-size:12px;color:var(--text-muted)">${p.first_season ? p.first_season.slice(0, 4) : ''}–${p.last_season ? p.last_season.slice(0, 4) : ''}</td>` : ''}
                 </tr>
               `;
               }).join('')}
@@ -4156,7 +4156,6 @@
               <tr>
                 <th>Division</th>
                 <th class="num">Ssn</th>
-                <th class="hide-mobile">Span</th>
                 <th class="num">GP</th>
                 <th class="num">Record</th>
                 <th class="num">Pts%</th>
@@ -4168,6 +4167,7 @@
                 <th class="num" title="Estimated Power Play (2012-13+)">PP (Est.)</th>
                 <th class="num" title="Estimated Penalty Kill (2012-13+)">PK (Est.)</th>
                 <th class="num" title="Estimated Shorthanded Goals (2012-13+)">SHG</th>
+                <th>Span</th>
               </tr>
             </thead>
             <tbody>
@@ -4186,7 +4186,6 @@
                 <tr>
                   <td><strong>${esc(r.label)}</strong></td>
                   <td class="num">${r.seasons}</td>
-                  <td class="hide-mobile" style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
                   <td class="num">${r.gp}</td>
                   <td class="num">${fmtRec(r)}</td>
                   <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
@@ -4198,6 +4197,7 @@
                   <td class="num" style="white-space:nowrap">${ppCell}</td>
                   <td class="num" style="white-space:nowrap">${pkCell}</td>
                   <td class="num">${shgCell}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
                 </tr>
               `;
               }).join('') : '<tr><td colspan="14" style="color:var(--text-dim)">No division data for this filter.</td></tr>'}
@@ -4221,7 +4221,6 @@
             <thead>
               <tr>
                 ${refTh('ref', 'Referee', false)}
-                <th>Span</th>
                 ${refTh('gp', 'GP')}
                 <th class="num">Record</th>
                 ${refTh('pts_pct', 'Pts%')}
@@ -4232,13 +4231,13 @@
                 ${refTh('bd_pim_pg', 'BD PIM/G')}
                 ${refTh('opp_pim', 'Opp PIM')}
                 ${refTh('pim_diff', 'PIM Diff')}
+                <th>Span</th>
               </tr>
             </thead>
             <tbody>
               ${refRows.length ? refRows.map((r) => `
                 <tr class="clickable" data-open-ref="${esc(r.ref)}">
                   <td><button class="link-btn" data-open-ref="${esc(r.ref)}">${esc(r.label)}</button></td>
-                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
                   <td class="num"><strong>${r.gp}</strong></td>
                   <td class="num">${fmtRec(r)}</td>
                   <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
@@ -4249,6 +4248,7 @@
                   <td class="num">${r.bd_pim_pg.toFixed(2)}</td>
                   <td class="num">${r.opp_pim}</td>
                   <td class="num" title="Opp PIM minus BD PIM (positive = opponents penalized more)">${fmtDiff(r.pim_diff)}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
                 </tr>
               `).join('') : '<tr><td colspan="12" style="color:var(--text-dim)">No referees match this filter.</td></tr>'}
             </tbody>
