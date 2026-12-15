@@ -100,6 +100,8 @@
     return found ? found.label : sid;
   };
 
+  const shortSeason = (lbl) => String(lbl || '').replace(/^(?:Winter|Summer)\s+/i, '');
+
   const destroyChart = (key) => {
     const ch = state.charts.get(key);
     if (ch) {
@@ -384,8 +386,8 @@
             <tbody>
               ${rows.map((r, i) => {
                 const spanHtml = r.start_season_id === r.end_season_id
-                  ? `<button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`
-                  : `<button class="link-btn" data-open-season="${r.start_season_id}">${esc(r.start_season)}</button> → <button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`;
+                  ? `<button class="link-btn" data-open-season="${r.end_season_id}">${esc(shortSeason(r.end_season))}</button>`
+                  : `<button class="link-btn" data-open-season="${r.start_season_id}">${esc(shortSeason(r.start_season))}</button> → <button class="link-btn" data-open-season="${r.end_season_id}">${esc(shortSeason(r.end_season))}</button>`;
                 return `<tr class="clickable${r.active ? ' highlight-row' : ''}" data-open-streak="${state.streaksMode}:${catKey}:${i}" title="Click to view all ${r.len} games in this streak">
                   <td class="num">${i + 1}</td>
                   <td class="num"><strong style="color:${color}">${r.len} GP</strong> ${r.active ? '<span class="badge badge-w">ACTIVE</span>' : ''}</td>
@@ -543,7 +545,7 @@
                         return `
                         <tr class="${rowCls}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
                           <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span class="badge badge-gold">EXACT</span>' : ''}</td>
-                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(shortSeason(g.slbl))}</button></td>
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                           <td style="font-size:12px">${leadersHtml}</td>
@@ -625,7 +627,7 @@
                       ${sc.team_top.map((r) => `
                         <tr class="clickable ${r.is_cur ? 'highlight-row' : ''}" data-open-season="${r.sid}">
                           <td class="num">${r.rank}</td>
-                          <td style="white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(r.label)}</button>${r.is_cur ? ' <span class="badge badge-w">LIVE</span>' : ''}</td>
+                          <td style="white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(shortSeason(r.label))}</button>${r.is_cur ? ' <span class="badge badge-w">LIVE</span>' : ''}</td>
                           <td class="num" style="white-space:nowrap">${r.w}-${r.l}-${r.t}</td>
                           <td class="num"><strong>${r.pts}</strong></td>
                           <td class="num" style="white-space:nowrap">${r.gf}-${r.ga}</td>
@@ -653,7 +655,7 @@
                         <tr class="${r.is_cur ? 'highlight-row' : ''}">
                           <td class="num">${pMetric === 'goals' ? r.rank_g : r.rank_pts}</td>
                           <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button>${r.is_cur ? ' <span class="badge badge-w">LIVE</span>' : ''}</td>
-                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(r.label)}</button></td>
+                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(shortSeason(r.label))}</button></td>
                           <td class="num">${r.gp}</td>
                           <td class="num">${pMetric === 'goals' ? `<strong style="color:#fbbf24">${r.g}</strong>` : r.g}</td>
                           <td class="num">${r.a}</td>
@@ -902,7 +904,7 @@
                       ? 'Cancelled (COVID — 0 GP)'
                       : 'Did not play at True North';
                   return `<tr>
-                    <td>${esc(s.label)}</td>
+                    <td>${esc(shortSeason(s.label))}</td>
                     <td colspan="17" style="color:var(--text-dim)">${gapNote}</td>
                   </tr>`;
                 }
@@ -919,7 +921,7 @@
                   ? (sr.shg ? `<strong style="color:#c084fc">${sr.shg}</strong>` : '<span style="color:var(--text-dim)">0</span>')
                   : '<span style="color:var(--text-dim)">—</span>';
                 return `<tr class="clickable ${s.status === 'in_progress' ? 'highlight-row' : ''}" data-open-season="${s.season_id}">
-                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
                   <td style="white-space:nowrap">${esc(s.division_name)}</td>
                   <td class="num">${s.standing_pos}/${s.division_teams}</td>
                   <td class="num">${s.gp}</td>
@@ -1198,7 +1200,7 @@
               <tbody>
                 ${[...state.core.playoff_boxscore_games].reverse().map((g) => `
                   <tr class="clickable" data-open-game="${g.season_id}:${g.game_id}:playoff">
-                    <td>${esc(g.season_label)}</td>
+                    <td>${esc(shortSeason(g.season_label))}</td>
                     <td style="font-size:12px">${esc(g.bracket_or_stage)}</td>
                     <td>${g.is_home ? 'vs ' : '@ '}${esc(g.opponent)}</td>
                     <td class="num"><strong>${g.bd_score}-${g.opp_score}</strong>${g.is_ot ? ' OT' : ''}</td>
@@ -1252,7 +1254,7 @@
             <tbody>
               ${poSeasons.map((s) => `
                 <tr class="clickable" data-open-season="${s.season_id}">
-                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
+                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
                   <td>${esc(s.division_name)}</td>
                   <td>${s.playoff_format === 'round_robin' ? 'Round Robin' : 'Lose 2 Bracket'}</td>
                   <td class="num">${s.standing_pos}/${s.division_teams}</td>
@@ -1501,7 +1503,7 @@
                     <tr>
                       <td class="num">${i + 1}</td>
                       <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                       <td class="num">${r.gp}</td>
                       <td class="num">${r.g}</td>
                       <td class="num">${r.a}</td>
@@ -1523,7 +1525,7 @@
                     <tr>
                       <td class="num">${i + 1}</td>
                       <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                       <td class="num">${r.gp}</td>
                       <td class="num"><strong style="color:#34d399">${r.g}</strong></td>
                       <td class="num">${r.a}</td>
@@ -1546,7 +1548,7 @@
                     <tr>
                       <td class="num">${i + 1}</td>
                       <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                       <td class="num">${r.gp}</td>
                       <td class="num">${r.g}</td>
                       <td class="num"><strong style="color:#c084fc">${r.a}</strong></td>
@@ -1567,7 +1569,7 @@
                     <tr>
                       <td class="num">${i + 1}</td>
                       <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                       <td class="num">${r.gp}</td>
                       <td class="num"><strong style="color:var(--gold)">${r.pim}</strong></td>
                       <td class="num">${r.pts}</td>
@@ -1589,7 +1591,7 @@
                     <tr>
                       <td class="num">${i + 1}</td>
                       <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                       <td class="num">${r.gp}</td>
                       <td class="num"><button class="link-btn" style="color:#fbbf24" title="View ${r.gwg} GWG game${r.gwg === 1 ? '' : 's'} in ${esc(r.season_label)}" data-open-gwg="${esc(r.player_name)}|R|${r.season_id}"><strong>${r.gwg}</strong></button></td>
                       <td class="num">${r.g}</td>
@@ -2158,7 +2160,7 @@
             <tbody>
               ${histRows.map((r) => `
                 <tr class="clickable" data-open-season="${r.season_id}">
-                  <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                  <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                   <td style="font-size:12px;color:var(--text-muted)">${esc(r.division_name)}</td>
                   <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
                   <td class="num">${r.gp}</td>
@@ -2238,7 +2240,7 @@
               <tr class="clickable" ${r.has_gamesheet ? `data-open-game="${r.season_id}:${r.game_id}:${r.game_type}"` : `data-open-season="${r.season_id}"`}>
                 <td class="num">${i + 1}</td>
                 <td style="white-space:nowrap;font-size:12px">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
-                <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                <td><button class="link-btn" data-open-season="${r.season_id}">${esc(shortSeason(r.season_label))}</button></td>
                 <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
                 <td class="num" style="white-space:nowrap"><strong>${r.bd_score}-${r.opp_score}</strong></td>
                 <td class="num"><strong style="color:${isWin ? '#34d399' : '#f87171'}">${isWin ? `+${r.margin}` : r.margin}</strong></td>
@@ -2594,7 +2596,7 @@
             <tbody>
               ${sortedSeasons.map((s) => `
                 <tr class="clickable" data-open-season="${s.season_id}">
-                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
+                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
                   <td style="font-size:12px;color:var(--text-muted)">${esc(s.division)}</td>
                   <td class="num">${s.gp}</td>
                   <td class="num" style="white-space:nowrap">${s.ppg}/${s.ppo}</td>
@@ -2691,7 +2693,7 @@
                     ${data.single_season_ppg.slice(0, 8).map((r) => `
                       <tr>
                         <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.season_label)}</td>
+                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(shortSeason(r.season_label))}</td>
                         <td class="num"><button class="link-btn" style="color:var(--cyan);font-weight:700" data-open-st-goal="${esc(r.player_name)}|ppg|${gtFilter}|${r.season_id}">${r.ppg}</button></td>
                       </tr>
                     `).join('') || '<tr><td colspan="3" style="color:var(--text-dim)">—</td></tr>'}
@@ -2708,7 +2710,7 @@
                     ${data.single_season_shg.slice(0, 8).map((r) => `
                       <tr>
                         <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
-                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.season_label)}</td>
+                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(shortSeason(r.season_label))}</td>
                         <td class="num"><button class="link-btn" style="color:#c084fc;font-weight:700" data-open-st-goal="${esc(r.player_name)}|shg|${gtFilter}|${r.season_id}">${r.shg}</button></td>
                       </tr>
                     `).join('') || '<tr><td colspan="3" style="color:var(--text-dim)">—</td></tr>'}
@@ -4763,7 +4765,7 @@
           <tbody>
             ${sorted.length ? sorted.map((s) => `
               <tr class="clickable" data-open-season="${s.season_id}">
-                <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.season_label)}</button></td>
+                <td><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.season_label))}</button></td>
                 <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name)}</td>
                 <td>${esc(s.jersey)}</td>
                 <td class="num">${s.gp}</td>
@@ -5635,7 +5637,7 @@
         const hasBs = g.bs === 1 && g.gid;
         return `
           <tr class="${hasBs ? 'clickable' : ''}" ${hasBs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
-            <td><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+            <td><button class="link-btn" data-open-season="${g.sid}">${esc(shortSeason(g.slbl))}</button></td>
             <td>${g.gt === 'P' ? `<span class="badge badge-gold">PO</span> <span style="font-size:11px;color:var(--text-muted)">${esc(g.st)}</span>` : '<span class="badge badge-muted">Reg</span>'}</td>
             <td style="white-space:nowrap">${esc(g.d)}</td>
             <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk)}</td>
@@ -5918,7 +5920,7 @@
                 <tr class="clickable" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : `data-open-season="${g.sid}"`}>
                   <td class="num">${i + 1}</td>
                   <td style="white-space:nowrap">${esc(g.d)}</td>
-                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(shortSeason(g.slbl))}</button></td>
                   <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                   <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                   <td class="num" style="white-space:nowrap"><strong>${esc(g.sc)}</strong> ${resultBadge(g.res)}</td>
@@ -6023,7 +6025,7 @@
               ${rows.map((g) => `
                 <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
                   <td style="white-space:nowrap">${esc(g.d)}</td>
-                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(g.slbl)}</td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(shortSeason(g.slbl))}</td>
                   <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                   <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                   <td class="num" style="white-space:nowrap"><strong>${esc(g.at)}</strong></td>
@@ -6102,7 +6104,7 @@
             <tbody>
               ${item.lineage.map((l) => `
                 <tr class="${l.is_current ? 'highlight-row' : ''}">
-                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${l.sid}">${esc(l.slbl)}</button></td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${l.sid}">${esc(shortSeason(l.slbl))}</button></td>
                   <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(l.player_name)}">${esc(l.player_name)}</button></td>
                   <td class="num">${l.gp}</td>
                   <td class="num">${l.g}</td>
