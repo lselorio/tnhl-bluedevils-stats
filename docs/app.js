@@ -101,6 +101,7 @@
   };
 
   const shortSeason = (lbl) => String(lbl || '').replace(/^(?:Winter|Summer)\s+/i, '');
+  const shortDiv = (d) => String(d || '').replace(/Recreational\s+Group\s*/i, 'RG ');
 
   const destroyChart = (key) => {
     const ch = state.charts.get(key);
@@ -531,7 +532,7 @@
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
-                    <thead><tr><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th>Leading BD Scorers</th><th>Rink</th><th class="num">Result</th></tr></thead>
+                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th>Leading BD Scorers</th><th>Rink</th><th class="num">Result</th></tr></thead>
                     <tbody>
                       ${otd.games.map((g) => {
                         const fmtSc = (l) => {
@@ -545,7 +546,6 @@
                         return `
                         <tr class="${rowCls}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
                           <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span class="badge badge-gold">EXACT</span>' : ''}</td>
-                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(shortSeason(g.slbl))}</button></td>
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                           <td style="font-size:12px">${leadersHtml}</td>
@@ -922,7 +922,7 @@
                   : '<span style="color:var(--text-dim)">—</span>';
                 return `<tr class="clickable ${s.status === 'in_progress' ? 'highlight-row' : ''}" data-open-season="${s.season_id}">
                   <td style="white-space:nowrap"><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
-                  <td style="white-space:nowrap">${esc(s.division_name)}</td>
+                  <td style="white-space:nowrap" title="${esc(s.division_name)}">${esc(shortDiv(s.division_name))}</td>
                   <td class="num">${s.standing_pos}/${s.division_teams}</td>
                   <td class="num">${s.gp}</td>
                   <td class="num" style="color:#34d399">${s.w}</td>
@@ -1255,7 +1255,7 @@
               ${poSeasons.map((s) => `
                 <tr class="clickable" data-open-season="${s.season_id}">
                   <td><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
-                  <td>${esc(s.division_name)}</td>
+                  <td title="${esc(s.division_name)}">${esc(shortDiv(s.division_name))}</td>
                   <td>${s.playoff_format === 'round_robin' ? 'Round Robin' : 'Lose 2 Bracket'}</td>
                   <td class="num">${s.standing_pos}/${s.division_teams}</td>
                   <td class="num">${s.playoff_gp}</td>
@@ -2582,7 +2582,6 @@
             <thead>
               <tr>
                 ${thS('season_id', 'Season', false)}
-                <th>Division</th>
                 ${thS('gp', 'GP')}
                 ${thS('ppg', 'PP (Ratio)')}
                 ${thS('pp_pct', 'PP%')}
@@ -2597,7 +2596,6 @@
               ${sortedSeasons.map((s) => `
                 <tr class="clickable" data-open-season="${s.season_id}">
                   <td><button class="link-btn" data-open-season="${s.season_id}">${esc(shortSeason(s.label))}</button></td>
-                  <td style="font-size:12px;color:var(--text-muted)">${esc(s.division)}</td>
                   <td class="num">${s.gp}</td>
                   <td class="num" style="white-space:nowrap">${s.ppg}/${s.ppo}</td>
                   <td class="num"><strong style="color:var(--cyan)">${s.pp_pct.toFixed(1)}%</strong></td>
@@ -2609,7 +2607,7 @@
                 </tr>
               `).join('')}
               <tr class="highlight-row">
-                <td colspan="2"><strong>Total (${data.by_season.length} season${data.by_season.length === 1 ? '' : 's'})</strong></td>
+                <td><strong>Total (${data.by_season.length}s)</strong></td>
                 <td class="num"><strong>${sum.gp}</strong></td>
                 <td class="num" style="white-space:nowrap"><strong>${sum.bd_ppg}/${sum.bd_ppo}</strong></td>
                 <td class="num"><strong style="color:var(--cyan)">${sum.pp_pct.toFixed(1)}%</strong></td>
@@ -4146,8 +4144,8 @@
 
       <div class="card mb-24">
         <h3 class="card-title">
-          Record &amp; PIM by Division
-          <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM available for 2024+ playoff box scores' : ''}</small>
+          Record, PIM &amp; Special Teams by Division
+          <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM &amp; Special Teams available for 2024+ playoff box scores' : ' • Est. Special Teams from Winter 2012-13+'}</small>
         </h3>
         <div class="table-wrap">
           <table class="data-table">
@@ -4164,10 +4162,24 @@
                 <th class="num">+/-</th>
                 <th class="num">PIM</th>
                 <th class="num">PIM/G</th>
+                <th class="num" title="Estimated Power Play (2012-13+)">PP (Est.)</th>
+                <th class="num" title="Estimated Penalty Kill (2012-13+)">PK (Est.)</th>
+                <th class="num" title="Estimated Shorthanded Goals (2012-13+)">SHG</th>
               </tr>
             </thead>
             <tbody>
-              ${divisions.length ? divisions.map((r) => `
+              ${divisions.length ? divisions.map((r) => {
+                const st = r.st;
+                const ppCell = st
+                  ? `<span style="color:var(--cyan);font-weight:600">${st.pp_pct.toFixed(1)}%</span> <span style="font-size:11px;color:var(--text-muted)">(${st.ppg}/${st.ppo})</span>`
+                  : '<span style="color:var(--text-dim)">—</span>';
+                const pkCell = st
+                  ? `<span style="color:#34d399;font-weight:600">${st.pk_pct.toFixed(1)}%</span> <span style="font-size:11px;color:var(--text-muted)">(${st.kills}/${st.pko})</span>`
+                  : '<span style="color:var(--text-dim)">—</span>';
+                const shgCell = st
+                  ? (st.shg ? `<strong style="color:#c084fc">${st.shg}</strong>` : '<span style="color:var(--text-dim)">0</span>')
+                  : '<span style="color:var(--text-dim)">—</span>';
+                return `
                 <tr>
                   <td><strong>${esc(r.label)}</strong></td>
                   <td class="num">${r.seasons}</td>
@@ -4180,8 +4192,12 @@
                   <td class="num">${fmtDiff(r.diff)}</td>
                   <td class="num" style="color:var(--gold)">${r.pim != null ? r.pim : '—'}</td>
                   <td class="num">${r.pim_pg != null ? r.pim_pg.toFixed(2) : '—'}</td>
+                  <td class="num" style="white-space:nowrap">${ppCell}</td>
+                  <td class="num" style="white-space:nowrap">${pkCell}</td>
+                  <td class="num">${shgCell}</td>
                 </tr>
-              `).join('') : '<tr><td colspan="11" style="color:var(--text-dim)">No division data for this filter.</td></tr>'}
+              `;
+              }).join('') : '<tr><td colspan="14" style="color:var(--text-dim)">No division data for this filter.</td></tr>'}
             </tbody>
           </table>
         </div>

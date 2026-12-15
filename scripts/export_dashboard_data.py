@@ -2475,6 +2475,7 @@ def main():
     # Attach per-season estimated special teams directly to seasons[] for Overview Timeline & Season Explorer
     st_reg_by_sid = {r["season_id"]: r for r in special_teams["regular"]["by_season"]}
     st_po_by_sid = {r["season_id"]: r for r in special_teams["playoffs"]["by_season"]}
+    st_all_by_sid = {r["season_id"]: r for r in special_teams["all"]["by_season"]}
     for s in seasons:
         sid = s["season_id"]
         sr = st_reg_by_sid.get(sid)
@@ -2489,6 +2490,48 @@ def main():
             "kills": sp["kills"], "pko": sp["pko"], "ppga": sp["ppga"], "pk_pct": sp["pk_pct"],
             "shg": sp["shg"], "shga": sp["shga"], "net_st": sp["net_st"],
         } if sp else None
+
+    # Attach aggregated estimated Special Teams results onto splits["by_division"]
+    sids_by_div_all = defaultdict(set)
+    for sid, dname in div_by_sid.items():
+        sids_by_div_all[dname].add(sid)
+
+    def _agg_div_st(dname: str, st_map: dict) -> dict | None:
+        gp_d = ppg_d = ppo_d = kills_d = pko_d = ppga_d = shg_d = shga_d = 0
+        for sid in sids_by_div_all.get(dname, ()):
+            row = st_map.get(sid)
+            if not row:
+                continue
+            gp_d += row["gp"]
+            ppg_d += row["ppg"]
+            ppo_d += row["ppo"]
+            kills_d += row["kills"]
+            pko_d += row["pko"]
+            ppga_d += row["ppga"]
+            shg_d += row["shg"]
+            shga_d += row["shga"]
+        if gp_d == 0:
+            return None
+        return {
+            "gp": gp_d,
+            "ppg": ppg_d, "ppo": ppo_d,
+            "pp_pct": round(100.0 * ppg_d / ppo_d, 1) if ppo_d else 0.0,
+            "kills": kills_d, "pko": pko_d, "ppga": ppga_d,
+            "pk_pct": round(100.0 * kills_d / pko_d, 1) if pko_d else 0.0,
+            "shg": shg_d, "shga": shga_d,
+            "net_st": (ppg_d + shg_d) - (ppga_d + shga_d),
+        }
+
+    div_st_src = {
+        "all": st_all_by_sid,
+        "regular": st_reg_by_sid,
+        "playoffs_all": st_po_by_sid,
+        "playoffs_boxscore": st_po_by_sid,
+    }
+    for dmode, dlist in splits["by_division"].items():
+        src_map = div_st_src[dmode]
+        for entry in dlist:
+            entry["st"] = _agg_div_st(entry["label"], src_map)
 
     # Attach career estimated PPG & SHG directly onto skaters_career for the main Leaderboards
     st_reg_sk = {r["player_name"]: r for r in special_teams["regular"]["skater_leaders"]}
