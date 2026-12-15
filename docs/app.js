@@ -102,6 +102,7 @@
 
   const shortSeason = (lbl) => String(lbl || '').replace(/^(?:Winter|Summer)\s+/i, '');
   const shortDiv = (d) => String(d || '').replace(/Recreational\s+Group\s*/i, 'RG ');
+  const shortRink = (r) => String(r || '').replace(/^Tire World\s*-\s*/i, '').replace(/\s+Rink$/i, '');
 
   const destroyChart = (key) => {
     const ch = state.charts.get(key);
@@ -270,14 +271,16 @@
         wrap.classList.toggle('is-scrollable', canScroll);
         if (canScroll) {
           wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
+          wrap.classList.toggle('is-scrolled', wrap.scrollLeft > 12);
         } else {
-          wrap.classList.remove('at-end');
+          wrap.classList.remove('at-end', 'is-scrolled');
         }
         if (!wrap.dataset.scrollBound) {
           wrap.dataset.scrollBound = '1';
           wrap.addEventListener('scroll', () => {
             if (wrap.classList.contains('is-scrollable')) {
               wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
+              wrap.classList.toggle('is-scrolled', wrap.scrollLeft > 12);
             }
           }, { passive: true });
         }
@@ -532,7 +535,7 @@
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
-                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th>Leading BD Scorers</th><th>Rink</th><th class="num">Result</th></tr></thead>
+                    <thead><tr><th>Date</th><th>Type</th><th>Opponent</th><th>Top Scorers</th><th class="hide-mobile">Rink</th><th class="num">Result</th></tr></thead>
                     <tbody>
                       ${otd.games.map((g) => {
                         const fmtSc = (l) => {
@@ -549,7 +552,7 @@
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
                           <td style="font-size:12px">${leadersHtml}</td>
-                          <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk || '—')}</td>
+                          <td class="hide-mobile" style="font-size:12px;color:var(--text-muted)" title="${esc(g.rk || '')}">${esc(shortRink(g.rk) || '—')}</td>
                           <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
                         </tr>
                       `;
@@ -1332,10 +1335,10 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
+                <th class="hide-mobile">#</th>
                 ${th('player_name', 'Player', false)}
-                ${th('seasons', 'Seasons')}
-                ${!isPo ? '<th>Span</th>' : ''}
+                ${th('seasons', 'Ssn')}
+                ${!isPo ? '<th class="hide-mobile">Span</th>' : ''}
                 ${th('gp', 'GP')}
                 ${th('g', 'G')}
                 ${th('a', 'A')}
@@ -1345,8 +1348,8 @@
                 ${th('pp_g', 'PPG*')}
                 ${th('sh_g', 'SHG*')}
                 ${th('gwg', 'GWG*')}
-                ${th('hat_tricks', 'Hat Tricks')}
-                ${!isPo ? th('multi_pt_games', '2+ Pt Gms') : ''}
+                ${th('hat_tricks', 'HT')}
+                ${!isPo ? th('multi_pt_games', '2+P') : ''}
               </tr>
             </thead>
             <tbody>
@@ -1357,10 +1360,10 @@
                 const gtCode = isPo ? 'P' : 'R';
                 return `
                 <tr>
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
                   <td class="num">${isPo ? p.po_seasons : p.seasons}</td>
-                  ${!isPo ? `<td style="font-size:12px;color:var(--text-muted)">${p.first_season ? p.first_season.slice(0, 4) : ''}–${p.last_season ? p.last_season.slice(0, 4) : ''}</td>` : ''}
+                  ${!isPo ? `<td class="hide-mobile" style="font-size:12px;color:var(--text-muted)">${p.first_season ? p.first_season.slice(0, 4) : ''}–${p.last_season ? p.last_season.slice(0, 4) : ''}</td>` : ''}
                   <td class="num">${isPo ? p.po_gp : p.gp}</td>
                   <td class="num">${isPo ? p.po_g : p.g}</td>
                   <td class="num">${isPo ? p.po_a : p.a}</td>
@@ -1670,19 +1673,19 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
+                <th class="hide-mobile">#</th>
                 ${thC('player_name', 'Player', false)}
-                ${thC('p3', '3rd Per G')}
-                ${thC('last2', 'Final 2 Min')}
-                ${thC('gtg', 'Game-Tying (GTG)')}
+                ${thC('p3', 'P3 G')}
+                ${thC('last2', '≤2m')}
+                ${thC('gtg', 'GTG')}
                 ${thC('gwg', 'GWG')}
-                ${thC('first', 'Opening Goal (1st)')}
+                ${thC('first', '1st G')}
               </tr>
             </thead>
             <tbody>
               ${rows.map((r, i) => `
                 <tr>
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
                   <td class="num">${mkBtn(r.player_name, 'p3', r.p3, 'var(--cyan)')}</td>
                   <td class="num">${mkBtn(r.player_name, 'last2', r.last2, '#f87171')}</td>
@@ -1722,23 +1725,23 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
+                <th class="hide-mobile">#</th>
                 ${thI('player_name', 'Player', false)}
-                ${thI('seasons', 'Seasons')}
+                ${thI('seasons', 'Ssn')}
                 ${thI('with_gp', 'WITH GP')}
-                <th>WITH (W-L-T)</th>
-                ${thI('with_pts_pct', 'WITH Pts%')}
+                <th>WITH</th>
+                ${thI('with_pts_pct', 'WITH%')}
                 ${thI('with_diff_pg', 'WITH +/-')}
                 ${thI('wo_gp', 'W/O GP')}
-                <th>W/O (W-L-T)</th>
-                ${thI('wo_pts_pct', 'W/O Pts%')}
-                ${thI('delta_pts_pct', 'Impact (Pts%)')}
+                <th>W/O</th>
+                ${thI('wo_pts_pct', 'W/O%')}
+                ${thI('delta_pts_pct', 'Impact')}
               </tr>
             </thead>
             <tbody>
               ${rows.map((r, i) => `
                 <tr>
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
                   <td class="num">${r.seasons}</td>
                   <td class="num">${r.with_gp}</td>
@@ -1777,17 +1780,17 @@
           <table class="data-table">
             <thead>
               <tr>
-                ${thJ('sort_num', 'Jersey #', false)}
-                <th>Current / Last Worn By</th>
+                ${thJ('sort_num', '#', false)}
+                <th>Current / Last</th>
                 ${thJ('players_count', 'Players')}
-                ${thJ('seasons_count', 'Seasons')}
+                ${thJ('seasons_count', 'Ssn')}
                 ${thJ('gp', 'GP')}
                 ${thJ('g', 'G')}
                 ${thJ('a', 'A')}
                 ${thJ('pts', 'Pts')}
                 ${thJ('ppg', 'P/G')}
                 ${thJ('pim', 'PIM')}
-                <th>Top Scorer in #</th>
+                <th>Top Scorer</th>
               </tr>
             </thead>
             <tbody>
@@ -2583,13 +2586,13 @@
               <tr>
                 ${thS('season_id', 'Season', false)}
                 ${thS('gp', 'GP')}
-                ${thS('ppg', 'PP (Ratio)')}
+                ${thS('ppg', 'PP')}
                 ${thS('pp_pct', 'PP%')}
-                ${thS('kills', 'PK (Ratio)')}
+                ${thS('kills', 'PK')}
                 ${thS('pk_pct', 'PK%')}
                 ${thS('shg', 'SHG')}
                 ${thS('shga', 'SHGA')}
-                ${thS('net_st', 'Net ST')}
+                ${thS('net_st', 'Net')}
               </tr>
             </thead>
             <tbody>
@@ -2628,7 +2631,7 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
+                <th class="hide-mobile">#</th>
                 ${thP('player_name', 'Player', false)}
                 ${thP('ppg', 'PPG')}
                 ${thP('ppa', 'PPA')}
@@ -2642,7 +2645,7 @@
             <tbody>
               ${sortedSkaters.length ? sortedSkaters.map((p, i) => `
                 <tr>
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
                   <td class="num">${p.ppg ? `<button class="link-btn" style="color:var(--cyan);font-weight:700" title="View ${p.ppg} estimated PP goal${p.ppg === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|ppg|${gtFilter}|">${p.ppg}</button>` : '<span style="color:var(--text-dim)">0</span>'}</td>
                   <td class="num">${p.ppa || '<span style="color:var(--text-dim)">0</span>'}</td>
@@ -2877,7 +2880,7 @@
                   <td class="center">${resultBadge(r.result)}</td>
                   <td><button class="link-btn" data-open-opp-team="${esc(r.opponent)}">${esc(r.opponent)}</button></td>
                   <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(r.date_iso)} ${r.game_type === 'playoff' ? '<span class="badge badge-gold">PO</span>' : ''}</td>
-                  <td style="font-size:12px;color:var(--text-muted)">${esc(showGoalie ? (r.bd_goalie || '—') : r.rink)}</td>
+                  <td style="font-size:12px;color:var(--text-muted)" title="${esc(showGoalie ? (r.bd_goalie || '') : (r.rink || ''))}">${esc(showGoalie ? (r.bd_goalie || '—') : shortRink(r.rink))}</td>
                 </tr>
               `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No games in this category.</td></tr>'}
             </tbody>
@@ -3269,7 +3272,7 @@
                 <tr class="${g.has_gamesheet ? 'clickable' : ''}" ${g.has_gamesheet ? `data-open-game="${meta.season_id}:${g.game_id}:regular"` : ''}>
                   <td style="white-space:nowrap">${esc(g.date_iso || g.date_raw)}</td>
                   <td style="white-space:nowrap;color:var(--text-muted)">${esc(g.time_raw)}</td>
-                  <td>${esc(g.rink)}</td>
+                  <td title="${esc(g.rink || '')}">${esc(shortRink(g.rink))}</td>
                   <td>${g.result === 'BYE' ? '—' : (g.is_blue_devils_home ? '<span class="badge badge-blue">HOME</span>' : '<span class="badge badge-muted">AWAY</span>')}</td>
                   <td><strong>${esc(g.opponent_name)}</strong></td>
                   <td class="num">${g.bd_score != null ? `<strong>${g.bd_score} - ${g.opp_score}</strong>` : '—'}</td>
@@ -3494,22 +3497,22 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
-                ${th('player_name', 'Opponent Player', false)}
-                <th>Teams Faced</th>
-                ${th('gp', 'GP vs BD')}
+                <th class="hide-mobile">#</th>
+                ${th('player_name', 'Opponent', false)}
+                <th>Teams</th>
+                ${th('gp', 'GP')}
                 ${th('g', 'G')}
                 ${th('a', 'A')}
                 ${th('pts', 'Pts')}
-                ${th('ppg', 'PPG')}
-                ${th('hat_tricks', 'Hat Tricks')}
+                ${th('ppg', 'P/G')}
+                ${th('hat_tricks', 'HT')}
                 ${th('pim', 'PIM')}
               </tr>
             </thead>
             <tbody>
               ${visibleRows.map((p, i) => `
                 <tr>
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-opp="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
                   <td style="font-size:12px;color:var(--text-muted);max-width:260px">${esc(p.teams_str)}</td>
                   <td class="num">${p.gp}</td>
@@ -3564,22 +3567,22 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>#</th>
-                ${th('player_name', 'Opponent Goalie', false)}
-                <th>Teams Faced</th>
+                <th class="hide-mobile">#</th>
+                ${th('player_name', 'Goalie', false)}
+                <th>Teams</th>
                 ${th('gp', 'GP')}
-                ${th('opp_w', 'Opp W')}
-                ${th('opp_l', 'Opp L')}
+                ${th('opp_w', 'W')}
+                ${th('opp_l', 'L')}
                 ${th('opp_t', 'T')}
-                ${th('ga', 'BD Goals')}
-                ${th('gaa', 'GAA vs BD')}
-                ${th('sho', 'ShO vs BD')}
+                ${th('ga', 'GA')}
+                ${th('gaa', 'GAA')}
+                ${th('sho', 'ShO')}
               </tr>
             </thead>
             <tbody>
               ${rows.map((g, i) => `
                 <tr class="clickable" data-open-opp-goalie="${esc(g.player_name)}">
-                  <td class="num">${i + 1}</td>
+                  <td class="num hide-mobile">${i + 1}</td>
                   <td><button class="link-btn" data-open-opp-goalie="${esc(g.player_name)}">${esc(g.player_name)}</button></td>
                   <td style="font-size:12px;color:var(--text-muted);max-width:240px">${esc(g.teams_str)}</td>
                   <td class="num"><strong>${g.gp}</strong></td>
@@ -4152,8 +4155,8 @@
             <thead>
               <tr>
                 <th>Division</th>
-                <th class="num">Seasons</th>
-                <th>Span</th>
+                <th class="num">Ssn</th>
+                <th class="hide-mobile">Span</th>
                 <th class="num">GP</th>
                 <th class="num">Record</th>
                 <th class="num">Pts%</th>
@@ -4183,7 +4186,7 @@
                 <tr>
                   <td><strong>${esc(r.label)}</strong></td>
                   <td class="num">${r.seasons}</td>
-                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
+                  <td class="hide-mobile" style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
                   <td class="num">${r.gp}</td>
                   <td class="num">${fmtRec(r)}</td>
                   <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
@@ -6245,6 +6248,19 @@
       const { tab, seasonId } = parseHash();
       switchTab(tab, seasonId);
     });
+
+    // Floating "↑ Tabs" button on mobile after scrolling down
+    const topBtn = document.getElementById('mobile-top-btn');
+    if (topBtn) {
+      const syncTopBtn = () => {
+        topBtn.classList.toggle('hidden', window.scrollY < 320);
+      };
+      window.addEventListener('scroll', syncTopBtn, { passive: true });
+      topBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      syncTopBtn();
+    }
 
     try {
       await loadCore();

@@ -1079,6 +1079,10 @@ table.data-table tbody tr.clickable {
 }
 
 /* Responsive */
+.mobile-top-btn {
+  display: none;
+}
+
 @media (max-width: 960px) {
   .grid-4, .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1317,6 +1321,77 @@ table.data-table tbody tr.clickable {
   }
 
   /* Full-width bottom-sheet style modals on phones */
+  .hide-mobile {
+    display: none !important;
+  }
+
+  .mobile-top-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    position: fixed;
+    right: 14px;
+    bottom: 16px;
+    z-index: 90;
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(56, 189, 248, 0.55);
+    background: rgba(15, 31, 61, 0.92);
+    backdrop-filter: blur(8px);
+    color: #e0f2fe;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+  }
+
+  .mobile-top-btn.hidden {
+    display: none;
+  }
+
+  /* Clear Swipe → cue on wide tables that disappears once scrolling starts */
+  .table-wrap.is-scrollable:not(.at-end):not(.is-scrolled)::before {
+    content: 'Swipe →';
+    position: sticky;
+    left: calc(100% - 66px);
+    top: 4px;
+    float: right;
+    z-index: 6;
+    margin-bottom: -20px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(14, 30, 58, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    pointer-events: none;
+  }
+
+  .modal-body .grid-4,
+  .modal-body .grid-3 {
+    gap: 7px;
+  }
+
+  .modal-body .kpi-card {
+    padding: 8px 10px;
+  }
+
+  .modal-body .kpi-label {
+    font-size: 9.5px;
+  }
+
+  .modal-body .kpi-value {
+    font-size: 19px;
+    margin-top: 2px;
+  }
+
+  .modal-body .kpi-detail {
+    font-size: 10.5px;
+  }
+
   .modal-backdrop {
     padding: 0;
     align-items: flex-end;
