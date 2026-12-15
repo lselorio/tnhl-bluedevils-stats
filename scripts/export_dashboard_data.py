@@ -2926,6 +2926,125 @@ def main():
                 },
             })
 
+    # --- Season Pace Comparison ("Through Game N" Team & Player Historical Rankings) ---
+    season_pace = None
+    if in_prog_season and (in_prog_season.get("gp") or 0) > 0:
+        cur_sid = in_prog_season["season_id"]
+        cur_term = (in_prog_season.get("term") or "winter").lower()
+        n_gp = int(in_prog_season["gp"])
+        full_len = 13 if cur_term == "summer" else 22
+
+        # Group all completed regular-season games chronologically per season
+        reg_by_sid_chron = defaultdict(list)
+        for g in sorted(reg_games, key=lambda x: (x["season_id"], x["date_iso"] or "", x["game_id"] or 0)):
+            reg_by_sid_chron[g["season_id"]].append(g)
+
+        first_n_gids_by_sid = {}
+        all_team_starts = []
+        for sid, glist in reg_by_sid_chron.items():
+            if len(glist) < n_gp:
+                continue
+            sub = glist[:n_gp]
+            first_n_gids_by_sid[sid] = {g["game_id"] for g in sub}
+            w_n = sum(1 for g in sub if g["result"] == "W")
+            l_n = sum(1 for g in sub if g["result"] == "L")
+            t_n = sum(1 for g in sub if g["result"] == "T")
+            gf_n = sum(g["bd_score"] or 0 for g in sub)
+            ga_n = sum(g["opp_score"] or 0 for g in sub)
+            pts_n = w_n * 2 + t_n
+            sm = season_meta_map.get(sid, {})
+            all_team_starts.append({
+                "sid": sid,
+                "label": sm.get("label") or sid,
+                "term": (sm.get("term") or "").lower(),
+                "division": sm.get("division_name") or "",
+                "w": w_n, "l": l_n, "t": t_n,
+                "pts": pts_n, "gf": gf_n, "ga": ga_n, "diff": gf_n - ga_n,
+                "final_rec": f"{sm.get('w', 0)}-{sm.get('l', 0)}-{sm.get('t', 0)}" if sm.get("status") == "played" else "Live",
+                "playoff_finish": sm.get("playoff_finish") or "",
+                "is_cur": sid == cur_sid,
+            })
+
+        # Player stats through first N team games of each qualifying season
+        p_starts_map = defaultdict(lambda: {"gp": 0, "g": 0, "a": 0, "pts": 0})
+        for r in gps_reg_ordered:
+            sid = r["season_id"]
+            if sid in first_n_gids_by_sid and r["game_id"] in first_n_gids_by_sid[sid]:
+                d = p_starts_map[(sid, r["player_name"])]
+                d["gp"] += 1
+                d["g"] += r["g"] or 0
+                d["a"] += r["a"] or 0
+                d["pts"] += r["pts"] or 0
+
+        all_player_starts = [{
+            "sid": sid,
+            "label": (season_meta_map.get(sid) or {}).get("label") or sid,
+            "term": ((season_meta_map.get(sid) or {}).get("term") or "").lower(),
+            "player_name": nm,
+            "is_cur": sid == cur_sid,
+            **d,
+        } for (sid, nm), d in p_starts_map.items()]
+
+        def _build_pace_scope(term_filter: str | None) -> dict:
+            ts = [dict(x) for x in all_team_starts if (not term_filter or x["term"] == term_filter)]
+            ts.sort(key=lambda x: (-x["pts"], -x["w"], -x["diff"], -x["gf"], x["sid"]))
+            for idx, row in enumerate(ts, 1):
+                row["rank"] = idx
+                row["pts_tied_rank"] = sum(1 for y in ts if y["pts"] > row["pts"]) + 1
+                row["pts_tied_cnt"] = sum(1 for y in ts if y["pts"] == row["pts"])
+            cur_team_row = next((x for x in ts if x["is_cur"]), None)
+
+            # Top 8 + guarantee current season is included
+            ts_top = ts[:8]
+            if cur_team_row and not any(x["is_cur"] for x in ts_top):
+                ts_top = ts[:7] + [cur_team_row]
+
+            ps = [dict(x) for x in all_player_starts if (not term_filter or x["term"] == term_filter)]
+            ps_pts = sorted(ps, key=lambda x: (-x["pts"], -x["g"], x["gp"], x["sid"]))
+            ps_g = sorted(ps, key=lambda x: (-x["g"], -x["pts"], x["gp"], x["sid"]))
+            for idx, row in enumerate(ps_pts, 1):
+                row["rank_pts"] = idx
+            for idx, row in enumerate(ps_g, 1):
+                row["rank_g"] = idx
+
+            cur_top_pts = next((x for x in ps_pts if x["is_cur"]), None)
+            cur_top_g = next((x for x in ps_g if x["is_cur"]), None)
+
+            pts_top = ps_pts[:8]
+            if cur_top_pts and not any(x["is_cur"] for x in pts_top):
+                pts_top = ps_pts[:7] + [cur_top_pts]
+            g_top = ps_g[:8]
+            if cur_top_g and not any(x["is_cur"] for x in g_top):
+                g_top = ps_g[:7] + [cur_top_g]
+
+            return {
+                "seasons_compared": len(ts),
+                "player_seasons_compared": len(ps),
+                "cur_team": cur_team_row,
+                "team_top": ts_top,
+                "cur_top_pts": cur_top_pts,
+                "cur_top_g": cur_top_g,
+                "players_pts_top": pts_top,
+                "players_g_top": g_top,
+            }
+
+        # Single-season same-term records for pace context
+        ssr_term = single_season_records.get(cur_term, {})
+        rec_g_row = (ssr_term.get("goals") or [None])[0]
+        rec_pts_row = (ssr_term.get("points") or [None])[0]
+
+        season_pace = {
+            "season_id": cur_sid,
+            "season_label": in_prog_season["label"],
+            "term": cur_term,
+            "games_played": n_gp,
+            "season_length": full_len,
+            "record_goals": {"player_name": rec_g_row["player_name"], "val": rec_g_row["g"], "season_label": rec_g_row["season_label"]} if rec_g_row else None,
+            "record_points": {"player_name": rec_pts_row["player_name"], "val": rec_pts_row["pts"], "season_label": rec_pts_row["season_label"]} if rec_pts_row else None,
+            "all": _build_pace_scope(None),
+            "same_term": _build_pace_scope(cur_term),
+        }
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
@@ -2968,6 +3087,7 @@ def main():
         "lineup_impact": lineup_impact,
         "milestones_watch": milestones_watch,
         "upcoming_games": upcoming_games,
+        "season_pace": season_pace,
         "penalties": penalties,
         "special_teams": special_teams,
         "playoff_boxscore_games": playoff_boxscore_games,

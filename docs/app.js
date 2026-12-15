@@ -43,6 +43,8 @@
     impactMinGp: 20,
     impactSort: { col: 'delta_pts_pct', dir: 'desc' },
     upcomingIdx: 0,
+    paceScope: 'all',             // 'all' | 'same_term'
+    pacePlayerMetric: 'points',   // 'points' | 'goals'
   };
 
   // ---- Utilities ----
@@ -544,6 +546,118 @@
         `;
       })()}
 
+      ${(() => {
+        const sp = cur && state.core.season_pace;
+        if (!sp || !sp.games_played) return '';
+        const hasBothScopes = sp.all && sp.same_term && sp.all.seasons_compared !== sp.same_term.seasons_compared;
+        const scopeKey = hasBothScopes ? state.paceScope : 'same_term';
+        const sc = sp[scopeKey] || sp.all;
+        if (!sc || !sc.cur_team) return '';
+        const termLbl = sp.term === 'summer' ? 'Summer' : 'Winter';
+        const scopeLbl = scopeKey === 'all' ? `All ${sc.seasons_compared} Seasons` : `${sc.seasons_compared} ${termLbl} Seasons`;
+        const ct = sc.cur_team;
+        const cg = sc.cur_top_g;
+        const cp = sc.cur_top_pts;
+        const scale = sp.season_length / sp.games_played;
+        const ord = (n) => {
+          const s = ['th', 'st', 'nd', 'rd'];
+          const v = n % 100;
+          return n + (s[(v - 20) % 10] || s[v] || s[0]);
+        };
+        const teamRankTxt = ct.pts_tied_cnt > 1 ? `T-${ord(ct.pts_tied_rank)}` : ord(ct.rank);
+        const pMetric = state.pacePlayerMetric;
+        const pRows = pMetric === 'goals' ? sc.players_g_top : sc.players_pts_top;
+        return `
+          <div class="card mb-24">
+            <div class="controls-bar" style="margin-bottom:12px">
+              <h3 class="card-title" style="margin:0">
+                Season Pace Check — Through Game ${sp.games_played}
+                <small>${esc(sp.season_label)} compared to every franchise season after ${sp.games_played} GP (${esc(scopeLbl)})</small>
+              </h3>
+              ${hasBothScopes ? `
+                <div class="pill-group" id="ov-pace-scope-pills">
+                  <button class="pill-btn ${scopeKey === 'all' ? 'active' : ''}" data-ps="all">All Seasons (${sp.all.seasons_compared})</button>
+                  <button class="pill-btn ${scopeKey === 'same_term' ? 'active' : ''}" data-ps="same_term">${termLbl} Only (${sp.same_term.seasons_compared})</button>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="grid grid-3 mb-16">
+              <div class="kpi-card green">
+                <div class="kpi-label">Team Start Through ${sp.games_played} GP</div>
+                <div class="kpi-value">${ct.w}-${ct.l}-${ct.t} <span style="font-size:15px;color:var(--cyan)">(${teamRankTxt} in Pts)</span></div>
+                <div class="kpi-detail">${ct.pts} Pts • ${ct.gf}-${ct.ga} (${fmtDiff(ct.diff)}) • ${sp.season_length}-GP pace: <strong>${Math.round(ct.pts * scale)} Pts, ${Math.round(ct.gf * scale)} GF</strong></div>
+              </div>
+              ${cg ? `
+                <div class="kpi-card gold">
+                  <div class="kpi-label">Top Goal Pace (${esc(cg.player_name)})</div>
+                  <div class="kpi-value">${cg.g} G <span style="font-size:15px;color:#fbbf24">(${ord(cg.rank_g)} of ${sc.player_seasons_compared})</span></div>
+                  <div class="kpi-detail">${cg.gp} GP • ${sp.season_length}-GP pace: <strong>${Math.round(cg.g * scale)} G</strong>${sp.record_goals ? ` (${termLbl} rec: ${sp.record_goals.val} G, ${esc(sp.record_goals.player_name)})` : ''}</div>
+                </div>
+              ` : ''}
+              ${cp ? `
+                <div class="kpi-card">
+                  <div class="kpi-label">Top Point Pace (${esc(cp.player_name)})</div>
+                  <div class="kpi-value">${cp.pts} Pts <span style="font-size:15px;color:var(--cyan)">(${ord(cp.rank_pts)} of ${sc.player_seasons_compared})</span></div>
+                  <div class="kpi-detail">${cp.g}G-${cp.a}A in ${cp.gp} GP • ${sp.season_length}-GP pace: <strong>${Math.round(cp.pts * scale)} Pts</strong>${sp.record_points ? ` (${termLbl} rec: ${sp.record_points.val} P)` : ''}</div>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="grid grid-2">
+              <div>
+                <h4 style="margin:0 0 8px;color:var(--cyan);font-size:13px">Best Team Starts Through Game ${sp.games_played}</h4>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead><tr><th class="num">#</th><th>Season</th><th class="num">W-L-T</th><th class="num">Pts</th><th class="num">GF-GA</th><th class="num">Final</th></tr></thead>
+                    <tbody>
+                      ${sc.team_top.map((r) => `
+                        <tr class="clickable ${r.is_cur ? 'highlight-row' : ''}" data-open-season="${r.sid}">
+                          <td class="num">${r.rank}</td>
+                          <td style="white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(r.label)}</button>${r.is_cur ? ' <span class="badge badge-w">LIVE</span>' : ''}</td>
+                          <td class="num" style="white-space:nowrap">${r.w}-${r.l}-${r.t}</td>
+                          <td class="num"><strong>${r.pts}</strong></td>
+                          <td class="num" style="white-space:nowrap">${r.gf}-${r.ga}</td>
+                          <td class="num" style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.final_rec)}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div>
+                <div class="controls-bar" style="margin-bottom:8px">
+                  <h4 style="margin:0;color:#fbbf24;font-size:13px">Best Individual Starts Through Team Game ${sp.games_played}</h4>
+                  <div class="pill-group" id="ov-pace-metric-pills">
+                    <button class="pill-btn ${pMetric === 'points' ? 'active' : ''}" data-pm="points" style="padding:3px 9px;font-size:11px">Points</button>
+                    <button class="pill-btn ${pMetric === 'goals' ? 'active' : ''}" data-pm="goals" style="padding:3px 9px;font-size:11px">Goals</button>
+                  </div>
+                </div>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead><tr><th class="num">#</th><th>Player</th><th>Season</th><th class="num">GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th></tr></thead>
+                    <tbody>
+                      ${pRows.map((r) => `
+                        <tr class="${r.is_cur ? 'highlight-row' : ''}">
+                          <td class="num">${pMetric === 'goals' ? r.rank_g : r.rank_pts}</td>
+                          <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button>${r.is_cur ? ' <span class="badge badge-w">LIVE</span>' : ''}</td>
+                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${r.sid}">${esc(r.label)}</button></td>
+                          <td class="num">${r.gp}</td>
+                          <td class="num">${pMetric === 'goals' ? `<strong style="color:#fbbf24">${r.g}</strong>` : r.g}</td>
+                          <td class="num">${r.a}</td>
+                          <td class="num">${pMetric === 'points' ? `<strong style="color:var(--cyan)">${r.pts}</strong>` : `<strong>${r.pts}</strong>`}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      })()}
+
       <div class="card mb-24">
         <h3 class="card-title">Championships, Finals &amp; First-Place Banners <small>Click any banner to open that season</small></h3>
         <div class="banners-row">
@@ -758,6 +872,18 @@
     el.querySelectorAll('#ov-upcoming-pills .pill-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.upcomingIdx = parseInt(btn.dataset.ugIdx, 10) || 0;
+        renderOverview();
+      });
+    });
+    el.querySelectorAll('#ov-pace-scope-pills .pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.paceScope = btn.dataset.ps;
+        renderOverview();
+      });
+    });
+    el.querySelectorAll('#ov-pace-metric-pills .pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.pacePlayerMetric = btn.dataset.pm;
         renderOverview();
       });
     });
