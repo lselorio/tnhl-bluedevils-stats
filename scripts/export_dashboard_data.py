@@ -2925,8 +2925,23 @@ def main():
                 m_num = int(diso[5:7]) if diso[5:7].isdigit() else 0
 
             mm_dd = diso[5:10]
-            otd_games = sorted(hist_by_mmdd.get(mm_dd, []), key=lambda x: (x["d"], x["gid"] or 0), reverse=True)
-            otd_summary = make_split_entry(date_short, [
+            try:
+                w_start = d_obj - dt.timedelta(days=3)
+                w_end = d_obj + dt.timedelta(days=3)
+                week_mmdds = [(d_obj + dt.timedelta(days=delta)).strftime("%m-%d") for delta in range(-3, 4)]
+                if w_start.month == w_end.month:
+                    week_label = f"{w_start.strftime('%b')} {w_start.day}–{w_end.day}"
+                else:
+                    week_label = f"{w_start.strftime('%b')} {w_start.day} – {w_end.strftime('%b')} {w_end.day}"
+            except Exception:
+                week_mmdds = [mm_dd]
+                week_label = date_short
+
+            otd_raw = []
+            for wm in week_mmdds:
+                otd_raw.extend(hist_by_mmdd.get(wm, []))
+            otd_games = sorted(otd_raw, key=lambda x: (x["d"], x["gid"] or 0), reverse=True)
+            otd_summary = make_split_entry(week_label, [
                 {"result": x["res"], "gf": x["gf"], "ga": x["ga"]} for x in otd_games
             ])
 
@@ -2994,7 +3009,8 @@ def main():
                     "month": _slim_split(month_reg_map.get(m_num)),
                 },
                 "on_this_date": {
-                    "label": date_short,
+                    "label": week_label,
+                    "exact_label": date_short,
                     "summary": {
                         "gp": otd_summary["gp"], "w": otd_summary["w"], "l": otd_summary["l"],
                         "t": otd_summary["t"], "otl": otd_summary["otl"],
@@ -3005,6 +3021,7 @@ def main():
                         "sid": x["sid"], "slbl": x["slbl"], "gid": x["gid"], "gt": x["gt"],
                         "d": x["d"], "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],
                         "sc": x["sc"], "res": x["res"], "bs": x["bs"],
+                        "exact": 1 if x["d"][5:10] == mm_dd else 0,
                         "leaders": _top_bd_scorers(x["sid"], x["gid"]) if x["bs"] else [],
                     } for x in otd_games],
                 },

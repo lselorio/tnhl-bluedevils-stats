@@ -516,10 +516,10 @@
             <div>
               <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px">
                 <h4 style="margin:0;font-size:13px;color:var(--gold)">
-                  On This Date in Blue Devils History — ${esc(otd.label)}
+                  This Week in Blue Devils History — ${esc(otd.label)} <small style="color:var(--text-muted);font-weight:400">(±3 days around ${esc(otd.exact_label || ng.date_short)})</small>
                 </h4>
                 <span style="font-size:12px;color:var(--text-muted)">
-                  ${otdSum.gp ? `All-Time on ${esc(otd.label)}: <strong style="color:var(--text)">${fmtRec(otdSum)}</strong> (${otdSum.pts_pct.toFixed(1)}% • ${otdSum.gf} GF – ${otdSum.ga} GA)` : `First-ever Blue Devils game on ${esc(otd.label)}!`}
+                  ${otdSum.gp ? `All-Time (${esc(otd.label)}): <strong style="color:var(--text)">${fmtRec(otdSum)}</strong> (${otdSum.pts_pct.toFixed(1)}% • ${otdSum.gf} GF – ${otdSum.ga} GA)` : `No prior games during ${esc(otd.label)}`}
                 </span>
               </div>
               ${otd.games.length ? `
@@ -535,9 +535,10 @@
                         const leadersHtml = (g.leaders && g.leaders.length)
                           ? g.leaders.map(fmtSc).join(', ')
                           : (g.bs ? '<span style="font-size:12px;color:var(--text-dim)">Shut out</span>' : '<span style="color:var(--text-dim)">—</span>');
+                        const rowCls = [g.bs ? 'clickable' : '', g.exact ? 'highlight-row' : ''].filter(Boolean).join(' ');
                         return `
-                        <tr class="${g.bs ? 'clickable' : ''}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
-                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}</td>
+                        <tr class="${rowCls}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
+                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}${g.exact ? ' <span class="badge badge-gold">EXACT</span>' : ''}</td>
                           <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
