@@ -531,8 +531,51 @@
                 </h4>
                 <span style="font-size:12px;color:var(--text-muted)">
                   ${otdSum.gp ? `All-Time (${esc(otd.label)}): <strong style="color:var(--text)">${fmtRec(otdSum)}</strong> (${otdSum.pts_pct.toFixed(1)}% • ${otdSum.gf} GF – ${otdSum.ga} GA)` : `No prior games during ${esc(otd.label)}`}
+                  ${(otd.skaters && otd.skaters.length) ? ` &nbsp;•&nbsp; <button class="link-btn" style="font-size:12px" data-open-week-skaters="${ng.game_id}|p">All ${otd.skaters.length} skaters →</button>` : ''}
                 </span>
               </div>
+              ${(() => {
+                const sk = otd.skaters || [];
+                if (!sk.length) return '';
+                const buildBox = (title, key, col) => {
+                  const sorted = sk
+                    .filter((r) => (r[key] || 0) > 0)
+                    .sort((a, b) => (b[key] - a[key]) || (b.p - a.p) || (b.g - a.g) || a.n.localeCompare(b.n));
+                  const top3 = sorted.slice(0, 3);
+                  if (!top3.length) return '';
+                  const thirdVal = top3.length === 3 ? top3[2][key] : null;
+                  const extraList = thirdVal != null ? sorted.slice(3).filter((r) => r[key] === thirdVal) : [];
+                  let prevRank = 1;
+                  return `
+                    <div class="ng-leader-box">
+                      <div class="ng-trivia-lbl" style="margin-bottom:4px">${title}</div>
+                      ${top3.map((r, i) => {
+                        const rk = (i > 0 && r[key] === top3[i - 1][key]) ? prevRank : (i + 1);
+                        prevRank = rk;
+                        const extraHtml = (i === 2 && extraList.length > 0)
+                          ? ` <button class="link-btn" style="font-size:11px;color:var(--text-dim)" title="Also tied at ${thirdVal}: ${esc(extraList.map((e) => e.n).join(', '))}" data-open-week-skaters="${ng.game_id}|${key}">+${extraList.length}</button>`
+                          : '';
+                        return `
+                          <div class="ng-leader-row">
+                            <span class="ng-leader-left">
+                              <span class="ng-leader-rank">${rk}.</span>
+                              <button class="link-btn" style="font-size:12px" data-open-player="${esc(r.n)}">${esc(r.n)}</button>${extraHtml}
+                            </span>
+                            <span class="ng-leader-val" style="color:${col}">${r[key]}</span>
+                          </div>
+                        `;
+                      }).join('')}
+                    </div>
+                  `;
+                };
+                return `
+                  <div class="ng-leaders-grid">
+                    ${buildBox('Most GP', 'gp', 'var(--text)')}
+                    ${buildBox('Most Goals', 'g', '#34d399')}
+                    ${buildBox('Most Points', 'p', 'var(--cyan)')}
+                  </div>
+                `;
+              })()}
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
@@ -6209,6 +6252,69 @@
     );
   }
 
+  function openWeekSkatersModal(gameId, sortCol = 'p', sortDir = 'desc') {
+    const ug = (state.core.upcoming_games || []).find((g) => String(g.game_id) === String(gameId));
+    if (!ug || !ug.on_this_date || !ug.on_this_date.skaters || !ug.on_this_date.skaters.length) return;
+    const otd = ug.on_this_date;
+    const rows = [...otd.skaters].map((r) => ({ ...r, ppg: r.gp ? r.p / r.gp : 0 }));
+    const mult = sortDir === 'asc' ? 1 : -1;
+    rows.sort((a, b) => {
+      if (sortCol === 'n') return mult * a.n.localeCompare(b.n);
+      const diff = (a[sortCol] - b[sortCol]) * mult;
+      return diff !== 0 ? diff : ((b.p - a.p) || (b.g - a.g) || (b.gp - a.gp) || a.n.localeCompare(b.n));
+    });
+    const thBtn = (col, lbl, cls = 'num') => {
+      const active = sortCol === col;
+      const arrow = active ? (sortDir === 'desc' ? ' ▼' : ' ▲') : '';
+      return `<th class="${cls} sortable ${active ? 'sort-active' : ''}" data-wk-sort="${col}">${lbl}${arrow}</th>`;
+    };
+    openModal(
+      `
+        <h3 class="modal-title">This Week in History (${esc(otd.label)}) — All Skaters</h3>
+        <p class="modal-sub">${rows.length} Blue Devils players across ${otd.bs_gp || otd.games.length} boxscore game${(otd.bs_gp || otd.games.length) === 1 ? '' : 's'} (incl. goalies) • Click headers to sort</p>
+      `,
+      `
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="num">#</th>
+                ${thBtn('n', 'Player', '')}
+                ${thBtn('gp', 'GP')}
+                ${thBtn('g', 'G')}
+                ${thBtn('a', 'A')}
+                ${thBtn('p', 'Pts')}
+                ${thBtn('ppg', 'P/G')}
+                ${thBtn('pim', 'PIM')}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map((r, i) => `
+                <tr>
+                  <td class="num" style="color:var(--text-muted)">${i + 1}</td>
+                  <td><button class="link-btn" data-open-player="${esc(r.n)}">${esc(r.n)}</button></td>
+                  <td class="num">${r.gp}</td>
+                  <td class="num" style="${r.g > 0 ? 'color:#34d399;font-weight:600' : 'color:var(--text-dim)'}">${r.g}</td>
+                  <td class="num">${r.a}</td>
+                  <td class="num"><strong style="color:var(--cyan)">${r.p}</strong></td>
+                  <td class="num" style="color:var(--text-muted)">${r.ppg.toFixed(2)}</td>
+                  <td class="num" style="color:var(--text-muted)">${r.pim}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+    document.querySelectorAll('#modal-body [data-wk-sort]').forEach((th) => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.wkSort;
+        const nextDir = (col === sortCol && sortDir === 'desc') ? 'asc' : (col === 'n' && col !== sortCol ? 'asc' : 'desc');
+        openWeekSkatersModal(gameId, col, nextDir);
+      });
+    });
+  }
+
   function openHatTricksModal(playerName, scope = 'all') {
     const bg = state.core.best_games && state.core.best_games[scope];
     const rows = ((bg && bg.hat_tricks) || []).filter((r) => r.player_name === playerName);
@@ -6324,6 +6430,13 @@
     if (jerseyEl) {
       e.stopPropagation();
       openJerseyModal(jerseyEl.dataset.openJersey);
+      return;
+    }
+    const wkSkBtn = e.target.closest('[data-open-week-skaters]');
+    if (wkSkBtn) {
+      e.stopPropagation();
+      const [gid, col] = wkSkBtn.dataset.openWeekSkaters.split('|');
+      openWeekSkatersModal(gid, col || 'p', 'desc');
       return;
     }
     const htBtn = e.target.closest('[data-open-ht]');

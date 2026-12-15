@@ -2880,17 +2880,25 @@ def main():
                     "gp": r["gp"], "g": r["g"], "a": r["a"], "pts": r["pts"],
                 }
 
-        # Leading BD scorers per boxscore game (for "On This Date" summary)
+        # Leading BD scorers & full roster appearances per boxscore game (for "This Week in History")
         bd_scorers_by_game = defaultdict(list)
+        bd_roster_by_game = defaultdict(list)
         for r in c.execute("""
-            SELECT season_id, game_id, player_name, g, a, pts
+            SELECT season_id, game_id, player_name, g, a, pts, pim
             FROM game_player_stats
-            WHERE is_blue_devils = 1 AND COALESCE(pts, 0) > 0
+            WHERE is_blue_devils = 1
             ORDER BY season_id, game_id, pts DESC, g DESC, player_name
         """).fetchall():
-            bd_scorers_by_game[(r["season_id"], r["game_id"])].append({
-                "n": r["player_name"], "g": r["g"] or 0, "a": r["a"] or 0, "p": r["pts"] or 0,
-            })
+            rec_p = {
+                "n": r["player_name"],
+                "g": r["g"] or 0,
+                "a": r["a"] or 0,
+                "p": r["pts"] or 0,
+                "pim": r["pim"] or 0,
+            }
+            bd_roster_by_game[(r["season_id"], r["game_id"])].append(rec_p)
+            if rec_p["p"] > 0:
+                bd_scorers_by_game[(r["season_id"], r["game_id"])].append(rec_p)
 
         def _top_bd_scorers(sid: str, gid: int | None) -> list[dict]:
             rows_s = bd_scorers_by_game.get((sid, gid), [])
@@ -3016,6 +3024,30 @@ def main():
             otd_summary = make_split_entry(week_label, [
                 {"result": x["res"], "gf": x["gf"], "ga": x["ga"]} for x in otd_games
             ])
+            # Aggregate all Blue Devils appearances (including goalies) across boxscore games in this week
+            otd_skater_agg = {}
+            otd_bs_gp = 0
+            for x in otd_games:
+                if not x["bs"]:
+                    continue
+                otd_bs_gp += 1
+                gkey = (x["sid"], x["gid"])
+                seen_in_game = set()
+                for pr in bd_roster_by_game.get(gkey, []):
+                    nm = pr["n"]
+                    if nm not in otd_skater_agg:
+                        otd_skater_agg[nm] = {"n": nm, "gp": 0, "g": 0, "a": 0, "p": 0, "pim": 0}
+                    if nm not in seen_in_game:
+                        otd_skater_agg[nm]["gp"] += 1
+                        seen_in_game.add(nm)
+                    otd_skater_agg[nm]["g"] += pr["g"]
+                    otd_skater_agg[nm]["a"] += pr["a"]
+                    otd_skater_agg[nm]["p"] += pr["p"]
+                    otd_skater_agg[nm]["pim"] += pr["pim"]
+            otd_skaters = sorted(
+                otd_skater_agg.values(),
+                key=lambda r: (-r["p"], -r["g"], -r["gp"], r["n"]),
+            )
 
             # This season's prior meetings vs this opponent
             season_meetings = [{
@@ -3089,6 +3121,8 @@ def main():
                         "pts_pct": otd_summary["pts_pct"],
                         "gf": otd_summary["gf"], "ga": otd_summary["ga"], "diff": otd_summary["diff"],
                     },
+                    "bs_gp": otd_bs_gp,
+                    "skaters": otd_skaters,
                     "games": [{
                         "sid": x["sid"], "slbl": x["slbl"], "gid": x["gid"], "gt": x["gt"],
                         "d": x["d"], "tm": x.get("tm", ""), "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],

@@ -820,6 +820,54 @@ table.data-table tbody tr.clickable {
   }
 }
 
+.ng-leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ng-leader-box {
+  background: rgba(15, 23, 42, 0.52);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 8px 11px;
+}
+.ng-leader-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.ng-leader-left {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ng-leader-rank {
+  color: var(--text-dim);
+  font-size: 11px;
+  width: 14px;
+  flex-shrink: 0;
+}
+.ng-leader-val {
+  font-weight: 700;
+  color: var(--text);
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 640px) {
+  .ng-leaders-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
 .pos-diff { color: #34d399; font-weight: 600; }
 .neg-diff { color: #f87171; font-weight: 600; }
 
