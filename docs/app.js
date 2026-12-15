@@ -525,18 +525,28 @@
               ${otd.games.length ? `
                 <div class="table-wrap">
                   <table class="data-table">
-                    <thead><tr><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th>Rink</th><th class="num">Result</th></tr></thead>
+                    <thead><tr><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th>Leading BD Scorers</th><th>Rink</th><th class="num">Result</th></tr></thead>
                     <tbody>
-                      ${otd.games.map((g) => `
+                      ${otd.games.map((g) => {
+                        const fmtSc = (l) => {
+                          const stat = l.g && l.a ? `${l.g}G-${l.a}A` : l.g ? `${l.g}G` : `${l.a}A`;
+                          return `<button class="link-btn" style="font-size:12px" data-open-player="${esc(l.n)}">${esc(l.n)}</button> <span style="font-size:11px;color:var(--text-muted)">(${stat})</span>`;
+                        };
+                        const leadersHtml = (g.leaders && g.leaders.length)
+                          ? g.leaders.map(fmtSc).join(', ')
+                          : (g.bs ? '<span style="font-size:12px;color:var(--text-dim)">Shut out</span>' : '<span style="color:var(--text-dim)">—</span>');
+                        return `
                         <tr class="${g.bs ? 'clickable' : ''}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
                           <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}</td>
                           <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
                           <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                           <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                          <td style="font-size:12px">${leadersHtml}</td>
                           <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk || '—')}</td>
                           <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
                         </tr>
-                      `).join('')}
+                      `;
+                      }).join('')}
                     </tbody>
                   </table>
                 </div>

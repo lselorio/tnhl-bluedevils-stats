@@ -2816,6 +2816,28 @@ def main():
                     "gp": r["gp"], "g": r["g"], "a": r["a"], "pts": r["pts"],
                 }
 
+        # Leading BD scorers per boxscore game (for "On This Date" summary)
+        bd_scorers_by_game = defaultdict(list)
+        for r in c.execute("""
+            SELECT season_id, game_id, player_name, g, a, pts
+            FROM game_player_stats
+            WHERE is_blue_devils = 1 AND COALESCE(pts, 0) > 0
+            ORDER BY season_id, game_id, pts DESC, g DESC, player_name
+        """).fetchall():
+            bd_scorers_by_game[(r["season_id"], r["game_id"])].append({
+                "n": r["player_name"], "g": r["g"] or 0, "a": r["a"] or 0, "p": r["pts"] or 0,
+            })
+
+        def _top_bd_scorers(sid: str, gid: int | None) -> list[dict]:
+            rows_s = bd_scorers_by_game.get((sid, gid), [])
+            if not rows_s:
+                return []
+            top_pts = rows_s[0]["p"]
+            tied_top = [x for x in rows_s if x["p"] == top_pts]
+            if len(tied_top) >= 2:
+                return tied_top[:3]
+            return rows_s[:2]
+
         # Complete historical games index by MM-DD (regular + all playoffs)
         hist_by_mmdd = defaultdict(list)
         for g in reg_games:
@@ -2983,6 +3005,7 @@ def main():
                         "sid": x["sid"], "slbl": x["slbl"], "gid": x["gid"], "gt": x["gt"],
                         "d": x["d"], "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],
                         "sc": x["sc"], "res": x["res"], "bs": x["bs"],
+                        "leaders": _top_bd_scorers(x["sid"], x["gid"]) if x["bs"] else [],
                     } for x in otd_games],
                 },
             })
