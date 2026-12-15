@@ -590,16 +590,16 @@
               </div>
               ${cg ? `
                 <div class="kpi-card gold">
-                  <div class="kpi-label">Top Goal Pace (${esc(cg.player_name)})</div>
-                  <div class="kpi-value">${cg.g} G <span style="font-size:15px;color:#fbbf24">(${ord(cg.rank_g)} of ${sc.player_seasons_compared})</span></div>
-                  <div class="kpi-detail">${cg.gp} GP • ${sp.season_length}-GP pace: <strong>${Math.round(cg.g * scale)} G</strong>${sp.record_goals ? ` (${termLbl} rec: ${sp.record_goals.val} G, ${esc(sp.record_goals.player_name)})` : ''}</div>
+                  <div class="kpi-label">Top Goal Pace — ${esc(cg.player_name)} (${sp.season_length}-GP)</div>
+                  <div class="kpi-value">${Math.round(cg.g * scale)} G <span style="font-size:15px;color:#fbbf24">(${ord(cg.rank_g)} thru G${sp.games_played})</span></div>
+                  <div class="kpi-detail"><strong>${cg.g} G</strong> in ${cg.gp} GP (${ord(cg.rank_g)} of ${sc.player_seasons_compared})${sp.record_goals ? ` • ${termLbl} rec: ${sp.record_goals.val} G (${esc(sp.record_goals.player_name)})` : ''}</div>
                 </div>
               ` : ''}
               ${cp ? `
                 <div class="kpi-card">
-                  <div class="kpi-label">Top Point Pace (${esc(cp.player_name)})</div>
-                  <div class="kpi-value">${cp.pts} Pts <span style="font-size:15px;color:var(--cyan)">(${ord(cp.rank_pts)} of ${sc.player_seasons_compared})</span></div>
-                  <div class="kpi-detail">${cp.g}G-${cp.a}A in ${cp.gp} GP • ${sp.season_length}-GP pace: <strong>${Math.round(cp.pts * scale)} Pts</strong>${sp.record_points ? ` (${termLbl} rec: ${sp.record_points.val} P)` : ''}</div>
+                  <div class="kpi-label">Top Point Pace — ${esc(cp.player_name)} (${sp.season_length}-GP)</div>
+                  <div class="kpi-value">${Math.round(cp.pts * scale)} Pts <span style="font-size:15px;color:var(--cyan)">(${ord(cp.rank_pts)} thru G${sp.games_played})</span></div>
+                  <div class="kpi-detail"><strong>${cp.pts} Pts</strong> (${cp.g}G-${cp.a}A) in ${cp.gp} GP (${ord(cp.rank_pts)} of ${sc.player_seasons_compared})${sp.record_points ? ` • ${termLbl} rec: ${sp.record_points.val} P` : ''}</div>
                 </div>
               ` : ''}
             </div>
