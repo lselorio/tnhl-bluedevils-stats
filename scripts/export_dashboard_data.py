@@ -2715,6 +2715,217 @@ def main():
 
     lineup_impact.sort(key=lambda x: (-(x["delta_pts_pct"] if x["delta_pts_pct"] is not None else -999), -x["with_gp"], x["player_name"]))
 
+    # --- Upcoming Game Preview (for active in_progress season) ---
+    # Builds full preview + game-day trivia + "On This Date" history for every scheduled
+    # unplayed Blue Devils game in the current in-progress season. The frontend dynamically
+    # selects the next game with date_iso >= today (Eastern Time) and hides when off-season.
+    upcoming_games = []
+    in_prog_season = next((s for s in reversed(seasons) if s["status"] == "in_progress"), None)
+    if in_prog_season:
+        cur_sid = in_prog_season["season_id"]
+        cur_standings_rows = [dict(r) for r in c.execute(
+            "SELECT pos, team_name, gp, w, l, t, pts, gf, ga, diff FROM standings WHERE season_id = ? ORDER BY pos",
+            (cur_sid,),
+        ).fetchall()]
+        cur_standings_map = {r["team_name"]: r for r in cur_standings_rows}
+        div_team_cnt = len(cur_standings_rows) or in_prog_season.get("division_teams") or 0
+
+        # Lookup maps for splits & rivalries (100% consistent with Splits & Rivalries tabs)
+        rink_reg_map = {r["label"]: r for r in splits["by_rink"]["regular"]}
+        exact_time_reg_map = {r["label"]: r for r in splits["by_exact_time"]["regular"]}
+        hour_time_reg_map = {r["label"]: r for r in splits["by_hour"]["regular"]}
+        month_reg_map = {r["month_num"]: r for r in splits["by_month"]["regular"]}
+        riv_all_map = {r["opponent"]: r["all"] for r in rivalries if r.get("all")}
+        riv_reg_map = {r["opponent"]: r["regular"] for r in rivalries if r.get("regular")}
+
+        # Top opposing scorer vs Blue Devils per opponent team (all-time boxscores)
+        top_opp_scorer_map = {}
+        for r in c.execute("""
+            SELECT gps.team_name, gps.player_name, COUNT(*) AS gp,
+                   SUM(gps.g) AS g, SUM(gps.a) AS a, SUM(gps.pts) AS pts
+            FROM game_player_stats gps
+            WHERE gps.is_blue_devils = 0 AND gps.team_name IS NOT NULL
+            GROUP BY gps.team_name, gps.player_name
+            HAVING SUM(gps.pts) > 0
+            ORDER BY gps.team_name, pts DESC, g DESC, gp ASC
+        """).fetchall():
+            if r["team_name"] not in top_opp_scorer_map:
+                top_opp_scorer_map[r["team_name"]] = {
+                    "player_name": r["player_name"],
+                    "gp": r["gp"], "g": r["g"], "a": r["a"], "pts": r["pts"],
+                }
+
+        # Complete historical games index by MM-DD (regular + all playoffs)
+        hist_by_mmdd = defaultdict(list)
+        for g in reg_games:
+            diso = g.get("date_iso") or ""
+            if len(diso) >= 10:
+                hist_by_mmdd[diso[5:10]].append({
+                    "sid": g["season_id"],
+                    "slbl": season_label_map.get(g["season_id"], g["season_id"]),
+                    "gid": g["game_id"],
+                    "gt": "R",
+                    "d": diso,
+                    "opp": g["opponent_name"] or "",
+                    "rk": g["rink"] or "",
+                    "ha": "H" if g["is_blue_devils_home"] else "A",
+                    "gf": g["bd_score"] or 0,
+                    "ga": g["opp_score"] or 0,
+                    "sc": f"{g['bd_score']}-{g['opp_score']}",
+                    "res": g["result"] or "",
+                    "bs": 1 if g["has_gamesheet"] else 0,
+                })
+        for pg in all_po_games:
+            if not pg["involves_blue_devils"] or pg["home_score"] is None or pg["away_score"] is None:
+                continue
+            bs = po_bs_by_gid.get(pg["game_id"])
+            if bs:
+                diso = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
+                is_h = bool(bs["is_blue_devils_home"])
+                opp_nm = bs["opponent_name"] or ""
+                gf_v, ga_v = bs["bd_score"] or 0, bs["opp_score"] or 0
+                res_v = bs["result"] or ""
+                rk_v = bs["rink"] or pg["rink"] or ""
+                has_bs = 1
+            else:
+                diso = infer_po_iso(pg["date_raw"], pg["season_id"])
+                is_h = "blue devil" in (pg["home_team"] or "").lower()
+                opp_nm = (pg["away_team"] if is_h else pg["home_team"]) or ""
+                gf_v = (pg["home_score"] if is_h else pg["away_score"]) or 0
+                ga_v = (pg["away_score"] if is_h else pg["home_score"]) or 0
+                res_v = pg["bd_result"] or ""
+                rk_v = pg["rink"] or ""
+                has_bs = 0
+            if diso and len(diso) >= 10:
+                hist_by_mmdd[diso[5:10]].append({
+                    "sid": pg["season_id"],
+                    "slbl": season_label_map.get(pg["season_id"], pg["season_id"]),
+                    "gid": pg["game_id"],
+                    "gt": "P",
+                    "d": diso,
+                    "opp": opp_nm,
+                    "rk": rk_v,
+                    "ha": "H" if is_h else "A",
+                    "gf": gf_v,
+                    "ga": ga_v,
+                    "sc": f"{gf_v}-{ga_v}",
+                    "res": res_v,
+                    "bs": has_bs,
+                })
+
+        sched_rows = [dict(r) for r in c.execute("""
+            SELECT game_id, date_iso, date_raw, time_raw, rink, home_team, away_team, status
+            FROM division_schedule
+            WHERE season_id = ?
+              AND (LOWER(home_team) LIKE '%blue devil%' OR LOWER(away_team) LIKE '%blue devil%')
+              AND LOWER(COALESCE(status, '')) = 'scheduled'
+              AND LOWER(COALESCE(rink, '')) != 'bye week'
+              AND home_score IS NULL AND away_score IS NULL
+            ORDER BY date_iso ASC, game_id ASC
+        """, (cur_sid,)).fetchall()]
+
+        for sr in sched_rows:
+            diso = sr["date_iso"] or ""
+            if len(diso) < 10:
+                continue
+            is_home = "blue devil" in (sr["home_team"] or "").lower()
+            opp_nm = (sr["away_team"] if is_home else sr["home_team"]) or ""
+            _mins, exact_lbl, _hr24, hr_lbl = parse_time_parts(sr["time_raw"])
+            try:
+                d_obj = dt.date.fromisoformat(diso)
+                date_display = d_obj.strftime("%a, %b %d, %Y").replace(" 0", " ")
+                date_short = d_obj.strftime("%b %d").replace(" 0", " ")
+                m_num = d_obj.month
+            except Exception:
+                date_display = sr["date_raw"] or diso
+                date_short = sr["date_raw"] or diso
+                m_num = int(diso[5:7]) if diso[5:7].isdigit() else 0
+
+            mm_dd = diso[5:10]
+            otd_games = sorted(hist_by_mmdd.get(mm_dd, []), key=lambda x: (x["d"], x["gid"] or 0), reverse=True)
+            otd_summary = make_split_entry(date_short, [
+                {"result": x["res"], "gf": x["gf"], "ga": x["ga"]} for x in otd_games
+            ])
+
+            # This season's prior meetings vs this opponent
+            season_meetings = [{
+                "sid": g["season_id"],
+                "gid": g["game_id"],
+                "d": g["date_iso"] or "",
+                "sc": f"{g['bd_score']}-{g['opp_score']}",
+                "res": g["result"] or "",
+                "rk": g["rink"] or "",
+                "bs": 1 if g["has_gamesheet"] else 0,
+            } for g in reg_games if g["season_id"] == cur_sid and g["opponent_name"] == opp_nm]
+
+            opp_st = cur_standings_map.get(opp_nm)
+            opp_h2h_all = riv_all_map.get(opp_nm)
+            opp_h2h_reg = riv_reg_map.get(opp_nm)
+
+            def _slim_split(sp_row):
+                if not sp_row:
+                    return None
+                return {
+                    "label": sp_row["label"],
+                    "gp": sp_row["gp"], "w": sp_row["w"], "l": sp_row["l"], "t": sp_row["t"],
+                    "pts_pct": sp_row["pts_pct"], "gf_pg": sp_row["gf_pg"], "ga_pg": sp_row["ga_pg"],
+                    "diff": sp_row["diff"],
+                }
+
+            upcoming_games.append({
+                "season_id": cur_sid,
+                "season_label": in_prog_season["label"],
+                "division_name": in_prog_season["division_name"],
+                "game_id": sr["game_id"],
+                "date_iso": diso,
+                "date_display": date_display,
+                "date_short": date_short,
+                "mm_dd": mm_dd,
+                "time_display": exact_lbl or sr["time_raw"] or "",
+                "hour_label": hr_lbl or "",
+                "rink": sr["rink"] or "",
+                "is_home": is_home,
+                "opponent": opp_nm,
+                "opp_standing": {
+                    "pos": opp_st["pos"], "teams": div_team_cnt,
+                    "gp": opp_st["gp"], "w": opp_st["w"], "l": opp_st["l"], "t": opp_st["t"],
+                    "pts": opp_st["pts"], "gf": opp_st["gf"], "ga": opp_st["ga"], "diff": opp_st["diff"],
+                } if opp_st else None,
+                "opp_h2h": {
+                    "gp": opp_h2h_all["gp"], "w": opp_h2h_all["w"], "l": opp_h2h_all["l"],
+                    "t": opp_h2h_all["t"], "otl": opp_h2h_all.get("otl", 0),
+                    "pts_pct": opp_h2h_all["pts_pct"],
+                    "gf": opp_h2h_all["gf"], "ga": opp_h2h_all["ga"], "diff": opp_h2h_all["diff"],
+                } if opp_h2h_all else None,
+                "opp_h2h_reg": {
+                    "gp": opp_h2h_reg["gp"], "w": opp_h2h_reg["w"], "l": opp_h2h_reg["l"],
+                    "t": opp_h2h_reg["t"], "pts_pct": opp_h2h_reg["pts_pct"],
+                } if opp_h2h_reg else None,
+                "opp_top_scorer": top_opp_scorer_map.get(opp_nm),
+                "season_meetings": season_meetings,
+                "trivia": {
+                    "time_exact": _slim_split(exact_time_reg_map.get(exact_lbl)) if exact_lbl else None,
+                    "time_hour": _slim_split(hour_time_reg_map.get(hr_lbl)) if hr_lbl else None,
+                    "rink": _slim_split(rink_reg_map.get(sr["rink"])),
+                    "home_away": _slim_split(splits["home_away"]["regular"]["home" if is_home else "away"]),
+                    "month": _slim_split(month_reg_map.get(m_num)),
+                },
+                "on_this_date": {
+                    "label": date_short,
+                    "summary": {
+                        "gp": otd_summary["gp"], "w": otd_summary["w"], "l": otd_summary["l"],
+                        "t": otd_summary["t"], "otl": otd_summary["otl"],
+                        "pts_pct": otd_summary["pts_pct"],
+                        "gf": otd_summary["gf"], "ga": otd_summary["ga"], "diff": otd_summary["diff"],
+                    },
+                    "games": [{
+                        "sid": x["sid"], "slbl": x["slbl"], "gid": x["gid"], "gt": x["gt"],
+                        "d": x["d"], "opp": x["opp"], "rk": x["rk"], "ha": x["ha"],
+                        "sc": x["sc"], "res": x["res"], "bs": x["bs"],
+                    } for x in otd_games],
+                },
+            })
+
     # Write core.json (timestamp explicitly in Eastern Time so GitHub Actions UTC runners match Brampton local time)
     try:
         from zoneinfo import ZoneInfo
@@ -2756,6 +2967,7 @@ def main():
         "clutch_leaders": clutch_leaders,
         "lineup_impact": lineup_impact,
         "milestones_watch": milestones_watch,
+        "upcoming_games": upcoming_games,
         "penalties": penalties,
         "special_teams": special_teams,
         "playoff_boxscore_games": playoff_boxscore_games,

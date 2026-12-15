@@ -42,6 +42,7 @@
     clutchSort: { col: 'p3', dir: 'desc' },
     impactMinGp: 20,
     impactSort: { col: 'delta_pts_pct', dir: 'desc' },
+    upcomingIdx: 0,
   };
 
   // ---- Utilities ----
@@ -425,6 +426,124 @@
         </div>
       </div>
 
+      ${(() => {
+        const allUp = (cur && state.core.upcoming_games) || [];
+        if (!allUp.length) return '';
+        let todayIso = '';
+        try {
+          todayIso = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto' }).format(new Date());
+        } catch (_e) {
+          todayIso = new Date().toISOString().slice(0, 10);
+        }
+        const futureGames = allUp.filter((g) => g.date_iso >= todayIso);
+        if (!futureGames.length) return '';
+        if (state.upcomingIdx >= futureGames.length) state.upcomingIdx = 0;
+        const ng = futureGames[state.upcomingIdx];
+        const ost = ng.opp_standing;
+        const oh2h = ng.opp_h2h;
+        const topThreat = ng.opp_top_scorer;
+        const tv = ng.trivia || {};
+        const timeStat = (tv.time_exact && tv.time_exact.gp >= 3) ? tv.time_exact : (tv.time_hour || tv.time_exact);
+        const otd = ng.on_this_date || { label: ng.date_short, summary: { gp: 0 }, games: [] };
+        const otdSum = otd.summary || { gp: 0 };
+        const triviaBox = (lbl, rec, extra = '') => {
+          if (!rec || !rec.gp) {
+            return `<div class="ng-trivia-box"><div class="ng-trivia-lbl">${esc(lbl)}</div><div class="ng-trivia-val">—</div><div class="ng-trivia-sub">No prior games</div></div>`;
+          }
+          const col = rec.pts_pct >= 50 ? '#34d399' : rec.pts_pct < 40 ? '#f87171' : 'var(--cyan)';
+          return `
+            <div class="ng-trivia-box">
+              <div class="ng-trivia-lbl">${esc(lbl)}</div>
+              <div class="ng-trivia-val" style="color:${col}">${rec.w}-${rec.l}-${rec.t} <span style="font-size:14px;color:var(--text-muted)">(${rec.pts_pct.toFixed(1)}%)</span></div>
+              <div class="ng-trivia-sub">${rec.gp} GP • ${rec.gf_pg.toFixed(1)} GF / ${rec.ga_pg.toFixed(1)} GA${extra ? ` • ${extra}` : ''}</div>
+            </div>
+          `;
+        };
+        const meetingsHtml = (ng.season_meetings && ng.season_meetings.length)
+          ? ng.season_meetings.map((m) => {
+              const inner = `${esc(m.d.slice(5))}: ${esc(m.sc)} ${resultBadge(m.res)}`;
+              return m.bs
+                ? `<button class="link-btn" style="font-size:12px" data-open-game="${m.sid}:${m.gid}:regular">${inner}</button>`
+                : `<span>${inner}</span>`;
+            }).join(' &nbsp;•&nbsp; ')
+          : '<span style="color:var(--text-dim)">First meeting this season</span>';
+        return `
+          <div class="card next-game-card mb-24">
+            <div class="controls-bar" style="margin-bottom:10px">
+              <h3 class="card-title" style="margin:0;color:var(--cyan)">
+                ${state.upcomingIdx === 0 ? 'Next Up — Upcoming Game Preview' : 'Upcoming Schedule Preview'}
+                <small>${esc(ng.season_label)} • ${esc(ng.division_name)}</small>
+              </h3>
+              ${futureGames.length > 1 ? `
+                <div class="pill-group" id="ov-upcoming-pills">
+                  ${futureGames.slice(0, 4).map((ug, idx) => `
+                    <button class="pill-btn ${idx === state.upcomingIdx ? 'active' : ''}" data-ug-idx="${idx}">${idx === 0 ? 'Next: ' : ''}${esc(ug.date_short)}</button>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="ng-hero">
+              <div>
+                <div class="ng-matchup">
+                  ${ng.is_home
+                    ? `Blue Devils <span style="color:var(--text-dim);font-weight:600">vs</span> <button class="link-btn" data-open-opp-team="${esc(ng.opponent)}">${esc(ng.opponent)}</button>`
+                    : `Blue Devils <span style="color:var(--text-dim);font-weight:600">@</span> <button class="link-btn" data-open-opp-team="${esc(ng.opponent)}">${esc(ng.opponent)}</button>`}
+                  <span class="badge ${ng.is_home ? 'badge-blue' : 'badge-muted'}" style="vertical-align:middle;margin-left:6px">${ng.is_home ? 'HOME' : 'AWAY'}</span>
+                </div>
+                <div class="ng-when">
+                  <strong>${esc(ng.date_display)}</strong> • <strong>${esc(ng.time_display)}</strong> • <strong>${esc(ng.rink)}</strong>
+                  &nbsp;•&nbsp; <button class="link-btn" style="font-size:12px" data-open-opp-team="${esc(ng.opponent)}">Open ${esc(ng.opponent)} Card →</button>
+                </div>
+              </div>
+              <div class="ng-opp-meta">
+                ${ost ? `<span>${esc(ng.opponent)} (${esc(ng.season_label)}): <strong>#${ost.pos}/${ost.teams}</strong> (${ost.w}-${ost.l}-${ost.t}, ${ost.pts} Pts, ${fmtDiff(ost.diff)})</span>` : ''}
+                ${oh2h ? `<span>All-Time H2H: <strong>${fmtRec(oh2h)}</strong> (${oh2h.pts_pct.toFixed(1)}%, ${oh2h.gp} GP)</span>` : '<span>All-Time H2H: <strong>First-ever meeting!</strong></span>'}
+                ${topThreat ? `<span>Top Threat vs BD: <button class="link-btn" style="font-size:12px" data-open-opp="${esc(topThreat.player_name)}">${esc(topThreat.player_name)}</button> (${topThreat.pts}P in ${topThreat.gp} GP)</span>` : ''}
+                <span>This Season: ${meetingsHtml}</span>
+              </div>
+            </div>
+
+            <div class="ng-trivia-grid">
+              ${triviaBox(timeStat ? `At ${timeStat.label}` : `At ${ng.time_display}`, timeStat)}
+              ${triviaBox(`At ${ng.rink}`, tv.rink)}
+              ${triviaBox(ng.is_home ? 'Home Record (Reg)' : 'Away Record (Reg)', tv.home_away)}
+              ${triviaBox(tv.month ? `In ${tv.month.label} (Reg)` : 'Month Record', tv.month)}
+            </div>
+
+            <div>
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px">
+                <h4 style="margin:0;font-size:13px;color:var(--gold)">
+                  On This Date in Blue Devils History — ${esc(otd.label)}
+                </h4>
+                <span style="font-size:12px;color:var(--text-muted)">
+                  ${otdSum.gp ? `All-Time on ${esc(otd.label)}: <strong style="color:var(--text)">${fmtRec(otdSum)}</strong> (${otdSum.pts_pct.toFixed(1)}% • ${otdSum.gf} GF – ${otdSum.ga} GA)` : `First-ever Blue Devils game on ${esc(otd.label)}!`}
+                </span>
+              </div>
+              ${otd.games.length ? `
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead><tr><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th>Rink</th><th class="num">Result</th></tr></thead>
+                    <tbody>
+                      ${otd.games.map((g) => `
+                        <tr class="${g.bs ? 'clickable' : ''}" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : ''}>
+                          <td style="white-space:nowrap">${g.bs ? `<button class="link-btn" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">${esc(g.d)}</button>` : esc(g.d)}</td>
+                          <td style="font-size:12px;color:var(--text-muted);white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+                          <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                          <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                          <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk || '—')}</td>
+                          <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      })()}
+
       <div class="card mb-24">
         <h3 class="card-title">Championships, Finals &amp; First-Place Banners <small>Click any banner to open that season</small></h3>
         <div class="banners-row">
@@ -636,6 +755,12 @@
         renderOverview();
       });
     }
+    el.querySelectorAll('#ov-upcoming-pills .pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.upcomingIdx = parseInt(btn.dataset.ugIdx, 10) || 0;
+        renderOverview();
+      });
+    });
     applyStickyColumns(el);
 
     // Render Trend Chart

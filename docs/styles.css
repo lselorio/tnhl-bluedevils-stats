@@ -740,6 +740,86 @@ table.data-table tbody tr.clickable {
   color: rgba(226, 232, 240, 0.82);
 }
 
+.next-game-card {
+  border-color: rgba(56, 189, 248, 0.42);
+  background: linear-gradient(135deg, rgba(17, 30, 56, 0.96), rgba(14, 24, 46, 0.98));
+}
+.ng-hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  margin-bottom: 14px;
+}
+.ng-matchup {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+.ng-matchup .link-btn {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 800;
+  color: var(--cyan);
+}
+.ng-when {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+.ng-opp-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.ng-opp-meta strong {
+  color: var(--text);
+}
+.ng-trivia-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.ng-trivia-box {
+  background: rgba(15, 23, 42, 0.58);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 9px 11px;
+}
+.ng-trivia-lbl {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+.ng-trivia-val {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.ng-trivia-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+@media (max-width: 760px) {
+  .ng-trivia-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .pos-diff { color: #34d399; font-weight: 600; }
 .neg-diff { color: #f87171; font-weight: 600; }
 
