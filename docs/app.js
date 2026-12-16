@@ -265,17 +265,64 @@
         });
       }
     });
-    // Mark horizontally overflowing table wrappers so mobile shows a subtle swipe cue
+    // Mark horizontally & vertically overflowing table wrappers and attach Expand/Collapse toggles
     const updateScrollHints = () => {
-      root.querySelectorAll('.table-wrap').forEach((wrap) => {
-        const canScroll = wrap.scrollWidth > wrap.clientWidth + 2;
-        wrap.classList.toggle('is-scrollable', canScroll);
-        if (canScroll) {
+      const wraps = (root.classList && root.classList.contains('table-wrap'))
+        ? [root]
+        : Array.from(root.querySelectorAll('.table-wrap'));
+      wraps.forEach((wrap) => {
+        const canScrollX = wrap.scrollWidth > wrap.clientWidth + 2;
+        wrap.classList.toggle('is-scrollable', canScrollX);
+        if (canScrollX) {
           wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
           wrap.classList.toggle('is-scrolled', wrap.scrollLeft > 12);
         } else {
           wrap.classList.remove('at-end', 'is-scrolled');
         }
+
+        const isExp = wrap.classList.contains('is-expanded');
+        const canScrollY = !isExp && (wrap.scrollHeight > wrap.clientHeight + 24);
+        wrap.classList.toggle('is-v-scrollable', canScrollY);
+        const atBottom = !canScrollY || (wrap.scrollTop + wrap.clientHeight >= wrap.scrollHeight - 4);
+        wrap.classList.toggle('at-bottom', atBottom);
+
+        const nextEl = wrap.nextElementSibling;
+        let bar = (nextEl && nextEl.classList.contains('table-expand-bar')) ? nextEl : null;
+        const rowCount = wrap.querySelectorAll('tbody tr').length;
+
+        if (canScrollY || isExp) {
+          if (!bar && wrap.parentElement) {
+            bar = document.createElement('div');
+            bar.className = 'table-expand-bar';
+            if (wrap.classList.contains('mb-24')) bar.classList.add('mb-24');
+            else if (wrap.classList.contains('mb-16')) bar.classList.add('mb-16');
+            bar.innerHTML = '<span class="table-expand-meta"></span><button type="button" class="table-expand-btn"></button>';
+            wrap.insertAdjacentElement('afterend', bar);
+            const btn = bar.querySelector('.table-expand-btn');
+            btn.addEventListener('click', () => {
+              const nowExp = wrap.classList.toggle('is-expanded');
+              if (!nowExp) {
+                wrap.scrollTop = 0;
+                const rect = wrap.getBoundingClientRect();
+                if (rect.top < 0) wrap.scrollIntoView({ block: 'nearest' });
+              }
+              requestAnimationFrame(() => applyStickyColumns(wrap));
+            });
+          }
+          if (bar) {
+            wrap.classList.add('has-expand-bar');
+            bar.classList.toggle('is-expanded-bar', isExp);
+            bar.classList.toggle('at-bottom-bar', atBottom);
+            const meta = bar.querySelector('.table-expand-meta');
+            const btn = bar.querySelector('.table-expand-btn');
+            if (meta) meta.textContent = isExp ? `Showing all ${rowCount} rows` : `Scroll table for more • ${rowCount} rows`;
+            if (btn) btn.textContent = isExp ? 'Collapse ▴' : `Expand all (${rowCount}) ▾`;
+          }
+        } else {
+          wrap.classList.remove('has-expand-bar');
+          if (bar) bar.remove();
+        }
+
         if (!wrap.dataset.scrollBound) {
           wrap.dataset.scrollBound = '1';
           wrap.addEventListener('scroll', () => {
@@ -283,12 +330,33 @@
               wrap.classList.toggle('at-end', wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4);
               wrap.classList.toggle('is-scrolled', wrap.scrollLeft > 12);
             }
+            if (wrap.classList.contains('is-v-scrollable')) {
+              const bot = wrap.scrollTop + wrap.clientHeight >= wrap.scrollHeight - 4;
+              wrap.classList.toggle('at-bottom', bot);
+              const nEl = wrap.nextElementSibling;
+              if (nEl && nEl.classList.contains('table-expand-bar')) {
+                nEl.classList.toggle('at-bottom-bar', bot);
+              }
+            }
           }, { passive: true });
         }
       });
     };
     requestAnimationFrame(updateScrollHints);
   }
+
+  let _resizeTimer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(_resizeTimer);
+    _resizeTimer = setTimeout(() => {
+      const panel = document.getElementById(`tab-${state.activeTab}`);
+      if (panel) applyStickyColumns(panel);
+      const modalBackdrop = document.getElementById('modal-backdrop');
+      if (modalBackdrop && !modalBackdrop.classList.contains('hidden')) {
+        applyStickyColumns(document.getElementById('modal-body'));
+      }
+    }, 180);
+  }, { passive: true });
 
   // ---- Navigation & Routing ----
   function switchTab(tab, seasonId = null) {
