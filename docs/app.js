@@ -29,6 +29,7 @@
     heatmapMetric: 'diff',        // 'diff' | 'gf' | 'ga'
     refMinGp: 1,
     refSort: { col: 'gp', dir: 'desc' },
+    yearSort: { col: 'year', dir: 'desc' },
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
     bgHtPlayer: '',
     goalieHistMode: 'regular',    // 'regular' | 'playoffs' | 'all'
@@ -3929,6 +3930,18 @@
     const periods = sp.by_period[periodKey] || [];
     const divisions = (sp.by_division && sp.by_division[mode]) || [];
     const months = (sp.by_month && sp.by_month[mode]) || [];
+    const yearsChron = (sp.by_year && sp.by_year[mode]) || [];
+    const maxYear = yearsChron.length ? yearsChron[yearsChron.length - 1].year : null;
+    const yearsSorted = [...yearsChron].sort((a, b) => {
+      const col = state.yearSort.col;
+      const dir = state.yearSort.dir === 'asc' ? 1 : -1;
+      const diff = ((a[col] ?? 0) - (b[col] ?? 0)) * dir;
+      return diff !== 0 ? diff : (b.year - a.year);
+    });
+    const yrTh = (key, label, isNum = true) => {
+      const cls = [isNum ? 'num' : '', 'sortable', state.yearSort.col === key ? `sort-${state.yearSort.dir}` : ''].join(' ');
+      return `<th class="${cls}" data-yr-sort="${key}">${label}</th>`;
+    };
     const margins = (sp.by_margin && sp.by_margin[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
     const hm = sp.goal_heatmap && sp.goal_heatmap[periodKey];
@@ -4328,6 +4341,52 @@
 
       <div class="card mb-24">
         <h3 class="card-title">
+          Record by Calendar Year
+          <small>${esc(modeLabels[mode])} • Click column headers to sort</small>
+        </h3>
+        <div class="chart-box short mb-16">
+          <canvas id="chart-splits-year"></canvas>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                ${yrTh('year', 'Year', false)}
+                ${yrTh('gp', 'GP')}
+                ${yrTh('w', 'W')}
+                ${yrTh('l', 'L')}
+                ${yrTh('t', 'T')}
+                ${yrTh('pts_pct', 'Pts%')}
+                ${yrTh('gf', 'GF')}
+                ${yrTh('ga', 'GA')}
+                ${yrTh('gf_pg', 'GF/G')}
+                ${yrTh('ga_pg', 'GA/G')}
+                ${yrTh('diff', '+/-')}
+              </tr>
+            </thead>
+            <tbody>
+              ${yearsSorted.length ? yearsSorted.map((r) => `
+                <tr class="${r.year === maxYear ? 'highlight-row' : ''}">
+                  <td><strong>${r.year}</strong></td>
+                  <td class="num">${r.gp}</td>
+                  <td class="num" style="color:#34d399;font-weight:600">${r.w}</td>
+                  <td class="num" style="color:#f87171">${r.l}</td>
+                  <td class="num">${r.t + (r.otl || 0)}</td>
+                  <td class="num"><strong style="color:${r.pts_pct >= 50 ? '#34d399' : r.pts_pct < 40 ? '#f87171' : 'var(--text)'}">${r.pts_pct.toFixed(1)}%</strong></td>
+                  <td class="num">${r.gf}</td>
+                  <td class="num">${r.ga}</td>
+                  <td class="num">${r.gf_pg.toFixed(2)}</td>
+                  <td class="num">${r.ga_pg.toFixed(2)}</td>
+                  <td class="num">${fmtDiff(r.diff)}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="11" style="color:var(--text-dim)">No calendar year data for this filter.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card mb-24">
+        <h3 class="card-title">
           Record, PIM &amp; Special Teams by Division
           <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM &amp; Special Teams available for 2024+ playoff box scores' : ' • Est. Special Teams from Winter 2012-13+'}</small>
         </h3>
@@ -4465,6 +4524,16 @@
       });
     });
 
+    el.querySelectorAll('[data-yr-sort]').forEach((th) => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.yrSort;
+        state.yearSort = state.yearSort.col === col
+          ? { col, dir: state.yearSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col, dir: 'desc' };
+        renderSplits();
+      });
+    });
+
     el.querySelectorAll('[data-ref-sort]').forEach((th) => {
       th.addEventListener('click', () => {
         const col = th.dataset.refSort;
@@ -4545,6 +4614,43 @@
         },
       },
     });
+
+    if (yearsChron.length) {
+      makeChart('splits_year', 'chart-splits-year', {
+        type: 'bar',
+        data: {
+          labels: yearsChron.map((r) => String(r.year)),
+          datasets: [
+            {
+              label: 'Points %',
+              data: yearsChron.map((r) => r.pts_pct),
+              backgroundColor: yearsChron.map((r) => r.pts_pct >= 50 ? '#10b981' : r.pts_pct < 40 ? '#ef4444' : '#38bdf8'),
+              borderRadius: 4,
+            },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                afterLabel: (ctx) => {
+                  const r = yearsChron[ctx.dataIndex];
+                  return `${fmtRec(r)} (${r.gp} GP) • ${r.gf}-${r.ga} (${r.diff >= 0 ? '+' : ''}${r.diff}) • GF/G ${r.gf_pg.toFixed(2)} / GA/G ${r.ga_pg.toFixed(2)}`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { min: 0, max: 100, ticks: { color: chartDefaults.tickColor, callback: (v) => v + '%' }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_year');
+    }
 
     if (months.length) {
       makeChart('splits_month', 'chart-splits-month', {

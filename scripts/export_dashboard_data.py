@@ -1104,6 +1104,21 @@ def main():
             out.append(e)
         return out
 
+    def group_year_splits(rows: list[dict]) -> list[dict]:
+        grouped = defaultdict(list)
+        for r in rows:
+            diso = r.get("date_iso") or ""
+            if len(diso) >= 4 and diso[:4].isdigit():
+                yr = int(diso[:4])
+                if 2005 <= yr <= 2035:
+                    grouped[yr].append(r)
+        out = []
+        for yr in sorted(grouped.keys()):
+            e = make_split_entry(str(yr), grouped[yr])
+            e["year"] = yr
+            out.append(e)
+        return out
+
     def group_margin_splits(rows: list[dict]) -> list[dict]:
         buckets = [
             ("1-Goal Games", "1G", lambda d: d == 1),
@@ -1137,6 +1152,12 @@ def main():
             "regular": group_month_splits(reg_norm),
             "playoffs_all": group_month_splits(po_all_norm),
             "playoffs_boxscore": group_month_splits(po_bs_norm),
+        },
+        "by_year": {
+            "all": group_year_splits(reg_norm + po_all_norm),
+            "regular": group_year_splits(reg_norm),
+            "playoffs_all": group_year_splits(po_all_norm),
+            "playoffs_boxscore": group_year_splits(po_bs_norm),
         },
         "by_margin": {
             "all": group_margin_splits(reg_norm + po_all_norm),
