@@ -2,10 +2,15 @@ name: Refresh Blue Devils Current Season Stats
 
 on:
   schedule:
-    # Every Thursday at 14:17 UTC (~9:17 AM EST / 10:17 AM EDT) and a 18:17 UTC (~1:17 PM EST) backup
-    # Off-minute avoids GitHub Actions :00 cron queue delays; overwrites ALL current-season grids & box scores for stat corrections.
+    # Thursday 08:17 UTC (~3:17 AM EST / 4:17 AM EDT) - quiet overnight slot right after Wed games
+    # Thursday 14:17 UTC (~9:17 AM EST / 10:17 AM EDT) - primary morning refresh
+    # Thursday 18:17 UTC (~1:17 PM EST / 2:17 PM EDT) - afternoon backup for late boxscore uploads
+    # Sunday   15:17 UTC (~10:17 AM EST / 11:17 AM EDT) - weekend sweep for any league stat corrections
+    # Off-minute (:17) avoids GitHub Actions :00 cron queue spikes; overwrites ALL current-season grids & box scores.
+    - cron: "17 8 * * 4"
     - cron: "17 14 * * 4"
     - cron: "17 18 * * 4"
+    - cron: "17 15 * * 0"
   workflow_dispatch:
     inputs:
       season:
