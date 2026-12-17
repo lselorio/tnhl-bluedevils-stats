@@ -4239,7 +4239,7 @@
     "date_raw": "Wednesday, December 16, 2026",
     "time_raw": "8:30 PM",
     "rink": "Blue Rink",
-    "status": "Finished - Pending",
+    "status": "Finished - Final",
     "league_banner": "Winter 2026/27 - 905 - Wednesday - Recreational Group 3",
     "ref1": "41",
     "ref2": "-",
@@ -4391,14 +4391,6 @@
         "pim": 0
       },
       {
-        "jersey": "14",
-        "player_name": "Chris Krolick",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
-        "pim": 0
-      },
-      {
         "jersey": "15",
         "player_name": "William Rees",
         "g": 2,
@@ -4423,27 +4415,11 @@
         "pim": 0
       },
       {
-        "jersey": "29",
-        "player_name": "Andrew Campbell",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
-        "pim": 0
-      },
-      {
         "jersey": "30",
         "player_name": "Brett Meiners",
         "g": 2,
         "a": 0,
         "pts": 2,
-        "pim": 0
-      },
-      {
-        "jersey": "39",
-        "player_name": "Kyle Bowie",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
         "pim": 0
       },
       {
@@ -4460,22 +4436,6 @@
         "g": 0,
         "a": 1,
         "pts": 1,
-        "pim": 0
-      },
-      {
-        "jersey": "81",
-        "player_name": "Arian Hunt",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
-        "pim": 0
-      },
-      {
-        "jersey": "86",
-        "player_name": "Wayne Andrejek",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
         "pim": 0
       },
       {
