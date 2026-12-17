@@ -16,19 +16,19 @@
   "team_name": "Blue Devils",
   "playoff_format": "none",
   "regular_season_record": {
-    "standing_pos": 1,
+    "standing_pos": 2,
     "division_teams": 6,
-    "gp": 12,
+    "gp": 13,
     "w": 9,
-    "l": 3,
+    "l": 4,
     "t": 0,
-    "gf": 57,
-    "ga": 43,
+    "gf": 61,
+    "ga": 50,
     "pts": 18,
     "pim": 14,
-    "diff": 14
+    "diff": 11
   },
-  "gamesheets_count": 12,
+  "gamesheets_count": 13,
   "playoff_gamesheets_count": 0,
   "playoff_record": {
     "gp": 0,

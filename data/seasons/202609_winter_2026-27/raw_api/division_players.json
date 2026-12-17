@@ -24,23 +24,11 @@
       "name": "Brett Meiners",
       "divteamID": 1151,
       "team": "Blue Devils",
-      "gamesPlayed": 12,
-      "goals": 33,
+      "gamesPlayed": 13,
+      "goals": 35,
       "assists": 7,
-      "points": 40,
+      "points": 42,
       "pim": 0
-    },
-    {
-      "id": 61013,
-      "number": "12",
-      "name": "Neil Arora",
-      "divteamID": 1246,
-      "team": "Dark Knights",
-      "gamesPlayed": 12,
-      "goals": 4,
-      "assists": 15,
-      "points": 19,
-      "pim": 2
     },
     {
       "id": 66122,
@@ -48,10 +36,10 @@
       "name": "Brady Ricci",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 6,
-      "goals": 13,
-      "assists": 6,
-      "points": 19,
+      "gamesPlayed": 7,
+      "goals": 14,
+      "assists": 8,
+      "points": 22,
       "pim": 4
     },
     {
@@ -60,11 +48,23 @@
       "name": "Johnluca Chiaramonte",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 8,
-      "goals": 11,
-      "assists": 6,
-      "points": 17,
+      "gamesPlayed": 9,
+      "goals": 13,
+      "assists": 8,
+      "points": 21,
       "pim": 0
+    },
+    {
+      "id": 61013,
+      "number": "12",
+      "name": "Neil Arora",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 13,
+      "goals": 4,
+      "assists": 15,
+      "points": 19,
+      "pim": 2
     },
     {
       "id": 64397,
@@ -72,11 +72,11 @@
       "name": "Vince Calvaruso",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "goals": 9,
       "assists": 8,
       "points": 17,
-      "pim": 0
+      "pim": 2
     },
     {
       "id": 61388,
@@ -84,7 +84,7 @@
       "name": "Chris Krolick",
       "divteamID": 1151,
       "team": "Blue Devils",
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "goals": 10,
       "assists": 5,
       "points": 15,
@@ -96,11 +96,11 @@
       "name": "Mike Fiorentino",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 8,
+      "gamesPlayed": 9,
       "goals": 5,
       "assists": 9,
       "points": 14,
-      "pim": 2
+      "pim": 4
     },
     {
       "id": 59931,
@@ -108,23 +108,11 @@
       "name": "Dave Hebert",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "goals": 1,
       "assists": 12,
       "points": 13,
       "pim": 0
-    },
-    {
-      "id": 65399,
-      "number": "57",
-      "name": "Keith Larkin",
-      "divteamID": 1277,
-      "team": "Stingers",
-      "gamesPlayed": 11,
-      "goals": 8,
-      "assists": 4,
-      "points": 12,
-      "pim": 2
     },
     {
       "id": 60847,
@@ -132,10 +120,10 @@
       "name": "Blake Scott",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "goals": 8,
-      "assists": 3,
-      "points": 11,
+      "assists": 4,
+      "points": 12,
       "pim": 0
     },
     {
@@ -144,10 +132,34 @@
       "name": "William Rees",
       "divteamID": 1151,
       "team": "Blue Devils",
-      "gamesPlayed": 10,
-      "goals": 2,
+      "gamesPlayed": 11,
+      "goals": 4,
       "assists": 8,
-      "points": 10,
+      "points": 12,
+      "pim": 0
+    },
+    {
+      "id": 65399,
+      "number": "57",
+      "name": "Keith Larkin",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "goals": 8,
+      "assists": 4,
+      "points": 12,
+      "pim": 2
+    },
+    {
+      "id": 65402,
+      "number": "86",
+      "name": "Mattea Chiaramonte",
+      "divteamID": 1176,
+      "team": "Patriots",
+      "gamesPlayed": 7,
+      "goals": 6,
+      "assists": 5,
+      "points": 11,
       "pim": 0
     },
     {
@@ -156,10 +168,10 @@
       "name": "Mark Eckler",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 12,
-      "goals": 2,
+      "gamesPlayed": 13,
+      "goals": 3,
       "assists": 8,
-      "points": 10,
+      "points": 11,
       "pim": 0
     },
     {
@@ -168,46 +180,34 @@
       "name": "Clarke White",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 9,
+      "gamesPlayed": 10,
+      "goals": 6,
+      "assists": 5,
+      "points": 11,
+      "pim": 10
+    },
+    {
+      "id": 60160,
+      "number": "4",
+      "name": "Jeff Grimshaw",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 12,
+      "goals": 3,
+      "assists": 8,
+      "points": 11,
+      "pim": 10
+    },
+    {
+      "id": 64905,
+      "number": "23",
+      "name": "Anish Arora",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 12,
       "goals": 5,
       "assists": 5,
       "points": 10,
-      "pim": 8
-    },
-    {
-      "id": 65402,
-      "number": "86",
-      "name": "Mattea Chiaramonte",
-      "divteamID": 1176,
-      "team": "Patriots",
-      "gamesPlayed": 6,
-      "goals": 5,
-      "assists": 4,
-      "points": 9,
-      "pim": 0
-    },
-    {
-      "id": 69783,
-      "number": "73",
-      "name": "Milan Maharaj",
-      "divteamID": 1151,
-      "team": "Blue Devils",
-      "gamesPlayed": 8,
-      "goals": 1,
-      "assists": 8,
-      "points": 9,
-      "pim": 0
-    },
-    {
-      "id": 60876,
-      "number": "44",
-      "name": "Mark Wieczorek",
-      "divteamID": 1176,
-      "team": "Patriots",
-      "gamesPlayed": 12,
-      "goals": 1,
-      "assists": 8,
-      "points": 9,
       "pim": 0
     },
     {
@@ -216,22 +216,34 @@
       "name": "Nick Polito",
       "divteamID": 1151,
       "team": "Blue Devils",
-      "gamesPlayed": 9,
+      "gamesPlayed": 10,
       "goals": 4,
-      "assists": 4,
-      "points": 8,
+      "assists": 6,
+      "points": 10,
       "pim": 0
     },
     {
-      "id": 60005,
-      "number": "19",
-      "name": "Mark Leeder",
+      "id": 69783,
+      "number": "73",
+      "name": "Milan Maharaj",
+      "divteamID": 1151,
+      "team": "Blue Devils",
+      "gamesPlayed": 9,
+      "goals": 1,
+      "assists": 9,
+      "points": 10,
+      "pim": 0
+    },
+    {
+      "id": 60876,
+      "number": "44",
+      "name": "Mark Wieczorek",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 5,
-      "goals": 3,
-      "assists": 5,
-      "points": 8,
+      "gamesPlayed": 13,
+      "goals": 1,
+      "assists": 9,
+      "points": 10,
       "pim": 0
     },
     {
@@ -245,18 +257,6 @@
       "assists": 3,
       "points": 8,
       "pim": 2
-    },
-    {
-      "id": 60442,
-      "number": "13",
-      "name": "Mark Slonchka",
-      "divteamID": 1277,
-      "team": "Stingers",
-      "gamesPlayed": 11,
-      "goals": 5,
-      "assists": 2,
-      "points": 7,
-      "pim": 0
     }
   ]
 }

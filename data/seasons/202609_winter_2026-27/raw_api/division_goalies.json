@@ -27,10 +27,20 @@
       "name": "Aaron Becker",
       "divteamID": 1246,
       "team": "Dark Knights",
-      "gamesPlayed": 8,
-      "goalsAgainst": 17,
-      "gaa": 2.12,
+      "gamesPlayed": 9,
+      "goalsAgainst": 19,
+      "gaa": 2.11,
       "so": 2
+    },
+    {
+      "id": 62301,
+      "name": "Domenic Strati",
+      "divteamID": 1277,
+      "team": "Stingers",
+      "gamesPlayed": 11,
+      "goalsAgainst": 31,
+      "gaa": 2.82,
+      "so": 1
     },
     {
       "id": 71184,
@@ -43,13 +53,13 @@
       "so": 0
     },
     {
-      "id": 62301,
-      "name": "Domenic Strati",
-      "divteamID": 1277,
-      "team": "Stingers",
-      "gamesPlayed": 10,
-      "goalsAgainst": 30,
-      "gaa": 3,
+      "id": 70519,
+      "name": "Vince Vun",
+      "divteamID": 1319,
+      "team": "ReapStars",
+      "gamesPlayed": 13,
+      "goalsAgainst": 47,
+      "gaa": 3.62,
       "so": 1
     },
     {
@@ -57,19 +67,9 @@
       "name": "Adam Seravalle",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 10,
-      "goalsAgainst": 36,
-      "gaa": 3.6,
-      "so": 1
-    },
-    {
-      "id": 70519,
-      "name": "Vince Vun",
-      "divteamID": 1319,
-      "team": "ReapStars",
-      "gamesPlayed": 12,
-      "goalsAgainst": 44,
-      "gaa": 3.67,
+      "gamesPlayed": 11,
+      "goalsAgainst": 40,
+      "gaa": 3.64,
       "so": 1
     },
     {
@@ -107,9 +107,9 @@
       "name": "Ben Bernatchez",
       "divteamID": 1375,
       "team": "Sitting Pucks",
-      "gamesPlayed": 8,
-      "goalsAgainst": 34,
-      "gaa": 4.25,
+      "gamesPlayed": 9,
+      "goalsAgainst": 37,
+      "gaa": 4.11,
       "so": 0
     }
   ]

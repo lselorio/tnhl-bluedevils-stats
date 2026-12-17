@@ -670,10 +670,10 @@
       "rinkName": "Blue Rink",
       "homeTeamID": 1176,
       "homeTeamName": "Patriots",
-      "homeScore": null,
+      "homeScore": 7,
       "awayTeamID": 1151,
       "awayTeamName": "Blue Devils",
-      "awayScore": null
+      "awayScore": 4
     },
     {
       "id": 18751,
@@ -683,10 +683,10 @@
       "rinkName": "Spectator",
       "homeTeamID": 1246,
       "homeTeamName": "Dark Knights",
-      "homeScore": null,
+      "homeScore": 3,
       "awayTeamID": 1319,
       "awayTeamName": "ReapStars",
-      "awayScore": null
+      "awayScore": 2
     },
     {
       "id": 18752,
@@ -696,10 +696,10 @@
       "rinkName": "Red Rink",
       "homeTeamID": 1277,
       "homeTeamName": "Stingers",
-      "homeScore": null,
+      "homeScore": 3,
       "awayTeamID": 1375,
       "awayTeamName": "Sitting Pucks",
-      "awayScore": null
+      "awayScore": 1
     },
     {
       "id": 18768,
