@@ -172,6 +172,19 @@
     {
       "season_id": "202609",
       "pos": 14,
+      "player_name": "Mark Wieczorek",
+      "jersey": "44",
+      "team_id": 1176,
+      "team_name": "Patriots",
+      "gp": 13,
+      "g": 1,
+      "a": 10,
+      "pts": 11,
+      "pim": 0
+    },
+    {
+      "season_id": "202609",
+      "pos": 15,
       "player_name": "Clarke White",
       "jersey": "7",
       "team_id": 1277,
@@ -184,7 +197,7 @@
     },
     {
       "season_id": "202609",
-      "pos": 15,
+      "pos": 16,
       "player_name": "Jeff Grimshaw",
       "jersey": "4",
       "team_id": 1277,
@@ -197,7 +210,7 @@
     },
     {
       "season_id": "202609",
-      "pos": 16,
+      "pos": 17,
       "player_name": "Anish Arora",
       "jersey": "23",
       "team_id": 1246,
@@ -210,7 +223,7 @@
     },
     {
       "season_id": "202609",
-      "pos": 17,
+      "pos": 18,
       "player_name": "Nick Polito",
       "jersey": "42",
       "team_id": 1151,
@@ -223,25 +236,12 @@
     },
     {
       "season_id": "202609",
-      "pos": 18,
+      "pos": 19,
       "player_name": "Milan Maharaj",
       "jersey": "73",
       "team_id": 1151,
       "team_name": "Blue Devils",
       "gp": 9,
-      "g": 1,
-      "a": 9,
-      "pts": 10,
-      "pim": 0
-    },
-    {
-      "season_id": "202609",
-      "pos": 19,
-      "player_name": "Mark Wieczorek",
-      "jersey": "44",
-      "team_id": 1176,
-      "team_name": "Patriots",
-      "gp": 13,
       "g": 1,
       "a": 9,
       "pts": 10,

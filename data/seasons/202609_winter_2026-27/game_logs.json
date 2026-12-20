@@ -4288,8 +4288,8 @@
         "jersey": "44",
         "player_name": "Mark Wieczorek",
         "g": 0,
-        "a": 1,
-        "pts": 1,
+        "a": 2,
+        "pts": 2,
         "pim": 0
       },
       {
@@ -4493,10 +4493,10 @@
         "time_remaining": "09:53",
         "scorer_jersey": "Sub-4",
         "assist1_jersey": "86",
-        "assist2_jersey": null,
+        "assist2_jersey": "44",
         "scorer_name": "harry muliyil",
         "assist1_name": "Mattea Chiaramonte",
-        "assist2_name": null
+        "assist2_name": "Mark Wieczorek"
       },
       {
         "period": "3",

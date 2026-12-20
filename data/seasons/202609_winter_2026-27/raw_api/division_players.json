@@ -175,6 +175,18 @@
       "pim": 0
     },
     {
+      "id": 60876,
+      "number": "44",
+      "name": "Mark Wieczorek",
+      "divteamID": 1176,
+      "team": "Patriots",
+      "gamesPlayed": 13,
+      "goals": 1,
+      "assists": 10,
+      "points": 11,
+      "pim": 0
+    },
+    {
       "id": 61940,
       "number": "7",
       "name": "Clarke White",
@@ -229,18 +241,6 @@
       "divteamID": 1151,
       "team": "Blue Devils",
       "gamesPlayed": 9,
-      "goals": 1,
-      "assists": 9,
-      "points": 10,
-      "pim": 0
-    },
-    {
-      "id": 60876,
-      "number": "44",
-      "name": "Mark Wieczorek",
-      "divteamID": 1176,
-      "team": "Patriots",
-      "gamesPlayed": 13,
       "goals": 1,
       "assists": 9,
       "points": 10,
