@@ -3081,6 +3081,7 @@ def main():
                 "bs": 1 if g["has_gamesheet"] else 0,
             } for g in reg_games if g["season_id"] == cur_sid and g["opponent_name"] == opp_nm]
 
+            bd_st = next((r for r in cur_standings_rows if "blue devil" in (r["team_name"] or "").lower()), None)
             opp_st = cur_standings_map.get(opp_nm)
             opp_h2h_all = riv_all_map.get(opp_nm)
             opp_h2h_reg = riv_reg_map.get(opp_nm)
@@ -3109,6 +3110,11 @@ def main():
                 "rink": sr["rink"] or "",
                 "is_home": is_home,
                 "opponent": opp_nm,
+                "bd_standing": {
+                    "pos": bd_st["pos"], "teams": div_team_cnt,
+                    "gp": bd_st["gp"], "w": bd_st["w"], "l": bd_st["l"], "t": bd_st["t"],
+                    "pts": bd_st["pts"], "gf": bd_st["gf"], "ga": bd_st["ga"], "diff": bd_st["diff"],
+                } if bd_st else None,
                 "opp_standing": {
                     "pos": opp_st["pos"], "teams": div_team_cnt,
                     "gp": opp_st["gp"], "w": opp_st["w"], "l": opp_st["l"], "t": opp_st["t"],

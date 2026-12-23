@@ -556,13 +556,16 @@
                 ${state.upcomingIdx === 0 ? 'Next Up — Upcoming Game Preview' : 'Upcoming Schedule Preview'}
                 <small>${esc(ng.season_label)} • ${esc(ng.division_name)}</small>
               </h3>
-              ${futureGames.length > 1 ? `
-                <div class="pill-group" id="ov-upcoming-pills">
-                  ${futureGames.slice(0, 4).map((ug, idx) => `
-                    <button class="pill-btn ${idx === state.upcomingIdx ? 'active' : ''}" data-ug-idx="${idx}">${idx === 0 ? 'Next: ' : ''}${esc(ug.date_short)}</button>
-                  `).join('')}
-                </div>
-              ` : ''}
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+                <button class="pill-btn" style="border-color:rgba(56,189,248,0.45);color:var(--cyan)" data-open-share-preview="${ng.game_id}" title="Generate shareable WhatsApp preview image">Share Graphic ↗</button>
+                ${futureGames.length > 1 ? `
+                  <div class="pill-group" id="ov-upcoming-pills">
+                    ${futureGames.slice(0, 4).map((ug, idx) => `
+                      <button class="pill-btn ${idx === state.upcomingIdx ? 'active' : ''}" data-ug-idx="${idx}">${idx === 0 ? 'Next: ' : ''}${esc(ug.date_short)}</button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
             </div>
 
             <div class="ng-hero">
@@ -6426,6 +6429,498 @@
     );
   }
 
+  function buildPreviewWatchFor(ng) {
+    const bullets = [];
+    const otd = ng.on_this_date || {};
+    const otdSum = otd.summary || {};
+    if (otdSum.gp > 0) {
+      bullets.push({
+        tag: `This Week (${otd.label})`,
+        text: `All-time ${fmtRec(otdSum)} (${otdSum.pts_pct.toFixed(1)}%) in ${otdSum.gp} GP (${otdSum.gf} GF – ${otdSum.ga} GA)`,
+      });
+    }
+
+    // Active player streaks
+    const ps = state.core.player_streaks || {};
+    const actPt = (ps.point || []).filter((s) => s.active);
+    const actGl = (ps.goal || []).filter((s) => s.active);
+    if (actPt.length) {
+      const top = actPt[0];
+      const matchGl = actGl.find((g) => g.player_name === top.player_name);
+      const glTxt = matchGl ? ` & ${matchGl.length}-gm goal streak` : '';
+      bullets.push({
+        tag: 'Hot Streak',
+        text: `${top.player_name}: ${top.length}-gm pt streak (${top.g}G-${top.a}A)${glTxt}`,
+      });
+    } else if (actGl.length) {
+      const top = actGl[0];
+      bullets.push({
+        tag: 'Hot Streak',
+        text: `${top.player_name}: ${top.length}-gm goal streak (${top.g}G)`,
+      });
+    }
+
+    // Imminent milestones (including PIM + Chad GA milestones!)
+    const chad = state.core.chad_ga_tracker;
+    let chadPart = null;
+    if (chad && chad.current_ga) {
+      const curGa = chad.current_ga;
+      const next50 = Math.ceil((curGa + 1) / 50) * 50;
+      const remGa = next50 - curGa;
+      if (remGa <= 25) {
+        chadPart = `#CHAD${curGa} (${remGa} GA to ${next50.toLocaleString()})`;
+      }
+    }
+    const mwItems = (state.core.milestones_watch && state.core.milestones_watch.items) || [];
+    const closeMs = mwItems.filter((m) => m.remaining <= 4).slice(0, chadPart ? 3 : 4);
+    const msParts = closeMs.map((m) => {
+      const first = m.player_name.split(' ')[0];
+      const unit = m.stat === 'Goals' ? 'G' : m.stat === 'Assists' ? 'A' : m.stat === 'Points' ? 'Pts' : m.stat === 'PIM' ? 'PIM' : m.stat;
+      return `${first} ${m.remaining} ${unit} to ${m.target}`;
+    });
+    if (chadPart) msParts.push(chadPart);
+    if (msParts.length) {
+      bullets.push({
+        tag: 'Milestones',
+        text: msParts.join(' • '),
+      });
+    }
+
+    // Calendar-year watch (especially late in the year, Nov/Dec)
+    const yrNum = ng.date_iso ? Number(ng.date_iso.slice(0, 4)) : null;
+    const moNum = ng.date_iso ? Number(ng.date_iso.slice(5, 7)) : null;
+    const yrRows = (state.core.splits && state.core.splits.by_year && state.core.splits.by_year.regular) || [];
+    const curYr = yrNum ? yrRows.find((r) => r.year === yrNum) : null;
+    if (curYr && moNum >= 11) {
+      const prevBestGf = Math.max(...yrRows.filter((r) => r.year !== yrNum).map((r) => r.gf), 0);
+      const gfDiff = prevBestGf - curYr.gf;
+      let extra = '';
+      if (gfDiff >= 0 && gfDiff <= 15) extra = ` (${gfDiff + 1}G shy of ${prevBestGf} GF record)`;
+      else if (curYr.gf > prevBestGf) extra = ` (franchise-record GF!)`;
+      bullets.push({
+        tag: `${yrNum} Record`,
+        text: `${fmtRec(curYr)} (${curYr.pts_pct.toFixed(1)}%), ${curYr.gf} GF${extra}`,
+      });
+    }
+
+    return bullets.slice(0, 4);
+  }
+
+  function buildPreviewShareText(ng) {
+    const bd = ng.bd_standing;
+    const opp = ng.opp_standing;
+    const h2h = ng.opp_h2h;
+    const lines = [
+      `GAME DAY — Blue Devils ${ng.is_home ? 'vs.' : '@'} ${ng.opponent}`,
+      `${ng.date_display} • ${ng.time_display} • ${ng.rink} (${ng.is_home ? 'Home' : 'Away'})`,
+    ];
+    if (bd && opp) {
+      lines.push(`Standings: #${bd.pos} BD (${bd.w}-${bd.l}-${bd.t}, ${bd.pts} pts) vs #${opp.pos} ${ng.opponent} (${opp.w}-${opp.l}-${opp.t}, ${opp.pts} pts)`);
+    }
+    if (h2h) {
+      const mtgs = (ng.season_meetings || []).map((m) => `${m.sc} ${m.res}`).join(', ');
+      lines.push(`H2H: ${fmtRec(h2h)} (${h2h.pts_pct.toFixed(1)}%)${mtgs ? ` • This season: ${mtgs}` : ''}`);
+    }
+    buildPreviewWatchFor(ng).forEach((b) => lines.push(`${b.tag}: ${b.text}`));
+    lines.push('https://lselorio.github.io/tnhl-bluedevils-stats/');
+    return lines.join('\n');
+  }
+
+  async function renderGamePreviewCanvas(ng) {
+    if (document.fonts && document.fonts.ready) {
+      try { await document.fonts.ready; } catch (_) {}
+    }
+    const W = 1080;
+    const H = 1350;
+    const canvas = document.createElement('canvas');
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext('2d');
+
+    const rrect = (x, y, w, h, r) => {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    };
+
+    const fitText = (text, maxW, fontSpecFn, startPx, minPx = 16) => {
+      let sz = startPx;
+      while (sz > minPx) {
+        ctx.font = fontSpecFn(sz);
+        if (ctx.measureText(text).width <= maxW) break;
+        sz -= 2;
+      }
+      ctx.font = fontSpecFn(sz);
+      let out = text;
+      while (out.length > 4 && ctx.measureText(out).width > maxW) {
+        out = out.slice(0, -2) + '…';
+      }
+      return { text: out, size: sz };
+    };
+
+    // 1. Background gradient & subtle top glow
+    const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+    bgGrad.addColorStop(0, '#091429');
+    bgGrad.addColorStop(0.5, '#0b1830');
+    bgGrad.addColorStop(1, '#060d1b');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    const glow = ctx.createRadialGradient(W * 0.5, 160, 20, W * 0.5, 160, 560);
+    glow.addColorStop(0, 'rgba(37, 99, 235, 0.28)');
+    glow.addColorStop(1, 'rgba(37, 99, 235, 0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, W, 650);
+
+    // Outer accent frame
+    rrect(18, 18, W - 36, H - 36, 22);
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.28)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    const PAD = 50;
+    const CW = W - PAD * 2;
+
+    // 2. Top Header: Logo + GAME DAY PREVIEW + HOME/AWAY pill
+    const logoImg = await new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = 'assets/bluedevils_logo.png';
+    });
+    if (logoImg) {
+      ctx.drawImage(logoImg, PAD, 46, 86, 86);
+    }
+    const hdrX = logoImg ? PAD + 104 : PAD;
+    ctx.fillStyle = '#38bdf8';
+    ctx.font = '800 42px "Barlow Condensed", sans-serif';
+    ctx.textBaseline = 'top';
+    ctx.fillText('GAME DAY PREVIEW', hdrX, 50);
+
+    ctx.fillStyle = '#94a3b8';
+    ctx.font = '600 21px "Inter", sans-serif';
+    ctx.fillText(`${(ng.season_label || '').toUpperCase()}  •  ${(ng.division_name || '').toUpperCase()}`, hdrX, 98);
+
+    // HOME / AWAY pill on top right
+    const haLabel = ng.is_home ? 'HOME' : 'AWAY';
+    const pillW = 116;
+    const pillH = 44;
+    rrect(W - PAD - pillW, 64, pillW, pillH, 22);
+    ctx.fillStyle = ng.is_home ? 'rgba(37, 99, 235, 0.35)' : 'rgba(148, 163, 184, 0.18)';
+    ctx.fill();
+    ctx.strokeStyle = ng.is_home ? '#38bdf8' : '#64748b';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.fillStyle = ng.is_home ? '#e0f2fe' : '#cbd5e1';
+    ctx.font = '800 22px "Barlow Condensed", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(haLabel, W - PAD - pillW / 2, 64 + pillH / 2 + 1);
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'top';
+
+    // 3. Hero Matchup Banner
+    const heroY = 156;
+    const heroH = 186;
+    const heroGrad = ctx.createLinearGradient(PAD, heroY, PAD + CW, heroY + heroH);
+    heroGrad.addColorStop(0, '#13274d');
+    heroGrad.addColorStop(1, '#0c1932');
+    rrect(PAD, heroY, CW, heroH, 18);
+    ctx.fillStyle = heroGrad;
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.38)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Left royal-blue accent bar
+    rrect(PAD, heroY, 10, heroH, 5);
+    ctx.fillStyle = '#38bdf8';
+    ctx.fill();
+
+    const sep = ng.is_home ? 'vs' : '@';
+    const matchupStr = `BLUE DEVILS  ${sep}  ${(ng.opponent || '').toUpperCase()}`;
+    const fittedMatch = fitText(matchupStr, CW - 64, (s) => `800 ${s}px "Barlow Condensed", sans-serif`, 72, 38);
+    ctx.fillStyle = '#f8fafc';
+    ctx.textAlign = 'center';
+    ctx.fillText(fittedMatch.text, W / 2, heroY + 32);
+
+    // Date • Time • Rink bar
+    const whenStr = `${(ng.date_display || '').toUpperCase()}   •   ${(ng.time_display || '').toUpperCase()}   •   ${(ng.rink || '').toUpperCase()}`;
+    const fittedWhen = fitText(whenStr, CW - 56, (s) => `700 ${s}px "Inter", sans-serif`, 25, 16);
+    ctx.fillStyle = '#fbbf24';
+    ctx.fillText(fittedWhen.text, W / 2, heroY + 126);
+    ctx.textAlign = 'left';
+
+    // 4. Tale of the Tape (2 side-by-side boxes)
+    const tapeY = 364;
+    const tapeH = 166;
+    const colGap = 20;
+    const colW = (CW - colGap) / 2;
+
+    const drawTapeBox = (x, title, st, accent) => {
+      rrect(x, tapeY, colW, tapeH, 16);
+      ctx.fillStyle = 'rgba(15, 28, 54, 0.85)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(51, 80, 128, 0.65)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Top accent strip
+      rrect(x, tapeY, colW, 6, 3);
+      ctx.fillStyle = accent;
+      ctx.fill();
+
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '700 18px "Inter", sans-serif';
+      const ftTitle = fitText(title.toUpperCase(), colW - 44, (s) => `700 ${s}px "Inter", sans-serif`, 18, 13);
+      ctx.fillText(ftTitle.text, x + 22, tapeY + 22);
+
+      if (st) {
+        const recStr = `#${st.pos}/${st.teams}  •  ${st.w}-${st.l}-${st.t}`;
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '800 46px "Barlow Condensed", sans-serif';
+        ctx.fillText(recStr, x + 22, tapeY + 52);
+
+        const diffSign = st.diff > 0 ? `+${st.diff}` : String(st.diff);
+        ctx.fillStyle = '#cbd5e1';
+        ctx.font = '600 20px "Inter", sans-serif';
+        ctx.fillText(`${st.pts} Pts  •  ${st.gf} GF – ${st.ga} GA (${diffSign})`, x + 22, tapeY + 118);
+      } else {
+        ctx.fillStyle = '#64748b';
+        ctx.font = '600 22px "Inter", sans-serif';
+        ctx.fillText('Standings unavailable', x + 22, tapeY + 72);
+      }
+    };
+
+    drawTapeBox(PAD, 'Blue Devils', ng.bd_standing, '#3b82f6');
+    drawTapeBox(PAD + colW + colGap, ng.opponent || 'Opponent', ng.opp_standing, '#38bdf8');
+
+    // 5. Head-to-Head & Season Series Strip
+    const h2hY = 552;
+    const h2hH = 148;
+    rrect(PAD, h2hY, CW, h2hH, 16);
+    ctx.fillStyle = 'rgba(13, 24, 46, 0.88)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(51, 80, 128, 0.65)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    const oh2h = ng.opp_h2h;
+    const h2hTxt = oh2h
+      ? `ALL-TIME H2H:  ${fmtRec(oh2h)}  (${oh2h.pts_pct.toFixed(1)}% • ${oh2h.gf}-${oh2h.ga})`
+      : 'ALL-TIME H2H:  FIRST-EVER MEETING!';
+    const mtgs = ng.season_meetings || [];
+    const mtgTxt = mtgs.length
+      ? `THIS SEASON:  ${mtgs.map((m) => `${m.d.slice(5)}: ${m.sc} ${m.res}`).join('  •  ')}`
+      : 'THIS SEASON:  First meeting';
+    const threat = ng.opp_top_scorer;
+    const threatTxt = threat
+      ? `TOP THREAT VS BD:  ${threat.player_name} — ${threat.pts} Pts (${threat.g}G-${threat.a}A) in ${threat.gp} GP`
+      : 'TOP THREAT VS BD:  No prior boxscore history';
+
+    const drawH2hLine = (y, label, val, valCol) => {
+      ctx.font = '700 18px "Inter", sans-serif';
+      ctx.fillStyle = '#94a3b8';
+      ctx.fillText(label, PAD + 24, y);
+      const lw = ctx.measureText(label).width + 12;
+      const ft = fitText(val, CW - 48 - lw, (s) => `700 ${s}px "Inter", sans-serif`, 21, 15);
+      ctx.fillStyle = valCol;
+      ctx.fillText(ft.text, PAD + 24 + lw, y - 2);
+    };
+    drawH2hLine(h2hY + 24, 'ALL-TIME H2H:', oh2h ? `${fmtRec(oh2h)} (${oh2h.pts_pct.toFixed(1)}% • ${oh2h.gf}–${oh2h.ga} GF-GA)` : 'First-ever meeting!', '#f8fafc');
+    drawH2hLine(h2hY + 66, 'THIS SEASON:', mtgs.length ? mtgs.map((m) => `${m.d.slice(5)}: ${m.sc} ${m.res}`).join('  •  ') : 'First meeting this season', '#34d399');
+    drawH2hLine(h2hY + 108, 'TOP THREAT:', threat ? `${threat.player_name} — ${threat.pts} Pts (${threat.g}G-${threat.a}A) in ${threat.gp} GP` : 'No prior boxscore history', '#fbbf24');
+
+    // 6. 4-Tile Trivia Grid (2x2)
+    const tvY = 722;
+    const tvH = 100;
+    const tvGap = 18;
+    const tv = ng.trivia || {};
+    const timeStat = tv.time_exact || tv.time_hour;
+    const tiles = [
+      { lbl: timeStat ? `AT ${timeStat.label}` : `AT ${ng.time_display}`, rec: timeStat },
+      { lbl: `AT ${ng.rink}`, rec: tv.rink },
+      { lbl: ng.is_home ? 'HOME RECORD (REG)' : 'AWAY RECORD (REG)', rec: tv.home_away },
+      { lbl: tv.month ? `IN ${tv.month.label} (REG)` : 'MONTH RECORD', rec: tv.month },
+    ];
+    tiles.forEach((t, idx) => {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const tx = PAD + col * (colW + colGap);
+      const ty = tvY + row * (tvH + tvGap);
+      rrect(tx, ty, colW, tvH, 14);
+      ctx.fillStyle = 'rgba(15, 26, 48, 0.85)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(51, 80, 128, 0.55)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '700 16px "Inter", sans-serif';
+      const ftL = fitText(t.lbl.toUpperCase(), colW - 36, (s) => `700 ${s}px "Inter", sans-serif`, 16, 12);
+      ctx.fillText(ftL.text, tx + 20, ty + 14);
+
+      if (t.rec && t.rec.gp) {
+        const valCol = t.rec.pts_pct >= 50 ? '#34d399' : t.rec.pts_pct < 40 ? '#f87171' : '#f8fafc';
+        ctx.fillStyle = valCol;
+        ctx.font = '800 34px "Barlow Condensed", sans-serif';
+        ctx.fillText(`${t.rec.w}-${t.rec.l}-${t.rec.t}  (${t.rec.pts_pct.toFixed(1)}%)`, tx + 20, ty + 38);
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '500 16px "Inter", sans-serif';
+        ctx.fillText(`${t.rec.gp} GP  •  ${t.rec.gf_pg.toFixed(1)} GF / ${t.rec.ga_pg.toFixed(1)} GA`, tx + 20, ty + 74);
+      } else {
+        ctx.fillStyle = '#64748b';
+        ctx.font = '600 22px "Inter", sans-serif';
+        ctx.fillText('No prior games', tx + 20, ty + 46);
+      }
+    });
+
+    // 7. "WATCH FOR" Auto-Generated Storylines Box
+    const wfY = 960;
+    const wfH = 304;
+    rrect(PAD, wfY, CW, wfH, 16);
+    ctx.fillStyle = 'rgba(15, 28, 54, 0.92)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(251, 191, 36, 0.42)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    ctx.fillStyle = '#fbbf24';
+    ctx.font = '800 26px "Barlow Condensed", sans-serif';
+    ctx.fillText('WATCH FOR', PAD + 24, wfY + 18);
+
+    const bullets = buildPreviewWatchFor(ng);
+    let by = wfY + 62;
+    const rowStep = bullets.length <= 3 ? 72 : 58;
+    bullets.forEach((b) => {
+      // Gold bullet dot
+      ctx.beginPath();
+      ctx.arc(PAD + 32, by + 13, 5, 0, Math.PI * 2);
+      ctx.fillStyle = '#38bdf8';
+      ctx.fill();
+
+      const tagStr = `${b.tag}:`;
+      ctx.font = '700 20px "Inter", sans-serif';
+      ctx.fillStyle = '#e2e8f0';
+      ctx.fillText(tagStr, PAD + 48, by);
+      const tw = ctx.measureText(tagStr).width + 10;
+
+      const ft = fitText(b.text, CW - 76 - tw, (s) => `500 ${s}px "Inter", sans-serif`, 20, 14);
+      ctx.fillStyle = '#cbd5e1';
+      ctx.fillText(ft.text, PAD + 48 + tw, by);
+      by += rowStep;
+    });
+
+    // 8. Footer watermark
+    ctx.fillStyle = '#64748b';
+    ctx.font = '600 18px "Inter", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('BLUE DEVILS STATS HUB   •   lselorio.github.io/tnhl-bluedevils-stats', W / 2, H - 56);
+    ctx.textAlign = 'left';
+
+    return canvas;
+  }
+
+  async function openSharePreviewModal(gameId) {
+    const ng = (state.core.upcoming_games || []).find((g) => String(g.game_id) === String(gameId));
+    if (!ng) return;
+    openModal(
+      `
+        <h3 class="modal-title">Shareable Game Preview — ${esc(ng.date_short)}</h3>
+        <p class="modal-sub">Blue Devils ${ng.is_home ? 'vs.' : '@'} ${esc(ng.opponent)} • ${esc(ng.time_display)} • ${esc(ng.rink)}</p>
+      `,
+      `<div style="text-align:center;padding:30px;color:var(--text-muted)">Rendering graphic…</div>`
+    );
+
+    const canvas = await renderGamePreviewCanvas(ng);
+    const dataUrl = canvas.toDataURL('image/png');
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+    const filename = `bluedevils-preview-${ng.date_iso || 'next'}.png`;
+    const file = blob ? new File([blob], filename, { type: 'image/png' }) : null;
+    const canNativeShare = !!(file && navigator.canShare && navigator.canShare({ files: [file] }));
+    const canCopyImg = !!(blob && navigator.clipboard && window.ClipboardItem);
+
+    const body = document.getElementById('modal-body');
+    body.innerHTML = `
+      <div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+        <img src="${dataUrl}" alt="Game Day Preview Graphic" style="max-height:62vh;max-width:100%;width:auto;border-radius:12px;border:1px solid var(--border-light);box-shadow:0 12px 32px rgba(0,0,0,0.45)" />
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%">
+          ${canNativeShare ? `<button type="button" class="pill-btn active" id="sp-share-btn" style="padding:8px 16px;font-size:13px">Share to WhatsApp 📤</button>` : ''}
+          ${canCopyImg ? `<button type="button" class="pill-btn ${!canNativeShare ? 'active' : ''}" id="sp-copy-img-btn" style="padding:8px 16px;font-size:13px">Copy Image 📋</button>` : ''}
+          <button type="button" class="pill-btn" id="sp-dl-btn" style="padding:8px 16px;font-size:13px">Download PNG ⬇</button>
+          <button type="button" class="pill-btn" id="sp-copy-txt-btn" style="padding:8px 16px;font-size:13px">Copy Short Text 📝</button>
+        </div>
+        <div id="sp-status" style="font-size:12px;color:#34d399;min-height:18px"></div>
+      </div>
+    `;
+
+    const setStatus = (msg, isErr = false) => {
+      const st = document.getElementById('sp-status');
+      if (st) {
+        st.style.color = isErr ? '#f87171' : '#34d399';
+        st.textContent = msg;
+      }
+    };
+
+    const shareBtn = document.getElementById('sp-share-btn');
+    if (shareBtn && file) {
+      shareBtn.addEventListener('click', async () => {
+        try {
+          await navigator.share({
+            files: [file],
+            title: `Blue Devils ${ng.is_home ? 'vs.' : '@'} ${ng.opponent}`,
+            text: `Game Day — ${ng.date_display}, ${ng.time_display} @ ${ng.rink}`,
+          });
+          setStatus('Shared!');
+        } catch (err) {
+          if (err && err.name !== 'AbortError') setStatus('Share cancelled or unavailable — try Download PNG.', true);
+        }
+      });
+    }
+
+    const copyImgBtn = document.getElementById('sp-copy-img-btn');
+    if (copyImgBtn && blob) {
+      copyImgBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+          setStatus('Image copied to clipboard — paste right into WhatsApp!');
+        } catch (_) {
+          setStatus('Clipboard image copy blocked by browser — use Download PNG.', true);
+        }
+      });
+    }
+
+    const dlBtn = document.getElementById('sp-dl-btn');
+    if (dlBtn) {
+      dlBtn.addEventListener('click', () => {
+        const a = document.createElement('a');
+        a.href = dataUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setStatus(`Saved ${filename}`);
+      });
+    }
+
+    const copyTxtBtn = document.getElementById('sp-copy-txt-btn');
+    if (copyTxtBtn) {
+      copyTxtBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(buildPreviewShareText(ng));
+          setStatus('Short text summary copied to clipboard!');
+        } catch (_) {
+          setStatus('Could not copy text automatically.', true);
+        }
+      });
+    }
+  }
+
   function openWeekSkatersModal(gameId, sortCol = 'p', sortDir = 'desc') {
     const ug = (state.core.upcoming_games || []).find((g) => String(g.game_id) === String(gameId));
     if (!ug || !ug.on_this_date || !ug.on_this_date.skaters || !ug.on_this_date.skaters.length) return;
@@ -6604,6 +7099,12 @@
     if (jerseyEl) {
       e.stopPropagation();
       openJerseyModal(jerseyEl.dataset.openJersey);
+      return;
+    }
+    const sharePrevBtn = e.target.closest('[data-open-share-preview]');
+    if (sharePrevBtn) {
+      e.stopPropagation();
+      openSharePreviewModal(sharePrevBtn.dataset.openSharePreview);
       return;
     }
     const wkSkBtn = e.target.closest('[data-open-week-skaters]');
