@@ -67,6 +67,15 @@
       "pim": 8
     },
     {
+      "id": 60849,
+      "number": "4",
+      "name": "Oliver Wilkinson",
+      "divteamID": 1319,
+      "team": "ReapStars",
+      "gamesPlayed": 14,
+      "pim": 8
+    },
+    {
       "id": 70518,
       "number": "57",
       "name": "Mike Hynes",
@@ -100,15 +109,6 @@
       "divteamID": 1375,
       "team": "Sitting Pucks",
       "gamesPlayed": 13,
-      "pim": 6
-    },
-    {
-      "id": 60849,
-      "number": "4",
-      "name": "Oliver Wilkinson",
-      "divteamID": 1319,
-      "team": "ReapStars",
-      "gamesPlayed": 14,
       "pim": 6
     },
     {

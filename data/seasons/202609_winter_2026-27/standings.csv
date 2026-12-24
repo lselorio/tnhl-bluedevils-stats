@@ -3,5 +3,5 @@ season_id,pos,team_id,team_name,is_blue_devils,gp,w,l,t,gf,ga,pts,pim,diff
 202609,2,1151,Blue Devils,True,14,9,5,0,63,55,18,16,8
 202609,3,1246,Dark Knights,False,14,9,5,0,52,37,18,59,15
 202609,4,1176,Patriots,False,14,6,8,0,48,51,12,6,-3
-202609,5,1319,ReapStars,False,14,4,9,1,31,49,9,44,-18
+202609,5,1319,ReapStars,False,14,4,9,1,31,49,9,46,-18
 202609,6,1375,Sitting Pucks,False,14,2,11,1,27,51,5,16,-24

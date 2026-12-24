@@ -447,6 +447,16 @@
     {
       "season_id": "202609",
       "pos": 7,
+      "player_name": "Oliver Wilkinson",
+      "jersey": "4",
+      "team_id": 1319,
+      "team_name": "ReapStars",
+      "gp": 14,
+      "pim": 8
+    },
+    {
+      "season_id": "202609",
+      "pos": 8,
       "player_name": "Mike Hynes",
       "jersey": "57",
       "team_id": 1319,
@@ -456,7 +466,7 @@
     },
     {
       "season_id": "202609",
-      "pos": 8,
+      "pos": 9,
       "player_name": "Ryan Doyle",
       "jersey": "26",
       "team_id": 1246,
@@ -466,7 +476,7 @@
     },
     {
       "season_id": "202609",
-      "pos": 9,
+      "pos": 10,
       "player_name": "David Cornell",
       "jersey": "8",
       "team_id": 1277,
@@ -476,22 +486,12 @@
     },
     {
       "season_id": "202609",
-      "pos": 10,
+      "pos": 11,
       "player_name": "John Starkey",
       "jersey": "14",
       "team_id": 1375,
       "team_name": "Sitting Pucks",
       "gp": 13,
-      "pim": 6
-    },
-    {
-      "season_id": "202609",
-      "pos": 11,
-      "player_name": "Oliver Wilkinson",
-      "jersey": "4",
-      "team_id": 1319,
-      "team_name": "ReapStars",
-      "gp": 14,
       "pim": 6
     },
     {
