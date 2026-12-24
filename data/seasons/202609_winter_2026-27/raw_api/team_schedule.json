@@ -202,10 +202,10 @@
       "rinkName": "Red Rink",
       "homeTeamID": 1151,
       "homeTeamName": "Blue Devils",
-      "homeScore": null,
+      "homeScore": 2,
       "awayTeamID": 1246,
       "awayTeamName": "Dark Knights",
-      "awayScore": null
+      "awayScore": 5
     },
     {
       "id": 18788,

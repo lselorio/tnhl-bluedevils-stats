@@ -172,10 +172,22 @@ game_id,season_id,date_iso,opponent_name,result,jersey,player_name,g,a,pts,pim
 18750,202609,2026-12-16,Patriots,L,3,Aleks Uzelac,0,0,0,0
 18750,202609,2026-12-16,Patriots,L,7,Glen Copeland,0,0,0,0
 18750,202609,2026-12-16,Patriots,L,10,Jason Fisico,0,0,0,0
-18750,202609,2026-12-16,Patriots,L,15,William Rees,2,0,2,0
+18750,202609,2026-12-16,Patriots,L,15,William Rees,2,1,3,0
 18750,202609,2026-12-16,Patriots,L,18,Simon Yang,0,0,0,0
 18750,202609,2026-12-16,Patriots,L,20,Michael Zathureczky,0,0,0,0
 18750,202609,2026-12-16,Patriots,L,30,Brett Meiners,2,0,2,0
 18750,202609,2026-12-16,Patriots,L,42,Nick Polito,0,2,2,0
 18750,202609,2026-12-16,Patriots,L,73,Milan Maharaj,0,1,1,0
 18750,202609,2026-12-16,Patriots,L,88,Lemann Fung,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,00,Peter Suchostawski,0,1,1,0
+18770,202609,2026-12-23,Dark Knights,L,1,Chad Pettitt,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,3,Aleks Uzelac,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,8,Corey Fung,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,10,Jason Fisico,0,1,1,0
+18770,202609,2026-12-23,Dark Knights,L,18,Simon Yang,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,20,Michael Zathureczky,0,0,0,2
+18770,202609,2026-12-23,Dark Knights,L,24,Lowell Selorio,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,29,Andrew Campbell,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,30,Brett Meiners,2,0,2,0
+18770,202609,2026-12-23,Dark Knights,L,42,Nick Polito,0,0,0,0
+18770,202609,2026-12-23,Dark Knights,L,88,Lemann Fung,0,0,0,0

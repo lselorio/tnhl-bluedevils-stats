@@ -18,17 +18,17 @@
   "regular_season_record": {
     "standing_pos": 2,
     "division_teams": 6,
-    "gp": 13,
+    "gp": 14,
     "w": 9,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "gf": 61,
-    "ga": 50,
+    "gf": 63,
+    "ga": 55,
     "pts": 18,
-    "pim": 14,
-    "diff": 11
+    "pim": 16,
+    "diff": 8
   },
-  "gamesheets_count": 13,
+  "gamesheets_count": 14,
   "playoff_gamesheets_count": 0,
   "playoff_record": {
     "gp": 0,

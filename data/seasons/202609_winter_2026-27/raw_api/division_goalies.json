@@ -37,9 +37,9 @@
       "name": "Domenic Strati",
       "divteamID": 1277,
       "team": "Stingers",
-      "gamesPlayed": 11,
-      "goalsAgainst": 31,
-      "gaa": 2.82,
+      "gamesPlayed": 12,
+      "goalsAgainst": 33,
+      "gaa": 2.75,
       "so": 1
     },
     {
@@ -57,9 +57,9 @@
       "name": "Vince Vun",
       "divteamID": 1319,
       "team": "ReapStars",
-      "gamesPlayed": 13,
-      "goalsAgainst": 47,
-      "gaa": 3.62,
+      "gamesPlayed": 14,
+      "goalsAgainst": 49,
+      "gaa": 3.5,
       "so": 1
     },
     {
@@ -67,9 +67,19 @@
       "name": "Adam Seravalle",
       "divteamID": 1176,
       "team": "Patriots",
-      "gamesPlayed": 11,
-      "goalsAgainst": 40,
-      "gaa": 3.64,
+      "gamesPlayed": 12,
+      "goalsAgainst": 43,
+      "gaa": 3.58,
+      "so": 1
+    },
+    {
+      "id": 68009,
+      "name": "Richard Veldhoen",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 5,
+      "goalsAgainst": 18,
+      "gaa": 3.6,
       "so": 1
     },
     {
@@ -77,20 +87,10 @@
       "name": "Chad Pettitt",
       "divteamID": 1151,
       "team": "Blue Devils",
-      "gamesPlayed": 11,
-      "goalsAgainst": 41,
-      "gaa": 3.73,
+      "gamesPlayed": 12,
+      "goalsAgainst": 46,
+      "gaa": 3.83,
       "so": 2
-    },
-    {
-      "id": 68009,
-      "name": "Richard Veldhoen",
-      "divteamID": 1246,
-      "team": "Dark Knights",
-      "gamesPlayed": 4,
-      "goalsAgainst": 16,
-      "gaa": 4,
-      "so": 1
     },
     {
       "id": 60215,
@@ -107,9 +107,9 @@
       "name": "Ben Bernatchez",
       "divteamID": 1375,
       "team": "Sitting Pucks",
-      "gamesPlayed": 9,
-      "goalsAgainst": 37,
-      "gaa": 4.11,
+      "gamesPlayed": 10,
+      "goalsAgainst": 42,
+      "gaa": 4.2,
       "so": 0
     }
   ]
