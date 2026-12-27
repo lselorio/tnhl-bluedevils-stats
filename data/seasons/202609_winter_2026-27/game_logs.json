@@ -4742,8 +4742,8 @@
       {
         "jersey": "17",
         "player_name": "Mike Fiorentino",
-        "g": 2,
-        "a": 0,
+        "g": 1,
+        "a": 1,
         "pts": 2,
         "pim": 0
       },
@@ -4751,24 +4751,24 @@
         "jersey": "23",
         "player_name": "Anish Arora",
         "g": 0,
-        "a": 0,
-        "pts": 0,
+        "a": 1,
+        "pts": 1,
         "pim": 0
       },
       {
         "jersey": "24",
         "player_name": "Aryan Arora",
-        "g": 0,
+        "g": 1,
         "a": 0,
-        "pts": 0,
+        "pts": 1,
         "pim": 0
       },
       {
         "jersey": "37",
         "player_name": "Guido D'alesio",
         "g": 0,
-        "a": 0,
-        "pts": 0,
+        "a": 1,
+        "pts": 1,
         "pim": 0
       },
       {
@@ -4822,11 +4822,11 @@
       {
         "period": "1",
         "time_remaining": "00:03",
-        "scorer_jersey": "17",
-        "assist1_jersey": null,
+        "scorer_jersey": "24",
+        "assist1_jersey": "17",
         "assist2_jersey": null,
-        "scorer_name": "Mike Fiorentino",
-        "assist1_name": null,
+        "scorer_name": "Aryan Arora",
+        "assist1_name": "Mike Fiorentino",
         "assist2_name": null
       },
       {
@@ -4854,20 +4854,20 @@
         "time_remaining": "03:43",
         "scorer_jersey": "72",
         "assist1_jersey": "9",
-        "assist2_jersey": null,
+        "assist2_jersey": "23",
         "scorer_name": "Matthew Majchrowski",
         "assist1_name": "Ralph Fiorante",
-        "assist2_name": null
+        "assist2_name": "Anish Arora"
       },
       {
         "period": "3",
         "time_remaining": "04:11",
         "scorer_jersey": "16",
-        "assist1_jersey": "72",
-        "assist2_jersey": null,
+        "assist1_jersey": "37",
+        "assist2_jersey": "72",
         "scorer_name": "Robert Cachia",
-        "assist1_name": "Matthew Majchrowski",
-        "assist2_name": null
+        "assist1_name": "Guido D'alesio",
+        "assist2_name": "Matthew Majchrowski"
       }
     ],
     "home_penalties": [

@@ -85,8 +85,8 @@
       "divteamID": 1246,
       "team": "Dark Knights",
       "gamesPlayed": 10,
-      "goals": 7,
-      "assists": 9,
+      "goals": 6,
+      "assists": 10,
       "points": 16,
       "pim": 4
     },
@@ -115,24 +115,24 @@
       "pim": 0
     },
     {
-      "id": 60876,
-      "number": "44",
-      "name": "Mark Wieczorek",
-      "divteamID": 1176,
-      "team": "Patriots",
-      "gamesPlayed": 14,
-      "goals": 3,
-      "assists": 10,
-      "points": 13,
-      "pim": 0
-    },
-    {
       "id": 59931,
       "number": "21",
       "name": "Dave Hebert",
       "divteamID": 1176,
       "team": "Patriots",
       "gamesPlayed": 13,
+      "goals": 1,
+      "assists": 12,
+      "points": 13,
+      "pim": 0
+    },
+    {
+      "id": 60876,
+      "number": "44",
+      "name": "Mark Wieczorek",
+      "divteamID": 1176,
+      "team": "Patriots",
+      "gamesPlayed": 14,
       "goals": 1,
       "assists": 12,
       "points": 13,
@@ -175,6 +175,18 @@
       "pim": 0
     },
     {
+      "id": 64905,
+      "number": "23",
+      "name": "Anish Arora",
+      "divteamID": 1246,
+      "team": "Dark Knights",
+      "gamesPlayed": 13,
+      "goals": 5,
+      "assists": 6,
+      "points": 11,
+      "pim": 0
+    },
+    {
       "id": 63599,
       "number": "8",
       "name": "Mark Eckler",
@@ -209,18 +221,6 @@
       "assists": 8,
       "points": 11,
       "pim": 12
-    },
-    {
-      "id": 64905,
-      "number": "23",
-      "name": "Anish Arora",
-      "divteamID": 1246,
-      "team": "Dark Knights",
-      "gamesPlayed": 13,
-      "goals": 5,
-      "assists": 5,
-      "points": 10,
-      "pim": 0
     },
     {
       "id": 65210,
