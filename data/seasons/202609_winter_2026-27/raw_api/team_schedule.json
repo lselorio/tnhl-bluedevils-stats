@@ -10,7 +10,7 @@
       "asc"
     ]
   },
-  "count": 16,
+  "count": 23,
   "items": [
     {
       "id": 17050,
@@ -218,6 +218,97 @@
       "homeScore": null,
       "awayTeamID": 1151,
       "awayTeamName": "Blue Devils",
+      "awayScore": null
+    },
+    {
+      "id": 19785,
+      "gameOrder": 17,
+      "gameDate": "Jan 13",
+      "gameTime": "08:45",
+      "rinkName": "Red Rink",
+      "homeTeamID": 1151,
+      "homeTeamName": "Blue Devils",
+      "homeScore": null,
+      "awayTeamID": 1319,
+      "awayTeamName": "ReapStars",
+      "awayScore": null
+    },
+    {
+      "id": 19798,
+      "gameOrder": 18,
+      "gameDate": "Jan 20",
+      "gameTime": "09:30",
+      "rinkName": "Spectator",
+      "homeTeamID": 1277,
+      "homeTeamName": "Stingers",
+      "homeScore": null,
+      "awayTeamID": 1151,
+      "awayTeamName": "Blue Devils",
+      "awayScore": null
+    },
+    {
+      "id": 19816,
+      "gameOrder": 19,
+      "gameDate": "Jan 27",
+      "gameTime": "10:30",
+      "rinkName": "Spectator",
+      "homeTeamID": 1151,
+      "homeTeamName": "Blue Devils",
+      "homeScore": null,
+      "awayTeamID": 1176,
+      "awayTeamName": "Patriots",
+      "awayScore": null
+    },
+    {
+      "id": 19824,
+      "gameOrder": 20,
+      "gameDate": "Feb 03",
+      "gameTime": "08:45",
+      "rinkName": "Red Rink",
+      "homeTeamID": 1246,
+      "homeTeamName": "Dark Knights",
+      "homeScore": null,
+      "awayTeamID": 1151,
+      "awayTeamName": "Blue Devils",
+      "awayScore": null
+    },
+    {
+      "id": 19842,
+      "gameOrder": 21,
+      "gameDate": "Feb 10",
+      "gameTime": "09:45",
+      "rinkName": "Red Rink",
+      "homeTeamID": 1151,
+      "homeTeamName": "Blue Devils",
+      "homeScore": null,
+      "awayTeamID": 1375,
+      "awayTeamName": "Sitting Pucks",
+      "awayScore": null
+    },
+    {
+      "id": 19858,
+      "gameOrder": 22,
+      "gameDate": "Feb 17",
+      "gameTime": "10:30",
+      "rinkName": "Blue Rink",
+      "homeTeamID": 1319,
+      "homeTeamName": "ReapStars",
+      "homeScore": null,
+      "awayTeamID": 1151,
+      "awayTeamName": "Blue Devils",
+      "awayScore": null
+    },
+    {
+      "id": 19864,
+      "gameOrder": 23,
+      "gameDate": "Feb 24",
+      "gameTime": "08:30",
+      "rinkName": "Spectator",
+      "homeTeamID": 1151,
+      "homeTeamName": "Blue Devils",
+      "homeScore": null,
+      "awayTeamID": 1277,
+      "awayTeamName": "Stingers",
       "awayScore": null
     }
   ]
